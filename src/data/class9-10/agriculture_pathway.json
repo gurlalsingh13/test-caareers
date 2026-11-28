@@ -1,0 +1,891 @@
+{
+  "agr-career-0-0-0": {
+    "pathway": {
+      "careerId": "agr-career-0-0-0",
+      "title": "Agronomist / Agricultural Scientist",
+      "family": "Agriculture & Life Sciences",
+      "specialization": "Crop Science & Agronomy",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based",
+      "exams": [
+        "CUET-UG (agriculture)",
+        "ICAR AIEEA / ICAR-UG entrance",
+        "State agriculture university entrance exams",
+        "Institution-specific admission tests",
+        "Merit-based admission (Class 12)"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 4 years after Class 12 for B.Sc (Agriculture/Horticulture), plus optional M.Sc/PhD for research roles",
+      "summary": "An agronomist applies crop science, soil science and plant biology to improve crop yields, soil health and sustainable farming. The standard route is a B.Sc (Agriculture or Horticulture) through an agriculture entrance route (such as ICAR-UG or CUET-UG), often followed by M.Sc/PhD for research and advisory roles.",
+      "interests": [
+        "Scientist / Researcher",
+        "Business owner",
+        "Environment / Sustainability"
+      ],
+      "degrees": [
+        "B.Sc (Agriculture) / B.Sc (Horticulture)",
+        "M.Sc (Agronomy / Crop Science) → PhD",
+        "Diploma in Agriculture (shorter vocational route)"
+      ],
+      "destination": {
+        "careerId": "agr-career-0-0-0",
+        "title": "Agronomist / Agricultural Scientist",
+        "icon": "🌾",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "About 4 years after Class 12 for B.Sc (Agriculture/Horticulture)",
+        "detail": "An agronomist studies and improves crop production, soil health and farming practices, working in research, agriculture departments, agri-business and advisory roles."
+      },
+      "pathways": [
+        {
+          "id": "agr-career-0-0-0-bsc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 PCB/PCMB → ICAR-UG / CUET-UG / state agriculture entrance → B.Sc (Agriculture) → optional M.Sc/PhD → Agronomist",
+          "summary": "The primary route: study relevant Class 11–12 subjects (PCB or PCMB), qualify through an agriculture entrance route, complete B.Sc (Agriculture), then optionally specialise through M.Sc/PhD.",
+          "fitReason": "B.Sc (Agriculture) is the standard entry qualification for agronomy and crop-science roles; research and advisory roles often require M.Sc/PhD.",
+          "degree": "B.Sc (Agriculture), optionally followed by M.Sc and PhD",
+          "topics": "crop production, soil science, plant physiology, agronomy, plant protection, agricultural economics, farm management",
+          "subjects": "English, Physics, Chemistry, Biology (and optionally Mathematics)",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_AGRICULTURE",
+            "SUB_BIOTECH",
+            "SUB_GEOGRAPHY",
+            "SUB_ECONOMICS"
+          ],
+          "difficulty": "high",
+          "duration": "About 4 years after Class 12, plus 2 years for M.Sc/PhD",
+          "totalCost": "Government institutes: generally lower fees; varies by institution",
+          "examPresets": [
+            "ICAR AIEEA / ICAR-UG entrance",
+            "CUET-UG (agriculture)",
+            "State agriculture university entrance exams"
+          ],
+          "requiresExams": [
+            "ICAR AIEEA / ICAR-UG entrance"
+          ],
+          "exam": "ICAR AIEEA / ICAR-UG entrance",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Business owner",
+            "Environment / Sustainability"
+          ],
+          "chain": [
+            "agr-career-0-0-0-bsc-shortlist",
+            "agr-career-0-0-0-bsc-prep",
+            "agr-career-0-0-0-bsc-exam",
+            "agr-career-0-0-0-bsc-degree",
+            "agr-career-0-0-0-bsc-pg-exam",
+            "agr-career-0-0-0-bsc-pg-degree",
+            "agr-career-0-0-0-bsc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "agr-career-0-0-0-bsc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist B.Sc (Agriculture/Horticulture) programmes and confirm their entrance route",
+              "why": "Compare agriculture degrees at ICAR-affiliated and state agriculture universities. Admission uses ICAR-UG entrance, CUET-UG, state entrance exams or merit depending on the institution — verify each.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "agr-career-0-0-0-bsc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the agriculture entrance test or CUET-UG",
+              "why": "Prepare the required subjects (usually Physics, Chemistry, Biology, and Mathematics where applicable) for the relevant entrance test; some institutions admit on Class 12 merit.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "agr-career-0-0-0-bsc-exam",
+              "stage": "entrance",
+              "title": "Appear for the agriculture entrance test or CUET-UG",
+              "why": "Qualify for B.Sc (Agriculture) admission through the institution's accepted test or merit process. Routes differ by institution and state.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "ICAR AIEEA / ICAR-UG entrance",
+              "examPresets": [
+                "ICAR AIEEA / ICAR-UG entrance",
+                "CUET-UG (agriculture)",
+                "State agriculture university entrance exams"
+              ]
+            },
+            {
+              "id": "agr-career-0-0-0-bsc-degree",
+              "stage": "degree",
+              "title": "Complete B.Sc (Agriculture)",
+              "why": "Study crop production, soil science, plant physiology, agronomy, plant protection, agricultural economics and farm management in an approved programme.",
+              "icon": "🎓",
+              "time": "About 4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "agr-career-0-0-0-bsc-pg-exam",
+              "stage": "entrance",
+              "title": "Qualify an M.Sc entrance exam (optional progression)",
+              "why": "M.Sc admission in agriculture uses ICAR postgraduate entrance or institution-specific tests; research and advisory roles often prefer a master's degree.",
+              "icon": "📝",
+              "time": "After B.Sc",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "ICAR AIEEA / ICAR-UG entrance",
+              "examPresets": [
+                "ICAR AIEEA / ICAR-UG entrance",
+                "Institution-specific admission tests"
+              ]
+            },
+            {
+              "id": "agr-career-0-0-0-bsc-pg-degree",
+              "stage": "degree",
+              "title": "Complete M.Sc (Agronomy / Crop Science), optionally PhD",
+              "why": "Specialise in agronomy or crop science for research, teaching and advanced advisory roles.",
+              "icon": "🎓",
+              "time": "2 years (M.Sc), further for PhD",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "agr-career-0-0-0-bsc-entry",
+              "stage": "entry",
+              "title": "Begin work as an agronomist or agricultural scientist",
+              "why": "Work in agriculture research institutes, state agriculture departments, agri-business, seed/fertiliser companies or advisory services, improving crop production and soil health.",
+              "icon": "🌾",
+              "time": "After B.Sc or M.Sc/PhD",
+              "cost": "Pay varies by employer, location and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "agr-career-0-0-0-diploma",
+          "type": "alternate",
+          "icon": "🌱",
+          "fit": 3,
+          "title": "Class 10/12 → Diploma in Agriculture → agriculture field roles → optional lateral entry to B.Sc",
+          "summary": "A shorter vocational route through a Diploma in Agriculture, leading to agriculture field and technical roles, with possible progression.",
+          "fitReason": "A valid, shorter route to agriculture field roles; it is a vocational qualification, not a B.Sc degree, and research roles generally require a degree.",
+          "degree": "Diploma in Agriculture",
+          "topics": "crop production, soil management, plant protection, farm machinery, field extension",
+          "subjects": "After Class 10/12; no specific Class 11–12 subject combination is required on this route",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate",
+          "duration": "About 2–3 years after Class 10/12",
+          "totalCost": "Often lower than a degree; varies",
+          "examPresets": [
+            "Merit-based admission (Class 12)"
+          ],
+          "requiresExams": [],
+          "exam": "Merit-based admission (Class 12)",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Business owner"
+          ],
+          "chain": [
+            "agr-career-0-0-0-diploma-shortlist",
+            "agr-career-0-0-0-diploma-exam",
+            "agr-career-0-0-0-diploma-degree",
+            "agr-career-0-0-0-diploma-entry"
+          ],
+          "nodes": [
+            {
+              "id": "agr-career-0-0-0-diploma-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist Diploma in Agriculture programmes",
+              "why": "Compare diploma programmes at agriculture polytechnics and institutes; admission is usually merit-based on Class 10/12 marks.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "agr-career-0-0-0-diploma-exam",
+              "stage": "entrance",
+              "title": "Apply through the merit-based admission process",
+              "why": "Diploma admission is usually based on Class 10/12 marks; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 10/12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Merit-based admission (Class 12)",
+              "examPresets": [
+                "Merit-based admission (Class 12)"
+              ]
+            },
+            {
+              "id": "agr-career-0-0-0-diploma-degree",
+              "stage": "degree",
+              "title": "Complete the Diploma in Agriculture",
+              "why": "Study crop production, soil management, plant protection, farm machinery and field extension, with practical training.",
+              "icon": "🎓",
+              "time": "About 2–3 years",
+              "cost": "Generally lower than a degree; varies",
+              "resources": []
+            },
+            {
+              "id": "agr-career-0-0-0-diploma-entry",
+              "stage": "entry",
+              "title": "Begin work as an agriculture field/technical officer",
+              "why": "Work in agriculture extension, agri-business, seed/fertiliser companies or farm management; research roles generally require a B.Sc or higher.",
+              "icon": "🌱",
+              "time": "After diploma",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "agr-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "agr-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage. Science and Biology are the key foundations for agriculture degrees.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations (compulsory, optional and additional subjects)",
+            "why": "Class IX–X components such as languages (R1–R3), Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education are curriculum components, not streams. Science, Biology and Geography are key foundations for agriculture; Agriculture (808) as a skill subject is strongly aligned where offered. Advanced Mathematics and Advanced Science are additional optional subjects where a school offers them — not compulsory. In Class X, Vocational Education is Kaushal Vikas or one of the permitted Skill Subjects (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed subjects, along with any optional or additional board subject selected; R3, Art Education and Physical Education are internally assessed. Review strengths in Science and Biology before selecting Class XI subjects.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that keeps the agriculture routes open",
+            "why": "B.Sc (Agriculture) admission generally requires Physics, Chemistry and Biology; keeping PCB (with Mathematics as an option) is the conservative choice. Agriculture (808) as a skill subject and Geography or Economics are useful additions. English Core (301) is treated as the fixed first language; elective choices must follow the subject-slot and compatibility rules and the school's offerings. The diploma route bypasses Class XI–XII subject choice.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "agr-career-0-0-0-combo-a",
+                "label": "Route A — Core PCB with Agriculture (skill)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Biology",
+                  "Agriculture"
+                ],
+                "subjectIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY",
+                  "SUB_AGRICULTURE"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "042",
+                  "043",
+                  "044",
+                  "808"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PHYSICS",
+                    "subject": "Physics",
+                    "cbseCode": "042",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_CHEMISTRY",
+                    "subject": "Chemistry",
+                    "cbseCode": "043",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_BIOLOGY",
+                    "subject": "Biology",
+                    "cbseCode": "044",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_AGRICULTURE",
+                    "subject": "Agriculture",
+                    "cbseCode": "808",
+                    "category": "Skill"
+                  }
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "essentialIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY"
+                ],
+                "recommended": [
+                  "Agriculture"
+                ],
+                "recommendedIds": [
+                  "SUB_AGRICULTURE"
+                ],
+                "optional": [],
+                "optionalIds": [],
+                "alternative": [],
+                "supportsRoutes": [
+                  "agr-career-0-0-0-bsc",
+                  "agr-career-0-0-0-diploma"
+                ],
+                "entranceExams": [
+                  "ICAR AIEEA / ICAR-UG entrance",
+                  "CUET-UG (agriculture)",
+                  "State agriculture university entrance exams"
+                ],
+                "enablesCourses": [
+                  "B.Sc (Agriculture) / B.Sc (Horticulture)"
+                ],
+                "reason": "PCB keeps the agriculture degree routes open; the Agriculture skill subject builds direct foundational knowledge.",
+                "restrictions": "Physics, Chemistry and Biology are the founding subjects for B.Sc (Agriculture); the Agriculture skill subject's availability depends on the board and school.",
+                "verification": "Verify each university's subject requirement and the current ICAR/CUET bulletin."
+              },
+              {
+                "id": "agr-career-0-0-0-combo-b",
+                "label": "Route B — Core PCMB (with Mathematics)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Biology",
+                  "Mathematics"
+                ],
+                "subjectIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY",
+                  "SUB_MATH"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "042",
+                  "043",
+                  "044",
+                  "041"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PHYSICS",
+                    "subject": "Physics",
+                    "cbseCode": "042",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_CHEMISTRY",
+                    "subject": "Chemistry",
+                    "cbseCode": "043",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_BIOLOGY",
+                    "subject": "Biology",
+                    "cbseCode": "044",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_MATH",
+                    "subject": "Mathematics",
+                    "cbseCode": "041",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "essentialIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY"
+                ],
+                "recommended": [
+                  "Mathematics"
+                ],
+                "recommendedIds": [
+                  "SUB_MATH"
+                ],
+                "optional": [],
+                "optionalIds": [],
+                "alternative": [],
+                "supportsRoutes": [
+                  "agr-career-0-0-0-bsc"
+                ],
+                "entranceExams": [
+                  "ICAR AIEEA / ICAR-UG entrance",
+                  "CUET-UG (agriculture)"
+                ],
+                "enablesCourses": [
+                  "B.Sc (Agriculture) / B.Sc (Horticulture)",
+                  "Agricultural engineering-science routes"
+                ],
+                "reason": "PCMB keeps agriculture and related science routes open, and Mathematics supports agricultural statistics and economics.",
+                "restrictions": "A five-subject load including both Biology and Mathematics; Mathematics (041) and Applied Mathematics (241) cannot both be counted. School availability not guaranteed.",
+                "verification": "Verify each institution's subject requirement and the school's offered combination."
+              }
+            ]
+          },
+          {
+            "id": "agr-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build Physics, Chemistry and Biology foundations and begin entrance preparation alongside the chosen elective(s).",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and minimum-marks conditions of the chosen route; board marks alone do not replace entrance exams where those are required.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-bsc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist B.Sc (Agriculture/Horticulture) programmes and confirm their entrance route",
+            "why": "Compare agriculture degrees at ICAR-affiliated and state agriculture universities. Admission uses ICAR-UG entrance, CUET-UG, state entrance exams or merit depending on the institution — verify each.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-bsc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the agriculture entrance test or CUET-UG",
+            "why": "Prepare the required subjects (usually Physics, Chemistry, Biology, and Mathematics where applicable) for the relevant entrance test; some institutions admit on Class 12 merit.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-bsc-exam",
+            "stage": "entrance",
+            "title": "Appear for the agriculture entrance test or CUET-UG",
+            "why": "Qualify for B.Sc (Agriculture) admission through the institution's accepted test or merit process. Routes differ by institution and state.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "ICAR AIEEA / ICAR-UG entrance",
+            "examPresets": [
+              "ICAR AIEEA / ICAR-UG entrance",
+              "CUET-UG (agriculture)",
+              "State agriculture university entrance exams"
+            ]
+          },
+          {
+            "id": "agr-career-0-0-0-bsc-degree",
+            "stage": "degree",
+            "title": "Complete B.Sc (Agriculture)",
+            "why": "Study crop production, soil science, plant physiology, agronomy, plant protection, agricultural economics and farm management in an approved programme.",
+            "icon": "🎓",
+            "time": "About 4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-bsc-pg-exam",
+            "stage": "entrance",
+            "title": "Qualify an M.Sc entrance exam (optional progression)",
+            "why": "M.Sc admission in agriculture uses ICAR postgraduate entrance or institution-specific tests; research and advisory roles often prefer a master's degree.",
+            "icon": "📝",
+            "time": "After B.Sc",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "ICAR AIEEA / ICAR-UG entrance",
+            "examPresets": [
+              "ICAR AIEEA / ICAR-UG entrance",
+              "Institution-specific admission tests"
+            ]
+          },
+          {
+            "id": "agr-career-0-0-0-bsc-pg-degree",
+            "stage": "degree",
+            "title": "Complete M.Sc (Agronomy / Crop Science), optionally PhD",
+            "why": "Specialise in agronomy or crop science for research, teaching and advanced advisory roles.",
+            "icon": "🎓",
+            "time": "2 years (M.Sc), further for PhD",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-bsc-entry",
+            "stage": "entry",
+            "title": "Begin work as an agronomist or agricultural scientist",
+            "why": "Work in agriculture research institutes, state agriculture departments, agri-business, seed/fertiliser companies or advisory services, improving crop production and soil health.",
+            "icon": "🌾",
+            "time": "After B.Sc or M.Sc/PhD",
+            "cost": "Pay varies by employer, location and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "agr-career-0-0-0-diploma-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist Diploma in Agriculture programmes",
+            "why": "Compare diploma programmes at agriculture polytechnics and institutes; admission is usually merit-based on Class 10/12 marks.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-diploma-exam",
+            "stage": "entrance",
+            "title": "Apply through the merit-based admission process",
+            "why": "Diploma admission is usually based on Class 10/12 marks; some institutes run their own tests.",
+            "icon": "📝",
+            "time": "After Class 10/12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Merit-based admission (Class 12)",
+            "examPresets": [
+              "Merit-based admission (Class 12)"
+            ]
+          },
+          {
+            "id": "agr-career-0-0-0-diploma-degree",
+            "stage": "degree",
+            "title": "Complete the Diploma in Agriculture",
+            "why": "Study crop production, soil management, plant protection, farm machinery and field extension, with practical training.",
+            "icon": "🎓",
+            "time": "About 2–3 years",
+            "cost": "Generally lower than a degree; varies",
+            "resources": []
+          },
+          {
+            "id": "agr-career-0-0-0-diploma-entry",
+            "stage": "entry",
+            "title": "Begin work as an agriculture field/technical officer",
+            "why": "Work in agriculture extension, agri-business, seed/fertiliser companies or farm management; research roles generally require a B.Sc or higher.",
+            "icon": "🌱",
+            "time": "After diploma",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "agr-career-0-0-0-start",
+            "to": "agr-career-0-0-0-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "agr-career-0-0-0-class9-foundation",
+            "to": "agr-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "agr-career-0-0-0-class10-boards",
+            "to": "agr-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "agr-career-0-0-0-class10-boards",
+            "to": "agr-career-0-0-0-diploma-shortlist",
+            "pathway": "agr-career-0-0-0-diploma"
+          },
+          {
+            "from": "agr-career-0-0-0-diploma-shortlist",
+            "to": "agr-career-0-0-0-diploma-exam",
+            "pathway": "agr-career-0-0-0-diploma"
+          },
+          {
+            "from": "agr-career-0-0-0-diploma-exam",
+            "to": "agr-career-0-0-0-diploma-degree",
+            "pathway": "agr-career-0-0-0-diploma"
+          },
+          {
+            "from": "agr-career-0-0-0-diploma-degree",
+            "to": "agr-career-0-0-0-diploma-entry",
+            "pathway": "agr-career-0-0-0-diploma"
+          },
+          {
+            "from": "agr-career-0-0-0-subject-choice",
+            "to": "agr-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "agr-career-0-0-0-class11",
+            "to": "agr-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "agr-career-0-0-0-class12",
+            "to": "agr-career-0-0-0-bsc-shortlist",
+            "pathway": "agr-career-0-0-0-bsc"
+          },
+          {
+            "from": "agr-career-0-0-0-bsc-shortlist",
+            "to": "agr-career-0-0-0-bsc-prep",
+            "pathway": "agr-career-0-0-0-bsc"
+          },
+          {
+            "from": "agr-career-0-0-0-bsc-prep",
+            "to": "agr-career-0-0-0-bsc-exam",
+            "pathway": "agr-career-0-0-0-bsc"
+          },
+          {
+            "from": "agr-career-0-0-0-bsc-exam",
+            "to": "agr-career-0-0-0-bsc-degree",
+            "pathway": "agr-career-0-0-0-bsc"
+          },
+          {
+            "from": "agr-career-0-0-0-bsc-degree",
+            "to": "agr-career-0-0-0-bsc-pg-exam",
+            "pathway": "agr-career-0-0-0-bsc"
+          },
+          {
+            "from": "agr-career-0-0-0-bsc-pg-exam",
+            "to": "agr-career-0-0-0-bsc-pg-degree",
+            "pathway": "agr-career-0-0-0-bsc"
+          },
+          {
+            "from": "agr-career-0-0-0-bsc-pg-degree",
+            "to": "agr-career-0-0-0-bsc-entry",
+            "pathway": "agr-career-0-0-0-bsc"
+          },
+          {
+            "from": "agr-career-0-0-0-bsc-degree",
+            "to": "agr-career-0-0-0-bsc-entry",
+            "pathway": "agr-career-0-0-0-bsc"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Physics, Chemistry, Biology, English",
+      "subjectIds": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_BIOLOGY"
+      ],
+      "recommendedIds": [
+        "SUB_AGRICULTURE",
+        "SUB_MATH",
+        "SUB_GEOGRAPHY"
+      ],
+      "id": "catalogue:agr-career-0-0-0:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "agr-career-0-0-0",
+      "careerTitle": "Agronomist / Agricultural Scientist",
+      "careerKey": "agronomist",
+      "goalKey": "catalogue:agr-career-0-0-0",
+      "monthId": "__MONTH__",
+      "longTermGoal": "Explore how an agronomist improves crop production and soil health, understand the agriculture-degree and entrance routes, try safe soil and plant observation activities, and finish the four weeks with a clearer view of Class 11–12 subject choices.",
+      "shortTermGoals": [
+        {
+          "id": "agr-career-0-0-0-mp-goal-1",
+          "title": "Complete all four weeks and create an agronomy exploration portfolio with a crop log, a soil observation, a route-comparison table and a reflection on Class 11 subject choices.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "agr-career-0-0-0-mp-w1",
+          "week": 1,
+          "goal": "Discover what an agronomist does",
+          "tasks": [
+            {
+              "id": "agr-career-0-0-0-mp-w1-t1",
+              "title": "Write down how a common crop (such as wheat or rice) is grown, and list three problems an agronomist might help a farmer solve.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "agr-career-0-0-0-mp-w1-t2",
+              "title": "Watch a beginner-friendly video about an agronomist's or agriculture scientist's work from a recognised agricultural source and note four tasks.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "agr-career-0-0-0-mp-w1-t3",
+              "title": "List three specialisations in agronomy (such as soil science, plant protection, crop production) and write one line on each.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "agr-career-0-0-0-mp-w2",
+          "week": 2,
+          "goal": "Explore the academic foundations",
+          "tasks": [
+            {
+              "id": "agr-career-0-0-0-mp-w2-t1",
+              "title": "List five Class 9–10 Science and Mathematics ideas (such as plant biology, soil, photosynthesis, statistics) and match each to an agronomy task.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "agr-career-0-0-0-mp-w2-t2",
+              "title": "Compare Class 11–12 Physics, Chemistry, Biology, Mathematics, Geography and Agriculture in a short table, noting how each supports crop science.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "agr-career-0-0-0-mp-w2-t3",
+              "title": "Write down what NPK (nitrogen, phosphorus, potassium) means in fertiliser and why soil nutrients matter to crops.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "agr-career-0-0-0-mp-w3",
+          "week": 3,
+          "goal": "Try safe practical activities",
+          "tasks": [
+            {
+              "id": "agr-career-0-0-0-mp-w3-t1",
+              "title": "Observe a small patch of soil or a potted plant for a week, record its condition, moisture and any growth, and note what an agronomist would check.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "agr-career-0-0-0-mp-w3-t2",
+              "title": "With an adult's help, do a simple soil texture test (sand, silt, clay) using a jar of water, and write what the result suggests.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "agr-career-0-0-0-mp-w3-t3",
+              "title": "Keep a one-week crop or plant growth log, measuring height or leaf count, and draw a simple bar chart of the data.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "agr-career-0-0-0-mp-w4",
+          "week": 4,
+          "goal": "Compare routes and reflect on your next educational decision",
+          "tasks": [
+            {
+              "id": "agr-career-0-0-0-mp-w4-t1",
+              "title": "Make a table comparing the B.Sc (Agriculture) route and the Diploma in Agriculture route, noting entrance, duration, cost and typical roles.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "agr-career-0-0-0-mp-w4-t2",
+              "title": "Open the official ICAR or CUET-UG page and note the current subject requirement for B.Sc (Agriculture), and check one state agriculture university's route.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "agr-career-0-0-0-mp-w4-t3",
+              "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  }
+}

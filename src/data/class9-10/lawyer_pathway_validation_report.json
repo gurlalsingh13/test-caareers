@@ -1,0 +1,162 @@
+{
+  "career": "Lawyer (Advocate / Legal Practitioner)",
+  "careerId": "law-career-0-0-0",
+  "catalogue_anchor": "law-career-0-0-0 exists in src/data_new/law/landscape.js as \"Legal Practice Specialist\" (Legal Practice and Advocacy → Legal Practice, category accessible / \"Accessible / High Volume\"). This package is the umbrella \"Lawyer\" door over litigation, corporate practice and the judicial branch, so the anchor is the family’s first career rather than one specialised title. Confirm it against the live career catalogue before publishing.",
+  "subject_combinations_checked": 4,
+  "subject_combinations": [
+    {
+      "name": "Route A — Humanities with Legal Studies",
+      "slot_1": "English",
+      "slot_2": "Political Science",
+      "slots_3_to_5": [
+        "History",
+        "Legal Studies",
+        "Sociology"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_advocate_route": [
+        "English"
+      ],
+      "other_subjects": [
+        "Sociology"
+      ],
+      "note": "The closest school preparation for CLAT’s Legal Reasoning and Current Affairs sections, and for the constitutional, criminal and contract law read in the first year. No subject here is an admission requirement — CLAT accepts any stream — and English is the application’s fixed Slot-1 language (CBSE 301). Legal Studies (074) is offered by relatively few schools; where yours does not run it, Political Science and History carry the same preparation. Confirm the combination is available.",
+      "combination_id": "law-career-0-0-0-combo-a",
+      "subject_ids": [
+        "SUB_POLITICAL_SCIENCE",
+        "SUB_HISTORY",
+        "SUB_LEGAL_STUDIES",
+        "SUB_SOCIOLOGY"
+      ]
+    },
+    {
+      "name": "Route B — Commerce for corporate and tax law",
+      "slot_1": "English",
+      "slot_2": "Accountancy",
+      "slots_3_to_5": [
+        "Business Studies",
+        "Economics",
+        "Mathematics"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_advocate_route": [
+        "English"
+      ],
+      "other_subjects": [
+        "Mathematics"
+      ],
+      "note": "Prepares the B.Com LL.B and BBA LL.B programmes and the corporate, tax and banking side of practice, and keeps B.Com, CA and CS open as a fallback. Mathematics is not required for law; it is here because many B.Com (Hons) programmes and CUET subject combinations expect it, and because CLAT’s Quantitative Techniques section rewards it. Business Studies (054) and Business Administration (833) must not be taken together where the scheme prohibits it — this combination uses 054 only. Confirm the school’s slot rules.",
+      "combination_id": "law-career-0-0-0-combo-b",
+      "subject_ids": [
+        "SUB_ACCOUNTANCY",
+        "SUB_BUSINESS_STUDIES",
+        "SUB_ECONOMICS",
+        "SUB_MATH"
+      ]
+    },
+    {
+      "name": "Route C — Science kept open (PCM with Computer Science)",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Computer Science"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_advocate_route": [
+        "English"
+      ],
+      "other_subjects": [
+        "Physics",
+        "Chemistry"
+      ],
+      "note": "A science student sits CLAT exactly as a humanities student does — no law programme asks for Physics or Chemistry. This combination keeps JEE and the science degrees open as a fallback while preparing the analytical and data work that technology, patent, environmental and health law increasingly involve. Registering as a Patent Agent under the Patents Act requires a degree in science, engineering or technology, so this is the combination that keeps that separate door open. Computer Science (083) and Informatics Practices (065) are one family — do not assume both can be taken. Confirm availability.",
+      "combination_id": "law-career-0-0-0-combo-c",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_CS"
+      ]
+    },
+    {
+      "name": "Route D — Humanities with a skill elective (Mass Media Studies)",
+      "slot_1": "English",
+      "slot_2": "Political Science",
+      "slots_3_to_5": [
+        "History",
+        "Legal Studies",
+        "Mass Media Studies"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_advocate_route": [
+        "English"
+      ],
+      "other_subjects": [
+        "Mass Media Studies"
+      ],
+      "note": "Mass Media Studies (CBSE 835) is a skill subject that trains the reading, summarising and media awareness the entrance tests and media/entertainment law both use. It is school-specific, is not an admission requirement, and never replaces an academic elective where a programme asks for one. English plus three academic electives and one skill elective meets the five-subject minimum; confirm your school permits this exact set and how it counts Slot 6.",
+      "combination_id": "law-career-0-0-0-combo-d",
+      "subject_ids": [
+        "SUB_POLITICAL_SCIENCE",
+        "SUB_HISTORY",
+        "SUB_LEGAL_STUDIES",
+        "SUB_MASS_MEDIA"
+      ]
+    }
+  ],
+  "subject_ids": {
+    "verified_from_live_subject_catalogue": [
+      "SUB_ACCOUNTANCY",
+      "SUB_BUSINESS_STUDIES",
+      "SUB_CS",
+      "SUB_ECONOMICS",
+      "SUB_ENTREPRENEURSHIP",
+      "SUB_GEOGRAPHY",
+      "SUB_HISTORY",
+      "SUB_LEGAL_STUDIES",
+      "SUB_MASS_MEDIA",
+      "SUB_MATH",
+      "SUB_PE",
+      "SUB_POLITICAL_SCIENCE",
+      "SUB_PSYCHOLOGY",
+      "SUB_SOCIOLOGY",
+      "SUB_TAXATION"
+    ],
+    "not_in_the_47_subject_inventory_and_flagged": [],
+    "note": "English Core (CBSE 301) is the fixed first language of the application and is deliberately absent from subjectIds, which carry electives only."
+  },
+  "number_of_routes": 4,
+  "routes_note": "Four routes to the same professional standing: two five-year integrated LL.B tracks (litigation and corporate), the three-year LL.B after a bachelor’s degree, and the judicial-service branch. Routes A, B and C end in enrolment plus the AIBE licence to practise; route D ends in recruitment to the bench, a different appointment reached from the same degree. Graph nodes are not counted as routes.",
+  "entrance_exam_alternatives": 7,
+  "course_degree_alternatives": 4,
+  "graph_nodes": 36,
+  "graph_edges": 35,
+  "route_nodes": 31,
+  "shared_front_nodes": 5,
+  "micro_path_weeks": 4,
+  "tasks_per_week": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "micro_path_total_progress": 13,
+  "id_consistency": "All generated ids use the career-id prefix law-career-0-0-0 and were checked for uniqueness across pathway nodes, graph nodes, edges, combination ids, micro-path weeks, tasks and the goal. Every edge endpoint resolves to a graph node, every route chain matches its node order, and all four route ends are reachable from the start node.",
+  "academic_compatibility": "English Core (301) is Slot 1 in all four combinations and is never given an elective subject id. No combination pairs Mathematics (041) with Applied Mathematics (241), Computer Science (083) with Informatics Practices (065), or Business Studies (054) with Business Administration (833). Each combination carries five subjects, inside the five-subject minimum and the six-subject maximum, with at most one skill elective. All subject ids were checked against the 47-subject inventory. School availability and the Slot 2 / Slot 6 interpretation must still be confirmed locally.",
+  "limitations": [
+    "The career id law-career-0-0-0 is anchored to \"Legal Practice Specialist\" in src/data_new/law/landscape.js. This package is the umbrella \"Lawyer\" door covering litigation, corporate practice and the judicial branch, so the anchor title is narrower than the package. Confirm it against the live catalogue before publishing.",
+    "No Class 11–12 elective is an eligibility requirement for a law degree. The essential field carries English only, because English Core (CBSE 301) is the application’s fixed Slot-1 language — not because law requires it. Every combination’s reason states this explicitly.",
+    "CLAT UG minimum aggregate, age rules, section pattern and negative marking are cycle-specific. The figures quoted here (45% for most categories and 40% for SC/ST; 120 questions in two hours with a quarter-mark penalty) come from the current published cycle and must be re-read from the Consortium’s bulletin in the year the student applies.",
+    "AIBE format, fees, attempt rules and the window after enrolment are set by the Bar Council of India and change between cycles. The cards state the two-year window from current guidance; verify the notification before relying on it.",
+    "Whether an in-house or corporate advisory role that never appears before a court requires enrolment and AIBE is not settled by this data. Route B flags it as a question for the employer and the State Bar Council’s current rules rather than asserting either answer.",
+    "Judicial-service eligibility — age window, minimum aggregate, enrolment or practice requirement, attempts and syllabus — is set separately by each state’s High Court and Public Service Commission. Route D describes the common three-stage shape and the commonly cited 21–35 window, not a universal rule.",
+    "Salaries are left empty, matching the doctor reference. The source catalogue carries salary bands for this career, but no figure is presented to a Class 9 student as a promise and none was invented.",
+    "Precise exam names (AILET, SLAT, MAH-LL.B CET, CUET-PG LL.B, AIBE, PCS-J) are written into exam and examPresets. The renderer does not read those fields — the app’s preset vocabulary only offers \"CLAT / law exams\" — so the precise names are safe in data and are listed alongside the preset wherever one exists.",
+    "Legal Studies (CBSE 074) and Mass Media Studies (835) are offered by relatively few schools. Combinations A and D depend on availability that must be confirmed with the student’s school; neither is an admission requirement.",
+    "The three-year LL.B route assumes a bachelor’s degree in any discipline. Individual universities set their own minimum graduation aggregate and may restrict which degrees qualify; the CUET-PG mapping for Delhi University is current-cycle information and must be re-checked.",
+    "Patent Agent registration under the Patents Act requires a degree in science, engineering or technology. Combination C is the only one of the four that keeps that door open; it is noted as a consequence of the combination, not as a law-admission rule.",
+    "LL.M and legal academia appear in the degree list as progression options but are not drawn as a separate route: the four routes already cover the realistic Class 10 decisions, and adding a fifth would inflate the count without adding a door a fourteen-year-old can act on."
+  ]
+}

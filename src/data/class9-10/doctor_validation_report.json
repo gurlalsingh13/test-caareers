@@ -1,0 +1,113 @@
+{
+  "career": "Doctor (General Physician)",
+  "careerId": "med-career-0-0-0",
+  "subject_combinations_checked": 4,
+  "subject_combinations": [
+    {
+      "name": "Route A — Core medical preparation",
+      "slot_1": "English",
+      "slot_2": "Biology",
+      "slots_3_to_5": [
+        "Physics",
+        "Chemistry",
+        "Physical Education"
+      ],
+      "essential_for_standard_MBBS_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [
+        "Physical Education"
+      ],
+      "note": "The core PCB combination preserves the standard science preparation for NEET-UG and MBBS eligibility; Physical Education is an additional school elective, not a medical admission requirement."
+    },
+    {
+      "name": "Route B — Medical science with Mathematics",
+      "slot_1": "English",
+      "slot_2": "Biology",
+      "slots_3_to_5": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "essential_for_standard_MBBS_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [
+        "Mathematics"
+      ],
+      "note": "Retains PCB for medical preparation while adding Mathematics for quantitative flexibility and possible alternate STEM study. Confirm the school's subject-combination rules."
+    },
+    {
+      "name": "Route C — Medical science with Psychology",
+      "slot_1": "English",
+      "slot_2": "Biology",
+      "slots_3_to_5": [
+        "Physics",
+        "Chemistry",
+        "Psychology"
+      ],
+      "essential_for_standard_MBBS_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [
+        "Psychology"
+      ],
+      "note": "Retains PCB and adds introductory study of behaviour and mental processes, useful context for patient communication but not an MBBS admission requirement."
+    },
+    {
+      "name": "Route D — Medical science with Biotechnology",
+      "slot_1": "English",
+      "slot_2": "Biology",
+      "slots_3_to_5": [
+        "Physics",
+        "Chemistry",
+        "Biotechnology"
+      ],
+      "essential_for_standard_MBBS_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [
+        "Biotechnology"
+      ],
+      "note": "Retains PCB and adds a related applied-biology subject. Confirm school availability and whether the timetable permits this combination."
+    }
+  ],
+  "subject_ids": {
+    "verified_from_supplied_example": [
+      "SUB_MATH",
+      "SUB_PHYSICS",
+      "SUB_CHEMISTRY"
+    ],
+    "not_explicitly_defined_in_supplied_files_and_require_app_catalogue_confirmation": [
+      "SUB_BIOLOGY",
+      "SUB_PSYCHOLOGY",
+      "SUB_PHYSICAL_EDUCATION"
+    ]
+  },
+  "number_of_routes": 3,
+  "routes_note": "One direct MBBS route and two clearly distinguished adjacent healthcare routes (BDS and AYUSH); BDS/AYUSH do not qualify a person as an MBBS general physician.",
+  "micro_path_weeks": 4,
+  "tasks_per_week": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "micro_path_total_progress": 13,
+  "id_consistency": "Generated IDs use the career ID prefix and were checked for uniqueness across pathway nodes, edges, micro-path weeks, tasks and goal.",
+  "academic_compatibility": "Core MBBS route retains Physics, Chemistry and Biology, with English in Slot 1. Alternative electives are optional and depend on school combination availability. Current NEET-UG and institution eligibility must be checked at admission time.",
+  "limitations": [
+    "The supplied pathway file contains subject IDs for Mathematics, Physics and Chemistry only; Biology, Psychology and Physical Education IDs were not defined there. Confirm those three IDs against the live subject catalogue before importing.",
+    "The supplied schema does not provide salary data for this occupation; salary arrays are left empty rather than inventing figures.",
+    "BDS and AYUSH are adjacent healthcare destinations, not alternate qualifications for practising as an MBBS general physician.",
+    "School-level Slot 2 interpretation and exact subject combinations must be confirmed with the student's CBSE school and current board rules."
+  ]
+}

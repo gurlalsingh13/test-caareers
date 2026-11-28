@@ -1,0 +1,899 @@
+{
+  "chf-career-0-0-0": {
+    "pathway": {
+      "careerId": "chf-career-0-0-0",
+      "title": "Professional / Executive Chef",
+      "family": "Hospitality & Culinary Arts",
+      "specialization": "Professional Cookery & Kitchen Management",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based",
+      "exams": [
+        "NCHM JEE (National Council for Hotel Management Joint Entrance Exam)",
+        "State hotel-management entrance exams",
+        "Institution-specific culinary admission tests",
+        "Merit-based admission / direct admission",
+        "Apprenticeship / kitchen-trainee selection"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 3 years after Class 12 for B.Sc Hospitality & Hotel Administration, plus a mandatory industrial training period; professional chef progression is by kitchen experience",
+      "summary": "A professional chef plans, prepares and presents food and manages a kitchen team. The standard route is a hospitality/culinary degree (such as B.Sc in Hospitality & Hotel Administration via NCHM JEE) or a diploma in hotel management, followed by kitchen apprenticeships and line-to-head-chef progression. Entry is by entrance test or merit; practical kitchen experience drives career growth.",
+      "interests": [
+        "Entertainer / Performer",
+        "Business owner",
+        "Creator / Designer"
+      ],
+      "degrees": [
+        "B.Sc Hospitality & Hotel Administration (IHM)",
+        "Diploma in Hotel Management / Culinary Arts",
+        "Culinary arts certificates and international chef qualifications"
+      ],
+      "destination": {
+        "careerId": "chf-career-0-0-0",
+        "title": "Professional / Executive Chef",
+        "icon": "👨‍🍳",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "About 3 years after Class 12 for B.Sc Hospitality & Hotel Administration",
+        "detail": "A professional chef plans and prepares food, manages a kitchen team and ensures quality and safety. Entry is through a hospitality/culinary degree or diploma plus kitchen experience."
+      },
+      "pathways": [
+        {
+          "id": "chf-career-0-0-0-ihm",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 (any stream + hospitality-aligned subjects) → NCHM JEE / state / merit → B.Sc Hospitality & Hotel Administration → industrial training & kitchen apprenticeship → Professional Chef",
+          "summary": "The primary route: complete Class 11–12, qualify through NCHM JEE or state/merit admission, complete the hospitality degree with industrial training, then build kitchen experience from line cook to head chef.",
+          "fitReason": "B.Sc Hospitality & Hotel Administration is the standard entry qualification for professional chef careers; kitchen experience then drives progression.",
+          "degree": "B.Sc Hospitality & Hotel Administration / Diploma in Hotel Management",
+          "topics": "food production and kitchen operations, bakery and confectionery, food safety and hygiene, menu planning, kitchen management and costing, hotel operations",
+          "subjects": "English plus hospitality-aligned subjects (see combinations A–C)",
+          "subjectIds": [
+            "SUB_FOOD_PRODUCTION"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FOOD_NUTRITION",
+            "SUB_HOME_SCIENCE",
+            "SUB_TOURISM",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ENTREPRENEURSHIP"
+          ],
+          "difficulty": "moderate to high",
+          "duration": "About 3 years after Class 12 plus industrial training and kitchen experience",
+          "totalCost": "Government IHMs: lower fees; private institutes vary widely",
+          "examPresets": [
+            "NCHM JEE",
+            "State hotel-management entrance exams",
+            "Institution-specific culinary admission tests"
+          ],
+          "requiresExams": [
+            "NCHM JEE"
+          ],
+          "exam": "NCHM JEE",
+          "interestPresets": [
+            "Entertainer / Performer",
+            "Business owner",
+            "Creator / Designer"
+          ],
+          "chain": [
+            "chf-career-0-0-0-ihm-shortlist",
+            "chf-career-0-0-0-ihm-prep",
+            "chf-career-0-0-0-ihm-exam",
+            "chf-career-0-0-0-ihm-degree",
+            "chf-career-0-0-0-ihm-training",
+            "chf-career-0-0-0-ihm-apprentice",
+            "chf-career-0-0-0-ihm-entry"
+          ],
+          "nodes": [
+            {
+              "id": "chf-career-0-0-0-ihm-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist IHM and culinary programmes and confirm their entrance route",
+              "why": "Compare B.Sc Hospitality & Hotel Administration at government IHMs and private culinary institutes. Admission uses NCHM JEE, state entrance exams, or merit depending on the institution — verify each.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "chf-career-0-0-0-ihm-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for NCHM JEE or the institution's admission test",
+              "why": "Prepare the aptitude, reasoning and general-knowledge sections of NCHM JEE; some institutions admit on Class 12 merit or their own test.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "chf-career-0-0-0-ihm-exam",
+              "stage": "entrance",
+              "title": "Appear for NCHM JEE or the institution-specific admission process",
+              "why": "Qualify for hospitality admission through NCHM JEE, a state exam or merit. There is no single national entrance exam for every culinary institute.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NCHM JEE",
+              "examPresets": [
+                "NCHM JEE",
+                "State hotel-management entrance exams",
+                "Institution-specific culinary admission tests"
+              ]
+            },
+            {
+              "id": "chf-career-0-0-0-ihm-degree",
+              "stage": "degree",
+              "title": "Complete the hospitality/culinary degree or diploma",
+              "why": "Study food production and kitchen operations, bakery and confectionery, food safety and hygiene, menu planning, kitchen management and costing.",
+              "icon": "🎓",
+              "time": "About 3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "chf-career-0-0-0-ihm-training",
+              "stage": "experience",
+              "title": "Complete mandatory industrial training (IHM/culinary internship)",
+              "why": "The programme includes supervised industrial training in a hotel or restaurant kitchen; this is where practical kitchen skills and discipline are built.",
+              "icon": "🏨",
+              "time": "Programme-specific (often several months)",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "chf-career-0-0-0-ihm-apprentice",
+              "stage": "experience",
+              "title": "Work as a kitchen apprentice / line cook",
+              "why": "Progress through kitchen sections (commis → chef de partie) to build speed, technique, consistency and team management.",
+              "icon": "🔪",
+              "time": "Months to years",
+              "cost": "Pay varies",
+              "resources": []
+            },
+            {
+              "id": "chf-career-0-0-0-ihm-entry",
+              "stage": "entry",
+              "title": "Begin work as a professional chef, progressing to executive chef",
+              "why": "Work as a line cook, sous chef and eventually executive/head chef in hotels, restaurants, banqueting or contract catering; there is no statutory licence, but food-safety certification (e.g., FSSAI food-safety supervisor) is commonly required.",
+              "icon": "👨‍🍳",
+              "time": "After degree and kitchen experience",
+              "cost": "Pay varies by employer, location and level",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "chf-career-0-0-0-diploma",
+          "type": "alternate",
+          "icon": "🍳",
+          "fit": 3,
+          "title": "Class 10/12 → Diploma in Hotel Management / Culinary Arts → kitchen apprenticeship → Professional Chef",
+          "summary": "A shorter vocational route through a diploma in hotel management or culinary arts, leading to kitchen roles with faster entry.",
+          "fitReason": "A valid, shorter route to kitchen roles; it is a vocational qualification rather than a degree, and senior/executive roles often value additional qualifications.",
+          "degree": "Diploma in Hotel Management / Culinary Arts",
+          "topics": "food production, bakery and pastry, food safety, kitchen operations, menu planning",
+          "subjects": "After Class 10/12; no specific Class 11–12 subject combination is required on this route",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate",
+          "duration": "1–3 years after Class 10/12",
+          "totalCost": "Varies by institute",
+          "examPresets": [
+            "Merit-based admission / direct admission"
+          ],
+          "requiresExams": [],
+          "exam": "Merit-based admission / direct admission",
+          "interestPresets": [
+            "Entertainer / Performer",
+            "Business owner"
+          ],
+          "chain": [
+            "chf-career-0-0-0-diploma-shortlist",
+            "chf-career-0-0-0-diploma-exam",
+            "chf-career-0-0-0-diploma-degree",
+            "chf-career-0-0-0-diploma-apprentice",
+            "chf-career-0-0-0-diploma-entry"
+          ],
+          "nodes": [
+            {
+              "id": "chf-career-0-0-0-diploma-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist culinary/hotel-management diploma programmes",
+              "why": "Compare diplomas at hotel-management institutes and culinary schools; admission is usually merit-based or by direct application.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "chf-career-0-0-0-diploma-exam",
+              "stage": "entrance",
+              "title": "Apply through the merit or direct-admission process",
+              "why": "Diploma admission is usually based on Class 10/12 marks or a direct application; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 10/12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Merit-based admission / direct admission",
+              "examPresets": [
+                "Merit-based admission / direct admission"
+              ]
+            },
+            {
+              "id": "chf-career-0-0-0-diploma-degree",
+              "stage": "degree",
+              "title": "Complete the culinary/hotel-management diploma",
+              "why": "Study food production, bakery and pastry, food safety, kitchen operations and menu planning, with practical kitchen training.",
+              "icon": "🎓",
+              "time": "1–3 years",
+              "cost": "Varies by institute",
+              "resources": []
+            },
+            {
+              "id": "chf-career-0-0-0-diploma-apprentice",
+              "stage": "experience",
+              "title": "Work as a kitchen apprentice / line cook",
+              "why": "Build practical kitchen experience and progress through kitchen sections to develop speed, technique and consistency.",
+              "icon": "🔪",
+              "time": "Months to years",
+              "cost": "Pay varies",
+              "resources": []
+            },
+            {
+              "id": "chf-career-0-0-0-diploma-entry",
+              "stage": "entry",
+              "title": "Begin work as a professional chef",
+              "why": "Work in kitchens and progress toward sous and executive chef roles; food-safety certification (e.g., FSSAI food-safety supervisor) is commonly required.",
+              "icon": "👨‍🍳",
+              "time": "After diploma and kitchen experience",
+              "cost": "Pay varies by employer, location and level",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "chf-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "chf-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage. Food Production and Food Nutrition skill subjects align with a culinary path.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations (compulsory, optional and additional subjects)",
+            "why": "Class IX–X components such as languages (R1–R3), Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education are curriculum components, not streams. Home Science and Food Production are useful foundations for culinary study. Advanced Mathematics and Advanced Science are additional optional subjects where a school offers them — not compulsory. In Class X, Vocational Education is Kaushal Vikas or one of the permitted Skill Subjects (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed subjects, along with any optional or additional board subject selected; R3, Art Education and Physical Education are internally assessed. Review interests before selecting Class XI subjects.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports the culinary route",
+            "why": "Hospitality/culinary admission does not require a single stream, so the combination should suit the student's interest. Food Production (809), Food Nutrition & Dietetics (834), Home Science (064), Tourism (806), Business Studies, Economics and Entrepreneurship support culinary, nutrition, food-safety and restaurant-management routes. English Core (301) is treated as the fixed first language; elective choices must follow the subject-slot and compatibility rules and the school's offerings. The diploma route bypasses Class XI–XII subject choice.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "chf-career-0-0-0-combo-a",
+                "label": "Route A — Food Production with Home Science and Nutrition",
+                "subjects": [
+                  "English",
+                  "Food Production",
+                  "Food Nutrition & Dietetics",
+                  "Home Science",
+                  "Tourism"
+                ],
+                "subjectIds": [
+                  "SUB_FOOD_PRODUCTION",
+                  "SUB_FOOD_NUTRITION",
+                  "SUB_HOME_SCIENCE",
+                  "SUB_TOURISM"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "809",
+                  "834",
+                  "064",
+                  "806"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_FOOD_PRODUCTION",
+                    "subject": "Food Production",
+                    "cbseCode": "809",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_FOOD_NUTRITION",
+                    "subject": "Food Nutrition & Dietetics",
+                    "cbseCode": "834",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_HOME_SCIENCE",
+                    "subject": "Home Science",
+                    "cbseCode": "064",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_TOURISM",
+                    "subject": "Tourism",
+                    "cbseCode": "806",
+                    "category": "Skill"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Food Production",
+                  "Food Nutrition & Dietetics"
+                ],
+                "recommendedIds": [
+                  "SUB_FOOD_PRODUCTION",
+                  "SUB_FOOD_NUTRITION"
+                ],
+                "optional": [
+                  "Home Science",
+                  "Tourism"
+                ],
+                "optionalIds": [
+                  "SUB_HOME_SCIENCE",
+                  "SUB_TOURISM"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "chf-career-0-0-0-ihm",
+                  "chf-career-0-0-0-diploma"
+                ],
+                "entranceExams": [
+                  "NCHM JEE",
+                  "State hotel-management entrance exams"
+                ],
+                "enablesCourses": [
+                  "B.Sc Hospitality & Hotel Administration",
+                  "Diploma in Hotel Management / Culinary Arts"
+                ],
+                "reason": "Food Production, Nutrition and Home Science build direct culinary and food-science foundations; Tourism aligns with hospitality.",
+                "restrictions": "Skill-subject availability and the permitted number of skill subjects depend on the board and school.",
+                "verification": "Verify the school's offered combination and each institute's admission route."
+              },
+              {
+                "id": "chf-career-0-0-0-combo-b",
+                "label": "Route B — Food Production with Commerce electives",
+                "subjects": [
+                  "English",
+                  "Food Production",
+                  "Business Studies",
+                  "Economics",
+                  "Entrepreneurship"
+                ],
+                "subjectIds": [
+                  "SUB_FOOD_PRODUCTION",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_ENTREPRENEURSHIP"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "809",
+                  "054",
+                  "030",
+                  "066"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_FOOD_PRODUCTION",
+                    "subject": "Food Production",
+                    "cbseCode": "809",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "subject": "Business Studies",
+                    "cbseCode": "054",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_ECONOMICS",
+                    "subject": "Economics",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_ENTREPRENEURSHIP",
+                    "subject": "Entrepreneurship",
+                    "cbseCode": "066",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Food Production"
+                ],
+                "recommendedIds": [
+                  "SUB_FOOD_PRODUCTION"
+                ],
+                "optional": [
+                  "Business Studies",
+                  "Economics",
+                  "Entrepreneurship"
+                ],
+                "optionalIds": [
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_ENTREPRENEURSHIP"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "chf-career-0-0-0-ihm",
+                  "chf-career-0-0-0-diploma"
+                ],
+                "entranceExams": [
+                  "NCHM JEE",
+                  "State hotel-management entrance exams"
+                ],
+                "enablesCourses": [
+                  "B.Sc Hospitality & Hotel Administration",
+                  "Diploma in Hotel Management / Culinary Arts"
+                ],
+                "reason": "Commerce subjects support kitchen costing, menu pricing and running a restaurant business.",
+                "restrictions": "Subject availability by school is not guaranteed; Food Production may not be combinable with all Commerce electives at every school.",
+                "verification": "Verify the school's offered combination and each institute's admission route."
+              }
+            ]
+          },
+          {
+            "id": "chf-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build the chosen academic and culinary foundations while pursuing practical cooking interest and kitchen exposure if possible.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Complete Class 12 to keep hospitality-degree and diploma options open.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-ihm-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist IHM and culinary programmes and confirm their entrance route",
+            "why": "Compare B.Sc Hospitality & Hotel Administration at government IHMs and private culinary institutes. Admission uses NCHM JEE, state entrance exams, or merit depending on the institution — verify each.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-ihm-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for NCHM JEE or the institution's admission test",
+            "why": "Prepare the aptitude, reasoning and general-knowledge sections of NCHM JEE; some institutions admit on Class 12 merit or their own test.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-ihm-exam",
+            "stage": "entrance",
+            "title": "Appear for NCHM JEE or the institution-specific admission process",
+            "why": "Qualify for hospitality admission through NCHM JEE, a state exam or merit. There is no single national entrance exam for every culinary institute.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NCHM JEE",
+            "examPresets": [
+              "NCHM JEE",
+              "State hotel-management entrance exams",
+              "Institution-specific culinary admission tests"
+            ]
+          },
+          {
+            "id": "chf-career-0-0-0-ihm-degree",
+            "stage": "degree",
+            "title": "Complete the hospitality/culinary degree or diploma",
+            "why": "Study food production and kitchen operations, bakery and confectionery, food safety and hygiene, menu planning, kitchen management and costing.",
+            "icon": "🎓",
+            "time": "About 3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-ihm-training",
+            "stage": "experience",
+            "title": "Complete mandatory industrial training (IHM/culinary internship)",
+            "why": "The programme includes supervised industrial training in a hotel or restaurant kitchen; this is where practical kitchen skills and discipline are built.",
+            "icon": "🏨",
+            "time": "Programme-specific (often several months)",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-ihm-apprentice",
+            "stage": "experience",
+            "title": "Work as a kitchen apprentice / line cook",
+            "why": "Progress through kitchen sections (commis → chef de partie) to build speed, technique, consistency and team management.",
+            "icon": "🔪",
+            "time": "Months to years",
+            "cost": "Pay varies",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-ihm-entry",
+            "stage": "entry",
+            "title": "Begin work as a professional chef, progressing to executive chef",
+            "why": "Work as a line cook, sous chef and eventually executive/head chef in hotels, restaurants, banqueting or contract catering; there is no statutory licence, but food-safety certification (e.g., FSSAI food-safety supervisor) is commonly required.",
+            "icon": "👨‍🍳",
+            "time": "After degree and kitchen experience",
+            "cost": "Pay varies by employer, location and level",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "chf-career-0-0-0-diploma-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist culinary/hotel-management diploma programmes",
+            "why": "Compare diplomas at hotel-management institutes and culinary schools; admission is usually merit-based or by direct application.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-diploma-exam",
+            "stage": "entrance",
+            "title": "Apply through the merit or direct-admission process",
+            "why": "Diploma admission is usually based on Class 10/12 marks or a direct application; some institutes run their own tests.",
+            "icon": "📝",
+            "time": "After Class 10/12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Merit-based admission / direct admission",
+            "examPresets": [
+              "Merit-based admission / direct admission"
+            ]
+          },
+          {
+            "id": "chf-career-0-0-0-diploma-degree",
+            "stage": "degree",
+            "title": "Complete the culinary/hotel-management diploma",
+            "why": "Study food production, bakery and pastry, food safety, kitchen operations and menu planning, with practical kitchen training.",
+            "icon": "🎓",
+            "time": "1–3 years",
+            "cost": "Varies by institute",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-diploma-apprentice",
+            "stage": "experience",
+            "title": "Work as a kitchen apprentice / line cook",
+            "why": "Build practical kitchen experience and progress through kitchen sections to develop speed, technique and consistency.",
+            "icon": "🔪",
+            "time": "Months to years",
+            "cost": "Pay varies",
+            "resources": []
+          },
+          {
+            "id": "chf-career-0-0-0-diploma-entry",
+            "stage": "entry",
+            "title": "Begin work as a professional chef",
+            "why": "Work in kitchens and progress toward sous and executive chef roles; food-safety certification (e.g., FSSAI food-safety supervisor) is commonly required.",
+            "icon": "👨‍🍳",
+            "time": "After diploma and kitchen experience",
+            "cost": "Pay varies by employer, location and level",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "chf-career-0-0-0-start",
+            "to": "chf-career-0-0-0-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "chf-career-0-0-0-class9-foundation",
+            "to": "chf-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "chf-career-0-0-0-class10-boards",
+            "to": "chf-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "chf-career-0-0-0-class10-boards",
+            "to": "chf-career-0-0-0-diploma-shortlist",
+            "pathway": "chf-career-0-0-0-diploma"
+          },
+          {
+            "from": "chf-career-0-0-0-diploma-shortlist",
+            "to": "chf-career-0-0-0-diploma-exam",
+            "pathway": "chf-career-0-0-0-diploma"
+          },
+          {
+            "from": "chf-career-0-0-0-diploma-exam",
+            "to": "chf-career-0-0-0-diploma-degree",
+            "pathway": "chf-career-0-0-0-diploma"
+          },
+          {
+            "from": "chf-career-0-0-0-diploma-degree",
+            "to": "chf-career-0-0-0-diploma-apprentice",
+            "pathway": "chf-career-0-0-0-diploma"
+          },
+          {
+            "from": "chf-career-0-0-0-diploma-apprentice",
+            "to": "chf-career-0-0-0-diploma-entry",
+            "pathway": "chf-career-0-0-0-diploma"
+          },
+          {
+            "from": "chf-career-0-0-0-subject-choice",
+            "to": "chf-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "chf-career-0-0-0-class11",
+            "to": "chf-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "chf-career-0-0-0-class12",
+            "to": "chf-career-0-0-0-ihm-shortlist",
+            "pathway": "chf-career-0-0-0-ihm"
+          },
+          {
+            "from": "chf-career-0-0-0-ihm-shortlist",
+            "to": "chf-career-0-0-0-ihm-prep",
+            "pathway": "chf-career-0-0-0-ihm"
+          },
+          {
+            "from": "chf-career-0-0-0-ihm-prep",
+            "to": "chf-career-0-0-0-ihm-exam",
+            "pathway": "chf-career-0-0-0-ihm"
+          },
+          {
+            "from": "chf-career-0-0-0-ihm-exam",
+            "to": "chf-career-0-0-0-ihm-degree",
+            "pathway": "chf-career-0-0-0-ihm"
+          },
+          {
+            "from": "chf-career-0-0-0-ihm-degree",
+            "to": "chf-career-0-0-0-ihm-training",
+            "pathway": "chf-career-0-0-0-ihm"
+          },
+          {
+            "from": "chf-career-0-0-0-ihm-training",
+            "to": "chf-career-0-0-0-ihm-apprentice",
+            "pathway": "chf-career-0-0-0-ihm"
+          },
+          {
+            "from": "chf-career-0-0-0-ihm-apprentice",
+            "to": "chf-career-0-0-0-ihm-entry",
+            "pathway": "chf-career-0-0-0-ihm"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Food Production, Food Nutrition & Dietetics, English",
+      "subjectIds": [
+        "SUB_FOOD_PRODUCTION",
+        "SUB_FOOD_NUTRITION"
+      ],
+      "recommendedIds": [
+        "SUB_HOME_SCIENCE",
+        "SUB_BUSINESS_STUDIES",
+        "SUB_TOURISM"
+      ],
+      "id": "catalogue:chf-career-0-0-0:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "chf-career-0-0-0",
+      "careerTitle": "Professional / Executive Chef",
+      "careerKey": "professional chef",
+      "goalKey": "catalogue:chf-career-0-0-0",
+      "monthId": "__MONTH__",
+      "longTermGoal": "Explore what a professional chef does, understand the hospitality-degree and diploma routes and their entrance exams, practise safe kitchen skills, and finish the four weeks with a clearer view of Class 11–12 subject choices.",
+      "shortTermGoals": [
+        {
+          "id": "chf-career-0-0-0-mp-goal-1",
+          "title": "Complete all four weeks and create a chef-exploration portfolio with a kitchen-skills log, one tested recipe, a route-comparison table and a reflection on Class 11 subject choices.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "chf-career-0-0-0-mp-w1",
+          "week": 1,
+          "goal": "Discover what a professional chef does",
+          "tasks": [
+            {
+              "id": "chf-career-0-0-0-mp-w1-t1",
+              "title": "List the kitchen sections in a professional kitchen (such as garde manger, sauces, grill, pastry) and write one line on what each does.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "chf-career-0-0-0-mp-w1-t2",
+              "title": "Watch a beginner-friendly video about a chef's day in a hotel or restaurant kitchen and note five tasks a chef does.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "chf-career-0-0-0-mp-w1-t3",
+              "title": "List three realities of a chef career (such as long hours, teamwork, kitchen heat) and one misconception you had.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "chf-career-0-0-0-mp-w2",
+          "week": 2,
+          "goal": "Explore the academic foundations",
+          "tasks": [
+            {
+              "id": "chf-career-0-0-0-mp-w2-t1",
+              "title": "Match five Class 9–10 subjects or topics (such as Science for cooking chemistry, Mathematics for measurements) to kitchen tasks.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "chf-career-0-0-0-mp-w2-t2",
+              "title": "Compare Class 11 subjects such as Food Production, Food Nutrition & Dietetics, Home Science, Tourism and Business Studies in a short table, noting how each supports a chef career.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "chf-career-0-0-0-mp-w2-t3",
+              "title": "Write down the food-safety basics a kitchen must follow (hygiene, temperature, cross-contamination) and why they matter.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "chf-career-0-0-0-mp-w3",
+          "week": 3,
+          "goal": "Try safe kitchen activities",
+          "tasks": [
+            {
+              "id": "chf-career-0-0-0-mp-w3-t1",
+              "title": "With an adult's supervision, prepare one simple recipe, follow a written method, and record the steps, timing and result.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "chf-career-0-0-0-mp-w3-t2",
+              "title": "Practise three safe basic knife or prep skills (such as washing, peeling, chopping) with adult supervision and record what you learned about consistency.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "chf-career-0-0-0-mp-w3-t3",
+              "title": "Keep a one-week tasting and observation log of meals, noting flavour, texture, colour and one way a chef might improve each.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "chf-career-0-0-0-mp-w4",
+          "week": 4,
+          "goal": "Compare routes and reflect on your next educational decision",
+          "tasks": [
+            {
+              "id": "chf-career-0-0-0-mp-w4-t1",
+              "title": "Make a table comparing the B.Sc Hospitality route (via NCHM JEE) and the diploma route, noting entrance, duration, cost and typical roles.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "chf-career-0-0-0-mp-w4-t2",
+              "title": "Open the official NCHM JEE page and note the current eligibility, and check one culinary institute's admission route.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "chf-career-0-0-0-mp-w4-t3",
+              "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  }
+}

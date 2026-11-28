@@ -1,0 +1,1359 @@
+{
+  "science-career-4-5-0": {
+    "pathway": {
+      "careerId": "science-career-4-5-0",
+      "title": "Data Scientist (Research & Applied)",
+      "family": "Mathematics & Statistics",
+      "specialization": "Data Science",
+      "category": "trending",
+      "categoryLabel": "Trending / Deep Science",
+      "exams": [
+        "JEE Main / Advanced",
+        "CUET",
+        "IIT JAM (Mathematics)",
+        "IIT JAM (Statistics)",
+        "ISI Admission Test",
+        "CMI Admission Test",
+        "GATE (Computer Science)",
+        "GATE (Data Science & AI)",
+        "NBHM / CSIR-NET (Mathematical Sciences)",
+        "State entrance exams",
+        "Board marks only"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 4–6 years after Class 12 for an applied data-science role (bachelor’s plus internships or a master’s); 8–11 years for a research-scientist post, which normally needs a PhD",
+      "summary": "Data scientists turn data into models and decisions: they frame a question, clean and explore data, build statistical or machine-learning models, test them honestly, and explain the result to people who must act on it. The work sits in industry R&D and analytics, national statistical and research institutes, IIT/IISc/IISER laboratories and AI research groups. There is no single national exam that gates hiring: the routes run through a quantitative bachelor’s degree in mathematics, statistics or computer science, then a master’s, a portfolio and internships for applied roles, or a PhD for research titles.",
+      "interests": [
+        "Scientist / Researcher",
+        "Data analyst",
+        "Teacher / Professor"
+      ],
+      "degrees": [
+        "B.Tech Computer Science / Artificial Intelligence & Data Science",
+        "B.Math / B.Stat (ISI) or B.Sc (Hons) Mathematics / Statistics (CMI and universities)",
+        "B.Sc (Hons) Data Science / Statistics / Computer Science",
+        "M.Sc / M.Stat / M.Math / M.Tech (IIT JAM, CUET-PG, GATE, institute tests)",
+        "PhD (Mathematics, Statistics, Computer Science or a computational domain) for research-scientist posts"
+      ],
+      "destination": {
+        "careerId": "science-career-4-5-0",
+        "title": "Data Scientist (Research & Applied)",
+        "icon": "📊",
+        "category": "trending",
+        "categoryLabel": "Trending / Deep Science",
+        "salaries": [],
+        "timeToCareer": "About 4–6 years after Class 12 for an applied data-science role (bachelor’s plus internships or a master’s); 8–11 years for a research-scientist post, which normally needs a PhD",
+        "detail": "A data scientist or machine-learning researcher designs an analysis or a model, validates it on data it has not seen, quantifies its error and bias, and communicates what it can and cannot support. Applied roles are entered through a quantitative degree plus demonstrated project work; research-scientist titles normally require a PhD and a publication record. No professional licence applies, but work with personal data carries privacy and organisational data-governance obligations."
+      },
+      "pathways": [
+        {
+          "id": "science-career-4-5-0-btech",
+          "type": "degree",
+          "icon": "💻",
+          "fit": 5,
+          "title": "Class 11–12 PCM + JEE → B.Tech CSE / AI & Data Science → internships or M.Tech (GATE) → Data scientist",
+          "summary": "The engineering route: a B.Tech in Computer Science, Artificial Intelligence & Data Science or a related branch through JEE, then internships and projects for an applied role, or GATE and an M.Tech for deeper specialisation.",
+          "fitReason": "This is the most common industry route into data science and machine-learning engineering. It is strong on software and systems; research-scientist titles in AI laboratories normally require a PhD afterwards, which this route can lead into but does not itself confer.",
+          "degree": "B.Tech Computer Science / AI & Data Science → M.Tech (GATE) or direct industry entry",
+          "topics": "programming and data structures, databases, linear algebra and probability, statistics, machine learning, deep learning, data engineering, model evaluation and a capstone or research project",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_AI",
+            "SUB_DATA_SCIENCE"
+          ],
+          "difficulty": "high",
+          "duration": "4 years B.Tech + 2 years M.Tech where pursued; applied roles often start after the bachelor’s",
+          "totalCost": "Government engineering college fees are moderate; private fees vary widely. M.Tech students may receive a GATE-based stipend — verify current rules.",
+          "examPresets": [
+            "JEE Main / Advanced",
+            "State entrance exams",
+            "GATE (Computer Science)",
+            "GATE (Data Science & AI)"
+          ],
+          "requiresExams": [
+            "JEE Main / Advanced"
+          ],
+          "exam": "JEE Main / Advanced",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Data analyst"
+          ],
+          "chain": [
+            "science-career-4-5-0-btech-shortlist",
+            "science-career-4-5-0-btech-prep",
+            "science-career-4-5-0-btech-exam",
+            "science-career-4-5-0-btech-degree",
+            "science-career-4-5-0-btech-internship",
+            "science-career-4-5-0-btech-certification",
+            "science-career-4-5-0-btech-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-4-5-0-btech-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist CSE, AI and Data Science engineering programmes",
+              "why": "Compare B.Tech Computer Science, Artificial Intelligence & Data Science and related branches at IITs, NITs, IIITs and state universities. Check the curriculum for statistics and machine-learning content, laboratory and compute access, internship records and fees, and confirm each programme requires Mathematics (041).",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-btech-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for JEE Main and Advanced",
+              "why": "JEE tests Class 11–12 Physics, Chemistry and Mathematics, with Mathematics carrying the highest weight. Build concepts first, then timed problem practice and previous-year papers. Start programming alongside, but do not let it displace JEE mathematics.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-btech-exam",
+              "stage": "entrance",
+              "title": "Sit JEE and complete JoSAA or state counselling",
+              "why": "Admission depends on rank, category, the seat matrix and counselling rules; a state CET is a parallel route for state colleges. The branch you get matters less than the projects and internships you do inside it.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main / Advanced",
+              "examPresets": [
+                "JEE Main / Advanced",
+                "State entrance exams",
+                "GATE (Computer Science)",
+                "GATE (Data Science & AI)"
+              ]
+            },
+            {
+              "id": "science-career-4-5-0-btech-degree",
+              "stage": "degree",
+              "title": "Complete the B.Tech with real data projects",
+              "why": "Finish the engineering curriculum and build two or three honest projects: a dataset you cleaned, a model you evaluated on held-out data, and a written explanation of its errors. Course marks alone do not demonstrate data-science ability; a public repository and a clear write-up do.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Institute fees vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-btech-internship",
+              "stage": "experience",
+              "title": "Complete internships, then M.Tech or an applied role",
+              "why": "Do at least one analytics or machine-learning internship. For deeper specialisation, qualify GATE Computer Science or Data Science & AI and complete an M.Tech with a dissertation; otherwise enter industry as a data analyst or associate data scientist and progress through project work.",
+              "icon": "🏢",
+              "time": "3–6 months internship; 2 years M.Tech where pursued",
+              "cost": "Internship stipend varies; M.Tech fees and stipend rules vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-btech-certification",
+              "stage": "certification",
+              "title": "Complete the postgraduate degree or the research qualification",
+              "why": "Finish the M.Tech dissertation, or a PhD if you want a research-scientist title in an AI laboratory. There is no licence for data science; what is verified is the degree, the project record and, for research posts, publications. Certifications from course providers are supplementary, not qualifying.",
+              "icon": "📜",
+              "time": "2 years M.Tech, or 4–6 years PhD",
+              "cost": "Institute fees or fellowship; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-btech-entry",
+              "stage": "entry",
+              "title": "Work as a data scientist or machine-learning engineer",
+              "why": "Join an industry analytics or R&D team, a startup, a research laboratory or a public-sector data unit. Hiring is through portfolio review, coding and statistics interviews and case problems; research-scientist posts additionally weigh the PhD and publications.",
+              "icon": "📊",
+              "time": "After the degree and required project or research record",
+              "cost": "Pay varies widely by employer, city and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "science-career-4-5-0-math-stat",
+          "type": "degree",
+          "icon": "📐",
+          "fit": 5,
+          "title": "Class 11–12 PCM + CUET-UG / ISI / CMI → B.Math or B.Stat → M.Sc / M.Stat (IIT JAM) → PhD → Statistician or research scientist",
+          "summary": "The mathematics and statistics route: a quantitative bachelor’s through CUET-UG or an institute’s own admission test, a master’s through IIT JAM or CUET-PG, then a PhD for research and statistical-science posts.",
+          "fitReason": "Data science is applied statistics and mathematics. This route builds the theory that makes modelling honest — probability, inference, optimisation — and leads to statistician, research-scientist and quantitative-research roles in national institutes, laboratories and industry. Institute-run admission tests must be verified individually.",
+          "degree": "B.Math / B.Stat / B.Sc (Hons) Mathematics or Statistics → M.Math / M.Stat / M.Sc → PhD",
+          "topics": "real analysis and linear algebra, probability theory, statistical inference, regression and multivariate methods, optimisation, stochastic processes, statistical computing and a research dissertation",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_DATA_SCIENCE",
+            "SUB_ECONOMICS"
+          ],
+          "difficulty": "high",
+          "duration": "3–4 years bachelor’s + 2 years master’s + 4–6 years PhD for research posts",
+          "totalCost": "Government institute and university fees are low; ISI and CMI programmes carry scholarships or stipends whose current terms must be verified.",
+          "examPresets": [
+            "CUET",
+            "ISI Admission Test",
+            "CMI Admission Test",
+            "IIT JAM (Mathematics)",
+            "IIT JAM (Statistics)",
+            "NBHM / CSIR-NET (Mathematical Sciences)",
+            "Board marks only"
+          ],
+          "requiresExams": [
+            "CUET",
+            "ISI Admission Test",
+            "IIT JAM (Mathematics)"
+          ],
+          "exam": "CUET",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Data analyst",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-4-5-0-math-stat-shortlist",
+            "science-career-4-5-0-math-stat-prep",
+            "science-career-4-5-0-math-stat-exam",
+            "science-career-4-5-0-math-stat-degree",
+            "science-career-4-5-0-math-stat-msc",
+            "science-career-4-5-0-math-stat-certification",
+            "science-career-4-5-0-math-stat-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-4-5-0-math-stat-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist mathematics and statistics programmes and their tests",
+              "why": "Compare B.Math and B.Stat at ISI, mathematics and statistics programmes at CMI, and B.Sc (Hons) Mathematics or Statistics at universities. Each has its own admission route — an institute test, CUET-UG or board marks — and its own eligibility, scholarship and service conditions. Read the current prospectus of every target.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-math-stat-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG and the institute admission tests",
+              "why": "CUET-UG Mathematics follows the Class 12 syllabus. ISI and CMI tests go deeper into problem solving and proof-style reasoning, so practise olympiad-level and past-paper problems alongside board preparation. Confirm the current pattern, syllabus and dates for each test.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-math-stat-exam",
+              "stage": "entrance",
+              "title": "Sit CUET-UG and the institute tests, then complete admission",
+              "why": "Apply through each university’s CUET counselling and each institute’s own admission process; some institutes add an interview. Scholarship, stipend and any service condition attached to a programme must be read before accepting a seat.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET",
+              "examPresets": [
+                "CUET",
+                "ISI Admission Test",
+                "CMI Admission Test",
+                "IIT JAM (Mathematics)",
+                "IIT JAM (Statistics)",
+                "NBHM / CSIR-NET (Mathematical Sciences)",
+                "Board marks only"
+              ]
+            },
+            {
+              "id": "science-career-4-5-0-math-stat-degree",
+              "stage": "degree",
+              "title": "Complete the bachelor’s with computing alongside the theory",
+              "why": "Finish analysis, algebra, probability and statistics, and learn statistical computing in parallel — a spreadsheet is not enough at this level. A summer project with real data, and ideally a research internship, is what connects the theory to data-science work.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Institute fees; scholarship terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-math-stat-msc",
+              "stage": "experience",
+              "title": "Complete the master’s through IIT JAM, CUET-PG or an institute test",
+              "why": "IIT JAM Mathematics and Statistics are the joint tests for M.Sc at the IITs; CUET-PG serves many universities, and ISI/CMI run their own master’s admission. The dissertation chooses your specialisation — inference, optimisation, machine-learning theory or applied statistics.",
+              "icon": "🔬",
+              "time": "2 years",
+              "cost": "Institute fees; scholarship or stipend terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-math-stat-certification",
+              "stage": "certification",
+              "title": "Qualify a research fellowship and complete the PhD",
+              "why": "NBHM, CSIR-NET / UGC-NET (Mathematical Sciences), GATE Mathematics or institute-level interviews are the usual routes into a funded PhD. Complete coursework, a research problem, publications and the thesis, then the postdoctoral stage most research posts expect. Schemes change — read the current notification.",
+              "icon": "📜",
+              "time": "4–6 years PhD + postdoctoral work where required",
+              "cost": "Fellowship stipend; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-math-stat-entry",
+              "stage": "entry",
+              "title": "Work as a statistician, quantitative researcher or research scientist",
+              "why": "Join a national statistical or research institute, an IIT/IISc/IISER group, a central bank or regulator’s analytics unit, or an industry research team. Selection is through written tests, interviews and the research or project record; faculty posts additionally require the applicable NET or lectureship eligibility.",
+              "icon": "📈",
+              "time": "After the master’s for applied posts, after the PhD for research posts",
+              "cost": "Pay varies by employer and grade",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "science-career-4-5-0-bsc-ds",
+          "type": "alternate",
+          "icon": "📊",
+          "fit": 4,
+          "title": "Class 11–12 PCM / PCMB + CUET-UG → B.Sc Data Science or Statistics → M.Sc or portfolio → Applied data scientist",
+          "summary": "The accessible route: a B.Sc (Hons) in Data Science, Statistics or Computer Science through CUET-UG or state counselling, then a master’s or a strong project portfolio and internships for an applied role.",
+          "fitReason": "Many universities now offer data-science and statistics bachelor’s degrees at low cost, entered on CUET-UG or board marks. This route reaches applied data-science work without JEE; research-scientist titles still need a PhD later. It is the widest door for a student who likes data but not engineering physics.",
+          "degree": "B.Sc (Hons) Data Science / Statistics / Computer Science → M.Sc or portfolio-based industry entry",
+          "topics": "statistics and probability, programming in Python or R, databases and SQL, data wrangling and visualisation, machine learning fundamentals, domain electives and a capstone project",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_DATA_SCIENCE",
+            "SUB_AI",
+            "SUB_CS",
+            "SUB_IP"
+          ],
+          "difficulty": "medium",
+          "duration": "3–4 years B.Sc + 2 years M.Sc where pursued; applied roles may start after the bachelor’s with a portfolio",
+          "totalCost": "Government and aided college fees are low; private university fees vary. Tools used here are free and open source.",
+          "examPresets": [
+            "CUET",
+            "State entrance exams",
+            "Board marks only"
+          ],
+          "requiresExams": [
+            "CUET"
+          ],
+          "exam": "CUET",
+          "interestPresets": [
+            "Data analyst",
+            "Scientist / Researcher"
+          ],
+          "chain": [
+            "science-career-4-5-0-bsc-ds-shortlist",
+            "science-career-4-5-0-bsc-ds-prep",
+            "science-career-4-5-0-bsc-ds-exam",
+            "science-career-4-5-0-bsc-ds-degree",
+            "science-career-4-5-0-bsc-ds-portfolio",
+            "science-career-4-5-0-bsc-ds-certification",
+            "science-career-4-5-0-bsc-ds-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-4-5-0-bsc-ds-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist B.Sc Data Science, Statistics and Computer Science programmes",
+              "why": "Compare universities and colleges offering these degrees, their curriculum balance between statistics and programming, internship support, fees and admission route. Check whether the programme requires Mathematics (041) specifically, and whether it admits through CUET-UG, state counselling or board marks.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-bsc-ds-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG and start a small data habit",
+              "why": "CUET-UG domain tests follow the Class 12 syllabus, so board and entrance preparation overlap. Alongside, keep one personal dataset in a spreadsheet and practise describing it — mean, median, spread, a chart — so the statistics chapters have something real attached.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study; free tools",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-bsc-ds-exam",
+              "stage": "entrance",
+              "title": "Sit CUET-UG and complete university counselling",
+              "why": "Apply with your CUET-UG score through each university’s counselling portal; allocation depends on score, category, subject mapping and institutional rules. Some colleges admit on board marks alone — verify which route your target college uses.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET",
+              "examPresets": [
+                "CUET",
+                "State entrance exams",
+                "Board marks only"
+              ]
+            },
+            {
+              "id": "science-career-4-5-0-bsc-ds-degree",
+              "stage": "degree",
+              "title": "Complete the B.Sc with projects and one internship",
+              "why": "Finish the statistics, programming and database courses, and build a public portfolio: three projects with cleaned data, an evaluated model and a written explanation of its limits. One analytics internship during the degree is usually what converts the degree into a job offer.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "College fees; scholarships vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-bsc-ds-portfolio",
+              "stage": "experience",
+              "title": "Complete a master’s or enter through the portfolio",
+              "why": "Either take CUET-PG / IIT JAM Statistics or Mathematics for an M.Sc, or enter industry as a data analyst and progress through demonstrated project work. Whichever you choose, keep publishing your analyses and learning the domain you work in — healthcare, agriculture, finance or public policy.",
+              "icon": "🏢",
+              "time": "2 years M.Sc, or 1–3 years of analyst work",
+              "cost": "Institute fees, or salaried employment",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-bsc-ds-certification",
+              "stage": "certification",
+              "title": "Complete the postgraduate degree or the research qualification",
+              "why": "Finish the M.Sc dissertation for specialisation, or a PhD if you want a research-scientist title. Provider certificates and bootcamps are supplementary evidence of skill; they are not a qualifying degree and do not replace one.",
+              "icon": "📜",
+              "time": "2 years M.Sc, or 4–6 years PhD",
+              "cost": "Institute fees or fellowship; course costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-bsc-ds-entry",
+              "stage": "entry",
+              "title": "Work as an applied data scientist or analyst",
+              "why": "Join an analytics team in industry, government, a nonprofit or a research project. Hiring weighs the portfolio, a statistics and coding interview and a case problem; progression to senior and research roles depends on demonstrated work and, for research titles, a PhD.",
+              "icon": "📊",
+              "time": "After the degree and required project record",
+              "cost": "Pay varies widely by employer, city and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "science-career-4-5-0-domain-phd",
+          "type": "alternate",
+          "icon": "🔬",
+          "fit": 3,
+          "title": "Class 11–12 PCM / PCB → domain bachelor’s (Physics, Economics, Biology, Mathematics) → M.Sc → computational PhD → AI / ML research scientist",
+          "summary": "A domain-first route: a bachelor’s and master’s in a quantitative field, then a PhD in machine learning or computational science applied to that domain.",
+          "fitReason": "Much frontier AI research is done by people who first learned a domain — physics, biology, economics or mathematics — and then added modelling depth. The research title comes from the doctoral work and publications, not from the first degree, and no single exam gates this route. It is slower and less predictable than the direct routes, which is why its fit is lower.",
+          "degree": "B.Sc / B.A. (Hons) in a quantitative domain → M.Sc → PhD (machine learning or computational science)",
+          "topics": "the domain’s core theory and methods, then statistical learning, optimisation, numerical methods, research design, scientific writing and a doctoral thesis",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BIOLOGY",
+            "SUB_ECONOMICS",
+            "SUB_CS",
+            "SUB_DATA_SCIENCE"
+          ],
+          "difficulty": "high",
+          "duration": "3–4 years bachelor’s + 2 years master’s + 4–6 years PhD",
+          "totalCost": "University and institute fees vary; doctoral study is normally fellowship- or assistantship-funded. Verify current terms.",
+          "examPresets": [
+            "CUET",
+            "IIT JAM (Mathematics)",
+            "NBHM / CSIR-NET (Mathematical Sciences)",
+            "Board marks only"
+          ],
+          "requiresExams": [
+            "CUET"
+          ],
+          "exam": "CUET",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Data analyst",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-4-5-0-domain-phd-shortlist",
+            "science-career-4-5-0-domain-phd-prep",
+            "science-career-4-5-0-domain-phd-exam",
+            "science-career-4-5-0-domain-phd-degree",
+            "science-career-4-5-0-domain-phd-msc",
+            "science-career-4-5-0-domain-phd-certification",
+            "science-career-4-5-0-domain-phd-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-4-5-0-domain-phd-shortlist",
+              "stage": "shortlist",
+              "title": "Choose a domain you want to model, not just a degree",
+              "why": "Compare physics, mathematics, statistics, economics and biology programmes with strong quantitative content and computing access. Read research-group pages in the domain to see where machine learning is actually used, and check each programme’s admission route and Mathematics requirement.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-domain-phd-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG and build computing skills alongside",
+              "why": "Prepare the domain papers for CUET-UG or the relevant institute test, and learn programming and statistics in parallel through free courses and your own small datasets. The combination of domain depth and computing is what this route is built on.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study; free tools",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-domain-phd-exam",
+              "stage": "entrance",
+              "title": "Sit the entrance test and complete admission",
+              "why": "Apply through CUET-UG counselling, an institute test or board-mark admission as the programme requires. Confirm the subject-eligibility rule for the specific degree, especially where Mathematics (041) is listed.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET",
+              "examPresets": [
+                "CUET",
+                "IIT JAM (Mathematics)",
+                "NBHM / CSIR-NET (Mathematical Sciences)",
+                "Board marks only"
+              ]
+            },
+            {
+              "id": "science-career-4-5-0-domain-phd-degree",
+              "stage": "degree",
+              "title": "Complete the domain bachelor’s with a computational project",
+              "why": "Finish the domain curriculum and do at least one project that models real data from that domain — a physics simulation, an economic time series, a biological dataset. This project is the evidence that you can move into computational research.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "College fees; scholarships vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-domain-phd-msc",
+              "stage": "experience",
+              "title": "Complete a master’s and shift toward modelling",
+              "why": "Take a master’s in the domain or in statistics, data science or applied mathematics through CUET-PG, IIT JAM or an institute test, and choose a dissertation that uses machine learning or numerical methods on a domain problem.",
+              "icon": "🔬",
+              "time": "2 years",
+              "cost": "Institute fees; scholarship terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-domain-phd-certification",
+              "stage": "certification",
+              "title": "Complete a PhD in machine learning or computational science",
+              "why": "Apply to doctoral programmes with a research proposal, references and your project record; funding comes through fellowships, assistantships or institute schemes whose terms must be verified. Complete coursework, publications and the thesis, then postdoctoral work where the target post expects it.",
+              "icon": "📜",
+              "time": "4–6 years PhD + postdoctoral work where required",
+              "cost": "Fellowship or assistantship; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-4-5-0-domain-phd-entry",
+              "stage": "entry",
+              "title": "Work as an AI or ML research scientist in the domain",
+              "why": "Join an industrial research laboratory, a national institute, a university group or a domain R&D team applying machine learning to science, health, climate or economics. Selection weighs publications, the thesis, code and interview performance; the domain background is the differentiator, not a substitute for the doctorate.",
+              "icon": "🔬",
+              "time": "After the PhD and required research record",
+              "cost": "Pay varies widely by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "science-career-4-5-0-start",
+        "nodes": [
+          {
+            "id": "science-career-4-5-0-start",
+            "stage": "start",
+            "title": "Currently in Class 10",
+            "icon": "🚪",
+            "why": "Begin in Class 10 with no stream assumed. Mathematics, Science and Social Science stay compulsory, and the languages, vocational and optional choices you make now carry into Class 10. Data science is built on the Mathematics chapters on data handling, statistics, graphs and probability — take those seriously rather than specialising early.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Sit the Class 10 board examinations with Mathematics as a strength subject, then review what you enjoyed — finding patterns in numbers, coding, or explaining a result — before choosing Class 11 subjects. Board marks matter for eligibility and for some direct admissions but do not replace an entrance test.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination that keeps Mathematics",
+            "icon": "📐",
+            "why": "Every credible route here expects Mathematics at Class 11–12 with English Core (301) as the fixed first language; engineering routes also require Physics and Chemistry. Computer Science, Data Science (844) and Artificial Intelligence (843) are useful preparation where the school offers them, never admission requirements. Note the CBSE restriction: Mathematics (041) and Applied Mathematics (241) cannot both be counted as independent subjects, and Applied Mathematics does not satisfy engineering eligibility that specifies Mathematics. Confirm the school’s combination and slot rules.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — PCM with Computer Science",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "English",
+                  "Computer Science"
+                ],
+                "optional": [],
+                "reason": "The mainstream preparation: PCM keeps engineering, mathematics, statistics and physics degrees open, and Computer Science (083) adds programming and databases. Mathematics (041) is the eligibility subject for JEE and for most quantitative degrees; Computer Science is preparation, not an admission rule. Informatics Practices (065) belongs to the same computer-subject family and is not assumed selectable together with Computer Science."
+              },
+              {
+                "label": "Route B — PCM with Data Science (skill subject)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Data Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [],
+                "optional": [
+                  "Data Science"
+                ],
+                "reason": "Data Science (CBSE 844) gives early practice with datasets, basic modelling and visualisation. It is school-specific and optional, and a skill subject never substitutes for Mathematics (041) in engineering or quantitative-degree eligibility. Artificial Intelligence (843) is a comparable alternative where offered — confirm availability and the school’s skill-subject slot limit."
+              },
+              {
+                "label": "Route C — PCMB with Computer Science (six subjects)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Biology",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Biology"
+                ],
+                "optional": [
+                  "Computer Science"
+                ],
+                "reason": "For bioinformatics, health data and computational biology: Biology plus Mathematics and programming. This uses the sixth additional-subject slot where the school permits it and is a heavy load. Biology is not required for a data-science degree; it opens the domain route into health and life-science data. Confirm the school allows six subjects with this combination."
+              },
+              {
+                "label": "Route D — PCM with Applied Mathematics instead of Mathematics",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Applied Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Applied Mathematics"
+                ],
+                "recommended": [
+                  "Computer Science"
+                ],
+                "optional": [],
+                "reason": "FLAGGED COMBINATION. Applied Mathematics (241) REPLACES Mathematics (041) here — CBSE does not allow both to be counted as independent selectable subjects. Applied Mathematics suits statistics, data science and commerce-adjacent quantitative degrees where the institute accepts 241, but it does not satisfy engineering eligibility that specifies Mathematics (041), and some B.Sc programmes list 041. Verify the rule with your school, the board and each target institute before choosing this combination; Route A is the safer default."
+              }
+            ]
+          },
+          {
+            "id": "science-career-4-5-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Build the Class 11 foundations in algebra, calculus, probability and statistics, and learn one tool properly — a spreadsheet first, then Python if your school offers Computer Science, Artificial Intelligence or Data Science. Start keeping a small dataset of your own measurements so the statistics chapters have something real to describe.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete Class 12 and the board examinations, then apply through your chosen route: JEE for engineering, CUET-UG for university degrees, or an institute’s own admission test such as ISI’s or CMI’s for B.Math/B.Stat. For master’s level later, IIT JAM (Mathematics or Statistics), CUET-PG and GATE are the usual tests. Read each bulletin’s current eligibility and dates.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-btech-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist CSE, AI and Data Science engineering programmes",
+            "why": "Compare B.Tech Computer Science, Artificial Intelligence & Data Science and related branches at IITs, NITs, IIITs and state universities. Check the curriculum for statistics and machine-learning content, laboratory and compute access, internship records and fees, and confirm each programme requires Mathematics (041).",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-btech-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for JEE Main and Advanced",
+            "why": "JEE tests Class 11–12 Physics, Chemistry and Mathematics, with Mathematics carrying the highest weight. Build concepts first, then timed problem practice and previous-year papers. Start programming alongside, but do not let it displace JEE mathematics.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-btech-exam",
+            "stage": "entrance",
+            "title": "Sit JEE and complete JoSAA or state counselling",
+            "why": "Admission depends on rank, category, the seat matrix and counselling rules; a state CET is a parallel route for state colleges. The branch you get matters less than the projects and internships you do inside it.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main / Advanced",
+            "examPresets": [
+              "JEE Main / Advanced",
+              "State entrance exams",
+              "GATE (Computer Science)",
+              "GATE (Data Science & AI)"
+            ]
+          },
+          {
+            "id": "science-career-4-5-0-btech-degree",
+            "stage": "degree",
+            "title": "Complete the B.Tech with real data projects",
+            "why": "Finish the engineering curriculum and build two or three honest projects: a dataset you cleaned, a model you evaluated on held-out data, and a written explanation of its errors. Course marks alone do not demonstrate data-science ability; a public repository and a clear write-up do.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Institute fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-btech-internship",
+            "stage": "experience",
+            "title": "Complete internships, then M.Tech or an applied role",
+            "why": "Do at least one analytics or machine-learning internship. For deeper specialisation, qualify GATE Computer Science or Data Science & AI and complete an M.Tech with a dissertation; otherwise enter industry as a data analyst or associate data scientist and progress through project work.",
+            "icon": "🏢",
+            "time": "3–6 months internship; 2 years M.Tech where pursued",
+            "cost": "Internship stipend varies; M.Tech fees and stipend rules vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-btech-certification",
+            "stage": "certification",
+            "title": "Complete the postgraduate degree or the research qualification",
+            "why": "Finish the M.Tech dissertation, or a PhD if you want a research-scientist title in an AI laboratory. There is no licence for data science; what is verified is the degree, the project record and, for research posts, publications. Certifications from course providers are supplementary, not qualifying.",
+            "icon": "📜",
+            "time": "2 years M.Tech, or 4–6 years PhD",
+            "cost": "Institute fees or fellowship; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-btech-entry",
+            "stage": "entry",
+            "title": "Work as a data scientist or machine-learning engineer",
+            "why": "Join an industry analytics or R&D team, a startup, a research laboratory or a public-sector data unit. Hiring is through portfolio review, coding and statistics interviews and case problems; research-scientist posts additionally weigh the PhD and publications.",
+            "icon": "📊",
+            "time": "After the degree and required project or research record",
+            "cost": "Pay varies widely by employer, city and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-4-5-0-math-stat-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist mathematics and statistics programmes and their tests",
+            "why": "Compare B.Math and B.Stat at ISI, mathematics and statistics programmes at CMI, and B.Sc (Hons) Mathematics or Statistics at universities. Each has its own admission route — an institute test, CUET-UG or board marks — and its own eligibility, scholarship and service conditions. Read the current prospectus of every target.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-math-stat-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG and the institute admission tests",
+            "why": "CUET-UG Mathematics follows the Class 12 syllabus. ISI and CMI tests go deeper into problem solving and proof-style reasoning, so practise olympiad-level and past-paper problems alongside board preparation. Confirm the current pattern, syllabus and dates for each test.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-math-stat-exam",
+            "stage": "entrance",
+            "title": "Sit CUET-UG and the institute tests, then complete admission",
+            "why": "Apply through each university’s CUET counselling and each institute’s own admission process; some institutes add an interview. Scholarship, stipend and any service condition attached to a programme must be read before accepting a seat.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET",
+            "examPresets": [
+              "CUET",
+              "ISI Admission Test",
+              "CMI Admission Test",
+              "IIT JAM (Mathematics)",
+              "IIT JAM (Statistics)",
+              "NBHM / CSIR-NET (Mathematical Sciences)",
+              "Board marks only"
+            ]
+          },
+          {
+            "id": "science-career-4-5-0-math-stat-degree",
+            "stage": "degree",
+            "title": "Complete the bachelor’s with computing alongside the theory",
+            "why": "Finish analysis, algebra, probability and statistics, and learn statistical computing in parallel — a spreadsheet is not enough at this level. A summer project with real data, and ideally a research internship, is what connects the theory to data-science work.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Institute fees; scholarship terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-math-stat-msc",
+            "stage": "experience",
+            "title": "Complete the master’s through IIT JAM, CUET-PG or an institute test",
+            "why": "IIT JAM Mathematics and Statistics are the joint tests for M.Sc at the IITs; CUET-PG serves many universities, and ISI/CMI run their own master’s admission. The dissertation chooses your specialisation — inference, optimisation, machine-learning theory or applied statistics.",
+            "icon": "🔬",
+            "time": "2 years",
+            "cost": "Institute fees; scholarship or stipend terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-math-stat-certification",
+            "stage": "certification",
+            "title": "Qualify a research fellowship and complete the PhD",
+            "why": "NBHM, CSIR-NET / UGC-NET (Mathematical Sciences), GATE Mathematics or institute-level interviews are the usual routes into a funded PhD. Complete coursework, a research problem, publications and the thesis, then the postdoctoral stage most research posts expect. Schemes change — read the current notification.",
+            "icon": "📜",
+            "time": "4–6 years PhD + postdoctoral work where required",
+            "cost": "Fellowship stipend; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-math-stat-entry",
+            "stage": "entry",
+            "title": "Work as a statistician, quantitative researcher or research scientist",
+            "why": "Join a national statistical or research institute, an IIT/IISc/IISER group, a central bank or regulator’s analytics unit, or an industry research team. Selection is through written tests, interviews and the research or project record; faculty posts additionally require the applicable NET or lectureship eligibility.",
+            "icon": "📈",
+            "time": "After the master’s for applied posts, after the PhD for research posts",
+            "cost": "Pay varies by employer and grade",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-4-5-0-bsc-ds-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist B.Sc Data Science, Statistics and Computer Science programmes",
+            "why": "Compare universities and colleges offering these degrees, their curriculum balance between statistics and programming, internship support, fees and admission route. Check whether the programme requires Mathematics (041) specifically, and whether it admits through CUET-UG, state counselling or board marks.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-bsc-ds-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG and start a small data habit",
+            "why": "CUET-UG domain tests follow the Class 12 syllabus, so board and entrance preparation overlap. Alongside, keep one personal dataset in a spreadsheet and practise describing it — mean, median, spread, a chart — so the statistics chapters have something real attached.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study; free tools",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-bsc-ds-exam",
+            "stage": "entrance",
+            "title": "Sit CUET-UG and complete university counselling",
+            "why": "Apply with your CUET-UG score through each university’s counselling portal; allocation depends on score, category, subject mapping and institutional rules. Some colleges admit on board marks alone — verify which route your target college uses.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET",
+            "examPresets": [
+              "CUET",
+              "State entrance exams",
+              "Board marks only"
+            ]
+          },
+          {
+            "id": "science-career-4-5-0-bsc-ds-degree",
+            "stage": "degree",
+            "title": "Complete the B.Sc with projects and one internship",
+            "why": "Finish the statistics, programming and database courses, and build a public portfolio: three projects with cleaned data, an evaluated model and a written explanation of its limits. One analytics internship during the degree is usually what converts the degree into a job offer.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "College fees; scholarships vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-bsc-ds-portfolio",
+            "stage": "experience",
+            "title": "Complete a master’s or enter through the portfolio",
+            "why": "Either take CUET-PG / IIT JAM Statistics or Mathematics for an M.Sc, or enter industry as a data analyst and progress through demonstrated project work. Whichever you choose, keep publishing your analyses and learning the domain you work in — healthcare, agriculture, finance or public policy.",
+            "icon": "🏢",
+            "time": "2 years M.Sc, or 1–3 years of analyst work",
+            "cost": "Institute fees, or salaried employment",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-bsc-ds-certification",
+            "stage": "certification",
+            "title": "Complete the postgraduate degree or the research qualification",
+            "why": "Finish the M.Sc dissertation for specialisation, or a PhD if you want a research-scientist title. Provider certificates and bootcamps are supplementary evidence of skill; they are not a qualifying degree and do not replace one.",
+            "icon": "📜",
+            "time": "2 years M.Sc, or 4–6 years PhD",
+            "cost": "Institute fees or fellowship; course costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-bsc-ds-entry",
+            "stage": "entry",
+            "title": "Work as an applied data scientist or analyst",
+            "why": "Join an analytics team in industry, government, a nonprofit or a research project. Hiring weighs the portfolio, a statistics and coding interview and a case problem; progression to senior and research roles depends on demonstrated work and, for research titles, a PhD.",
+            "icon": "📊",
+            "time": "After the degree and required project record",
+            "cost": "Pay varies widely by employer, city and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-4-5-0-domain-phd-shortlist",
+            "stage": "shortlist",
+            "title": "Choose a domain you want to model, not just a degree",
+            "why": "Compare physics, mathematics, statistics, economics and biology programmes with strong quantitative content and computing access. Read research-group pages in the domain to see where machine learning is actually used, and check each programme’s admission route and Mathematics requirement.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-domain-phd-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG and build computing skills alongside",
+            "why": "Prepare the domain papers for CUET-UG or the relevant institute test, and learn programming and statistics in parallel through free courses and your own small datasets. The combination of domain depth and computing is what this route is built on.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study; free tools",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-domain-phd-exam",
+            "stage": "entrance",
+            "title": "Sit the entrance test and complete admission",
+            "why": "Apply through CUET-UG counselling, an institute test or board-mark admission as the programme requires. Confirm the subject-eligibility rule for the specific degree, especially where Mathematics (041) is listed.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET",
+            "examPresets": [
+              "CUET",
+              "IIT JAM (Mathematics)",
+              "NBHM / CSIR-NET (Mathematical Sciences)",
+              "Board marks only"
+            ]
+          },
+          {
+            "id": "science-career-4-5-0-domain-phd-degree",
+            "stage": "degree",
+            "title": "Complete the domain bachelor’s with a computational project",
+            "why": "Finish the domain curriculum and do at least one project that models real data from that domain — a physics simulation, an economic time series, a biological dataset. This project is the evidence that you can move into computational research.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "College fees; scholarships vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-domain-phd-msc",
+            "stage": "experience",
+            "title": "Complete a master’s and shift toward modelling",
+            "why": "Take a master’s in the domain or in statistics, data science or applied mathematics through CUET-PG, IIT JAM or an institute test, and choose a dissertation that uses machine learning or numerical methods on a domain problem.",
+            "icon": "🔬",
+            "time": "2 years",
+            "cost": "Institute fees; scholarship terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-domain-phd-certification",
+            "stage": "certification",
+            "title": "Complete a PhD in machine learning or computational science",
+            "why": "Apply to doctoral programmes with a research proposal, references and your project record; funding comes through fellowships, assistantships or institute schemes whose terms must be verified. Complete coursework, publications and the thesis, then postdoctoral work where the target post expects it.",
+            "icon": "📜",
+            "time": "4–6 years PhD + postdoctoral work where required",
+            "cost": "Fellowship or assistantship; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-4-5-0-domain-phd-entry",
+            "stage": "entry",
+            "title": "Work as an AI or ML research scientist in the domain",
+            "why": "Join an industrial research laboratory, a national institute, a university group or a domain R&D team applying machine learning to science, health, climate or economics. Selection weighs publications, the thesis, code and interview performance; the domain background is the differentiator, not a substitute for the doctorate.",
+            "icon": "🔬",
+            "time": "After the PhD and required research record",
+            "cost": "Pay varies widely by employer and role",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "science-career-4-5-0-start",
+            "to": "science-career-4-5-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-4-5-0-class10-boards",
+            "to": "science-career-4-5-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-4-5-0-subject-choice",
+            "to": "science-career-4-5-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-4-5-0-class11",
+            "to": "science-career-4-5-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-4-5-0-class12",
+            "to": "science-career-4-5-0-btech-shortlist",
+            "pathway": "science-career-4-5-0-btech"
+          },
+          {
+            "from": "science-career-4-5-0-btech-shortlist",
+            "to": "science-career-4-5-0-btech-prep",
+            "pathway": "science-career-4-5-0-btech"
+          },
+          {
+            "from": "science-career-4-5-0-btech-prep",
+            "to": "science-career-4-5-0-btech-exam",
+            "pathway": "science-career-4-5-0-btech"
+          },
+          {
+            "from": "science-career-4-5-0-btech-exam",
+            "to": "science-career-4-5-0-btech-degree",
+            "pathway": "science-career-4-5-0-btech"
+          },
+          {
+            "from": "science-career-4-5-0-btech-degree",
+            "to": "science-career-4-5-0-btech-internship",
+            "pathway": "science-career-4-5-0-btech"
+          },
+          {
+            "from": "science-career-4-5-0-btech-internship",
+            "to": "science-career-4-5-0-btech-certification",
+            "pathway": "science-career-4-5-0-btech"
+          },
+          {
+            "from": "science-career-4-5-0-btech-certification",
+            "to": "science-career-4-5-0-btech-entry",
+            "pathway": "science-career-4-5-0-btech"
+          },
+          {
+            "from": "science-career-4-5-0-class12",
+            "to": "science-career-4-5-0-math-stat-shortlist",
+            "pathway": "science-career-4-5-0-math-stat"
+          },
+          {
+            "from": "science-career-4-5-0-math-stat-shortlist",
+            "to": "science-career-4-5-0-math-stat-prep",
+            "pathway": "science-career-4-5-0-math-stat"
+          },
+          {
+            "from": "science-career-4-5-0-math-stat-prep",
+            "to": "science-career-4-5-0-math-stat-exam",
+            "pathway": "science-career-4-5-0-math-stat"
+          },
+          {
+            "from": "science-career-4-5-0-math-stat-exam",
+            "to": "science-career-4-5-0-math-stat-degree",
+            "pathway": "science-career-4-5-0-math-stat"
+          },
+          {
+            "from": "science-career-4-5-0-math-stat-degree",
+            "to": "science-career-4-5-0-math-stat-msc",
+            "pathway": "science-career-4-5-0-math-stat"
+          },
+          {
+            "from": "science-career-4-5-0-math-stat-msc",
+            "to": "science-career-4-5-0-math-stat-certification",
+            "pathway": "science-career-4-5-0-math-stat"
+          },
+          {
+            "from": "science-career-4-5-0-math-stat-certification",
+            "to": "science-career-4-5-0-math-stat-entry",
+            "pathway": "science-career-4-5-0-math-stat"
+          },
+          {
+            "from": "science-career-4-5-0-class12",
+            "to": "science-career-4-5-0-bsc-ds-shortlist",
+            "pathway": "science-career-4-5-0-bsc-ds"
+          },
+          {
+            "from": "science-career-4-5-0-bsc-ds-shortlist",
+            "to": "science-career-4-5-0-bsc-ds-prep",
+            "pathway": "science-career-4-5-0-bsc-ds"
+          },
+          {
+            "from": "science-career-4-5-0-bsc-ds-prep",
+            "to": "science-career-4-5-0-bsc-ds-exam",
+            "pathway": "science-career-4-5-0-bsc-ds"
+          },
+          {
+            "from": "science-career-4-5-0-bsc-ds-exam",
+            "to": "science-career-4-5-0-bsc-ds-degree",
+            "pathway": "science-career-4-5-0-bsc-ds"
+          },
+          {
+            "from": "science-career-4-5-0-bsc-ds-degree",
+            "to": "science-career-4-5-0-bsc-ds-portfolio",
+            "pathway": "science-career-4-5-0-bsc-ds"
+          },
+          {
+            "from": "science-career-4-5-0-bsc-ds-portfolio",
+            "to": "science-career-4-5-0-bsc-ds-certification",
+            "pathway": "science-career-4-5-0-bsc-ds"
+          },
+          {
+            "from": "science-career-4-5-0-bsc-ds-certification",
+            "to": "science-career-4-5-0-bsc-ds-entry",
+            "pathway": "science-career-4-5-0-bsc-ds"
+          },
+          {
+            "from": "science-career-4-5-0-class12",
+            "to": "science-career-4-5-0-domain-phd-shortlist",
+            "pathway": "science-career-4-5-0-domain-phd"
+          },
+          {
+            "from": "science-career-4-5-0-domain-phd-shortlist",
+            "to": "science-career-4-5-0-domain-phd-prep",
+            "pathway": "science-career-4-5-0-domain-phd"
+          },
+          {
+            "from": "science-career-4-5-0-domain-phd-prep",
+            "to": "science-career-4-5-0-domain-phd-exam",
+            "pathway": "science-career-4-5-0-domain-phd"
+          },
+          {
+            "from": "science-career-4-5-0-domain-phd-exam",
+            "to": "science-career-4-5-0-domain-phd-degree",
+            "pathway": "science-career-4-5-0-domain-phd"
+          },
+          {
+            "from": "science-career-4-5-0-domain-phd-degree",
+            "to": "science-career-4-5-0-domain-phd-msc",
+            "pathway": "science-career-4-5-0-domain-phd"
+          },
+          {
+            "from": "science-career-4-5-0-domain-phd-msc",
+            "to": "science-career-4-5-0-domain-phd-certification",
+            "pathway": "science-career-4-5-0-domain-phd"
+          },
+          {
+            "from": "science-career-4-5-0-domain-phd-certification",
+            "to": "science-career-4-5-0-domain-phd-entry",
+            "pathway": "science-career-4-5-0-domain-phd"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "science-career-4-5-0": {
+        "subjects": "Mathematics, Physics, Chemistry, English",
+        "subjectIds": [
+          "SUB_MATH",
+          "SUB_PHYSICS",
+          "SUB_CHEMISTRY"
+        ],
+        "recommendedIds": [
+          "SUB_CS",
+          "SUB_DATA_SCIENCE",
+          "SUB_AI"
+        ],
+        "id": "catalogue:science-career-4-5-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "science-career-4-5-0",
+        "careerTitle": "Data Scientist (Research & Applied)",
+        "careerKey": "data scientist research applied",
+        "goalKey": "catalogue:science-career-4-5-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Spend four weeks finding out whether data science suits you. Finish with one personal dataset you described statistically, one public dataset you analysed and questioned, a prediction whose error you measured, and a written Class 11 subject decision.",
+        "shortTermGoals": [
+          {
+            "id": "science-career-4-5-0-mp-goal-1",
+            "title": "Complete all four weeks and build a small data portfolio: a seven-day personal data table with mean, median and range, a public-dataset analysis with three questions it cannot answer, a prediction with its measured error, and a route-comparison sheet.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "science-career-4-5-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what data scientists and ML researchers do",
+            "tasks": [
+              {
+                "id": "science-career-4-5-0-mp-w1-t1",
+                "title": "Read or watch one explainer from a recognised source about how a recommendation or prediction system works, and list the five steps from raw data to a decision — collection, cleaning, modelling, evaluation and communication.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-4-5-0-mp-w1-t2",
+                "title": "Choose one everyday prediction, such as which route to school is faster or whether it will rain tomorrow, and write down what data you would need, what could go wrong, and how you would check whether the prediction was any good.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-4-5-0-mp-w1-t3",
+                "title": "Interview someone who keeps records — a teacher, shopkeeper, accountant or data professional — or read a published interview, and write three decisions those records support plus one misconception about data work you corrected.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-4-5-0-mp-w2",
+            "week": 2,
+            "goal": "Connect school mathematics to data science",
+            "tasks": [
+              {
+                "id": "science-career-4-5-0-mp-w2-t1",
+                "title": "From your Class 9–10 Mathematics textbook, list the topics on data handling, statistics, graphs and probability, and write one concrete data-science use for each — for example, why a median survives an outlier that moves the mean.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-4-5-0-mp-w2-t2",
+                "title": "Compare the four Class 11–12 combinations in this map — PCM with Computer Science, PCM with Data Science, PCMB with Computer Science, and Applied Mathematics in place of Mathematics — and write which your school offers and what the Mathematics (041) versus Applied Mathematics (241) restriction closes.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-4-5-0-mp-w2-t3",
+                "title": "Collect seven days of one personal measurement such as steps, sleep hours, screen time or local temperature in a spreadsheet, compute the mean, median and range, and draw one chart that shows the pattern honestly.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-4-5-0-mp-w3",
+            "week": 3,
+            "goal": "Analyse real data and test a prediction",
+            "tasks": [
+              {
+                "id": "science-career-4-5-0-mp-w3-t1",
+                "title": "Download one public dataset — a government open-data table on rainfall, temperature, transport or crops, or a published sports or census table — clean it by handling missing values and units, and write three questions it can answer and three it cannot.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-4-5-0-mp-w3-t2",
+                "title": "Build a one-variable prediction from your own or the public data, such as a line of best fit, test it on five values you held back, compute the average error, and write two sentences on what that error means for someone relying on the prediction.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-4-5-0-mp-w3-t3",
+                "title": "Write a half-page note on bias and privacy in the dataset you used: who or what is missing from it, what could be inferred about an individual, and one rule you would follow before publishing it.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-4-5-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and plan the Class 11 decision",
+            "tasks": [
+              {
+                "id": "science-career-4-5-0-mp-w4-t1",
+                "title": "Write half a page on what you enjoyed and what frustrated you in the cleaning, plotting and prediction work, and say whether the statistics, the programming or the domain question interests you most.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-4-5-0-mp-w4-t2",
+                "title": "Make a one-page comparison of the four routes in this map — B.Tech through JEE, B.Math/B.Stat through CUET or institute tests, B.Sc Data Science through CUET, and the domain-first PhD route — listing the entrance test, the years and the first role each leads to, and note which roles need a PhD.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-4-5-0-mp-w4-t3",
+                "title": "Discuss your preferred combination with a parent, teacher or counsellor, confirm the school offers it and whether Mathematics (041) is available, and write the next decision with a date: the Class 11 subject form, and which bulletin (CUET-UG, JEE or an institute prospectus) you will read first.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

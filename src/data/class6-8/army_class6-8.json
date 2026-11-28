@@ -1,0 +1,2423 @@
+{
+  "army-career-0-0-0": {
+    "pathway": {
+      "careerId": "army-career-0-0-0",
+      "title": "Army Officer / Soldier (Indian Army)",
+      "family": "Defence & Public Service",
+      "specialization": "Armed Forces: Land Forces (Indian Army)",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based",
+      "audience": "Class 6-8",
+      "exams": [
+        "NDA",
+        "CDS",
+        "JEE Main",
+        "Agniveer CEE",
+        "CLAT PG",
+        "SSB Interview"
+      ],
+      "salaries": [],
+      "timeToCareer": "Varies by route. Officer entries are typically about 4 years of training after Class 12 (NDA/TES) or a degree plus about 49 weeks to 1 year of training (CDS, NCC, TGC, JAG). Agniveer enrolment is after Class 10 or 12. From Class 6-8, these are roughly 5-12 years away.",
+      "summary": "Indian Army personnel serve as officers who lead units, or as soldiers who carry out operational, technical and support roles. There are several entry routes with different eligibility, exams, age limits and fitness standards, and most are open to every stream. In Classes 6-8, the best preparation is to stay curious, build healthy fitness habits, strengthen Mathematics and English, and practise teamwork.",
+      "interests": [
+        "Armed Forces",
+        "Leader / Manager",
+        "Engineer",
+        "Lawyer"
+      ],
+      "degrees": [
+        "BA / BSc / BSc (Computer) at NDA",
+        "B.Tech through TES",
+        "Any recognised bachelor's degree (CDS / NCC Special Entry)",
+        "B.E./B.Tech (TGC / SSC Tech)",
+        "LLB / BA LLB (JAG)"
+      ],
+      "destination": {
+        "careerId": "army-career-0-0-0",
+        "title": "Army Officer / Soldier (Indian Army)",
+        "icon": "🪖",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "Varies by route; see the pathways",
+        "detail": "Officers are commissioned through NDA, TES, CDS, NCC Special Entry, TGC / SSC Tech or JAG, and soldiers enter through Agniveer. Selection combines written tests where applicable, the SSB for officers, physical standards and medical fitness."
+      },
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Mathematics: builds the reasoning that later helps in the NDA Mathematics paper and technical roles.",
+          "Science: supports technical and engineering-oriented roles.",
+          "Social Science: geography, maps and civics help with navigation and understanding the country.",
+          "English and languages: clear speaking and writing matter a lot in interviews and leadership.",
+          "Physical Education and Well-being: regular activity builds the fitness and discipline the Army values."
+        ],
+        "optionalSuggestions": [
+          "Play a sport or do regular physical activity you enjoy.",
+          "Join Scouts and Guides, a school sports team or NCC where your school offers it (rules vary).",
+          "Take on a small leadership role, such as class monitor or team captain."
+        ],
+        "transitionToX": "Class 9-10 comes next. No stream is needed for most Army entries, but Mathematics is helpful. Be aware that ages, exam patterns and rules change, so verify them when you are in Class 11-12."
+      },
+      "pathways": [
+        {
+          "type": "degree",
+          "icon": "🎖️",
+          "fit": 5,
+          "title": "Class 11-12 (any stream; Mathematics recommended) → NDA → SSB → NDA and IMA training → Commissioned Army officer",
+          "summary": "The earliest officer entry: qualify the UPSC NDA exam in or after Class 12, clear the SSB and medical, train at NDA and IMA, and be commissioned.",
+          "class68Note": "A long-term goal for later. For now, build fitness, Maths and English.",
+          "fitReason": "The earliest officer entry: qualify the UPSC NDA exam in or after Class 12, clear the SSB and medical, train at NDA and IMA, and be commissioned.",
+          "degree": "Bachelor's degree at NDA (BA / BSc / BSc Computer) followed by IMA training",
+          "topics": "military leadership, mathematics, general knowledge, English, physical fitness, geography and defence studies",
+          "subjects": "English Core plus any stream; Mathematics, Physics, Geography and Political Science are useful",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_GEOGRAPHY",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "About 4 years of training after Class 12 (3 years NDA + 1 year IMA), then commission",
+          "totalCost": "Training and boarding are generally borne by the government; confirm in the current notification",
+          "examPresets": [
+            "NDA",
+            "SSB Interview"
+          ],
+          "requiresExams": [
+            "NDA"
+          ],
+          "exam": "NDA",
+          "interestPresets": [
+            "Armed Forces",
+            "Leader / Manager"
+          ],
+          "id": "army-career-0-0-0-nda",
+          "chain": [
+            "army-career-0-0-0-nda-shortlist",
+            "army-career-0-0-0-nda-prep",
+            "army-career-0-0-0-nda-exam",
+            "army-career-0-0-0-nda-ssb",
+            "army-career-0-0-0-nda-degree",
+            "army-career-0-0-0-nda-training",
+            "army-career-0-0-0-nda-commission",
+            "army-career-0-0-0-nda-entry"
+          ],
+          "nodes": [
+            {
+              "id": "army-career-0-0-0-nda-shortlist",
+              "stage": "shortlist",
+              "title": "Understand NDA Army-wing eligibility",
+              "why": "In Class 11-12: the Army wing generally accepts unmarried candidates who have passed or are appearing in Class 12 in any stream, within a narrow age band (about 16.5 to 19.5 years in recent notices), with height, weight and medical standards. Physics and Mathematics are required only for the Navy and Air Force wings. Always verify in the current UPSC notification.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-nda-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the NDA written examination",
+              "why": "The UPSC paper has a Mathematics paper and a General Ability Test (English and General Knowledge). Practise previous papers and build fitness and communication for the SSB.",
+              "icon": "📚",
+              "time": "1-2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-nda-exam",
+              "stage": "entrance",
+              "title": "Appear for the UPSC NDA & NA examination",
+              "why": "UPSC conducts the exam twice a year. Qualifying leads to the SSB; vacancies are limited.",
+              "icon": "📝",
+              "time": "Exam seasons in Class 12 and after",
+              "cost": "Application fee as per notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NDA",
+              "examPresets": [
+                "NDA"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-nda-ssb",
+              "stage": "entrance",
+              "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+              "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. ",
+              "icon": "🎯",
+              "time": "About 5 days plus medical",
+              "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "SSB Interview",
+              "examPresets": [
+                "SSB Interview"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-nda-degree",
+              "stage": "degree",
+              "title": "Complete NDA training and academic degree",
+              "why": "Integrated military and academic training at the National Defence Academy, with a bachelor's degree on completion.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Government-borne with stipend (verify)",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-nda-training",
+              "stage": "experience",
+              "title": "Complete pre-commissioning training at the Indian Military Academy",
+              "why": "Army-wing cadets proceed to IMA, Dehradun, for the final year of training.",
+              "icon": "🏔️",
+              "time": "1 year",
+              "cost": "Government-borne with stipend (verify)",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-nda-commission",
+              "stage": "certification",
+              "title": "Receive a Permanent Commission as Lieutenant",
+              "why": "Commission depends on passing out, vacancies and medical fitness.",
+              "icon": "📜",
+              "time": "On passing out from IMA",
+              "cost": "Not applicable",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-nda-entry",
+              "stage": "entry",
+              "title": "Begin service as a commissioned Army officer",
+              "why": "Start as a Lieutenant (Level 10 pay scale per recent notices) in the allotted arm or service. Promotions follow policy, vacancies and performance.",
+              "icon": "🪖",
+              "time": "After commissioning",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "alternate",
+          "icon": "🛠️",
+          "fit": 4,
+          "title": "Class 11-12 PCM (60%) + JEE Main → SSB → B.Tech with military training → Commissioned technical officer",
+          "summary": "A technical officer route for unmarried male PCM students: no Army written paper, but PCM marks and JEE Main drive shortlisting for the SSB.",
+          "class68Note": "Choosing PCM is a Class 11 decision. For now, enjoy Maths and Science.",
+          "fitReason": "A technical officer route for unmarried male PCM students: no Army written paper, but PCM marks and JEE Main drive shortlisting for the SSB.",
+          "degree": "B.Tech (awarded through the TES training programme)",
+          "topics": "engineering mathematics, physics, chemistry, electronics, mechanical and civil engineering, military leadership",
+          "subjects": "English Core, Physics, Chemistry, Mathematics",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_ELECTRONICS_TECH",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "About 4 years of integrated training after Class 12, then commission",
+          "totalCost": "Reported as government-borne with a stipend; verify",
+          "examPresets": [
+            "JEE Main",
+            "SSB Interview"
+          ],
+          "requiresExams": [
+            "JEE Main"
+          ],
+          "exam": "JEE Main",
+          "interestPresets": [
+            "Armed Forces",
+            "Engineer"
+          ],
+          "id": "army-career-0-0-0-tes",
+          "chain": [
+            "army-career-0-0-0-tes-shortlist",
+            "army-career-0-0-0-tes-prep",
+            "army-career-0-0-0-tes-exam",
+            "army-career-0-0-0-tes-ssb",
+            "army-career-0-0-0-tes-degree",
+            "army-career-0-0-0-tes-commission",
+            "army-career-0-0-0-tes-entry"
+          ],
+          "nodes": [
+            {
+              "id": "army-career-0-0-0-tes-shortlist",
+              "stage": "shortlist",
+              "title": "Check Technical Entry Scheme (TES) eligibility",
+              "why": "Recent notices ask for Class 12 PCM (at least 60% aggregate), a JEE Main attempt of the notified year, and set age and marital-status conditions. Verify the current notification.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tes-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for Class 12 PCM and JEE Main",
+              "why": "Build Physics, Chemistry and Mathematics foundations. Shortlisting is based on PCM percentage and JEE Main data, with no separate Army written exam.",
+              "icon": "📚",
+              "time": "1-2 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tes-exam",
+              "stage": "entrance",
+              "title": "Appear for JEE Main",
+              "why": "A JEE Main attempt of the notified year is an eligibility condition for TES.",
+              "icon": "📝",
+              "time": "Exam season in Class 12",
+              "cost": "As per NTA notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main",
+              "examPresets": [
+                "JEE Main"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-tes-ssb",
+              "stage": "entrance",
+              "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+              "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. Candidates are called to the SSB by Army HQ.",
+              "icon": "🎯",
+              "time": "About 5 days plus medical",
+              "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "SSB Interview",
+              "examPresets": [
+                "SSB Interview"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-tes-degree",
+              "stage": "degree",
+              "title": "Complete B.Tech with military training",
+              "why": "Combined military and engineering training, ending at the Indian Military Academy. An engineering degree is awarded.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Reported as government-borne with stipend (verify)",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tes-commission",
+              "stage": "certification",
+              "title": "Receive a Permanent Commission as Lieutenant",
+              "why": "Commissioned in technical arms such as Engineers, Signals and EME.",
+              "icon": "📜",
+              "time": "On passing out",
+              "cost": "Not applicable",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tes-entry",
+              "stage": "entry",
+              "title": "Begin service as a commissioned Army officer",
+              "why": "Start as a Lieutenant in an engineering-oriented arm or service.",
+              "icon": "🪖",
+              "time": "After commissioning",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 4,
+          "title": "Class 11-12 (any stream) → any bachelor's degree → CDS → SSB → IMA / OTA training → Commissioned Army officer",
+          "summary": "The graduate route: complete any recognised degree, then use CDS and the SSB to enter IMA or OTA.",
+          "class68Note": "A flexible route that keeps every stream open. Good to know about now.",
+          "fitReason": "The graduate route: complete any recognised degree, then use CDS and the SSB to enter IMA or OTA.",
+          "degree": "Any recognised bachelor's degree (BA / BSc / B.Com / BBA etc.)",
+          "topics": "English, general knowledge, elementary mathematics, current affairs, military leadership",
+          "subjects": "English Core plus any stream",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_GEOGRAPHY",
+            "SUB_HISTORY",
+            "SUB_ECONOMICS",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "3-4 years of degree, then roughly 49 weeks to 1 year of training",
+          "totalCost": "Degree fees vary; training is government-borne with stipend (verify)",
+          "examPresets": [
+            "CDS",
+            "SSB Interview"
+          ],
+          "requiresExams": [
+            "CDS"
+          ],
+          "exam": "CDS",
+          "interestPresets": [
+            "Armed Forces",
+            "Leader / Manager"
+          ],
+          "id": "army-career-0-0-0-cds",
+          "chain": [
+            "army-career-0-0-0-cds-shortlist",
+            "army-career-0-0-0-cds-degree",
+            "army-career-0-0-0-cds-prep",
+            "army-career-0-0-0-cds-exam",
+            "army-career-0-0-0-cds-ssb",
+            "army-career-0-0-0-cds-training",
+            "army-career-0-0-0-cds-commission",
+            "army-career-0-0-0-cds-entry"
+          ],
+          "nodes": [
+            {
+              "id": "army-career-0-0-0-cds-shortlist",
+              "stage": "shortlist",
+              "title": "Choose a graduation degree and understand CDS options",
+              "why": "CDS accepts any recognised bachelor's degree for IMA and OTA. Compare degrees, colleges and NCC availability.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-cds-degree",
+              "stage": "degree",
+              "title": "Complete a bachelor's degree",
+              "why": "Complete any recognised degree. Final-year students can generally apply, with proof of graduation due by a notified date.",
+              "icon": "🎓",
+              "time": "3-4 years",
+              "cost": "College fees vary",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-cds-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the CDS written examination",
+              "why": "Prepare English, General Knowledge and Elementary Mathematics, and build fitness and communication for the SSB.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-cds-exam",
+              "stage": "entrance",
+              "title": "Appear for the UPSC Combined Defence Services (CDS) examination",
+              "why": "UPSC conducts CDS twice a year. IMA is Permanent Commission (men only); OTA is Short Service Commission (men and women). Age limits apply; verify the notification.",
+              "icon": "📝",
+              "time": "Twice a year",
+              "cost": "Application fee as per notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CDS",
+              "examPresets": [
+                "CDS"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-cds-ssb",
+              "stage": "entrance",
+              "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+              "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. ",
+              "icon": "🎯",
+              "time": "About 5 days plus medical",
+              "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "SSB Interview",
+              "examPresets": [
+                "SSB Interview"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-cds-training",
+              "stage": "experience",
+              "title": "Complete pre-commissioning training at IMA or OTA",
+              "why": "IMA is in Dehradun; OTA is in Chennai. Duration differs by academy and entry.",
+              "icon": "🏔️",
+              "time": "About 49 weeks to 1 year (verify)",
+              "cost": "Government-borne with stipend (verify)",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-cds-commission",
+              "stage": "certification",
+              "title": "Receive commission as Lieutenant",
+              "why": "IMA graduates get Permanent Commission; OTA graduates get Short Service Commission, with later options under policy in force.",
+              "icon": "📜",
+              "time": "On passing out",
+              "cost": "Not applicable",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-cds-entry",
+              "stage": "entry",
+              "title": "Begin service as a commissioned Army officer",
+              "why": "Start as a Lieutenant in an arm or service, on Permanent or Short Service terms.",
+              "icon": "🪖",
+              "time": "After commissioning",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "alternate",
+          "icon": "🏅",
+          "fit": 3,
+          "title": "Class 11-12 (any stream) + NCC → bachelor's degree → NCC Special Entry → SSB → OTA training → Short Service Commission",
+          "summary": "A graduate route that rewards NCC participation and has no UPSC written paper in recent notices, but gives Short Service Commission through OTA.",
+          "class68Note": "If your school has NCC or Scouts, joining early builds discipline and leadership.",
+          "fitReason": "A graduate route that rewards NCC participation and has no UPSC written paper in recent notices, but gives Short Service Commission through OTA.",
+          "degree": "Any recognised bachelor's degree with an NCC 'C' certificate",
+          "topics": "NCC drill and leadership, general studies, military awareness, physical fitness",
+          "subjects": "English Core plus any stream",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_PE",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_GEOGRAPHY"
+          ],
+          "difficulty": "high",
+          "duration": "3-4 years of degree, then about 49 weeks at OTA",
+          "totalCost": "College fees vary; training is government-borne with stipend (verify)",
+          "examPresets": [
+            "SSB Interview"
+          ],
+          "requiresExams": [
+            "SSB Interview"
+          ],
+          "exam": "SSB Interview",
+          "interestPresets": [
+            "Armed Forces",
+            "Leader / Manager"
+          ],
+          "id": "army-career-0-0-0-ncc",
+          "chain": [
+            "army-career-0-0-0-ncc-shortlist",
+            "army-career-0-0-0-ncc-join",
+            "army-career-0-0-0-ncc-degree",
+            "army-career-0-0-0-ncc-ssb",
+            "army-career-0-0-0-ncc-training",
+            "army-career-0-0-0-ncc-commission",
+            "army-career-0-0-0-ncc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "army-career-0-0-0-ncc-shortlist",
+              "stage": "shortlist",
+              "title": "Understand the NCC Special Entry scheme",
+              "why": "A Short Service Commission route for graduates with an NCC 'C' certificate (at least a B grade) and age limits as in the notification. Conditions change, so verify.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-ncc-join",
+              "stage": "experience",
+              "title": "Join NCC and earn the 'C' certificate",
+              "why": "Join the NCC unit of your school or college where available. NCC enrolment rules and unit availability vary; ask your school's NCC officer.",
+              "icon": "🧭",
+              "time": "Over school and college years",
+              "cost": "Generally low or free; confirm with the unit",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-ncc-degree",
+              "stage": "degree",
+              "title": "Complete a bachelor's degree",
+              "why": "Graduate in any recognised stream while continuing NCC.",
+              "icon": "🎓",
+              "time": "3-4 years",
+              "cost": "College fees vary",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-ncc-ssb",
+              "stage": "entrance",
+              "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+              "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. Eligible NCC 'C' holders are shortlisted by merit against vacancies.",
+              "icon": "🎯",
+              "time": "About 5 days plus medical",
+              "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "SSB Interview",
+              "examPresets": [
+                "SSB Interview"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-ncc-training",
+              "stage": "experience",
+              "title": "Complete training at the Officers Training Academy, Chennai",
+              "why": "About 49 weeks of pre-commissioning training.",
+              "icon": "🏔️",
+              "time": "About 49 weeks",
+              "cost": "Government-borne with stipend (verify)",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-ncc-commission",
+              "stage": "certification",
+              "title": "Receive Short Service Commission as Lieutenant",
+              "why": "Short Service Commission is not the same as Permanent Commission; extension depends on policy in force.",
+              "icon": "📜",
+              "time": "On passing out",
+              "cost": "Not applicable",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-ncc-entry",
+              "stage": "entry",
+              "title": "Begin service as a commissioned Army officer",
+              "why": "Start as a Lieutenant on Short Service terms.",
+              "icon": "🪖",
+              "time": "After commissioning",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "alternate",
+          "icon": "⚙️",
+          "fit": 3,
+          "title": "Class 11-12 PCM + engineering entrance → B.E./B.Tech → TGC / SSC Tech → SSB → IMA / OTA training → Commissioned technical officer",
+          "summary": "A graduate engineering route for those who prefer a civilian degree first and then join as technical officers.",
+          "class68Note": "Useful backup if TES is not possible. Enjoy Maths and Science now.",
+          "fitReason": "A graduate engineering route for those who prefer a civilian degree first and then join as technical officers.",
+          "degree": "B.E./B.Tech in a notified stream",
+          "topics": "engineering, electronics, computing, civil and mechanical fundamentals, military leadership",
+          "subjects": "English Core, Physics, Chemistry, Mathematics (for engineering-degree admission, not an Army requirement)",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_ELECTRONICS_TECH",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "4 years of degree, then about 49 weeks to 1 year of training",
+          "totalCost": "Degree costs vary widely; training is government-borne with stipend (verify)",
+          "examPresets": [
+            "JEE Main",
+            "State engineering entrance exams",
+            "SSB Interview"
+          ],
+          "requiresExams": [
+            "SSB Interview"
+          ],
+          "exam": "JEE Main",
+          "interestPresets": [
+            "Armed Forces",
+            "Engineer"
+          ],
+          "id": "army-career-0-0-0-tgc",
+          "chain": [
+            "army-career-0-0-0-tgc-shortlist",
+            "army-career-0-0-0-tgc-prep",
+            "army-career-0-0-0-tgc-exam",
+            "army-career-0-0-0-tgc-degree",
+            "army-career-0-0-0-tgc-ssb",
+            "army-career-0-0-0-tgc-training",
+            "army-career-0-0-0-tgc-commission",
+            "army-career-0-0-0-tgc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "army-career-0-0-0-tgc-shortlist",
+              "stage": "shortlist",
+              "title": "Understand B.E./B.Tech graduate entries (TGC and SSC Tech)",
+              "why": "TGC (Permanent Commission, IMA) and SSC Tech (Short Service Commission, OTA) are for engineering graduates in notified streams. Check streams, percentage, age and vacancies each year.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tgc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for engineering-degree admission",
+              "why": "Admission usually needs PCM in Class 12 and an entrance exam such as JEE Main or a state exam.",
+              "icon": "📚",
+              "time": "1-2 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tgc-exam",
+              "stage": "entrance",
+              "title": "Appear for an engineering entrance examination",
+              "why": "Appear for JEE Main or a state or institution exam as required by your chosen college.",
+              "icon": "📝",
+              "time": "Exam season in Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main",
+              "examPresets": [
+                "JEE Main",
+                "State engineering entrance exams"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-tgc-degree",
+              "stage": "degree",
+              "title": "Complete a B.E./B.Tech in a notified stream",
+              "why": "Complete the degree in a stream notified for TGC or SSC Tech. Final-year students may be allowed to apply; verify in each notice.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Fees vary substantially",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tgc-ssb",
+              "stage": "entrance",
+              "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+              "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. Shortlisting is by degree marks; recent notices describe no separate written exam.",
+              "icon": "🎯",
+              "time": "About 5 days plus medical",
+              "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "SSB Interview",
+              "examPresets": [
+                "SSB Interview"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-tgc-training",
+              "stage": "experience",
+              "title": "Complete pre-commissioning training",
+              "why": "TGC trains at IMA, Dehradun; SSC Tech trains at OTA, Chennai.",
+              "icon": "🏔️",
+              "time": "About 49 weeks to 1 year",
+              "cost": "Government-borne with stipend (verify)",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tgc-commission",
+              "stage": "certification",
+              "title": "Receive commission as Lieutenant",
+              "why": "TGC leads to Permanent Commission; SSC Tech leads to Short Service Commission.",
+              "icon": "📜",
+              "time": "On passing out",
+              "cost": "Not applicable",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-tgc-entry",
+              "stage": "entry",
+              "title": "Begin service as a commissioned Army officer",
+              "why": "Start as a Lieutenant in an engineering-oriented arm or service.",
+              "icon": "🪖",
+              "time": "After commissioning",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "alternate",
+          "icon": "⚖️",
+          "fit": 2,
+          "title": "Class 11-12 (any stream) → law-school entrance → LLB / BA LLB → CLAT PG → JAG entry → SSB → OTA training → Army legal officer",
+          "summary": "A specialist branch for law graduates: complete a recognised law degree, qualify CLAT PG and apply for the JAG course.",
+          "class68Note": "Very small intake, so keep it as one idea among several.",
+          "fitReason": "A specialist branch for law graduates: complete a recognised law degree, qualify CLAT PG and apply for the JAG course.",
+          "degree": "LLB or integrated BA LLB (with the minimum percentage notified)",
+          "topics": "constitutional law, criminal law, military law basics, legal reasoning, English",
+          "subjects": "English Core plus any stream; Legal Studies and Political Science are useful",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_LEGAL_STUDIES",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_ECONOMICS"
+          ],
+          "difficulty": "high",
+          "duration": "3-5 years of law degree, then about 49 weeks of training",
+          "totalCost": "Law degree costs vary widely; training is government-borne with stipend (verify)",
+          "examPresets": [
+            "CLAT UG",
+            "CLAT PG",
+            "SSB Interview"
+          ],
+          "requiresExams": [
+            "CLAT PG"
+          ],
+          "exam": "CLAT PG",
+          "interestPresets": [
+            "Armed Forces",
+            "Lawyer"
+          ],
+          "id": "army-career-0-0-0-jag",
+          "chain": [
+            "army-career-0-0-0-jag-shortlist",
+            "army-career-0-0-0-jag-prep",
+            "army-career-0-0-0-jag-exam",
+            "army-career-0-0-0-jag-degree",
+            "army-career-0-0-0-jag-clatpg",
+            "army-career-0-0-0-jag-ssb",
+            "army-career-0-0-0-jag-training",
+            "army-career-0-0-0-jag-commission",
+            "army-career-0-0-0-jag-entry"
+          ],
+          "nodes": [
+            {
+              "id": "army-career-0-0-0-jag-shortlist",
+              "stage": "shortlist",
+              "title": "Understand the Army JAG (legal officer) entry",
+              "why": "The JAG branch commissions law graduates on Short Service Commission. Recent notices ask for an LLB with a minimum aggregate, a valid CLAT PG score and Bar Council eligibility. Vacancies are very few.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-jag-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for law-school admission",
+              "why": "Admission usually uses CLAT UG or an institution's own test. Legal Studies, Political Science and English help but are not requirements.",
+              "icon": "📚",
+              "time": "1-2 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-jag-exam",
+              "stage": "entrance",
+              "title": "Appear for a law-school entrance examination",
+              "why": "Appear for the exam used by your chosen law school.",
+              "icon": "📝",
+              "time": "Exam season in Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CLAT UG",
+              "examPresets": [
+                "CLAT UG",
+                "University-specific law entrance"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-jag-degree",
+              "stage": "degree",
+              "title": "Complete an LLB or integrated law degree",
+              "why": "Complete a recognised law degree with the minimum aggregate and Bar Council eligibility.",
+              "icon": "🎓",
+              "time": "3-5 years",
+              "cost": "Fees vary substantially",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-jag-clatpg",
+              "stage": "entrance",
+              "title": "Take CLAT PG and apply for JAG entry",
+              "why": "The JAG notice requires a valid CLAT PG score of the notified year.",
+              "icon": "📝",
+              "time": "Final law year",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CLAT PG",
+              "examPresets": [
+                "CLAT PG"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-jag-ssb",
+              "stage": "entrance",
+              "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+              "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. ",
+              "icon": "🎯",
+              "time": "About 5 days plus medical",
+              "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "SSB Interview",
+              "examPresets": [
+                "SSB Interview"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-jag-training",
+              "stage": "experience",
+              "title": "Complete training at the Officers Training Academy, Chennai",
+              "why": "Pre-commissioning training for JAG officers.",
+              "icon": "🏔️",
+              "time": "About 49 weeks (verify)",
+              "cost": "Government-borne with stipend (verify)",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-jag-commission",
+              "stage": "certification",
+              "title": "Receive Short Service Commission in the JAG branch",
+              "why": "Extension or conversion depends on policy in force.",
+              "icon": "📜",
+              "time": "On passing out",
+              "cost": "Not applicable",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-jag-entry",
+              "stage": "entry",
+              "title": "Begin service as an Army legal officer",
+              "why": "Advise commanders and handle legal work such as courts-martial support and military law.",
+              "icon": "⚖️",
+              "time": "After commissioning",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "alternate",
+          "icon": "🪖",
+          "fit": 4,
+          "title": "Class 10 or Class 12 → Agniveer CEE → rally and medical → 4-year Agnipath tenure → retention or Seva Nidhi → Soldier",
+          "summary": "The soldier route, open after Class 10 (General Duty, Tradesman) or Class 12 (Technical, Clerk/Store Keeper Technical).",
+          "class68Note": "A real route right after Class 10 or 12. It is a soldier entry, not an officer entry.",
+          "fitReason": "The soldier route, open after Class 10 (General Duty, Tradesman) or Class 12 (Technical, Clerk/Store Keeper Technical).",
+          "degree": "Not a degree; a four-year Agnipath engagement with military training",
+          "topics": "general awareness, mathematics, science basics, English, physical fitness",
+          "subjects": "Class 10 pass for GD and Tradesman; Class 12 for Technical (PCM with English) and Clerk/Store Keeper Technical",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_PE",
+            "SUB_ACCOUNTANCY"
+          ],
+          "difficulty": "medium",
+          "duration": "4 years of engagement after enrolment",
+          "totalCost": "No tuition costs; allowances and training are provided under the scheme",
+          "examPresets": [
+            "Agniveer CEE"
+          ],
+          "requiresExams": [
+            "Agniveer CEE"
+          ],
+          "exam": "Agniveer CEE",
+          "interestPresets": [
+            "Armed Forces"
+          ],
+          "id": "army-career-0-0-0-agniveer",
+          "chain": [
+            "army-career-0-0-0-agniveer-shortlist",
+            "army-career-0-0-0-agniveer-prep",
+            "army-career-0-0-0-agniveer-exam",
+            "army-career-0-0-0-agniveer-rally",
+            "army-career-0-0-0-agniveer-training",
+            "army-career-0-0-0-agniveer-retention",
+            "army-career-0-0-0-agniveer-entry"
+          ],
+          "nodes": [
+            {
+              "id": "army-career-0-0-0-agniveer-shortlist",
+              "stage": "shortlist",
+              "title": "Understand Agniveer categories and eligibility",
+              "why": "Categories include General Duty (Class 10), Technical (Class 12 Science), Clerk/Store Keeper Technical (Class 12) and Tradesmen. Each has its own marks, age window and physical standards, so verify in each notice.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-agniveer-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the Common Entrance Examination and physical tests",
+              "why": "Each category has its own paper and a physical fitness and measurement test. Build subject basics and steady fitness.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-agniveer-exam",
+              "stage": "entrance",
+              "title": "Appear for the Agniveer Common Entrance Examination (CEE)",
+              "why": "Apply on the official recruitment portal. After the online CEE, shortlisted candidates attend the recruitment rally.",
+              "icon": "📝",
+              "time": "Annual cycle",
+              "cost": "Application fee as per notification",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Agniveer CEE",
+              "examPresets": [
+                "Agniveer CEE"
+              ]
+            },
+            {
+              "id": "army-career-0-0-0-agniveer-rally",
+              "stage": "entrance",
+              "title": "Clear the recruitment rally: physical test, documents and medical",
+              "why": "Physical fitness tests, document verification and a medical examination.",
+              "icon": "🏃",
+              "time": "Weeks to months after CEE",
+              "cost": "Travel costs vary",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-agniveer-training",
+              "stage": "experience",
+              "title": "Complete Agniveer training and the four-year engagement",
+              "why": "Military training and four years of service under the Agnipath scheme.",
+              "icon": "🪖",
+              "time": "4 years",
+              "cost": "Pay and Seva Nidhi as per scheme rules",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-agniveer-retention",
+              "stage": "certification",
+              "title": "Retention evaluation or Seva Nidhi with skill certificate",
+              "why": "A portion of each batch is retained in the regular cadre on merit; others exit with a Seva Nidhi corpus and skill certificate. Rules can change, so confirm the scheme in force.",
+              "icon": "📜",
+              "time": "At the end of 4 years",
+              "cost": "Not applicable",
+              "resources": []
+            },
+            {
+              "id": "army-career-0-0-0-agniveer-entry",
+              "stage": "entry",
+              "title": "Serve as a soldier in the regular cadre or move to the next career stage",
+              "why": "Retained Agniveers continue as soldiers. Others may use their skill certificate or pursue further education. Moving from soldier to officer needs a separate eligible entry.",
+              "icon": "🪖",
+              "time": "After 4 years",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "army-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "army-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill/vocational learning. These are school subjects, not streams; confirm what your school offers. For Army careers, Mathematics, Science, English and Physical Education matter most, and Geography helps with maps.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-explore",
+            "stage": "exploration",
+            "title": "Explore fitness, teamwork and leadership",
+            "why": "Play a sport, join Scouts and Guides or NCC where available, learn to read a map and use a compass, and take a small leadership role in a school or neighbourhood activity. Stay safe: build fitness gradually, stay hydrated and ask a parent or PE teacher before starting anything new.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-class9-10-foundation",
+            "stage": "school",
+            "title": "Build Class 9-10 foundations",
+            "why": "Class 9-10 has languages, Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education. They are curriculum components, not streams. Mathematics matters most for the NDA paper and technical entries, Science supports technical roles, and English and Physical Education support interviews and fitness. Confirm the details with your school.",
+            "icon": "📗",
+            "time": "Class 9-10",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "why": "Class 10 results matter directly for Agniveer General Duty and Tradesman entries and are the foundation for every officer route. No stream choice is needed by the Army at this stage.",
+            "icon": "📝",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination (no single stream is required for the Army)",
+            "why": "This decision is a few years away. For now, note that most officer entries accept any stream, Mathematics is strongly recommended for NDA, and Physics, Chemistry and Mathematics are mandatory only for TES and ordinary engineering admission.",
+            "icon": "🧪",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "CMB-ARMY-01",
+                "label": "Combination 1: PCM with Physical Education",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Physical Education"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "English Core"
+                ],
+                "optional": [
+                  "Physical Education"
+                ],
+                "reason": "Keeps every Army officer route open.",
+                "exams": [
+                  "NDA",
+                  "JEE Main",
+                  "CDS (after graduation)",
+                  "SSB Interview"
+                ],
+                "courses": [
+                  "NDA degree",
+                  "B.Tech through TES",
+                  "B.E./B.Tech then TGC / SSC Tech",
+                  "Any bachelor's degree then CDS"
+                ],
+                "restrictions": "TES also needs at least 60% aggregate in PCM and a JEE Main attempt."
+              },
+              {
+                "id": "CMB-ARMY-02",
+                "label": "Combination 2: PCM with Computer Science (Physical Education optional)",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science",
+                  "Physical Education"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "English Core"
+                ],
+                "optional": [
+                  "Computer Science",
+                  "Physical Education"
+                ],
+                "reason": "Same eligibility as Combination 1, plus programming foundations for Signals, EME and cyber-related branches.",
+                "exams": [
+                  "NDA",
+                  "JEE Main",
+                  "SSB Interview"
+                ],
+                "courses": [
+                  "B.Tech through TES",
+                  "B.E./B.Tech then TGC / SSC Tech"
+                ],
+                "restrictions": "A sixth subject is possible only where the school and board allow it."
+              },
+              {
+                "id": "CMB-ARMY-03",
+                "label": "Combination 3: PCM with Electronics Technology (skill subject)",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Electronics Technology"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "English Core"
+                ],
+                "optional": [
+                  "Electronics Technology"
+                ],
+                "reason": "Hands-on electronics alongside PCM suits technical arms such as Signals and EME. It is not required by any Army entry.",
+                "exams": [
+                  "NDA",
+                  "JEE Main",
+                  "SSB Interview"
+                ],
+                "courses": [
+                  "B.Tech through TES",
+                  "B.E./B.Tech in electronics then TGC / SSC Tech"
+                ],
+                "restrictions": "Skill-subject availability varies by school."
+              },
+              {
+                "id": "CMB-ARMY-04",
+                "label": "Combination 4: Humanities with Mathematics",
+                "subjects": [
+                  "English Core",
+                  "Mathematics",
+                  "Political Science",
+                  "Geography",
+                  "Economics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Mathematics",
+                  "Geography",
+                  "Political Science"
+                ],
+                "optional": [
+                  "Economics"
+                ],
+                "reason": "The NDA Army wing accepts any stream. Mathematics supports the NDA Maths paper; Geography and Political Science support General Ability.",
+                "exams": [
+                  "NDA (Army wing)",
+                  "CDS (after BA)",
+                  "SSB Interview"
+                ],
+                "courses": [
+                  "NDA degree (BA)",
+                  "BA then CDS or NCC Special Entry"
+                ],
+                "restrictions": "Physics and Mathematics are mandatory only for the Navy and Air Force NDA wings."
+              },
+              {
+                "id": "CMB-ARMY-05",
+                "label": "Combination 5: Commerce with Applied Mathematics",
+                "subjects": [
+                  "English Core",
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Applied Mathematics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Applied Mathematics"
+                ],
+                "optional": [
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics"
+                ],
+                "reason": "Commerce students remain eligible for the NDA Army wing and all graduate-entry officer routes.",
+                "exams": [
+                  "NDA (Army wing)",
+                  "CDS (after B.Com or other graduation)",
+                  "SSB Interview"
+                ],
+                "courses": [
+                  "B.Com or any bachelor's degree then CDS or NCC Special Entry"
+                ],
+                "restrictions": "Applied Mathematics is weaker preparation for the NDA Maths paper, so extra self-study is likely."
+              },
+              {
+                "id": "CMB-ARMY-06",
+                "label": "Combination 6: PCB with Physical Education",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Biology",
+                  "Physical Education"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Physics",
+                  "Chemistry"
+                ],
+                "optional": [
+                  "Biology",
+                  "Physical Education"
+                ],
+                "reason": "A science student without Mathematics is still eligible for the NDA Army wing and graduate-entry routes, but this closes TES and gives no help with the NDA Maths paper.",
+                "exams": [
+                  "NDA (Army wing)",
+                  "CDS (after BSc)",
+                  "SSB Interview"
+                ],
+                "courses": [
+                  "NDA degree (BSc)",
+                  "BSc then CDS or NCC Special Entry"
+                ],
+                "restrictions": "Army medical-officer entry runs through a medical degree and is a different pathway."
+              },
+              {
+                "id": "CMB-ARMY-07",
+                "label": "Combination 7: Law-oriented humanities",
+                "subjects": [
+                  "English Core",
+                  "Legal Studies",
+                  "Political Science",
+                  "History",
+                  "Economics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Legal Studies",
+                  "Political Science"
+                ],
+                "optional": [
+                  "History",
+                  "Economics"
+                ],
+                "reason": "Supports the legal-officer branch (JAG), which requires a law degree and a CLAT PG score.",
+                "exams": [
+                  "CLAT UG",
+                  "CLAT PG",
+                  "SSB Interview",
+                  "NDA (Army wing)"
+                ],
+                "courses": [
+                  "BA LLB / integrated law degree",
+                  "LLB then Army JAG entry"
+                ],
+                "restrictions": "JAG is a very small entry. Law-school admission rules differ between institutions."
+              }
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "why": "Build strong fundamentals, keep up regular fitness and join NCC where available. Class 11 students cannot yet apply for NDA.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "why": "Candidates appearing in Class 12 may apply for NDA. TES needs at least 60% in PCM, and Agniveer Technical and Clerk/Store Keeper Technical need Class 12 with category-specific marks. Always verify dates of birth and rules for your year.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-nda-shortlist",
+            "stage": "shortlist",
+            "title": "Understand NDA Army-wing eligibility",
+            "why": "In Class 11-12: the Army wing generally accepts unmarried candidates who have passed or are appearing in Class 12 in any stream, within a narrow age band (about 16.5 to 19.5 years in recent notices), with height, weight and medical standards. Physics and Mathematics are required only for the Navy and Air Force wings. Always verify in the current UPSC notification.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-nda-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the NDA written examination",
+            "why": "The UPSC paper has a Mathematics paper and a General Ability Test (English and General Knowledge). Practise previous papers and build fitness and communication for the SSB.",
+            "icon": "📚",
+            "time": "1-2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-nda-exam",
+            "stage": "entrance",
+            "title": "Appear for the UPSC NDA & NA examination",
+            "why": "UPSC conducts the exam twice a year. Qualifying leads to the SSB; vacancies are limited.",
+            "icon": "📝",
+            "time": "Exam seasons in Class 12 and after",
+            "cost": "Application fee as per notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NDA",
+            "examPresets": [
+              "NDA"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-nda-ssb",
+            "stage": "entrance",
+            "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+            "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. ",
+            "icon": "🎯",
+            "time": "About 5 days plus medical",
+            "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "SSB Interview",
+            "examPresets": [
+              "SSB Interview"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-nda-degree",
+            "stage": "degree",
+            "title": "Complete NDA training and academic degree",
+            "why": "Integrated military and academic training at the National Defence Academy, with a bachelor's degree on completion.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Government-borne with stipend (verify)",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-nda-training",
+            "stage": "experience",
+            "title": "Complete pre-commissioning training at the Indian Military Academy",
+            "why": "Army-wing cadets proceed to IMA, Dehradun, for the final year of training.",
+            "icon": "🏔️",
+            "time": "1 year",
+            "cost": "Government-borne with stipend (verify)",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-nda-commission",
+            "stage": "certification",
+            "title": "Receive a Permanent Commission as Lieutenant",
+            "why": "Commission depends on passing out, vacancies and medical fitness.",
+            "icon": "📜",
+            "time": "On passing out from IMA",
+            "cost": "Not applicable",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-nda-entry",
+            "stage": "entry",
+            "title": "Begin service as a commissioned Army officer",
+            "why": "Start as a Lieutenant (Level 10 pay scale per recent notices) in the allotted arm or service. Promotions follow policy, vacancies and performance.",
+            "icon": "🪖",
+            "time": "After commissioning",
+            "cost": "Pay varies by rank, branch and posting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "army-career-0-0-0-tes-shortlist",
+            "stage": "shortlist",
+            "title": "Check Technical Entry Scheme (TES) eligibility",
+            "why": "Recent notices ask for Class 12 PCM (at least 60% aggregate), a JEE Main attempt of the notified year, and set age and marital-status conditions. Verify the current notification.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tes-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for Class 12 PCM and JEE Main",
+            "why": "Build Physics, Chemistry and Mathematics foundations. Shortlisting is based on PCM percentage and JEE Main data, with no separate Army written exam.",
+            "icon": "📚",
+            "time": "1-2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tes-exam",
+            "stage": "entrance",
+            "title": "Appear for JEE Main",
+            "why": "A JEE Main attempt of the notified year is an eligibility condition for TES.",
+            "icon": "📝",
+            "time": "Exam season in Class 12",
+            "cost": "As per NTA notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main",
+            "examPresets": [
+              "JEE Main"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-tes-ssb",
+            "stage": "entrance",
+            "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+            "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. Candidates are called to the SSB by Army HQ.",
+            "icon": "🎯",
+            "time": "About 5 days plus medical",
+            "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "SSB Interview",
+            "examPresets": [
+              "SSB Interview"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-tes-degree",
+            "stage": "degree",
+            "title": "Complete B.Tech with military training",
+            "why": "Combined military and engineering training, ending at the Indian Military Academy. An engineering degree is awarded.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Reported as government-borne with stipend (verify)",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tes-commission",
+            "stage": "certification",
+            "title": "Receive a Permanent Commission as Lieutenant",
+            "why": "Commissioned in technical arms such as Engineers, Signals and EME.",
+            "icon": "📜",
+            "time": "On passing out",
+            "cost": "Not applicable",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tes-entry",
+            "stage": "entry",
+            "title": "Begin service as a commissioned Army officer",
+            "why": "Start as a Lieutenant in an engineering-oriented arm or service.",
+            "icon": "🪖",
+            "time": "After commissioning",
+            "cost": "Pay varies by rank, branch and posting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "army-career-0-0-0-cds-shortlist",
+            "stage": "shortlist",
+            "title": "Choose a graduation degree and understand CDS options",
+            "why": "CDS accepts any recognised bachelor's degree for IMA and OTA. Compare degrees, colleges and NCC availability.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-cds-degree",
+            "stage": "degree",
+            "title": "Complete a bachelor's degree",
+            "why": "Complete any recognised degree. Final-year students can generally apply, with proof of graduation due by a notified date.",
+            "icon": "🎓",
+            "time": "3-4 years",
+            "cost": "College fees vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-cds-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the CDS written examination",
+            "why": "Prepare English, General Knowledge and Elementary Mathematics, and build fitness and communication for the SSB.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-cds-exam",
+            "stage": "entrance",
+            "title": "Appear for the UPSC Combined Defence Services (CDS) examination",
+            "why": "UPSC conducts CDS twice a year. IMA is Permanent Commission (men only); OTA is Short Service Commission (men and women). Age limits apply; verify the notification.",
+            "icon": "📝",
+            "time": "Twice a year",
+            "cost": "Application fee as per notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CDS",
+            "examPresets": [
+              "CDS"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-cds-ssb",
+            "stage": "entrance",
+            "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+            "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. ",
+            "icon": "🎯",
+            "time": "About 5 days plus medical",
+            "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "SSB Interview",
+            "examPresets": [
+              "SSB Interview"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-cds-training",
+            "stage": "experience",
+            "title": "Complete pre-commissioning training at IMA or OTA",
+            "why": "IMA is in Dehradun; OTA is in Chennai. Duration differs by academy and entry.",
+            "icon": "🏔️",
+            "time": "About 49 weeks to 1 year (verify)",
+            "cost": "Government-borne with stipend (verify)",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-cds-commission",
+            "stage": "certification",
+            "title": "Receive commission as Lieutenant",
+            "why": "IMA graduates get Permanent Commission; OTA graduates get Short Service Commission, with later options under policy in force.",
+            "icon": "📜",
+            "time": "On passing out",
+            "cost": "Not applicable",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-cds-entry",
+            "stage": "entry",
+            "title": "Begin service as a commissioned Army officer",
+            "why": "Start as a Lieutenant in an arm or service, on Permanent or Short Service terms.",
+            "icon": "🪖",
+            "time": "After commissioning",
+            "cost": "Pay varies by rank, branch and posting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "army-career-0-0-0-ncc-shortlist",
+            "stage": "shortlist",
+            "title": "Understand the NCC Special Entry scheme",
+            "why": "A Short Service Commission route for graduates with an NCC 'C' certificate (at least a B grade) and age limits as in the notification. Conditions change, so verify.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-ncc-join",
+            "stage": "experience",
+            "title": "Join NCC and earn the 'C' certificate",
+            "why": "Join the NCC unit of your school or college where available. NCC enrolment rules and unit availability vary; ask your school's NCC officer.",
+            "icon": "🧭",
+            "time": "Over school and college years",
+            "cost": "Generally low or free; confirm with the unit",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-ncc-degree",
+            "stage": "degree",
+            "title": "Complete a bachelor's degree",
+            "why": "Graduate in any recognised stream while continuing NCC.",
+            "icon": "🎓",
+            "time": "3-4 years",
+            "cost": "College fees vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-ncc-ssb",
+            "stage": "entrance",
+            "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+            "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. Eligible NCC 'C' holders are shortlisted by merit against vacancies.",
+            "icon": "🎯",
+            "time": "About 5 days plus medical",
+            "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "SSB Interview",
+            "examPresets": [
+              "SSB Interview"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-ncc-training",
+            "stage": "experience",
+            "title": "Complete training at the Officers Training Academy, Chennai",
+            "why": "About 49 weeks of pre-commissioning training.",
+            "icon": "🏔️",
+            "time": "About 49 weeks",
+            "cost": "Government-borne with stipend (verify)",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-ncc-commission",
+            "stage": "certification",
+            "title": "Receive Short Service Commission as Lieutenant",
+            "why": "Short Service Commission is not the same as Permanent Commission; extension depends on policy in force.",
+            "icon": "📜",
+            "time": "On passing out",
+            "cost": "Not applicable",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-ncc-entry",
+            "stage": "entry",
+            "title": "Begin service as a commissioned Army officer",
+            "why": "Start as a Lieutenant on Short Service terms.",
+            "icon": "🪖",
+            "time": "After commissioning",
+            "cost": "Pay varies by rank, branch and posting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "army-career-0-0-0-tgc-shortlist",
+            "stage": "shortlist",
+            "title": "Understand B.E./B.Tech graduate entries (TGC and SSC Tech)",
+            "why": "TGC (Permanent Commission, IMA) and SSC Tech (Short Service Commission, OTA) are for engineering graduates in notified streams. Check streams, percentage, age and vacancies each year.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tgc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for engineering-degree admission",
+            "why": "Admission usually needs PCM in Class 12 and an entrance exam such as JEE Main or a state exam.",
+            "icon": "📚",
+            "time": "1-2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tgc-exam",
+            "stage": "entrance",
+            "title": "Appear for an engineering entrance examination",
+            "why": "Appear for JEE Main or a state or institution exam as required by your chosen college.",
+            "icon": "📝",
+            "time": "Exam season in Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main",
+            "examPresets": [
+              "JEE Main",
+              "State engineering entrance exams"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-tgc-degree",
+            "stage": "degree",
+            "title": "Complete a B.E./B.Tech in a notified stream",
+            "why": "Complete the degree in a stream notified for TGC or SSC Tech. Final-year students may be allowed to apply; verify in each notice.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Fees vary substantially",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tgc-ssb",
+            "stage": "entrance",
+            "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+            "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. Shortlisting is by degree marks; recent notices describe no separate written exam.",
+            "icon": "🎯",
+            "time": "About 5 days plus medical",
+            "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "SSB Interview",
+            "examPresets": [
+              "SSB Interview"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-tgc-training",
+            "stage": "experience",
+            "title": "Complete pre-commissioning training",
+            "why": "TGC trains at IMA, Dehradun; SSC Tech trains at OTA, Chennai.",
+            "icon": "🏔️",
+            "time": "About 49 weeks to 1 year",
+            "cost": "Government-borne with stipend (verify)",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tgc-commission",
+            "stage": "certification",
+            "title": "Receive commission as Lieutenant",
+            "why": "TGC leads to Permanent Commission; SSC Tech leads to Short Service Commission.",
+            "icon": "📜",
+            "time": "On passing out",
+            "cost": "Not applicable",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-tgc-entry",
+            "stage": "entry",
+            "title": "Begin service as a commissioned Army officer",
+            "why": "Start as a Lieutenant in an engineering-oriented arm or service.",
+            "icon": "🪖",
+            "time": "After commissioning",
+            "cost": "Pay varies by rank, branch and posting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "army-career-0-0-0-jag-shortlist",
+            "stage": "shortlist",
+            "title": "Understand the Army JAG (legal officer) entry",
+            "why": "The JAG branch commissions law graduates on Short Service Commission. Recent notices ask for an LLB with a minimum aggregate, a valid CLAT PG score and Bar Council eligibility. Vacancies are very few.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-jag-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for law-school admission",
+            "why": "Admission usually uses CLAT UG or an institution's own test. Legal Studies, Political Science and English help but are not requirements.",
+            "icon": "📚",
+            "time": "1-2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-jag-exam",
+            "stage": "entrance",
+            "title": "Appear for a law-school entrance examination",
+            "why": "Appear for the exam used by your chosen law school.",
+            "icon": "📝",
+            "time": "Exam season in Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CLAT UG",
+            "examPresets": [
+              "CLAT UG",
+              "University-specific law entrance"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-jag-degree",
+            "stage": "degree",
+            "title": "Complete an LLB or integrated law degree",
+            "why": "Complete a recognised law degree with the minimum aggregate and Bar Council eligibility.",
+            "icon": "🎓",
+            "time": "3-5 years",
+            "cost": "Fees vary substantially",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-jag-clatpg",
+            "stage": "entrance",
+            "title": "Take CLAT PG and apply for JAG entry",
+            "why": "The JAG notice requires a valid CLAT PG score of the notified year.",
+            "icon": "📝",
+            "time": "Final law year",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CLAT PG",
+            "examPresets": [
+              "CLAT PG"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-jag-ssb",
+            "stage": "entrance",
+            "title": "Clear the Services Selection Board (SSB) interview and medical examination",
+            "why": "The SSB is a roughly five-day assessment: screening, psychology tests, group tasks and a personal interview, followed by a medical examination. Merit, vacancies and fitness standards decide final selection. ",
+            "icon": "🎯",
+            "time": "About 5 days plus medical",
+            "cost": "Travel is generally arranged or reimbursed; confirm in the notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "SSB Interview",
+            "examPresets": [
+              "SSB Interview"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-jag-training",
+            "stage": "experience",
+            "title": "Complete training at the Officers Training Academy, Chennai",
+            "why": "Pre-commissioning training for JAG officers.",
+            "icon": "🏔️",
+            "time": "About 49 weeks (verify)",
+            "cost": "Government-borne with stipend (verify)",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-jag-commission",
+            "stage": "certification",
+            "title": "Receive Short Service Commission in the JAG branch",
+            "why": "Extension or conversion depends on policy in force.",
+            "icon": "📜",
+            "time": "On passing out",
+            "cost": "Not applicable",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-jag-entry",
+            "stage": "entry",
+            "title": "Begin service as an Army legal officer",
+            "why": "Advise commanders and handle legal work such as courts-martial support and military law.",
+            "icon": "⚖️",
+            "time": "After commissioning",
+            "cost": "Pay varies by rank, branch and posting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "army-career-0-0-0-agniveer-shortlist",
+            "stage": "shortlist",
+            "title": "Understand Agniveer categories and eligibility",
+            "why": "Categories include General Duty (Class 10), Technical (Class 12 Science), Clerk/Store Keeper Technical (Class 12) and Tradesmen. Each has its own marks, age window and physical standards, so verify in each notice.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-agniveer-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the Common Entrance Examination and physical tests",
+            "why": "Each category has its own paper and a physical fitness and measurement test. Build subject basics and steady fitness.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-agniveer-exam",
+            "stage": "entrance",
+            "title": "Appear for the Agniveer Common Entrance Examination (CEE)",
+            "why": "Apply on the official recruitment portal. After the online CEE, shortlisted candidates attend the recruitment rally.",
+            "icon": "📝",
+            "time": "Annual cycle",
+            "cost": "Application fee as per notification",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Agniveer CEE",
+            "examPresets": [
+              "Agniveer CEE"
+            ]
+          },
+          {
+            "id": "army-career-0-0-0-agniveer-rally",
+            "stage": "entrance",
+            "title": "Clear the recruitment rally: physical test, documents and medical",
+            "why": "Physical fitness tests, document verification and a medical examination.",
+            "icon": "🏃",
+            "time": "Weeks to months after CEE",
+            "cost": "Travel costs vary",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-agniveer-training",
+            "stage": "experience",
+            "title": "Complete Agniveer training and the four-year engagement",
+            "why": "Military training and four years of service under the Agnipath scheme.",
+            "icon": "🪖",
+            "time": "4 years",
+            "cost": "Pay and Seva Nidhi as per scheme rules",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-agniveer-retention",
+            "stage": "certification",
+            "title": "Retention evaluation or Seva Nidhi with skill certificate",
+            "why": "A portion of each batch is retained in the regular cadre on merit; others exit with a Seva Nidhi corpus and skill certificate. Rules can change, so confirm the scheme in force.",
+            "icon": "📜",
+            "time": "At the end of 4 years",
+            "cost": "Not applicable",
+            "resources": []
+          },
+          {
+            "id": "army-career-0-0-0-agniveer-entry",
+            "stage": "entry",
+            "title": "Serve as a soldier in the regular cadre or move to the next career stage",
+            "why": "Retained Agniveers continue as soldiers. Others may use their skill certificate or pursue further education. Moving from soldier to officer needs a separate eligible entry.",
+            "icon": "🪖",
+            "time": "After 4 years",
+            "cost": "Pay varies by rank, branch and posting",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "army-career-0-0-0-start",
+            "to": "army-career-0-0-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "army-career-0-0-0-middle-foundation",
+            "to": "army-career-0-0-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "army-career-0-0-0-explore",
+            "to": "army-career-0-0-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "army-career-0-0-0-class8-reflect",
+            "to": "army-career-0-0-0-class9-10-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "army-career-0-0-0-class9-10-foundation",
+            "to": "army-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "army-career-0-0-0-class10-boards",
+            "to": "army-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "army-career-0-0-0-subject-choice",
+            "to": "army-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "army-career-0-0-0-class11",
+            "to": "army-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "army-career-0-0-0-class12",
+            "to": "army-career-0-0-0-nda-shortlist",
+            "pathway": "army-career-0-0-0-nda"
+          },
+          {
+            "from": "army-career-0-0-0-nda-shortlist",
+            "to": "army-career-0-0-0-nda-prep",
+            "pathway": "army-career-0-0-0-nda"
+          },
+          {
+            "from": "army-career-0-0-0-nda-prep",
+            "to": "army-career-0-0-0-nda-exam",
+            "pathway": "army-career-0-0-0-nda"
+          },
+          {
+            "from": "army-career-0-0-0-nda-exam",
+            "to": "army-career-0-0-0-nda-ssb",
+            "pathway": "army-career-0-0-0-nda"
+          },
+          {
+            "from": "army-career-0-0-0-nda-ssb",
+            "to": "army-career-0-0-0-nda-degree",
+            "pathway": "army-career-0-0-0-nda"
+          },
+          {
+            "from": "army-career-0-0-0-nda-degree",
+            "to": "army-career-0-0-0-nda-training",
+            "pathway": "army-career-0-0-0-nda"
+          },
+          {
+            "from": "army-career-0-0-0-nda-training",
+            "to": "army-career-0-0-0-nda-commission",
+            "pathway": "army-career-0-0-0-nda"
+          },
+          {
+            "from": "army-career-0-0-0-nda-commission",
+            "to": "army-career-0-0-0-nda-entry",
+            "pathway": "army-career-0-0-0-nda"
+          },
+          {
+            "from": "army-career-0-0-0-class12",
+            "to": "army-career-0-0-0-tes-shortlist",
+            "pathway": "army-career-0-0-0-tes"
+          },
+          {
+            "from": "army-career-0-0-0-tes-shortlist",
+            "to": "army-career-0-0-0-tes-prep",
+            "pathway": "army-career-0-0-0-tes"
+          },
+          {
+            "from": "army-career-0-0-0-tes-prep",
+            "to": "army-career-0-0-0-tes-exam",
+            "pathway": "army-career-0-0-0-tes"
+          },
+          {
+            "from": "army-career-0-0-0-tes-exam",
+            "to": "army-career-0-0-0-tes-ssb",
+            "pathway": "army-career-0-0-0-tes"
+          },
+          {
+            "from": "army-career-0-0-0-tes-ssb",
+            "to": "army-career-0-0-0-tes-degree",
+            "pathway": "army-career-0-0-0-tes"
+          },
+          {
+            "from": "army-career-0-0-0-tes-degree",
+            "to": "army-career-0-0-0-tes-commission",
+            "pathway": "army-career-0-0-0-tes"
+          },
+          {
+            "from": "army-career-0-0-0-tes-commission",
+            "to": "army-career-0-0-0-tes-entry",
+            "pathway": "army-career-0-0-0-tes"
+          },
+          {
+            "from": "army-career-0-0-0-class12",
+            "to": "army-career-0-0-0-cds-shortlist",
+            "pathway": "army-career-0-0-0-cds"
+          },
+          {
+            "from": "army-career-0-0-0-cds-shortlist",
+            "to": "army-career-0-0-0-cds-degree",
+            "pathway": "army-career-0-0-0-cds"
+          },
+          {
+            "from": "army-career-0-0-0-cds-degree",
+            "to": "army-career-0-0-0-cds-prep",
+            "pathway": "army-career-0-0-0-cds"
+          },
+          {
+            "from": "army-career-0-0-0-cds-prep",
+            "to": "army-career-0-0-0-cds-exam",
+            "pathway": "army-career-0-0-0-cds"
+          },
+          {
+            "from": "army-career-0-0-0-cds-exam",
+            "to": "army-career-0-0-0-cds-ssb",
+            "pathway": "army-career-0-0-0-cds"
+          },
+          {
+            "from": "army-career-0-0-0-cds-ssb",
+            "to": "army-career-0-0-0-cds-training",
+            "pathway": "army-career-0-0-0-cds"
+          },
+          {
+            "from": "army-career-0-0-0-cds-training",
+            "to": "army-career-0-0-0-cds-commission",
+            "pathway": "army-career-0-0-0-cds"
+          },
+          {
+            "from": "army-career-0-0-0-cds-commission",
+            "to": "army-career-0-0-0-cds-entry",
+            "pathway": "army-career-0-0-0-cds"
+          },
+          {
+            "from": "army-career-0-0-0-class12",
+            "to": "army-career-0-0-0-ncc-shortlist",
+            "pathway": "army-career-0-0-0-ncc"
+          },
+          {
+            "from": "army-career-0-0-0-ncc-shortlist",
+            "to": "army-career-0-0-0-ncc-join",
+            "pathway": "army-career-0-0-0-ncc"
+          },
+          {
+            "from": "army-career-0-0-0-ncc-join",
+            "to": "army-career-0-0-0-ncc-degree",
+            "pathway": "army-career-0-0-0-ncc"
+          },
+          {
+            "from": "army-career-0-0-0-ncc-degree",
+            "to": "army-career-0-0-0-ncc-ssb",
+            "pathway": "army-career-0-0-0-ncc"
+          },
+          {
+            "from": "army-career-0-0-0-ncc-ssb",
+            "to": "army-career-0-0-0-ncc-training",
+            "pathway": "army-career-0-0-0-ncc"
+          },
+          {
+            "from": "army-career-0-0-0-ncc-training",
+            "to": "army-career-0-0-0-ncc-commission",
+            "pathway": "army-career-0-0-0-ncc"
+          },
+          {
+            "from": "army-career-0-0-0-ncc-commission",
+            "to": "army-career-0-0-0-ncc-entry",
+            "pathway": "army-career-0-0-0-ncc"
+          },
+          {
+            "from": "army-career-0-0-0-class12",
+            "to": "army-career-0-0-0-tgc-shortlist",
+            "pathway": "army-career-0-0-0-tgc"
+          },
+          {
+            "from": "army-career-0-0-0-tgc-shortlist",
+            "to": "army-career-0-0-0-tgc-prep",
+            "pathway": "army-career-0-0-0-tgc"
+          },
+          {
+            "from": "army-career-0-0-0-tgc-prep",
+            "to": "army-career-0-0-0-tgc-exam",
+            "pathway": "army-career-0-0-0-tgc"
+          },
+          {
+            "from": "army-career-0-0-0-tgc-exam",
+            "to": "army-career-0-0-0-tgc-degree",
+            "pathway": "army-career-0-0-0-tgc"
+          },
+          {
+            "from": "army-career-0-0-0-tgc-degree",
+            "to": "army-career-0-0-0-tgc-ssb",
+            "pathway": "army-career-0-0-0-tgc"
+          },
+          {
+            "from": "army-career-0-0-0-tgc-ssb",
+            "to": "army-career-0-0-0-tgc-training",
+            "pathway": "army-career-0-0-0-tgc"
+          },
+          {
+            "from": "army-career-0-0-0-tgc-training",
+            "to": "army-career-0-0-0-tgc-commission",
+            "pathway": "army-career-0-0-0-tgc"
+          },
+          {
+            "from": "army-career-0-0-0-tgc-commission",
+            "to": "army-career-0-0-0-tgc-entry",
+            "pathway": "army-career-0-0-0-tgc"
+          },
+          {
+            "from": "army-career-0-0-0-class12",
+            "to": "army-career-0-0-0-jag-shortlist",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-jag-shortlist",
+            "to": "army-career-0-0-0-jag-prep",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-jag-prep",
+            "to": "army-career-0-0-0-jag-exam",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-jag-exam",
+            "to": "army-career-0-0-0-jag-degree",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-jag-degree",
+            "to": "army-career-0-0-0-jag-clatpg",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-jag-clatpg",
+            "to": "army-career-0-0-0-jag-ssb",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-jag-ssb",
+            "to": "army-career-0-0-0-jag-training",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-jag-training",
+            "to": "army-career-0-0-0-jag-commission",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-jag-commission",
+            "to": "army-career-0-0-0-jag-entry",
+            "pathway": "army-career-0-0-0-jag"
+          },
+          {
+            "from": "army-career-0-0-0-class10-boards",
+            "to": "army-career-0-0-0-agniveer-shortlist",
+            "pathway": "army-career-0-0-0-agniveer"
+          },
+          {
+            "from": "army-career-0-0-0-class12",
+            "to": "army-career-0-0-0-agniveer-shortlist",
+            "pathway": "army-career-0-0-0-agniveer"
+          },
+          {
+            "from": "army-career-0-0-0-agniveer-shortlist",
+            "to": "army-career-0-0-0-agniveer-prep",
+            "pathway": "army-career-0-0-0-agniveer"
+          },
+          {
+            "from": "army-career-0-0-0-agniveer-prep",
+            "to": "army-career-0-0-0-agniveer-exam",
+            "pathway": "army-career-0-0-0-agniveer"
+          },
+          {
+            "from": "army-career-0-0-0-agniveer-exam",
+            "to": "army-career-0-0-0-agniveer-rally",
+            "pathway": "army-career-0-0-0-agniveer"
+          },
+          {
+            "from": "army-career-0-0-0-agniveer-rally",
+            "to": "army-career-0-0-0-agniveer-training",
+            "pathway": "army-career-0-0-0-agniveer"
+          },
+          {
+            "from": "army-career-0-0-0-agniveer-training",
+            "to": "army-career-0-0-0-agniveer-retention",
+            "pathway": "army-career-0-0-0-agniveer"
+          },
+          {
+            "from": "army-career-0-0-0-agniveer-retention",
+            "to": "army-career-0-0-0-agniveer-entry",
+            "pathway": "army-career-0-0-0-agniveer"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Mathematics, Science, English, Physical Education, Geography",
+      "subjectIds": [
+        "SUB_MATH",
+        "SUB_PHYSICS"
+      ],
+      "recommendedIds": [
+        "SUB_CHEMISTRY",
+        "SUB_PE",
+        "SUB_GEOGRAPHY",
+        "SUB_POLITICAL_SCIENCE"
+      ],
+      "id": "catalogue:army-career-0-0-0:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "army-career-0-0-0",
+      "careerTitle": "Army Officer / Soldier (Indian Army)",
+      "careerKey": "army officer soldier indian army",
+      "goalKey": "catalogue:army-career-0-0-0",
+      "monthId": "__MONTH__",
+      "audience": "Class 6-8",
+      "longTermGoal": "Explore what officers and soldiers of the Indian Army do, how school subjects, fitness and leadership connect to the work, and finish four weeks with a simple view of the entry routes and good habits to build now.",
+      "shortTermGoals": [
+        {
+          "id": "army-career-0-0-0-mp-goal-1",
+          "title": "Complete all four weeks and create a one-page Army career exploration file with your route overview, a self-assessment and questions for a parent or teacher.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "army-career-0-0-0-mp-w1",
+          "week": 1,
+          "goal": "Discover what the Indian Army does",
+          "tasks": [
+            {
+              "id": "army-career-0-0-0-mp-w1-t1",
+              "title": "Visit the official Indian Army website with a parent and list five arms or services (such as Infantry, Artillery, Engineers, Signals, EME) with a one-line description of each.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "army-career-0-0-0-mp-w1-t2",
+              "title": "Read or watch an age-appropriate interview with an officer and a soldier, and write two differences between their roles.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "army-career-0-0-0-mp-w1-t3",
+              "title": "Write a myth-versus-reality sheet with two common beliefs about Army life, and check each with a parent or a reliable source.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "army-career-0-0-0-mp-w2",
+          "week": 2,
+          "goal": "Connect school subjects to Army skills",
+          "tasks": [
+            {
+              "id": "army-career-0-0-0-mp-w2-t1",
+              "title": "Write one sentence each showing how Mathematics, Science, Social Science, English and Physical Education help a soldier or officer.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "army-career-0-0-0-mp-w2-t2",
+              "title": "Learn the four main directions and draw a simple map of your neighbourhood with a scale and three landmarks.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "army-career-0-0-0-mp-w2-t3",
+              "title": "Solve five Mathematics problems on measurement or speed-distance-time and note which one you found hardest.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "army-career-0-0-0-mp-w3",
+          "week": 3,
+          "goal": "Try safe, practical activities",
+          "tasks": [
+            {
+              "id": "army-career-0-0-0-mp-w3-t1",
+              "title": "With an adult's permission, plan a short walking route using a map, marking north and describing it with compass directions.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "army-career-0-0-0-mp-w3-t2",
+              "title": "With approval from a parent or PE teacher, note how many minutes you can walk briskly or play a sport comfortably. This is a starting point, not a test; stop if you feel unwell.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "army-career-0-0-0-mp-w3-t3",
+              "title": "Plan and lead a 20-minute group activity (such as a cleanliness drive or a study session) with 3-4 friends, then write what worked and what you would change.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "army-career-0-0-0-mp-w4",
+          "week": 4,
+          "goal": "Reflect and look ahead",
+          "tasks": [
+            {
+              "id": "army-career-0-0-0-mp-w4-t1",
+              "title": "Make a simple route overview: officer routes (NDA, CDS, TES, NCC, TGC, JAG) versus the Agniveer soldier route, noting that you will check the details closer to Class 11-12.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "army-career-0-0-0-mp-w4-t2",
+              "title": "Write a short self-assessment of three qualities (such as teamwork, courage, responsibility) with one school-life example each, and name one other career you would also enjoy.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "army-career-0-0-0-mp-w4-t3",
+              "title": "Discuss your ideas with a parent, teacher or counsellor and list three questions to ask about Class 9-10 habits and subjects.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  }
+}

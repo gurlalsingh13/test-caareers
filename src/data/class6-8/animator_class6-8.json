@@ -1,0 +1,1215 @@
+{
+  "ani-career-0-0-0": {
+    "pathway": {
+      "careerId": "ani-career-0-0-0",
+      "title": "Animator (2D / 3D / VFX / Game)",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Multi-specialisation",
+      "category": "portfolio",
+      "categoryLabel": "Portfolio / Showreel-Based",
+      "audience": "Class 6-8",
+      "exams": [
+        "NID DAT",
+        "UCEED",
+        "CUET-UG",
+        "Institution-specific entrance exams",
+        "Diploma admission",
+        "Lateral entry"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 3-4 years (degree) or 1-2 years (diploma) after Class 12. From Class 6-8 that is roughly 7-11 years away.",
+      "summary": "Animators bring drawings, characters and ideas to life in films, TV, ads, explainers, games and apps. Entry is mostly through your portfolio and showreel, so the best preparation in Classes 6-8 is to draw, tell stories, experiment and enjoy making things. No licence is required.",
+      "interests": [
+        "Animator",
+        "Artist",
+        "Designer"
+      ],
+      "degrees": [
+        "B.Des Animation",
+        "B.Sc Animation",
+        "Diploma in Animation/VFX",
+        "Certificate courses"
+      ],
+      "destination": {
+        "careerId": "ani-career-0-0-0",
+        "title": "Animator (2D / 3D / VFX / Game)",
+        "icon": "🎬",
+        "category": "portfolio",
+        "categoryLabel": "Portfolio / Showreel-Based",
+        "salaries": [],
+        "timeToCareer": "About 3-4 years (degree) or 1-2 years (diploma)",
+        "detail": "An animator creates movement for 2D, 3D, VFX and games, using drawing, software and storytelling. Portfolio and showreel drive entry."
+      },
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Art Education: drawing, colour, shapes and composition build your eye.",
+          "Mathematics: geometry, symmetry and patterns help with proportion and timing.",
+          "Science: light, motion and how the eye sees movement explain why animation works.",
+          "Languages: stories, scripts and clear expression are central to animation."
+        ],
+        "optionalSuggestions": [
+          "Keep a sketchbook and draw a little every day.",
+          "Make flipbooks in the corners of an old notebook.",
+          "Join the school art, drama or computer club."
+        ],
+        "transitionToX": "Class 9-10 comes next. Class 11 subject selection happens after Class 10; keep both art and basic computer skills growing."
+      },
+      "pathways": [
+        {
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "2D Animator (Fine Arts + Multimedia + Design route)",
+          "summary": "Fine Arts + Multimedia + Design → NID DAT / institution exam → B.Des / Diploma in Animation → 2D reel",
+          "class68Note": "At this age, just draw, watch, copy, invent and experiment. You do not need to pick a type of animation yet.",
+          "fitReason": "Fine Arts + Multimedia + Design → NID DAT / institution exam → B.Des / Diploma in Animation → 2D reel",
+          "degree": "B.Des / Diploma in 2D Animation",
+          "topics": "animation principles, drawing, storytelling, software, rendering, portfolio",
+          "subjects": "English, Fine Arts / Painting, Multimedia, Design",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate to high",
+          "duration": "3-4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NID DAT",
+            "UCEED",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "NID DAT"
+          ],
+          "exam": "NID DAT",
+          "interestPresets": [
+            "Animator",
+            "Artist",
+            "Designer"
+          ],
+          "id": "ani-0-0-0-2d",
+          "chain": [
+            "ani-0-0-0-2d-shortlist",
+            "ani-0-0-0-2d-prep",
+            "ani-0-0-0-2d-exam",
+            "ani-0-0-0-2d-degree",
+            "ani-0-0-0-2d-portfolio",
+            "ani-0-0-0-2d-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ani-0-0-0-2d-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist animation programmes",
+              "why": "In Class 11-12, compare design and animation programmes, their entrance routes and past student work. Verify the current process on each institute's website.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the entrance and build your portfolio",
+              "why": "Practise drawing, observation, storytelling and design thinking, and keep your best work in a folder. A portfolio started early is a big advantage.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-exam",
+              "stage": "entrance",
+              "title": "Appear for the entrance exam",
+              "why": "Appear for NID DAT, UCEED, CUET-UG or the institution's own test, as applicable. Confirm each exam's current eligibility.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-degree",
+              "stage": "degree",
+              "title": "Complete the animation programme",
+              "why": "Learn animation principles, drawing, storytelling, software and rendering. Focus on drawing, walk cycles and character acting.",
+              "icon": "🎓",
+              "time": "3-4 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-portfolio",
+              "stage": "project",
+              "title": "Build a professional showreel",
+              "why": "Create a short, polished reel of your best work for your chosen specialisation.",
+              "icon": "🎞️",
+              "time": "During and after study",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-entry",
+              "stage": "entry",
+              "title": "Begin work in animation/VFX",
+              "why": "Work in studios, ad agencies, game companies or as a freelancer.",
+              "icon": "🎬",
+              "time": "After programme",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "3D Animator (Fine Arts + Multimedia + CS route)",
+          "summary": "Fine Arts + Multimedia + Computer Science → NID DAT / UCEED → B.Des/B.Sc 3D Animation → 3D demo reel",
+          "class68Note": "At this age, just draw, watch, copy, invent and experiment. You do not need to pick a type of animation yet.",
+          "fitReason": "Fine Arts + Multimedia + Computer Science → NID DAT / UCEED → B.Des/B.Sc 3D Animation → 3D demo reel",
+          "degree": "B.Des / B.Sc 3D Animation",
+          "topics": "animation principles, drawing, storytelling, software, rendering, portfolio",
+          "subjects": "English, Fine Arts / Painting, Multimedia, Computer Science",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate to high",
+          "duration": "3-4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NID DAT",
+            "UCEED",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "NID DAT"
+          ],
+          "exam": "NID DAT",
+          "interestPresets": [
+            "Animator",
+            "Artist",
+            "Designer"
+          ],
+          "id": "ani-0-0-0-3d",
+          "chain": [
+            "ani-0-0-0-3d-shortlist",
+            "ani-0-0-0-3d-prep",
+            "ani-0-0-0-3d-exam",
+            "ani-0-0-0-3d-degree",
+            "ani-0-0-0-3d-portfolio",
+            "ani-0-0-0-3d-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ani-0-0-0-3d-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist animation programmes",
+              "why": "In Class 11-12, compare design and animation programmes, their entrance routes and past student work. Verify the current process on each institute's website.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the entrance and build your portfolio",
+              "why": "Practise drawing, observation, storytelling and design thinking, and keep your best work in a folder. A portfolio started early is a big advantage.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-exam",
+              "stage": "entrance",
+              "title": "Appear for the entrance exam",
+              "why": "Appear for NID DAT, UCEED, CUET-UG or the institution's own test, as applicable. Confirm each exam's current eligibility.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-degree",
+              "stage": "degree",
+              "title": "Complete the animation programme",
+              "why": "Learn animation principles, drawing, storytelling, software and rendering. Focus on modelling, rigging and rendering.",
+              "icon": "🎓",
+              "time": "3-4 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-portfolio",
+              "stage": "project",
+              "title": "Build a professional showreel",
+              "why": "Create a short, polished reel of your best work for your chosen specialisation.",
+              "icon": "🎞️",
+              "time": "During and after study",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-entry",
+              "stage": "entry",
+              "title": "Begin work in animation/VFX",
+              "why": "Work in studios, ad agencies, game companies or as a freelancer.",
+              "icon": "🎬",
+              "time": "After programme",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "VFX Artist (Multimedia + CS + Design route)",
+          "summary": "Multimedia + Computer Science + Design → CUET / institution exam → B.Sc VFX → VFX reel",
+          "class68Note": "At this age, just draw, watch, copy, invent and experiment. You do not need to pick a type of animation yet.",
+          "fitReason": "Multimedia + Computer Science + Design → CUET / institution exam → B.Sc VFX → VFX reel",
+          "degree": "B.Sc VFX & Compositing",
+          "topics": "animation principles, drawing, storytelling, software, rendering, portfolio",
+          "subjects": "English, Multimedia, Computer Science, Design",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate to high",
+          "duration": "3-4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Animator",
+            "Artist",
+            "Designer"
+          ],
+          "id": "ani-0-0-0-vfx",
+          "chain": [
+            "ani-0-0-0-vfx-shortlist",
+            "ani-0-0-0-vfx-prep",
+            "ani-0-0-0-vfx-exam",
+            "ani-0-0-0-vfx-degree",
+            "ani-0-0-0-vfx-portfolio",
+            "ani-0-0-0-vfx-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ani-0-0-0-vfx-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist animation programmes",
+              "why": "In Class 11-12, compare design and animation programmes, their entrance routes and past student work. Verify the current process on each institute's website.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the entrance and build your portfolio",
+              "why": "Practise drawing, observation, storytelling and design thinking, and keep your best work in a folder. A portfolio started early is a big advantage.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-exam",
+              "stage": "entrance",
+              "title": "Appear for the entrance exam",
+              "why": "Appear for NID DAT, UCEED, CUET-UG or the institution's own test, as applicable. Confirm each exam's current eligibility.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-degree",
+              "stage": "degree",
+              "title": "Complete the animation programme",
+              "why": "Learn animation principles, drawing, storytelling, software and rendering. Focus on compositing, tracking and effects.",
+              "icon": "🎓",
+              "time": "3-4 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-portfolio",
+              "stage": "project",
+              "title": "Build a professional showreel",
+              "why": "Create a short, polished reel of your best work for your chosen specialisation.",
+              "icon": "🎞️",
+              "time": "During and after study",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-entry",
+              "stage": "entry",
+              "title": "Begin work in animation/VFX",
+              "why": "Work in studios, ad agencies, game companies or as a freelancer.",
+              "icon": "🎬",
+              "time": "After programme",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Game Animator (Fine Arts + Multimedia + CS + Design route)",
+          "summary": "Fine Arts + Multimedia + Computer Science + Design → NID DAT / UCEED → B.Des Game Design → engine demo reel",
+          "class68Note": "At this age, just draw, watch, copy, invent and experiment. You do not need to pick a type of animation yet.",
+          "fitReason": "Fine Arts + Multimedia + Computer Science + Design → NID DAT / UCEED → B.Des Game Design → engine demo reel",
+          "degree": "B.Des / B.Sc Game Animation",
+          "topics": "animation principles, drawing, storytelling, software, rendering, portfolio",
+          "subjects": "English, Fine Arts / Painting, Multimedia, Computer Science, Design",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate to high",
+          "duration": "3-4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NID DAT",
+            "UCEED",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "NID DAT"
+          ],
+          "exam": "NID DAT",
+          "interestPresets": [
+            "Animator",
+            "Artist",
+            "Designer"
+          ],
+          "id": "ani-0-0-0-game",
+          "chain": [
+            "ani-0-0-0-game-shortlist",
+            "ani-0-0-0-game-prep",
+            "ani-0-0-0-game-exam",
+            "ani-0-0-0-game-degree",
+            "ani-0-0-0-game-portfolio",
+            "ani-0-0-0-game-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ani-0-0-0-game-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist animation programmes",
+              "why": "In Class 11-12, compare design and animation programmes, their entrance routes and past student work. Verify the current process on each institute's website.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the entrance and build your portfolio",
+              "why": "Practise drawing, observation, storytelling and design thinking, and keep your best work in a folder. A portfolio started early is a big advantage.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-exam",
+              "stage": "entrance",
+              "title": "Appear for the entrance exam",
+              "why": "Appear for NID DAT, UCEED, CUET-UG or the institution's own test, as applicable. Confirm each exam's current eligibility.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-degree",
+              "stage": "degree",
+              "title": "Complete the animation programme",
+              "why": "Learn animation principles, drawing, storytelling, software and rendering. Focus on game engines and animation for gameplay.",
+              "icon": "🎓",
+              "time": "3-4 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-portfolio",
+              "stage": "project",
+              "title": "Build a professional showreel",
+              "why": "Create a short, polished reel of your best work for your chosen specialisation.",
+              "icon": "🎞️",
+              "time": "During and after study",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-entry",
+              "stage": "entry",
+              "title": "Begin work in animation/VFX",
+              "why": "Work in studios, ad agencies, game companies or as a freelancer.",
+              "icon": "🎬",
+              "time": "After programme",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "ani-start",
+        "nodes": [
+          {
+            "id": "ani-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ani-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill/vocational learning. These are school subjects, not streams; confirm what your school offers. For animation, enjoy Art Education, Mathematics (geometry, patterns), Science (light and motion) and language/story work.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-explore",
+            "stage": "exploration",
+            "title": "Explore drawing, flipbooks and storytelling",
+            "why": "Keep a sketchbook, make a flipbook, try free kid-friendly drawing or stop-motion apps with a parent's permission, watch behind-the-scenes videos of animated films, and write short stories to turn into storyboards.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "ani-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ani-class9-10-foundation",
+            "stage": "school",
+            "title": "Build Class 9-10 foundations",
+            "why": "Art Education builds drawing and composition; Computer Science or Multimedia (where offered) build digital skills; Mathematics supports proportion and timing. Join any art, design or animation club, and confirm the options your school offers.",
+            "icon": "🎨",
+            "time": "Class 9-10",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "why": "Review which subjects you enjoyed most before choosing Class 11 subjects.",
+            "icon": "📝",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination that suits animation",
+            "why": "This choice comes after Class 10, so for now just know the options. Many animation programmes accept any stream, but art, multimedia and computer skills help your portfolio.",
+            "icon": "🎨",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "ani-combo-a",
+                "label": "Route A: Fine Arts + Multimedia + Design",
+                "subjects": [
+                  "English",
+                  "Fine Arts / Painting",
+                  "Multimedia",
+                  "Design",
+                  "Economics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Fine Arts / Painting",
+                  "Multimedia",
+                  "Design"
+                ],
+                "optional": [
+                  "Economics"
+                ],
+                "reason": "Builds the drawing and digital skills entrance exams assess."
+              },
+              {
+                "id": "ani-combo-b",
+                "label": "Route B: Fine Arts + Multimedia + Computer Science",
+                "subjects": [
+                  "English",
+                  "Fine Arts / Painting",
+                  "Multimedia",
+                  "Computer Science",
+                  "Economics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Fine Arts / Painting",
+                  "Multimedia",
+                  "Computer Science"
+                ],
+                "optional": [
+                  "Economics"
+                ],
+                "reason": "Adds computing for technical art and game work."
+              },
+              {
+                "id": "ani-combo-c",
+                "label": "Route C: Multimedia + Computer Science + Design",
+                "subjects": [
+                  "English",
+                  "Multimedia",
+                  "Computer Science",
+                  "Design",
+                  "Economics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Multimedia",
+                  "Computer Science",
+                  "Design"
+                ],
+                "optional": [
+                  "Economics"
+                ],
+                "reason": "Supports digital/VFX and engine pipelines."
+              },
+              {
+                "id": "ani-combo-d",
+                "label": "Route D: Any stream (diploma route)",
+                "subjects": [
+                  "English",
+                  "Any compatible electives"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Multimedia"
+                ],
+                "optional": [
+                  "Design",
+                  "Computer Science"
+                ],
+                "reason": "Diploma and certificate routes are open to any stream."
+              }
+            ]
+          },
+          {
+            "id": "ani-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "why": "Keep building your portfolio alongside school work.",
+            "icon": "🎨",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "why": "Finish boards and finalise your portfolio for entrance exams.",
+            "icon": "🎨",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist animation programmes",
+            "why": "In Class 11-12, compare design and animation programmes, their entrance routes and past student work. Verify the current process on each institute's website.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the entrance and build your portfolio",
+            "why": "Practise drawing, observation, storytelling and design thinking, and keep your best work in a folder. A portfolio started early is a big advantage.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-exam",
+            "stage": "entrance",
+            "title": "Appear for the entrance exam",
+            "why": "Appear for NID DAT, UCEED, CUET-UG or the institution's own test, as applicable. Confirm each exam's current eligibility.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-degree",
+            "stage": "degree",
+            "title": "Complete the animation programme",
+            "why": "Learn animation principles, drawing, storytelling, software and rendering. Focus on drawing, walk cycles and character acting.",
+            "icon": "🎓",
+            "time": "3-4 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-portfolio",
+            "stage": "project",
+            "title": "Build a professional showreel",
+            "why": "Create a short, polished reel of your best work for your chosen specialisation.",
+            "icon": "🎞️",
+            "time": "During and after study",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-entry",
+            "stage": "entry",
+            "title": "Begin work in animation/VFX",
+            "why": "Work in studios, ad agencies, game companies or as a freelancer.",
+            "icon": "🎬",
+            "time": "After programme",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "ani-0-0-0-3d-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist animation programmes",
+            "why": "In Class 11-12, compare design and animation programmes, their entrance routes and past student work. Verify the current process on each institute's website.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the entrance and build your portfolio",
+            "why": "Practise drawing, observation, storytelling and design thinking, and keep your best work in a folder. A portfolio started early is a big advantage.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-exam",
+            "stage": "entrance",
+            "title": "Appear for the entrance exam",
+            "why": "Appear for NID DAT, UCEED, CUET-UG or the institution's own test, as applicable. Confirm each exam's current eligibility.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-degree",
+            "stage": "degree",
+            "title": "Complete the animation programme",
+            "why": "Learn animation principles, drawing, storytelling, software and rendering. Focus on modelling, rigging and rendering.",
+            "icon": "🎓",
+            "time": "3-4 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-portfolio",
+            "stage": "project",
+            "title": "Build a professional showreel",
+            "why": "Create a short, polished reel of your best work for your chosen specialisation.",
+            "icon": "🎞️",
+            "time": "During and after study",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-entry",
+            "stage": "entry",
+            "title": "Begin work in animation/VFX",
+            "why": "Work in studios, ad agencies, game companies or as a freelancer.",
+            "icon": "🎬",
+            "time": "After programme",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "ani-0-0-0-vfx-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist animation programmes",
+            "why": "In Class 11-12, compare design and animation programmes, their entrance routes and past student work. Verify the current process on each institute's website.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the entrance and build your portfolio",
+            "why": "Practise drawing, observation, storytelling and design thinking, and keep your best work in a folder. A portfolio started early is a big advantage.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-exam",
+            "stage": "entrance",
+            "title": "Appear for the entrance exam",
+            "why": "Appear for NID DAT, UCEED, CUET-UG or the institution's own test, as applicable. Confirm each exam's current eligibility.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-degree",
+            "stage": "degree",
+            "title": "Complete the animation programme",
+            "why": "Learn animation principles, drawing, storytelling, software and rendering. Focus on compositing, tracking and effects.",
+            "icon": "🎓",
+            "time": "3-4 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-portfolio",
+            "stage": "project",
+            "title": "Build a professional showreel",
+            "why": "Create a short, polished reel of your best work for your chosen specialisation.",
+            "icon": "🎞️",
+            "time": "During and after study",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-entry",
+            "stage": "entry",
+            "title": "Begin work in animation/VFX",
+            "why": "Work in studios, ad agencies, game companies or as a freelancer.",
+            "icon": "🎬",
+            "time": "After programme",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "ani-0-0-0-game-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist animation programmes",
+            "why": "In Class 11-12, compare design and animation programmes, their entrance routes and past student work. Verify the current process on each institute's website.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the entrance and build your portfolio",
+            "why": "Practise drawing, observation, storytelling and design thinking, and keep your best work in a folder. A portfolio started early is a big advantage.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-exam",
+            "stage": "entrance",
+            "title": "Appear for the entrance exam",
+            "why": "Appear for NID DAT, UCEED, CUET-UG or the institution's own test, as applicable. Confirm each exam's current eligibility.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-degree",
+            "stage": "degree",
+            "title": "Complete the animation programme",
+            "why": "Learn animation principles, drawing, storytelling, software and rendering. Focus on game engines and animation for gameplay.",
+            "icon": "🎓",
+            "time": "3-4 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-portfolio",
+            "stage": "project",
+            "title": "Build a professional showreel",
+            "why": "Create a short, polished reel of your best work for your chosen specialisation.",
+            "icon": "🎞️",
+            "time": "During and after study",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-entry",
+            "stage": "entry",
+            "title": "Begin work in animation/VFX",
+            "why": "Work in studios, ad agencies, game companies or as a freelancer.",
+            "icon": "🎬",
+            "time": "After programme",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "ani-start",
+            "to": "ani-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-middle-foundation",
+            "to": "ani-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-explore",
+            "to": "ani-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-class8-reflect",
+            "to": "ani-class9-10-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-class9-10-foundation",
+            "to": "ani-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-class10-boards",
+            "to": "ani-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-subject-choice",
+            "to": "ani-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-class11",
+            "to": "ani-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-class12",
+            "to": "ani-0-0-0-2d-shortlist",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-shortlist",
+            "to": "ani-0-0-0-2d-prep",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-prep",
+            "to": "ani-0-0-0-2d-exam",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-exam",
+            "to": "ani-0-0-0-2d-degree",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-degree",
+            "to": "ani-0-0-0-2d-portfolio",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-portfolio",
+            "to": "ani-0-0-0-2d-entry",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-class12",
+            "to": "ani-0-0-0-3d-shortlist",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-shortlist",
+            "to": "ani-0-0-0-3d-prep",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-prep",
+            "to": "ani-0-0-0-3d-exam",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-exam",
+            "to": "ani-0-0-0-3d-degree",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-degree",
+            "to": "ani-0-0-0-3d-portfolio",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-portfolio",
+            "to": "ani-0-0-0-3d-entry",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-class12",
+            "to": "ani-0-0-0-vfx-shortlist",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-shortlist",
+            "to": "ani-0-0-0-vfx-prep",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-prep",
+            "to": "ani-0-0-0-vfx-exam",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-exam",
+            "to": "ani-0-0-0-vfx-degree",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-degree",
+            "to": "ani-0-0-0-vfx-portfolio",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-portfolio",
+            "to": "ani-0-0-0-vfx-entry",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-class12",
+            "to": "ani-0-0-0-game-shortlist",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-shortlist",
+            "to": "ani-0-0-0-game-prep",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-prep",
+            "to": "ani-0-0-0-game-exam",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-exam",
+            "to": "ani-0-0-0-game-degree",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-degree",
+            "to": "ani-0-0-0-game-portfolio",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-portfolio",
+            "to": "ani-0-0-0-game-entry",
+            "pathway": "ani-0-0-0-game"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Art, Mathematics, Science, Languages",
+      "subjectIds": [
+        "SUB_FINE_ARTS",
+        "SUB_MULTIMEDIA",
+        "SUB_DESIGN",
+        "SUB_CS"
+      ],
+      "recommendedIds": [
+        "SUB_MASS_MEDIA",
+        "SUB_WEB_APPS"
+      ],
+      "id": "catalogue:ani-career-0-0-0:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "ani-career-0-0-0",
+      "careerTitle": "Animator (2D / 3D / VFX / Game)",
+      "careerKey": "animator",
+      "goalKey": "catalogue:ani-career-0-0-0",
+      "monthId": "__MONTH__",
+      "audience": "Class 6-8",
+      "longTermGoal": "Explore different kinds of animation, draw and animate a short sequence, and finish four weeks with a clearer idea of what you enjoy making.",
+      "shortTermGoals": [
+        {
+          "id": "ani-career-0-0-0-mp-goal-1",
+          "title": "Complete all four weeks and create a small animation exploration portfolio with sketches, a flipbook and a short story idea.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "ani-career-0-0-0-mp-w1",
+          "week": 1,
+          "goal": "Discover animation",
+          "tasks": [
+            {
+              "id": "ani-career-0-0-0-mp-w1-t1",
+              "title": "Watch two short animated scenes (ask a parent for a suitable pick) and write how movement and timing create feeling.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "ani-career-0-0-0-mp-w1-t2",
+              "title": "List four types of animation (2D, 3D, VFX, game) and write one sentence on each, using library or kid-friendly web sources.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "ani-career-0-0-0-mp-w1-t3",
+              "title": "Read or watch a short, age-appropriate profile of an animator and note three skills they use.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "ani-career-0-0-0-mp-w2",
+          "week": 2,
+          "goal": "Build drawing foundations",
+          "tasks": [
+            {
+              "id": "ani-career-0-0-0-mp-w2-t1",
+              "title": "Draw the same simple character three times from different angles.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "ani-career-0-0-0-mp-w2-t2",
+              "title": "Sketch five poses of one character showing a motion, such as running or jumping.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "ani-career-0-0-0-mp-w2-t3",
+              "title": "Write which of your school subjects (Art, Maths, Science, Language) helps most with animation, and why.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "ani-career-0-0-0-mp-w3",
+          "week": 3,
+          "goal": "Try animating",
+          "tasks": [
+            {
+              "id": "ani-career-0-0-0-mp-w3-t1",
+              "title": "Make a 10-page flipbook of a bouncing ball in a notebook corner.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "ani-career-0-0-0-mp-w3-t2",
+              "title": "Draw a simple walk cycle with 6-8 poses.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "ani-career-0-0-0-mp-w3-t3",
+              "title": "With a parent's permission, record the flipbook with a phone and note what you would improve.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "ani-career-0-0-0-mp-w4",
+          "week": 4,
+          "goal": "Reflect and look ahead",
+          "tasks": [
+            {
+              "id": "ani-career-0-0-0-mp-w4-t1",
+              "title": "Draw a one-page 'My animation journey' map: Class 8 → Class 10 → Class 12 → animation degree or diploma → work.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "ani-career-0-0-0-mp-w4-t2",
+              "title": "Write half a page on what you enjoyed most and which type of animation you want to try next.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "ani-career-0-0-0-mp-w4-t3",
+              "title": "Share your portfolio with a parent or art teacher and note two things they suggest to practise.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  }
+}

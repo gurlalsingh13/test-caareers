@@ -1,0 +1,1269 @@
+{
+  "police-officer-0-0-0": {
+    "pathway": {
+      "careerId": "police-officer-0-0-0",
+      "title": "Police & CAPF Services",
+      "family": "Civil Services, Security & Law Enforcement",
+      "specialization": "State Police, IPS, CAPF & Constabulary",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based (Recruitment-Based)",
+      "exams": [
+        "UPSC Civil Services Examination",
+        "UPSC CAPF (Assistant Commandant) Exam",
+        "State/UT Police Recruitment",
+        "SSC or State Exams",
+        "University Entrance (for degree)"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 3 years after Class 12 (bachelor's degree) plus the recruitment/training cycle for IPS, SI and CAPF routes; the constable route can begin soon after Class 10 or 12",
+      "summary": "Police officers maintain law and order, prevent and investigate crime, protect citizens, and enforce the law. The career spans direct grassroots roles (constable), state police command roles (SI to SP), elite Indian Police Service (IPS) positions, and central armed police forces (CAPF).",
+      "interests": [
+        "IPS Officer",
+        "State Police Officer (Sub-Inspector / DSP)",
+        "CAPF Assistant Commandant",
+        "Police Constable"
+      ],
+      "degrees": [
+        "Any bachelor's degree (BA / B.Sc / B.Com / B.Tech) for officer-level entry",
+        "Class 10 or 12 pass for constable entry",
+        "Optional B.Tech/IT for technical and cyber police units"
+      ],
+      "destination": {
+        "careerId": "police-officer-0-0-0",
+        "title": "Police & CAPF Services",
+        "icon": "👮",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Recruitment-Based",
+        "salaries": [],
+        "timeToCareer": "About 3–5 years after Class 12 depending on route",
+        "detail": "A police officer enforces the law, maintains public order, investigates crime and protects people. Entry is recruitment-based through UPSC, state police recruitment boards and CAPF, with different qualifications and physical standards for different ranks."
+      },
+      "pathways": [
+        {
+          "id": "police-officer-0-0-0-ips",
+          "type": "degree",
+          "icon": "⭐",
+          "fit": 4,
+          "title": "Class 11–12 (any stream, Humanities recommended) → Bachelor's degree → UPSC Civil Services Examination → IPS training → Indian Police Service Officer",
+          "summary": "The elite route: complete any bachelor's degree (Humanities subjects like History, Political Science and Geography strongly support the UPSC syllabus), clear the UPSC Civil Services Examination, undergo training at the National Police Academy, and enter as an IPS officer.",
+          "fitReason": "The IPS is a service of the UPSC Civil Services; a bachelor's degree in any discipline satisfies eligibility, and Humanities strengthens the extensive GS and essay papers.",
+          "degree": "Any bachelor's degree (BA / B.Sc / B.Com / B.Tech)",
+          "topics": "history, political science, geography, Indian polity, public administration, current affairs, law, essay writing",
+          "subjects": "English, Political Science, History, Geography",
+          "subjectIds": [
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_GEOGRAPHY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_SOCIOLOGY",
+            "SUB_ECONOMICS"
+          ],
+          "difficulty": "very high",
+          "duration": "3 years (degree) + UPSC preparation and training cycle",
+          "totalCost": "Degree fees vary; UPSC preparation may be self-study or coaching",
+          "examPresets": [
+            "UPSC Civil Services Examination"
+          ],
+          "requiresExams": [
+            "UPSC Civil Services Examination"
+          ],
+          "exam": "UPSC Civil Services Examination",
+          "interestPresets": [
+            "IPS Officer",
+            "Civil Servant"
+          ],
+          "chain": [
+            "police-officer-0-0-0-ips-deg",
+            "police-officer-0-0-0-ips-prep",
+            "police-officer-0-0-0-ips-exam",
+            "police-officer-0-0-0-ips-train",
+            "police-officer-0-0-0-ips-entry"
+          ],
+          "nodes": [
+            {
+              "id": "police-officer-0-0-0-ips-deg",
+              "stage": "degree",
+              "title": "Complete a bachelor's degree in any discipline",
+              "why": "A recognised bachelor's degree is the minimum eligibility for the IPS. Choose a subject you can study deeply, since UPSC rewards deep, accurate knowledge.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-ips-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the UPSC Civil Services Examination",
+              "why": "Study the Prelims, Mains and interview stages, current affairs, polity, history, geography and essay, and take regular mock tests.",
+              "icon": "📚",
+              "time": "1–2 years alongside or after the degree",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-ips-exam",
+              "stage": "entrance",
+              "title": "Appear for the UPSC Civil Services Examination",
+              "why": "Clearing UPSC CSE is mandatory and highly competitive for the IPS; rank and service allocation determine which service you enter.",
+              "icon": "📝",
+              "time": "Annual exam cycle after degree eligibility",
+              "cost": "Application fee applies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "UPSC Civil Services Examination",
+              "examPresets": [
+                "UPSC Civil Services Examination"
+              ]
+            },
+            {
+              "id": "police-officer-0-0-0-ips-train",
+              "stage": "training",
+              "title": "Undergo IPS training at the National Police Academy",
+              "why": "Complete the mandatory training at Sardar Vallabhbhai Patel National Police Academy (SVPNPA), Hyderabad, covering law, policing, fitness, weapon handling and field training.",
+              "icon": "🏛️",
+              "time": "About 2 years including district field training",
+              "cost": "Government-funded",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-ips-entry",
+              "stage": "entry",
+              "title": "Serve as an IPS officer",
+              "why": "Join as a probationary officer, then take command roles across districts and units; career progression leads to senior police leadership.",
+              "icon": "⭐",
+              "time": "After training",
+              "cost": "Pay per civil services scale",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "police-officer-0-0-0-si",
+          "type": "degree",
+          "icon": "🛡️",
+          "fit": 4,
+          "title": "Class 11–12 (any stream) → Bachelor's degree → State/UT Police Sub-Inspector recruitment → training → Sub-Inspector / DSP",
+          "summary": "The state police route: complete any bachelor's degree, clear a State/UT Police recruitment exam for Sub-Inspector, pass the physical and medical standards, complete police training, and join as a Sub-Inspector with promotion prospects toward DSP and above.",
+          "fitReason": "State police recruit Sub-Inspectors through state recruitment boards; a bachelor's degree in any discipline is the standard eligibility.",
+          "degree": "Any bachelor's degree (state-specific eligibility)",
+          "topics": "general studies, reasoning, current affairs, law and policing basics, physical fitness",
+          "subjects": "English, Political Science, History, Geography",
+          "subjectIds": [
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_GEOGRAPHY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_ECONOMICS",
+            "SUB_SOCIOLOGY"
+          ],
+          "difficulty": "high",
+          "duration": "3 years (degree) + recruitment and training cycle",
+          "totalCost": "Degree fees vary; recruitment is government-conducted",
+          "examPresets": [
+            "State/UT Police Recruitment"
+          ],
+          "requiresExams": [
+            "State/UT Police Recruitment"
+          ],
+          "exam": "State/UT Police Recruitment",
+          "interestPresets": [
+            "State Police Officer",
+            "Law Enforcement"
+          ],
+          "chain": [
+            "police-officer-0-0-0-si-deg",
+            "police-officer-0-0-0-si-prep",
+            "police-officer-0-0-0-si-exam",
+            "police-officer-0-0-0-si-train",
+            "police-officer-0-0-0-si-entry"
+          ],
+          "nodes": [
+            {
+              "id": "police-officer-0-0-0-si-deg",
+              "stage": "degree",
+              "title": "Complete a bachelor's degree in any discipline",
+              "why": "Most states require a bachelor's degree for Sub-Inspector. Confirm the exact eligibility and age limits for your state's recruitment.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-si-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the state police recruitment exam",
+              "why": "Study general studies, reasoning, current affairs and the state's policing syllabus, and build consistent physical fitness for the physical efficiency test.",
+              "icon": "📚",
+              "time": "6–18 months",
+              "cost": "Self-study or coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-si-exam",
+              "stage": "entrance",
+              "title": "Appear for the state Sub-Inspector recruitment",
+              "why": "Pass the written examination, physical standards, physical efficiency test and medical examination; recruitment terms and age limits vary by state.",
+              "icon": "📝",
+              "time": "As notified by the state",
+              "cost": "Application fee applies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "State/UT Police Recruitment",
+              "examPresets": [
+                "State/UT Police Recruitment"
+              ]
+            },
+            {
+              "id": "police-officer-0-0-0-si-train",
+              "stage": "training",
+              "title": "Complete police training",
+              "why": "Undergo the mandated training at the state police training academy covering law, investigation, physical fitness, weapon handling and community policing.",
+              "icon": "🏛️",
+              "time": "Typically several months to a year",
+              "cost": "Government-funded",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-si-entry",
+              "stage": "entry",
+              "title": "Serve as a Sub-Inspector and pursue promotion",
+              "why": "Join as a Sub-Inspector; departmental promotion leads to Inspector, DSP and higher ranks through a defined career ladder.",
+              "icon": "🛡️",
+              "time": "After training",
+              "cost": "Pay per state police scale",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "police-officer-0-0-0-capf",
+          "type": "degree",
+          "icon": "🪖",
+          "fit": 3,
+          "title": "Class 11–12 (any stream) → Bachelor's degree → UPSC CAPF Assistant Commandant exam → training → CAPF Assistant Commandant",
+          "summary": "The central armed police route: complete any bachelor's degree, clear the UPSC CAPF Assistant Commandant examination, pass the physical and medical standards, complete training, and join as an Assistant Commandant in forces like CRPF, BSF, CISF, ITBP or SSB.",
+          "fitReason": "CAPF Assistant Commandant is recruited through a dedicated UPSC examination with a bachelor's-degree eligibility.",
+          "degree": "Any bachelor's degree",
+          "topics": "general studies, reasoning, current affairs, essay, physical fitness and endurance",
+          "subjects": "English, Political Science, History, Geography",
+          "subjectIds": [
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_GEOGRAPHY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_ECONOMICS"
+          ],
+          "difficulty": "very high",
+          "duration": "3 years (degree) + UPSC prep and training cycle",
+          "totalCost": "Degree fees vary; UPSC prep may be self-study or coaching",
+          "examPresets": [
+            "UPSC CAPF (Assistant Commandant) Exam"
+          ],
+          "requiresExams": [
+            "UPSC CAPF (Assistant Commandant) Exam"
+          ],
+          "exam": "UPSC CAPF (Assistant Commandant) Exam",
+          "interestPresets": [
+            "CAPF Assistant Commandant",
+            "Law Enforcement"
+          ],
+          "chain": [
+            "police-officer-0-0-0-capf-deg",
+            "police-officer-0-0-0-capf-prep",
+            "police-officer-0-0-0-capf-exam",
+            "police-officer-0-0-0-capf-train",
+            "police-officer-0-0-0-capf-entry"
+          ],
+          "nodes": [
+            {
+              "id": "police-officer-0-0-0-capf-deg",
+              "stage": "degree",
+              "title": "Complete a bachelor's degree in any discipline",
+              "why": "A bachelor's degree is the eligibility for the CAPF Assistant Commandant exam; maintain consistent physical fitness throughout the degree.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-capf-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the UPSC CAPF Assistant Commandant examination",
+              "why": "Study general studies, reasoning, current affairs and essay, and train rigorously for the physical standards and efficiency test.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study or coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-capf-exam",
+              "stage": "entrance",
+              "title": "Appear for the UPSC CAPF Assistant Commandant exam",
+              "why": "Clear the written examination, physical standards, physical efficiency test and medical examination; force allocation depends on rank and availability.",
+              "icon": "📝",
+              "time": "Annual exam cycle",
+              "cost": "Application fee applies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "UPSC CAPF (Assistant Commandant) Exam",
+              "examPresets": [
+                "UPSC CAPF (Assistant Commandant) Exam"
+              ]
+            },
+            {
+              "id": "police-officer-0-0-0-capf-train",
+              "stage": "training",
+              "title": "Complete CAPF training",
+              "why": "Undergo the mandated officer training covering law, security operations, fitness, weapon handling and leadership.",
+              "icon": "🏛️",
+              "time": "Typically about a year",
+              "cost": "Government-funded",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-capf-entry",
+              "stage": "entry",
+              "title": "Serve as a CAPF Assistant Commandant",
+              "why": "Join as an Assistant Commandant in a central armed police force; promotion leads to Commandant and higher ranks.",
+              "icon": "🪖",
+              "time": "After training",
+              "cost": "Pay per CAPF officer scale",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "police-officer-0-0-0-constable",
+          "type": "alternate",
+          "icon": "🚔",
+          "fit": 3,
+          "title": "Class 10 or 12 pass → State/UT Police Constable recruitment → training → Police Constable (with promotion route)",
+          "summary": "The grassroots entry route: with a Class 10 or 12 pass, clear a state police constable recruitment exam, meet physical, medical and endurance standards, complete training, and join as a constable with a promotion ladder into higher ranks.",
+          "fitReason": "Constable recruitment is the most direct police entry and requires only the minimum school qualification, with promotion paths into supervisory ranks.",
+          "degree": "Class 10 or 12 pass (state-specific)",
+          "topics": "general knowledge, reasoning, basic mathematics, physical fitness and endurance",
+          "subjects": "English, Mathematics, Science",
+          "subjectIds": [
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [],
+          "difficulty": "medium",
+          "duration": "Direct recruitment after Class 10 or 12",
+          "totalCost": "No degree cost; recruitment is government-conducted",
+          "examPresets": [
+            "State/UT Police Recruitment"
+          ],
+          "requiresExams": [
+            "State/UT Police Recruitment"
+          ],
+          "exam": "State/UT Police Recruitment",
+          "interestPresets": [
+            "Police Constable",
+            "Law Enforcement"
+          ],
+          "chain": [
+            "police-officer-0-0-0-constable-prep",
+            "police-officer-0-0-0-constable-exam",
+            "police-officer-0-0-0-constable-train",
+            "police-officer-0-0-0-constable-entry"
+          ],
+          "nodes": [
+            {
+              "id": "police-officer-0-0-0-constable-prep",
+              "stage": "exam-prep",
+              "title": "Meet the Class 10/12 eligibility and prepare for constable recruitment",
+              "why": "Confirm the minimum qualification, age and physical standards for your state, and build endurance for the physical efficiency test.",
+              "icon": "📚",
+              "time": "3–6 months preparation",
+              "cost": "Self-study; costs vary",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-constable-exam",
+              "stage": "entrance",
+              "title": "Appear for the state constable recruitment",
+              "why": "Pass the written test, physical standards, physical efficiency test and medical examination; terms vary by state.",
+              "icon": "📝",
+              "time": "As notified by the state",
+              "cost": "Application fee applies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "State/UT Police Recruitment",
+              "examPresets": [
+                "State/UT Police Recruitment"
+              ]
+            },
+            {
+              "id": "police-officer-0-0-0-constable-train",
+              "stage": "training",
+              "title": "Complete constable training",
+              "why": "Undergo the mandated basic training covering law, drill, fitness, weapon handling and duties of a constable.",
+              "icon": "🏛️",
+              "time": "Typically several months",
+              "cost": "Government-funded",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-constable-entry",
+              "stage": "entry",
+              "title": "Serve as a constable and pursue promotion",
+              "why": "Join as a constable; departmental promotion, further education and exams open paths into higher ranks.",
+              "icon": "🚔",
+              "time": "After training",
+              "cost": "Pay per state police scale",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "police-officer-0-0-0-technical",
+          "type": "alternate",
+          "icon": "💻",
+          "fit": 3,
+          "title": "Class 11–12 PCM + Computer Science → B.Tech/IT degree → Technical or Cyber Police / Forensic Units",
+          "summary": "A specialised route: pursue a B.Tech/B.E. (CSE/IT) or a relevant degree, then enter technical, cyber-crime or forensic police units that recruit technology graduates for specialised investigation work, alongside or after the standard recruitment.",
+          "fitReason": "Cyber-crime and technical investigation units increasingly recruit technology graduates for specialised roles, complementing the general police routes.",
+          "degree": "B.Tech / B.E. (CSE/IT) or relevant technical degree",
+          "topics": "computer networks, digital forensics, cybersecurity, data analysis, criminal investigation support",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_IP"
+          ],
+          "difficulty": "high",
+          "duration": "4 years (degree) plus recruitment",
+          "totalCost": "Degree fees vary substantially",
+          "examPresets": [
+            "State/UT Police Recruitment",
+            "University or technical entrance"
+          ],
+          "requiresExams": [
+            "State/UT Police Recruitment"
+          ],
+          "exam": "State/UT Police Recruitment",
+          "interestPresets": [
+            "Cyber Security",
+            "Police Officer"
+          ],
+          "chain": [
+            "police-officer-0-0-0-tech-deg",
+            "police-officer-0-0-0-tech-prep",
+            "police-officer-0-0-0-tech-entry"
+          ],
+          "nodes": [
+            {
+              "id": "police-officer-0-0-0-tech-deg",
+              "stage": "degree",
+              "title": "Complete a B.Tech/B.E. in Computer Science or IT",
+              "why": "Build expertise in networks, cybersecurity and digital forensics that specialised cyber-crime and technical police units require.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-tech-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the relevant police or technical recruitment",
+              "why": "Meet the physical and medical standards and clear the recruitment process for the technical or cyber unit you are targeting.",
+              "icon": "📚",
+              "time": "6–18 months",
+              "cost": "Self-study or coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "police-officer-0-0-0-tech-entry",
+              "stage": "entry",
+              "title": "Join a technical, cyber or forensic police unit",
+              "why": "Enter a specialised unit conducting digital investigation, forensic analysis or technical policing; confirm current unit-specific recruitment, which varies by force.",
+              "icon": "💻",
+              "time": "After recruitment",
+              "cost": "Pay per relevant scale",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "police-officer-0-0-0-start",
+        "nodes": [
+          {
+            "id": "police-officer-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "icon": "🚪",
+            "why": "Begin by building a strong foundation in school subjects and establishing a habit of physical fitness, since every police route values fitness alongside academics.",
+            "time": "Current academic years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Complete Class 10; the constable route can begin from here, while officer routes continue to Class 11–12 and a degree.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination suited to your police goal",
+            "icon": "🏛️",
+            "why": "Police entry is largely degree-based, so no single stream is mandatory. Humanities (History, Political Science, Geography) strongly support UPSC and state PSC preparation; Science supports technical/cyber and forensic units.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Humanities for UPSC/state PSC",
+                "subjects": [
+                  "English",
+                  "Political Science",
+                  "History",
+                  "Geography",
+                  "Psychology"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Political Science",
+                  "History",
+                  "Geography"
+                ],
+                "optional": [
+                  "Psychology",
+                  "Sociology",
+                  "Economics"
+                ],
+                "reason": "Humanities subjects map closely to the UPSC and state PSC syllabus for the IPS and officer routes."
+              },
+              {
+                "label": "Route B — Commerce",
+                "subjects": [
+                  "English",
+                  "Economics",
+                  "Business Studies",
+                  "Accountancy",
+                  "Entrepreneurship"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Economics"
+                ],
+                "optional": [
+                  "Business Studies",
+                  "Accountancy",
+                  "Entrepreneurship"
+                ],
+                "reason": "A valid degree route for state police officer entry; Economics and reasoning still help the general-studies papers."
+              },
+              {
+                "label": "Route C — Science for technical/cyber units",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Computer Science"
+                ],
+                "optional": [
+                  "Informatics Practices"
+                ],
+                "reason": "Supports a B.Tech/IT degree for technical, cyber-crime and forensic police specialisations."
+              },
+              {
+                "label": "Route D — Constable direct entry",
+                "subjects": [
+                  "Class 10 or 12 pass"
+                ],
+                "essential": [
+                  "Class 10 or 12 pass"
+                ],
+                "recommended": [
+                  "English",
+                  "Mathematics"
+                ],
+                "optional": [
+                  "Science"
+                ],
+                "reason": "The constable route starts from the minimum school qualification with no degree required."
+              },
+              {
+                "label": "Route E — PCM with Computer Science (technical/cyber focus)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Computer Science"
+                ],
+                "optional": [
+                  "Informatics Practices"
+                ],
+                "reason": "Supports a B.Tech/IT degree for technical, cyber-crime and forensic police specialisations, while remaining eligible for all general police routes."
+              },
+              {
+                "label": "Route F — Humanities with Legal Studies",
+                "subjects": [
+                  "English",
+                  "Legal Studies",
+                  "Political Science",
+                  "History",
+                  "Economics"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Legal Studies",
+                  "Political Science"
+                ],
+                "optional": [
+                  "History",
+                  "Economics"
+                ],
+                "reason": "Builds early legal and constitutional literacy useful for policing and administration, and supports law-degree routes."
+              },
+              {
+                "label": "Route G — PCB with Psychology",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Biology",
+                  "Psychology"
+                ],
+                "essential": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [
+                  "Psychology"
+                ],
+                "optional": [
+                  "Sociology"
+                ],
+                "reason": "Keeps health-science and forensic pathways open while building understanding of behaviour and society."
+              },
+              {
+                "label": "Route H — Commerce with Applied Mathematics",
+                "subjects": [
+                  "English",
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Applied Mathematics"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Economics",
+                  "Accountancy"
+                ],
+                "optional": [
+                  "Business Studies",
+                  "Applied Mathematics"
+                ],
+                "reason": "A valid degree route for state police officer entry; Economics and reasoning support general-studies papers."
+              },
+              {
+                "label": "Route I — Humanities with Sociology and Economics",
+                "subjects": [
+                  "English",
+                  "History",
+                  "Political Science",
+                  "Sociology",
+                  "Economics"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Political Science",
+                  "Sociology"
+                ],
+                "optional": [
+                  "History",
+                  "Economics"
+                ],
+                "reason": "Strengthens understanding of society, governance and public policy useful for policing and administration."
+              }
+            ]
+          },
+          {
+            "id": "police-officer-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Study your chosen subjects well and keep building reading, reasoning and communication skills valuable for every recruitment exam.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete the qualifying subjects; officer routes then need a bachelor's degree, while the constable route is directly eligible.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-degree",
+            "stage": "degree",
+            "title": "Complete a bachelor's degree (officer routes)",
+            "icon": "🎓",
+            "why": "A recognised bachelor's degree in any discipline is the standard eligibility for IPS, state Sub-Inspector and CAPF Assistant Commandant entry.",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-ips-exam",
+            "stage": "entrance",
+            "title": "Appear for the UPSC Civil Services Examination",
+            "icon": "📝",
+            "why": "The mandatory, highly competitive exam for the IPS; rank determines service allocation.",
+            "time": "Annual exam cycle",
+            "cost": "Application fee applies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "UPSC Civil Services Examination",
+            "examPresets": [
+              "UPSC Civil Services Examination"
+            ]
+          },
+          {
+            "id": "police-officer-0-0-0-ips-train",
+            "stage": "training",
+            "title": "Undergo IPS training at the National Police Academy",
+            "icon": "🏛️",
+            "why": "Complete the mandated training at SVPNPA, Hyderabad.",
+            "time": "About 2 years",
+            "cost": "Government-funded",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-ips-entry",
+            "stage": "entry",
+            "title": "Serve as an IPS officer",
+            "icon": "⭐",
+            "why": "Join as a probationary officer and progress into senior police leadership.",
+            "time": "After training",
+            "cost": "Pay per civil services scale",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "police-officer-0-0-0-si-exam",
+            "stage": "entrance",
+            "title": "Appear for the state Sub-Inspector recruitment",
+            "icon": "📝",
+            "why": "Pass the written, physical, physical-efficiency and medical stages; terms vary by state.",
+            "time": "As notified by the state",
+            "cost": "Application fee applies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "State/UT Police Recruitment",
+            "examPresets": [
+              "State/UT Police Recruitment"
+            ]
+          },
+          {
+            "id": "police-officer-0-0-0-si-train",
+            "stage": "training",
+            "title": "Complete state police training",
+            "icon": "🏛️",
+            "why": "Complete the mandated training at the state police training academy.",
+            "time": "Several months to a year",
+            "cost": "Government-funded",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-si-entry",
+            "stage": "entry",
+            "title": "Serve as a Sub-Inspector and pursue promotion",
+            "icon": "🛡️",
+            "why": "Join as a Sub-Inspector and progress through the promotion ladder.",
+            "time": "After training",
+            "cost": "Pay per state police scale",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "police-officer-0-0-0-capf-exam",
+            "stage": "entrance",
+            "title": "Appear for the UPSC CAPF Assistant Commandant exam",
+            "icon": "📝",
+            "why": "Clear the written, physical, physical-efficiency and medical stages; force allocation depends on rank.",
+            "time": "Annual exam cycle",
+            "cost": "Application fee applies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "UPSC CAPF (Assistant Commandant) Exam",
+            "examPresets": [
+              "UPSC CAPF (Assistant Commandant) Exam"
+            ]
+          },
+          {
+            "id": "police-officer-0-0-0-capf-train",
+            "stage": "training",
+            "title": "Complete CAPF training",
+            "icon": "🏛️",
+            "why": "Undergo the mandated officer training for a central armed police force.",
+            "time": "About a year",
+            "cost": "Government-funded",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-capf-entry",
+            "stage": "entry",
+            "title": "Serve as a CAPF Assistant Commandant",
+            "icon": "🪖",
+            "why": "Join as an Assistant Commandant and progress toward Commandant and higher.",
+            "time": "After training",
+            "cost": "Pay per CAPF officer scale",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "police-officer-0-0-0-constable-exam",
+            "stage": "entrance",
+            "title": "Appear for the state constable recruitment",
+            "icon": "📝",
+            "why": "Clear the written, physical, physical-efficiency and medical stages from Class 10/12 eligibility.",
+            "time": "As notified by the state",
+            "cost": "Application fee applies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "State/UT Police Recruitment",
+            "examPresets": [
+              "State/UT Police Recruitment"
+            ]
+          },
+          {
+            "id": "police-officer-0-0-0-constable-train",
+            "stage": "training",
+            "title": "Complete constable training",
+            "icon": "🏛️",
+            "why": "Complete the mandated basic training for constable duties.",
+            "time": "Several months",
+            "cost": "Government-funded",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-constable-entry",
+            "stage": "entry",
+            "title": "Serve as a constable and pursue promotion",
+            "icon": "🚔",
+            "why": "Join as a constable and progress through promotion and further education.",
+            "time": "After training",
+            "cost": "Pay per state police scale",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "police-officer-0-0-0-tech-entry",
+            "stage": "entry",
+            "title": "Join a technical, cyber or forensic police unit",
+            "icon": "💻",
+            "why": "Enter a specialised digital or forensic investigation unit; unit-specific recruitment varies by force.",
+            "time": "After recruitment",
+            "cost": "Pay per relevant scale",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "police-officer-0-0-0-ips-deg",
+            "stage": "degree",
+            "title": "Complete a bachelor's degree in any discipline",
+            "icon": "🎓",
+            "why": "A recognised bachelor's degree is the minimum eligibility for the IPS. Choose a subject you can study deeply, since UPSC rewards deep, accurate knowledge.",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-ips-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the UPSC Civil Services Examination",
+            "icon": "📚",
+            "why": "Study the Prelims, Mains and interview stages, current affairs, polity, history, geography and essay, and take regular mock tests.",
+            "time": "1–2 years alongside or after the degree",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-si-deg",
+            "stage": "degree",
+            "title": "Complete a bachelor's degree in any discipline",
+            "icon": "🎓",
+            "why": "Most states require a bachelor's degree for Sub-Inspector. Confirm the exact eligibility and age limits for your state's recruitment.",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-si-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the state police recruitment exam",
+            "icon": "📚",
+            "why": "Study general studies, reasoning, current affairs and the state's policing syllabus, and build consistent physical fitness for the physical efficiency test.",
+            "time": "6–18 months",
+            "cost": "Self-study or coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-capf-deg",
+            "stage": "degree",
+            "title": "Complete a bachelor's degree in any discipline",
+            "icon": "🎓",
+            "why": "A bachelor's degree is the eligibility for the CAPF Assistant Commandant exam; maintain consistent physical fitness throughout the degree.",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-capf-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the UPSC CAPF Assistant Commandant examination",
+            "icon": "📚",
+            "why": "Study general studies, reasoning, current affairs and essay, and train rigorously for the physical standards and efficiency test.",
+            "time": "1–2 years",
+            "cost": "Self-study or coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-constable-prep",
+            "stage": "exam-prep",
+            "title": "Meet the Class 10/12 eligibility and prepare for constable recruitment",
+            "icon": "📚",
+            "why": "Confirm the minimum qualification, age and physical standards for your state, and build endurance for the physical efficiency test.",
+            "time": "3–6 months preparation",
+            "cost": "Self-study; costs vary",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-tech-deg",
+            "stage": "degree",
+            "title": "Complete a B.Tech/B.E. in Computer Science or IT",
+            "icon": "🎓",
+            "why": "Build expertise in networks, cybersecurity and digital forensics that specialised cyber-crime and technical police units require.",
+            "time": "4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "police-officer-0-0-0-tech-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the relevant police or technical recruitment",
+            "icon": "📚",
+            "why": "Meet the physical and medical standards and clear the recruitment process for the technical or cyber unit you are targeting.",
+            "time": "6–18 months",
+            "cost": "Self-study or coaching; costs vary",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "police-officer-0-0-0-start",
+            "to": "police-officer-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "police-officer-0-0-0-class10-boards",
+            "to": "police-officer-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "police-officer-0-0-0-subject-choice",
+            "to": "police-officer-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "police-officer-0-0-0-class11",
+            "to": "police-officer-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "police-officer-0-0-0-class12",
+            "to": "police-officer-0-0-0-degree",
+            "pathway": "common"
+          },
+          {
+            "from": "police-officer-0-0-0-degree",
+            "to": "police-officer-0-0-0-ips-exam",
+            "pathway": "police-officer-0-0-0-ips"
+          },
+          {
+            "from": "police-officer-0-0-0-ips-exam",
+            "to": "police-officer-0-0-0-ips-train",
+            "pathway": "police-officer-0-0-0-ips"
+          },
+          {
+            "from": "police-officer-0-0-0-ips-train",
+            "to": "police-officer-0-0-0-ips-entry",
+            "pathway": "police-officer-0-0-0-ips"
+          },
+          {
+            "from": "police-officer-0-0-0-degree",
+            "to": "police-officer-0-0-0-si-exam",
+            "pathway": "police-officer-0-0-0-si"
+          },
+          {
+            "from": "police-officer-0-0-0-si-exam",
+            "to": "police-officer-0-0-0-si-train",
+            "pathway": "police-officer-0-0-0-si"
+          },
+          {
+            "from": "police-officer-0-0-0-si-train",
+            "to": "police-officer-0-0-0-si-entry",
+            "pathway": "police-officer-0-0-0-si"
+          },
+          {
+            "from": "police-officer-0-0-0-degree",
+            "to": "police-officer-0-0-0-capf-exam",
+            "pathway": "police-officer-0-0-0-capf"
+          },
+          {
+            "from": "police-officer-0-0-0-capf-exam",
+            "to": "police-officer-0-0-0-capf-train",
+            "pathway": "police-officer-0-0-0-capf"
+          },
+          {
+            "from": "police-officer-0-0-0-capf-train",
+            "to": "police-officer-0-0-0-capf-entry",
+            "pathway": "police-officer-0-0-0-capf"
+          },
+          {
+            "from": "police-officer-0-0-0-class10-boards",
+            "to": "police-officer-0-0-0-constable-exam",
+            "pathway": "police-officer-0-0-0-constable"
+          },
+          {
+            "from": "police-officer-0-0-0-class12",
+            "to": "police-officer-0-0-0-constable-exam",
+            "pathway": "police-officer-0-0-0-constable"
+          },
+          {
+            "from": "police-officer-0-0-0-constable-exam",
+            "to": "police-officer-0-0-0-constable-train",
+            "pathway": "police-officer-0-0-0-constable"
+          },
+          {
+            "from": "police-officer-0-0-0-constable-train",
+            "to": "police-officer-0-0-0-constable-entry",
+            "pathway": "police-officer-0-0-0-constable"
+          },
+          {
+            "from": "police-officer-0-0-0-degree",
+            "to": "police-officer-0-0-0-tech-entry",
+            "pathway": "police-officer-0-0-0-technical"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "police-officer-0-0-0": {
+        "subjects": "Political Science, History, Geography, Psychology, Sociology",
+        "subjectIds": [
+          "SUB_POLITICAL_SCIENCE",
+          "SUB_HISTORY",
+          "SUB_GEOGRAPHY"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:police-officer-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "police-officer-0-0-0",
+        "careerTitle": "Police & CAPF Services",
+        "careerKey": "police-officer",
+        "goalKey": "catalogue:police-officer-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore what police officers actually do across the grassroots, state, IPS and central armed police routes. Finish the four weeks with a small exploration portfolio covering the profession, the subjects and fitness it needs, and a clearer view of which police route fits you.",
+        "shortTermGoals": [
+          {
+            "id": "police-officer-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a police career exploration portfolio with your observations, a short written report on one route, and a reflection on the subjects and fitness required.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "police-officer-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what police officers do and the different roles",
+            "tasks": [
+              {
+                "id": "police-officer-0-0-0-mp-w1-t1",
+                "title": "Watch a reliable documentary or official recruitment video about a police officer's duties, then list five responsibilities you learned about law and order.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "police-officer-0-0-0-mp-w1-t2",
+                "title": "Research and make a one-page note comparing three police roles: constable, Sub-Inspector and IPS officer, including what each one does and how they differ in rank.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "police-officer-0-0-0-mp-w1-t3",
+                "title": "Interview a police officer, teacher or relative in a related field if possible, or use a reliable interview, and record three skills they say matter most in policing.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "police-officer-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Understand the academic foundations for the police career",
+            "tasks": [
+              {
+                "id": "police-officer-0-0-0-mp-w2-t1",
+                "title": "Write down how three of your current Class 9–10 subjects — for example Social Science, English and Mathematics — help build skills a police officer uses.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "police-officer-0-0-0-mp-w2-t2",
+                "title": "Compare the Class 11 subject sets for the UPSC route (Political Science, History, Geography) and the technical route (Physics, Chemistry, Mathematics, Computer Science), and note one subject from each that appeals to you.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "police-officer-0-0-0-mp-w2-t3",
+                "title": "Identify and list the three most important skills a police candidate needs — such as reading, reasoning, communication and physical fitness — and rate your current level in each.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "police-officer-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Practise the skills and fitness the career demands",
+            "tasks": [
+              {
+                "id": "police-officer-0-0-0-mp-w3-t1",
+                "title": "Write a clear, accurate one-page report describing a simple event you observed, practising the precise, factual report-writing style police officers use.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "police-officer-0-0-0-mp-w3-t2",
+                "title": "Solve a set of reasoning and general-knowledge practice questions at your level, and note which question types you found easiest and hardest.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "police-officer-0-0-0-mp-w3-t3",
+                "title": "Follow a safe, age-appropriate fitness routine for one week (running, walking and basic exercises) and log your daily activity, since fitness is part of every police route.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "police-officer-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect on the career and choose your next step",
+            "tasks": [
+              {
+                "id": "police-officer-0-0-0-mp-w4-t1",
+                "title": "Compare the officer routes (IPS, Sub-Inspector, CAPF) and the constable route, noting the degree needed, exams, physical standards and time for each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "police-officer-0-0-0-mp-w4-t2",
+                "title": "Write half a page on which police role appeals to you most, which subjects you would choose in Class 11, and one strength you would need to build.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "police-officer-0-0-0-mp-w4-t3",
+                "title": "Discuss the route with a parent, teacher or school counsellor, and confirm the current age, physical and educational eligibility for your state before making a decision.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

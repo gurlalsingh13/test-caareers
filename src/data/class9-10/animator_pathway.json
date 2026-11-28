@@ -1,0 +1,1138 @@
+{
+  "ani-career-0-0-0": {
+    "pathway": {
+      "careerId": "ani-career-0-0-0",
+      "title": "Animator (2D / 3D / VFX / Game)",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Multi-specialisation",
+      "category": "portfolio",
+      "categoryLabel": "Portfolio / Showreel-Based",
+      "exams": [
+        "NID DAT",
+        "UCEED",
+        "CUET-UG",
+        "Institution-specific entrance exams",
+        "Diploma admission",
+        "Lateral entry"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 3-4 years (degree) or 1-2 years (diploma)",
+      "summary": "Animators create moving images for film, TV, advertising, explainers, games and digital media. Entry is portfolio/showreel-driven through design entrances or diploma routes; no statutory licence is required.",
+      "interests": [
+        "Animator",
+        "Artist",
+        "Designer"
+      ],
+      "degrees": [
+        "B.Des Animation",
+        "B.Sc Animation",
+        "Diploma in Animation/VFX",
+        "Certificate courses"
+      ],
+      "destination": {
+        "careerId": "ani-career-0-0-0",
+        "title": "Animator (2D / 3D / VFX / Game)",
+        "icon": "🎬",
+        "category": "portfolio",
+        "categoryLabel": "Portfolio / Showreel-Based",
+        "salaries": [],
+        "timeToCareer": "About 3-4 years (degree) or 1-2 years (diploma)",
+        "detail": "An animator creates movement for 2D, 3D, VFX and games, working with drawing, software and storytelling; portfolio and showreel drive entry."
+      },
+      "class910Foundation": {
+        "title": "Class 9-10 foundation",
+        "curriculum": [
+          "Art Education builds drawing, composition and visual skills.",
+          "Computer Science / Multimedia build digital skills where offered.",
+          "Mathematics supports proportion, geometry and timing."
+        ],
+        "optionalSuggestions": [
+          "Any art, design or animation club activity.",
+          "Any skill subject (Multimedia, Web Applications, AI)."
+        ],
+        "transitionToXI": "Class XI selection happens after Class X; choose a creative/technical combination based on the kind of animation you like."
+      },
+      "pathways": [
+        {
+          "id": "ani-0-0-0-2d",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "2D Animator (Fine Arts + Multimedia route)",
+          "summary": "Fine Arts + Multimedia + Design -> NID DAT / institution exam -> B.Des / Diploma in Animation -> 2D reel",
+          "fitReason": "Fine Arts + Multimedia + Design -> NID DAT / institution exam -> B.Des / Diploma in Animation -> 2D reel",
+          "degree": "B.Des / Diploma in 2D Animation",
+          "topics": "animation principles, drawing, storytelling, software, rendering, portfolio",
+          "subjects": "English, Fine Arts / Painting, Multimedia, Design",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate to high",
+          "duration": "3-4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NID DAT",
+            "UCEED",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "NID DAT"
+          ],
+          "exam": "NID DAT",
+          "interestPresets": [
+            "Animator",
+            "Artist",
+            "Designer"
+          ],
+          "chain": [
+            "ani-0-0-0-2d-shortlist",
+            "ani-0-0-0-2d-prep",
+            "ani-0-0-0-2d-exam",
+            "ani-0-0-0-2d-degree",
+            "ani-0-0-0-2d-portfolio",
+            "ani-0-0-0-2d-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ani-0-0-0-2d-shortlist",
+              "title": "Shortlist animation programmes",
+              "stage": "shortlist",
+              "icon": "🎓",
+              "why": "Shortlist animation programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-prep",
+              "title": "Prepare for the entrance / portfolio",
+              "stage": "exam-prep",
+              "icon": "🎓",
+              "why": "Prepare for the entrance / portfolio",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-exam",
+              "title": "Appear for the entrance exam",
+              "stage": "entrance",
+              "icon": "🎓",
+              "why": "Appear for the entrance exam",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-degree",
+              "title": "Complete the animation programme",
+              "stage": "degree",
+              "icon": "🎓",
+              "why": "Complete the animation programme",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-portfolio",
+              "title": "Build a professional showreel",
+              "stage": "project",
+              "icon": "🎓",
+              "why": "Build a professional showreel",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-2d-entry",
+              "title": "Begin work in animation/VFX",
+              "stage": "entry",
+              "icon": "🎓",
+              "why": "Begin work in animation/VFX",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "ani-0-0-0-3d",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "3D Animator (Fine Arts + Multimedia + CS route)",
+          "summary": "Fine Arts + Multimedia + Computer Science -> NID DAT / UCEED -> B.Des/B.Sc 3D Animation -> 3D demo reel",
+          "fitReason": "Fine Arts + Multimedia + Computer Science -> NID DAT / UCEED -> B.Des/B.Sc 3D Animation -> 3D demo reel",
+          "degree": "B.Des / B.Sc 3D Animation",
+          "topics": "animation principles, drawing, storytelling, software, rendering, portfolio",
+          "subjects": "English, Fine Arts / Painting, Multimedia, Computer Science",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate to high",
+          "duration": "3-4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NID DAT",
+            "UCEED",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "NID DAT"
+          ],
+          "exam": "NID DAT",
+          "interestPresets": [
+            "Animator",
+            "Artist",
+            "Designer"
+          ],
+          "chain": [
+            "ani-0-0-0-3d-shortlist",
+            "ani-0-0-0-3d-prep",
+            "ani-0-0-0-3d-exam",
+            "ani-0-0-0-3d-degree",
+            "ani-0-0-0-3d-portfolio",
+            "ani-0-0-0-3d-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ani-0-0-0-3d-shortlist",
+              "title": "Shortlist animation programmes",
+              "stage": "shortlist",
+              "icon": "🎓",
+              "why": "Shortlist animation programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-prep",
+              "title": "Prepare for the entrance / portfolio",
+              "stage": "exam-prep",
+              "icon": "🎓",
+              "why": "Prepare for the entrance / portfolio",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-exam",
+              "title": "Appear for the entrance exam",
+              "stage": "entrance",
+              "icon": "🎓",
+              "why": "Appear for the entrance exam",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-degree",
+              "title": "Complete the animation programme",
+              "stage": "degree",
+              "icon": "🎓",
+              "why": "Complete the animation programme",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-portfolio",
+              "title": "Build a professional showreel",
+              "stage": "project",
+              "icon": "🎓",
+              "why": "Build a professional showreel",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-3d-entry",
+              "title": "Begin work in animation/VFX",
+              "stage": "entry",
+              "icon": "🎓",
+              "why": "Begin work in animation/VFX",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "ani-0-0-0-vfx",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "VFX Artist (Multimedia + CS + Design route)",
+          "summary": "Multimedia + Computer Science + Design -> CUET / institution exam -> B.Sc VFX -> VFX reel",
+          "fitReason": "Multimedia + Computer Science + Design -> CUET / institution exam -> B.Sc VFX -> VFX reel",
+          "degree": "B.Sc VFX & Compositing",
+          "topics": "animation principles, drawing, storytelling, software, rendering, portfolio",
+          "subjects": "English, Multimedia, Computer Science, Design",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate to high",
+          "duration": "3-4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NID DAT",
+            "UCEED",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "NID DAT"
+          ],
+          "exam": "NID DAT",
+          "interestPresets": [
+            "Animator",
+            "Artist",
+            "Designer"
+          ],
+          "chain": [
+            "ani-0-0-0-vfx-shortlist",
+            "ani-0-0-0-vfx-prep",
+            "ani-0-0-0-vfx-exam",
+            "ani-0-0-0-vfx-degree",
+            "ani-0-0-0-vfx-portfolio",
+            "ani-0-0-0-vfx-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ani-0-0-0-vfx-shortlist",
+              "title": "Shortlist animation programmes",
+              "stage": "shortlist",
+              "icon": "🎓",
+              "why": "Shortlist animation programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-prep",
+              "title": "Prepare for the entrance / portfolio",
+              "stage": "exam-prep",
+              "icon": "🎓",
+              "why": "Prepare for the entrance / portfolio",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-exam",
+              "title": "Appear for the entrance exam",
+              "stage": "entrance",
+              "icon": "🎓",
+              "why": "Appear for the entrance exam",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-degree",
+              "title": "Complete the animation programme",
+              "stage": "degree",
+              "icon": "🎓",
+              "why": "Complete the animation programme",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-portfolio",
+              "title": "Build a professional showreel",
+              "stage": "project",
+              "icon": "🎓",
+              "why": "Build a professional showreel",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-vfx-entry",
+              "title": "Begin work in animation/VFX",
+              "stage": "entry",
+              "icon": "🎓",
+              "why": "Begin work in animation/VFX",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "ani-0-0-0-game",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Game Animator (Fine Arts + Multimedia + CS + Design route)",
+          "summary": "Fine Arts + Multimedia + Computer Science + Design -> NID DAT / UCEED -> B.Des Game Design -> engine demo reel",
+          "fitReason": "Fine Arts + Multimedia + Computer Science + Design -> NID DAT / UCEED -> B.Des Game Design -> engine demo reel",
+          "degree": "B.Des / B.Sc Game Animation",
+          "topics": "animation principles, drawing, storytelling, software, rendering, portfolio",
+          "subjects": "English, Fine Arts / Painting, Multimedia, Computer Science, Design",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate to high",
+          "duration": "3-4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NID DAT",
+            "UCEED",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "NID DAT"
+          ],
+          "exam": "NID DAT",
+          "interestPresets": [
+            "Animator",
+            "Artist",
+            "Designer"
+          ],
+          "chain": [
+            "ani-0-0-0-game-shortlist",
+            "ani-0-0-0-game-prep",
+            "ani-0-0-0-game-exam",
+            "ani-0-0-0-game-degree",
+            "ani-0-0-0-game-portfolio",
+            "ani-0-0-0-game-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ani-0-0-0-game-shortlist",
+              "title": "Shortlist animation programmes",
+              "stage": "shortlist",
+              "icon": "🎓",
+              "why": "Shortlist animation programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-prep",
+              "title": "Prepare for the entrance / portfolio",
+              "stage": "exam-prep",
+              "icon": "🎓",
+              "why": "Prepare for the entrance / portfolio",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-exam",
+              "title": "Appear for the entrance exam",
+              "stage": "entrance",
+              "icon": "🎓",
+              "why": "Appear for the entrance exam",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-degree",
+              "title": "Complete the animation programme",
+              "stage": "degree",
+              "icon": "🎓",
+              "why": "Complete the animation programme",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-portfolio",
+              "title": "Build a professional showreel",
+              "stage": "project",
+              "icon": "🎓",
+              "why": "Build a professional showreel",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "ani-0-0-0-game-entry",
+              "title": "Begin work in animation/VFX",
+              "stage": "entry",
+              "icon": "🎓",
+              "why": "Begin work in animation/VFX",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "ani-start",
+        "nodes": [
+          {
+            "id": "ani-start",
+            "title": "Currently in Class 9 or 10",
+            "stage": "start",
+            "icon": "🚪",
+            "why": "Currently in Class 9 or 10",
+            "time": "1-2 years",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-class10",
+            "title": "Complete Class 10 board examinations",
+            "stage": "board",
+            "icon": "📝",
+            "why": "Complete Class 10 board examinations",
+            "time": "1-2 years",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-subject-choice",
+            "title": "Choose a Class 11 combination that suits animation",
+            "stage": "subject-choice",
+            "icon": "🎨",
+            "why": "Choose a Class 11 combination that suits animation",
+            "time": "1-2 years",
+            "cost": "School fees vary",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Fine Arts + Multimedia + Design",
+                "subjects": [
+                  "English",
+                  "Fine Arts / Painting",
+                  "Multimedia",
+                  "Design",
+                  "Economics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Fine Arts / Painting",
+                  "Multimedia",
+                  "Design"
+                ],
+                "optional": [
+                  "Economics"
+                ],
+                "reason": "Builds the drawing and digital skills animation entrance exams assess."
+              },
+              {
+                "label": "Route B — Fine Arts + Multimedia + Computer Science",
+                "subjects": [
+                  "English",
+                  "Fine Arts / Painting",
+                  "Multimedia",
+                  "Computer Science",
+                  "Economics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Fine Arts / Painting",
+                  "Multimedia",
+                  "Computer Science"
+                ],
+                "optional": [
+                  "Economics"
+                ],
+                "reason": "Adds computing for technical art and game work."
+              },
+              {
+                "label": "Route C — Multimedia + Computer Science + Design",
+                "subjects": [
+                  "English",
+                  "Multimedia",
+                  "Computer Science",
+                  "Design",
+                  "Economics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Multimedia",
+                  "Computer Science",
+                  "Design"
+                ],
+                "optional": [
+                  "Economics"
+                ],
+                "reason": "Supports digital/VFX and engine pipelines."
+              },
+              {
+                "label": "Route D — Any stream (diploma route)",
+                "subjects": [
+                  "English",
+                  "Any compatible electives"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Multimedia"
+                ],
+                "optional": [
+                  "Design",
+                  "Computer Science"
+                ],
+                "reason": "Diploma and certificate routes are open to any stream."
+              }
+            ]
+          },
+          {
+            "id": "ani-class11",
+            "title": "Complete Class 11 with the selected subjects",
+            "stage": "school",
+            "icon": "🎨",
+            "why": "Complete Class 11 with the selected subjects",
+            "time": "1-2 years",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-class12",
+            "title": "Complete Class 12 and board examinations",
+            "stage": "school",
+            "icon": "🎨",
+            "why": "Complete Class 12 and board examinations",
+            "time": "1-2 years",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-shortlist",
+            "title": "Shortlist animation programmes",
+            "stage": "shortlist",
+            "icon": "🎓",
+            "why": "Shortlist animation programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-prep",
+            "title": "Prepare for the entrance / portfolio",
+            "stage": "exam-prep",
+            "icon": "🎓",
+            "why": "Prepare for the entrance / portfolio",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-exam",
+            "title": "Appear for the entrance exam",
+            "stage": "entrance",
+            "icon": "🎓",
+            "why": "Appear for the entrance exam",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-degree",
+            "title": "Complete the animation programme",
+            "stage": "degree",
+            "icon": "🎓",
+            "why": "Complete the animation programme",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-portfolio",
+            "title": "Build a professional showreel",
+            "stage": "project",
+            "icon": "🎓",
+            "why": "Build a professional showreel",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-2d-entry",
+            "title": "Begin work in animation/VFX",
+            "stage": "entry",
+            "icon": "🎓",
+            "why": "Begin work in animation/VFX",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-shortlist",
+            "title": "Shortlist animation programmes",
+            "stage": "shortlist",
+            "icon": "🎓",
+            "why": "Shortlist animation programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-prep",
+            "title": "Prepare for the entrance / portfolio",
+            "stage": "exam-prep",
+            "icon": "🎓",
+            "why": "Prepare for the entrance / portfolio",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-exam",
+            "title": "Appear for the entrance exam",
+            "stage": "entrance",
+            "icon": "🎓",
+            "why": "Appear for the entrance exam",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-degree",
+            "title": "Complete the animation programme",
+            "stage": "degree",
+            "icon": "🎓",
+            "why": "Complete the animation programme",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-portfolio",
+            "title": "Build a professional showreel",
+            "stage": "project",
+            "icon": "🎓",
+            "why": "Build a professional showreel",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-3d-entry",
+            "title": "Begin work in animation/VFX",
+            "stage": "entry",
+            "icon": "🎓",
+            "why": "Begin work in animation/VFX",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-shortlist",
+            "title": "Shortlist animation programmes",
+            "stage": "shortlist",
+            "icon": "🎓",
+            "why": "Shortlist animation programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-prep",
+            "title": "Prepare for the entrance / portfolio",
+            "stage": "exam-prep",
+            "icon": "🎓",
+            "why": "Prepare for the entrance / portfolio",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-exam",
+            "title": "Appear for the entrance exam",
+            "stage": "entrance",
+            "icon": "🎓",
+            "why": "Appear for the entrance exam",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-degree",
+            "title": "Complete the animation programme",
+            "stage": "degree",
+            "icon": "🎓",
+            "why": "Complete the animation programme",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-portfolio",
+            "title": "Build a professional showreel",
+            "stage": "project",
+            "icon": "🎓",
+            "why": "Build a professional showreel",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-vfx-entry",
+            "title": "Begin work in animation/VFX",
+            "stage": "entry",
+            "icon": "🎓",
+            "why": "Begin work in animation/VFX",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-shortlist",
+            "title": "Shortlist animation programmes",
+            "stage": "shortlist",
+            "icon": "🎓",
+            "why": "Shortlist animation programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-prep",
+            "title": "Prepare for the entrance / portfolio",
+            "stage": "exam-prep",
+            "icon": "🎓",
+            "why": "Prepare for the entrance / portfolio",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-exam",
+            "title": "Appear for the entrance exam",
+            "stage": "entrance",
+            "icon": "🎓",
+            "why": "Appear for the entrance exam",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-degree",
+            "title": "Complete the animation programme",
+            "stage": "degree",
+            "icon": "🎓",
+            "why": "Complete the animation programme",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-portfolio",
+            "title": "Build a professional showreel",
+            "stage": "project",
+            "icon": "🎓",
+            "why": "Build a professional showreel",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "ani-0-0-0-game-entry",
+            "title": "Begin work in animation/VFX",
+            "stage": "entry",
+            "icon": "🎓",
+            "why": "Begin work in animation/VFX",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "ani-start",
+            "to": "ani-class10",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-class10",
+            "to": "ani-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-subject-choice",
+            "to": "ani-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-class11",
+            "to": "ani-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "ani-class12",
+            "to": "ani-0-0-0-2d-shortlist",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-shortlist",
+            "to": "ani-0-0-0-2d-prep",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-prep",
+            "to": "ani-0-0-0-2d-exam",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-exam",
+            "to": "ani-0-0-0-2d-degree",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-degree",
+            "to": "ani-0-0-0-2d-portfolio",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-0-0-0-2d-portfolio",
+            "to": "ani-0-0-0-2d-entry",
+            "pathway": "ani-0-0-0-2d"
+          },
+          {
+            "from": "ani-class12",
+            "to": "ani-0-0-0-3d-shortlist",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-shortlist",
+            "to": "ani-0-0-0-3d-prep",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-prep",
+            "to": "ani-0-0-0-3d-exam",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-exam",
+            "to": "ani-0-0-0-3d-degree",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-degree",
+            "to": "ani-0-0-0-3d-portfolio",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-0-0-0-3d-portfolio",
+            "to": "ani-0-0-0-3d-entry",
+            "pathway": "ani-0-0-0-3d"
+          },
+          {
+            "from": "ani-class12",
+            "to": "ani-0-0-0-vfx-shortlist",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-shortlist",
+            "to": "ani-0-0-0-vfx-prep",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-prep",
+            "to": "ani-0-0-0-vfx-exam",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-exam",
+            "to": "ani-0-0-0-vfx-degree",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-degree",
+            "to": "ani-0-0-0-vfx-portfolio",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-0-0-0-vfx-portfolio",
+            "to": "ani-0-0-0-vfx-entry",
+            "pathway": "ani-0-0-0-vfx"
+          },
+          {
+            "from": "ani-class12",
+            "to": "ani-0-0-0-game-shortlist",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-shortlist",
+            "to": "ani-0-0-0-game-prep",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-prep",
+            "to": "ani-0-0-0-game-exam",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-exam",
+            "to": "ani-0-0-0-game-degree",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-degree",
+            "to": "ani-0-0-0-game-portfolio",
+            "pathway": "ani-0-0-0-game"
+          },
+          {
+            "from": "ani-0-0-0-game-portfolio",
+            "to": "ani-0-0-0-game-entry",
+            "pathway": "ani-0-0-0-game"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "ani-career-0-0-0": {
+        "subjects": "Fine Arts, Multimedia, Design, Computer Science",
+        "subjectIds": [
+          "SUB_FINE_ARTS",
+          "SUB_MULTIMEDIA",
+          "SUB_DESIGN",
+          "SUB_CS"
+        ],
+        "recommendedIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_WEB_APPS"
+        ],
+        "id": "catalogue:ani-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "ani-career-0-0-0",
+        "careerTitle": "Animator (2D / 3D / VFX / Game)",
+        "careerKey": "animator",
+        "goalKey": "catalogue:ani-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore different kinds of animation, draw and animate a short sequence, and finish four weeks with a clearer view of subjects and routes.",
+        "shortTermGoals": [
+          {
+            "id": "ani-mp-goal-1",
+            "title": "Complete all four weeks and create an animation exploration portfolio.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "ani-mp-w1",
+            "week": 1,
+            "goal": "Discover animation",
+            "tasks": [
+              {
+                "id": "ani-mp-w1-t1",
+                "title": "Watch two animated scenes and write how movement and timing create feeling.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "ani-mp-w1-t2",
+                "title": "List four animation types (2D, 3D, VFX, game) and one sentence each.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "ani-mp-w1-t3",
+                "title": "Interview or read about an animator and note three skills.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "ani-mp-w2",
+            "week": 2,
+            "goal": "Build foundations",
+            "tasks": [
+              {
+                "id": "ani-mp-w2-t1",
+                "title": "Draw the same character three times from different angles.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "ani-mp-w2-t2",
+                "title": "Compare Class 11-12 Fine Arts, Multimedia, Design, Computer Science in a table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "ani-mp-w2-t3",
+                "title": "Sketch five poses of one character showing motion.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "ani-mp-w3",
+            "week": 3,
+            "goal": "Try animation",
+            "tasks": [
+              {
+                "id": "ani-mp-w3-t1",
+                "title": "Make a 10-frame flipbook of a bouncing ball.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "ani-mp-w3-t2",
+                "title": "Create a simple 2D walk cycle sketch.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "ani-mp-w3-t3",
+                "title": "Record both with a phone and note what improved.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "ani-mp-w4",
+            "week": 4,
+            "goal": "Compare routes",
+            "tasks": [
+              {
+                "id": "ani-mp-w4-t1",
+                "title": "Make a table comparing degree and diploma animation routes.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "ani-mp-w4-t2",
+                "title": "Open NID/UCEED source and write eligibility notes.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "ani-mp-w4-t3",
+                "title": "Write half page on preferences and discuss subject choices.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

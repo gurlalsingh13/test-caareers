@@ -1,0 +1,3986 @@
+{
+  "jrn-career-0-0-0": {
+    "pathway": {
+      "careerId": "jrn-career-0-0-0",
+      "title": "Print / Digital Reporter",
+      "family": "Humanities & Media",
+      "specialization": "Newspaper, Magazine & Online News Reporting",
+      "category": "open",
+      "categoryLabel": "Open / Degree & Portfolio Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions",
+        "Institution-specific entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "A BA Journalism/Mass Communication (3 years) is common; entry is degree-, internship- and clip-portfolio driven. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A print or digital reporter researches and writes factual news and feature stories for newspapers, magazines and news websites. There is no statutory licence, but accuracy and ethics standards apply. A journalism degree or a humanities degree, plus reporting internships and a published clip portfolio, drives entry; some institutes run their own entrance tests.",
+      "interests": [
+        "Writer",
+        "Scientist / Researcher",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA Journalism / Mass Communication",
+        "BA English / Political Science / History",
+        "MA Mass Communication (optional)"
+      ],
+      "destination": {
+        "careerId": "jrn-career-0-0-0",
+        "title": "Print / Digital Reporter",
+        "icon": "🗞️",
+        "category": "open",
+        "categoryLabel": "Open / Degree & Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "Degree common; internship- and clip-driven",
+        "detail": "A print or digital reporter writes verified news and features for newspapers, magazines and websites. No statutory licence is required; accuracy, ethics and a clip portfolio define entry."
+      },
+      "pathways": [
+        {
+          "id": "jrn-career-0-0-0-jmc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities/Media → CUET-UG or institute entrance → BA Journalism/Mass Communication → reporting internship & clips → Print/Digital Reporter",
+          "summary": "The recommended route: study humanities or media subjects, enter a journalism degree, build a clip portfolio through internships, then enter the profession.",
+          "fitReason": "A journalism degree provides reporting craft, media law and ethics; no statutory licence is required.",
+          "degree": "BA Journalism / Mass Communication",
+          "topics": "news writing, reporting and interviewing, feature writing, media law and ethics, fact-checking, digital publishing",
+          "subjects": "English, Mass Media Studies, Political Science, History, Economics",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_ECONOMICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_SOCIOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "3 years for BA",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Scientist / Researcher",
+            "Business owner"
+          ],
+          "chain": [
+            "jrn-career-0-0-0-jmc-shortlist",
+            "jrn-career-0-0-0-jmc-prep",
+            "jrn-career-0-0-0-jmc-exam",
+            "jrn-career-0-0-0-jmc-degree",
+            "jrn-career-0-0-0-jmc-internship",
+            "jrn-career-0-0-0-jmc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "jrn-career-0-0-0-jmc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist journalism/mass communication programmes",
+              "why": "Compare universities admitting via CUET-UG, own tests or Class 12 merit, and note any institute-specific entrance exams.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-0-jmc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the institute entrance test",
+              "why": "Prepare domain subjects, build general awareness, and start practising news writing.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-0-jmc-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the institute entrance process",
+              "why": "Admission varies by institution; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "jrn-career-0-0-0-jmc-degree",
+              "stage": "degree",
+              "title": "Complete a BA Journalism/Mass Communication",
+              "why": "Study news and feature writing, reporting, media law and ethics, and digital publishing.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-0-jmc-internship",
+              "stage": "experience",
+              "title": "Complete reporting internships and build clips",
+              "why": "Work under senior reporters at newspapers, magazines or news websites to produce published work and a clip portfolio.",
+              "icon": "🏭",
+              "time": "Weeks to months during the degree",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-0-jmc-entry",
+              "stage": "entry",
+              "title": "Begin work as a print/digital reporter",
+              "why": "Start as a staff reporter or digital news writer at print or web outlets; no statutory licence required.",
+              "icon": "🗞️",
+              "time": "After degree",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Report facts accurately and fairly."
+        }
+      ],
+      "graph": {
+        "start": "jrn-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "jrn-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For reporting, English and Languages matter most, with Social Science (what is happening and why) and curiosity.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-explore",
+            "stage": "exploration",
+            "title": "Explore news, writing and asking good questions",
+            "why": "Read a children's newspaper or news site with a parent, practise writing short news stories about school events, and ask 'who, what, where, when, why and how'. Interview only family members, teachers or classmates who agree, never approach strangers, and do not share anything online without a parent's approval. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Languages, Social Science and Science build writing, research and analytical skills. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports reporting",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. English Core (301) is the fixed first language. Humanities or media combinations (Mass Media Studies, Political Science, History, Economics) support reporting. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "jrn-career-0-0-0-combo-a",
+                "label": "Route A — English + Mass Media Studies + Political Science + History",
+                "subjects": [
+                  "English",
+                  "Mass Media Studies",
+                  "Political Science",
+                  "History",
+                  "Economics"
+                ],
+                "subjectIds": [
+                  "SUB_MASS_MEDIA",
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_HISTORY",
+                  "SUB_ECONOMICS"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "835",
+                  "028",
+                  "027",
+                  "030"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Political Science",
+                    "subjectId": "SUB_POLITICAL_SCIENCE",
+                    "cbseCode": "028",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "History",
+                    "subjectId": "SUB_HISTORY",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Political Science",
+                  "Mass Media Studies"
+                ],
+                "recommendedIds": [
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_MASS_MEDIA"
+                ],
+                "optional": [
+                  "History",
+                  "Economics"
+                ],
+                "optionalIds": [
+                  "SUB_HISTORY",
+                  "SUB_ECONOMICS"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "jrn-career-0-0-0-jmc"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Institution-specific entrance exams"
+                ],
+                "enablesCourses": [
+                  "BA Journalism / Mass Communication",
+                  "BA Political Science / History"
+                ],
+                "reason": "Provides political, historical and economic context plus media exposure essential to reporting.",
+                "restrictions": "Skill-subject limits apply; availability depends on the board and school.",
+                "verification": "Confirm school availability of Mass Media Studies (835)."
+              }
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build writing, research and current-affairs foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-jmc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist journalism programmes",
+            "why": "Compare CUET-UG, own tests or merit admission.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-jmc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the institute entrance test",
+            "why": "Prepare domain subjects and build general awareness.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-jmc-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the institute entrance process",
+            "why": "Admission varies by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-0-jmc-degree",
+            "stage": "degree",
+            "title": "Complete a BA Journalism/Mass Communication",
+            "why": "Study news and feature writing, reporting, media law and ethics.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-jmc-internship",
+            "stage": "experience",
+            "title": "Complete reporting internships and build clips",
+            "why": "Produce published work under senior reporters.",
+            "icon": "🏭",
+            "time": "Weeks to months during the degree",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-0-jmc-entry",
+            "stage": "entry",
+            "title": "Begin work as a print/digital reporter",
+            "why": "Start as a staff reporter or digital news writer; no statutory licence required.",
+            "icon": "🗞️",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "jrn-career-0-0-0-class9-foundation",
+            "to": "jrn-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-0-class10-boards",
+            "to": "jrn-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-0-subject-choice",
+            "to": "jrn-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-0-class11",
+            "to": "jrn-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-0-class12",
+            "to": "jrn-career-0-0-0-jmc-shortlist",
+            "pathway": "jrn-career-0-0-0-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-0-jmc-shortlist",
+            "to": "jrn-career-0-0-0-jmc-prep",
+            "pathway": "jrn-career-0-0-0-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-0-jmc-prep",
+            "to": "jrn-career-0-0-0-jmc-exam",
+            "pathway": "jrn-career-0-0-0-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-0-jmc-exam",
+            "to": "jrn-career-0-0-0-jmc-degree",
+            "pathway": "jrn-career-0-0-0-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-0-jmc-degree",
+            "to": "jrn-career-0-0-0-jmc-internship",
+            "pathway": "jrn-career-0-0-0-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-0-jmc-internship",
+            "to": "jrn-career-0-0-0-jmc-entry",
+            "pathway": "jrn-career-0-0-0-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-0-start",
+            "to": "jrn-career-0-0-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-0-middle-foundation",
+            "to": "jrn-career-0-0-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-0-explore",
+            "to": "jrn-career-0-0-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-0-class8-reflect",
+            "to": "jrn-career-0-0-0-class9-foundation",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "English and Languages: reading, writing and speaking clearly.",
+          "Social Science: civics, history and geography give context to news.",
+          "Mathematics: reading numbers, graphs and percentages.",
+          "Computer skills (where offered): using tools to write and present."
+        ],
+        "optionalSuggestions": [
+          "Write a short report on a school event.",
+          "Read the children's section of a newspaper daily.",
+          "Join a school magazine or writing club."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Journalism programmes are generally open to several streams; verify each programme's and entrance exam's rules in Class 11-12."
+      }
+    },
+    "microPath": {
+      "jrn-career-0-0-0": {
+        "subjects": "English, Mass Media Studies, Political Science, History, Economics",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_POLITICAL_SCIENCE",
+          "SUB_HISTORY",
+          "SUB_ECONOMICS"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY",
+          "SUB_SOCIOLOGY"
+        ],
+        "id": "catalogue:jrn-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "jrn-career-0-0-0",
+        "careerTitle": "Print / Digital Reporter",
+        "careerKey": "print digital reporter",
+        "goalKey": "catalogue:jrn-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what print and digital reporters do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "jrn-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a news report, a headline page and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "jrn-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what print and digital reporters do",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-0-mp-w1-t1",
+                "title": "Write what a reporter does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-0-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of a reporter and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-0-mp-w1-t3",
+                "title": "Write the 5 W's and 1 H (who, what, where, when, why, how) of a news story.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-0-mp-w2-t1",
+                "title": "Match four subjects (English, Social Science, Maths, Computer) to one reporting task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-0-mp-w2-t2",
+                "title": "Read a short news story and mark the 5 W's in it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-0-mp-w2-t3",
+                "title": "Write three headlines for one event and choose the clearest.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try a small reporting activity",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-0-mp-w3-t1",
+                "title": "Interview a family member or teacher (with permission) about an event and write down their answers carefully.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-0-mp-w3-t2",
+                "title": "Write a 150-word news story about it with a headline.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-0-mp-w3-t3",
+                "title": "Ask someone to check the facts and correct anything wrong.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-0-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-0-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → journalism or mass media programme → reporter. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-0-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  },
+  "jrn-career-0-0-1": {
+    "pathway": {
+      "careerId": "jrn-career-0-0-1",
+      "title": "Broadcast News Reporter",
+      "family": "Humanities & Media",
+      "specialization": "Television & Radio News Reporting",
+      "category": "open",
+      "categoryLabel": "Open / Degree & Portfolio Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions",
+        "Institution-specific entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "A BA Journalism/Mass Communication (3 years) is common; entry is degree-, internship- and demo-reel driven. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A broadcast news reporter researches, writes and presents news reports for television, radio or digital streaming. There is no statutory licence, but accuracy, ethics and on-air standards apply. A journalism/mass communication degree plus broadcast internships and a demo reel of on-camera or audio work drive entry; some institutes run their own entrance tests.",
+      "interests": [
+        "Writer",
+        "Artist / Creator",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA Journalism / Mass Communication",
+        "BA English / BA Psychology",
+        "MA Mass Communication (optional)"
+      ],
+      "destination": {
+        "careerId": "jrn-career-0-0-1",
+        "title": "Broadcast News Reporter",
+        "icon": "📺",
+        "category": "open",
+        "categoryLabel": "Open / Degree & Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "Degree common; internship- and demo-reel driven",
+        "detail": "A broadcast reporter researches, writes and presents news for TV, radio or streaming. No statutory licence is required; accuracy, on-air delivery and a demo reel define entry."
+      },
+      "pathways": [
+        {
+          "id": "jrn-career-0-0-1-jmc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities/Media → CUET-UG or institute entrance → BA Journalism/Mass Communication → broadcast internship & demo reel → Broadcast News Reporter",
+          "summary": "The recommended route: study humanities or media subjects, enter a journalism degree, build on-air experience through internships and a demo reel, then enter the profession.",
+          "fitReason": "A journalism degree provides broadcast writing, media law and ethics; no statutory licence is required.",
+          "degree": "BA Journalism / Mass Communication",
+          "topics": "scriptwriting for broadcast, voice and on-camera delivery, interviewing, live reporting, production basics, media law and ethics",
+          "subjects": "English, Mass Media Studies, Psychology, Political Science, Multimedia",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_PSYCHOLOGY",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_MULTIMEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_HISTORY",
+            "SUB_SOCIOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "3 years for BA",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "jrn-career-0-0-1-jmc-shortlist",
+            "jrn-career-0-0-1-jmc-prep",
+            "jrn-career-0-0-1-jmc-exam",
+            "jrn-career-0-0-1-jmc-degree",
+            "jrn-career-0-0-1-jmc-internship",
+            "jrn-career-0-0-1-jmc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "jrn-career-0-0-1-jmc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist broadcast journalism programmes",
+              "why": "Compare universities admitting via CUET-UG, own tests or merit, and check for broadcast/media facilities.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-1-jmc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the institute entrance test",
+              "why": "Prepare domain subjects, build general awareness, and practise speaking clearly on camera or into a device.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-1-jmc-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the institute entrance process",
+              "why": "Admission varies by institution; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "jrn-career-0-0-1-jmc-degree",
+              "stage": "degree",
+              "title": "Complete a BA Journalism/Mass Communication",
+              "why": "Study broadcast scriptwriting, delivery, interviewing, production and media law and ethics.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-1-jmc-internship",
+              "stage": "experience",
+              "title": "Complete broadcast internships and build a demo reel",
+              "why": "Work under senior reporters and producers at TV or radio stations, and compile a short demo reel of your on-air or audio work.",
+              "icon": "🏭",
+              "time": "Weeks to months during the degree",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-1-jmc-entry",
+              "stage": "entry",
+              "title": "Begin work as a broadcast news reporter",
+              "why": "Start as a correspondent, field reporter or radio/podcast reporter; no statutory licence required.",
+              "icon": "📺",
+              "time": "After degree",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Speak clearly, listen well and stay calm."
+        }
+      ],
+      "graph": {
+        "start": "jrn-career-0-0-1-start",
+        "nodes": [
+          {
+            "id": "jrn-career-0-0-1-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For broadcast reporting, English and Languages (speaking clearly), Social Science and confidence matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-explore",
+            "stage": "exploration",
+            "title": "Explore news presenting, speaking and listening",
+            "why": "Watch news bulletins with a parent, practise reading aloud clearly, and make pretend news bulletins with family. Record only with consent and keep recordings private. Interview only family members, teachers or classmates who agree, never approach strangers, and do not share anything online without a parent's approval. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Languages, Social Science and Art build communication and storytelling. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports broadcast reporting",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. English Core (301) is the fixed first language. Media or humanities combinations (Mass Media Studies, Multimedia, Psychology, Political Science) support broadcast work. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "jrn-career-0-0-1-combo-a",
+                "label": "Route A — English + Mass Media Studies + Multimedia + Psychology",
+                "subjects": [
+                  "English",
+                  "Mass Media Studies",
+                  "Multimedia",
+                  "Psychology",
+                  "Political Science"
+                ],
+                "subjectIds": [
+                  "SUB_MASS_MEDIA",
+                  "SUB_MULTIMEDIA",
+                  "SUB_PSYCHOLOGY",
+                  "SUB_POLITICAL_SCIENCE"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "835",
+                  "821",
+                  "037",
+                  "028"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Multimedia",
+                    "subjectId": "SUB_MULTIMEDIA",
+                    "cbseCode": "821",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Psychology",
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Political Science",
+                    "subjectId": "SUB_POLITICAL_SCIENCE",
+                    "cbseCode": "028",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Mass Media Studies",
+                  "Multimedia"
+                ],
+                "recommendedIds": [
+                  "SUB_MASS_MEDIA",
+                  "SUB_MULTIMEDIA"
+                ],
+                "optional": [
+                  "Psychology",
+                  "Political Science"
+                ],
+                "optionalIds": [
+                  "SUB_PSYCHOLOGY",
+                  "SUB_POLITICAL_SCIENCE"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "jrn-career-0-0-1-jmc"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Institution-specific entrance exams"
+                ],
+                "enablesCourses": [
+                  "BA Journalism / Mass Communication"
+                ],
+                "reason": "Media and multimedia skills support broadcast production and presentation.",
+                "restrictions": "Skill-subject limits apply; availability depends on the board and school.",
+                "verification": "Confirm school availability of Mass Media Studies (835) and Multimedia (821)."
+              }
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-1-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build communication, research and media foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-jmc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist broadcast journalism programmes",
+            "why": "Compare CUET-UG, own tests or merit admission.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-jmc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the institute entrance test",
+            "why": "Prepare domain subjects and practise on-camera or audio delivery.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-jmc-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the institute entrance process",
+            "why": "Admission varies by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-1-jmc-degree",
+            "stage": "degree",
+            "title": "Complete a BA Journalism/Mass Communication",
+            "why": "Study broadcast scriptwriting, delivery, production and media ethics.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-jmc-internship",
+            "stage": "experience",
+            "title": "Complete broadcast internships and build a demo reel",
+            "why": "Work under senior reporters and compile a demo reel of on-air or audio work.",
+            "icon": "🏭",
+            "time": "Weeks to months during the degree",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-1-jmc-entry",
+            "stage": "entry",
+            "title": "Begin work as a broadcast news reporter",
+            "why": "Start as a correspondent, field reporter or radio/podcast reporter; no statutory licence required.",
+            "icon": "📺",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "jrn-career-0-0-1-class9-foundation",
+            "to": "jrn-career-0-0-1-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-1-class10-boards",
+            "to": "jrn-career-0-0-1-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-1-subject-choice",
+            "to": "jrn-career-0-0-1-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-1-class11",
+            "to": "jrn-career-0-0-1-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-1-class12",
+            "to": "jrn-career-0-0-1-jmc-shortlist",
+            "pathway": "jrn-career-0-0-1-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-1-jmc-shortlist",
+            "to": "jrn-career-0-0-1-jmc-prep",
+            "pathway": "jrn-career-0-0-1-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-1-jmc-prep",
+            "to": "jrn-career-0-0-1-jmc-exam",
+            "pathway": "jrn-career-0-0-1-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-1-jmc-exam",
+            "to": "jrn-career-0-0-1-jmc-degree",
+            "pathway": "jrn-career-0-0-1-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-1-jmc-degree",
+            "to": "jrn-career-0-0-1-jmc-internship",
+            "pathway": "jrn-career-0-0-1-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-1-jmc-internship",
+            "to": "jrn-career-0-0-1-jmc-entry",
+            "pathway": "jrn-career-0-0-1-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-1-start",
+            "to": "jrn-career-0-0-1-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-1-middle-foundation",
+            "to": "jrn-career-0-0-1-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-1-explore",
+            "to": "jrn-career-0-0-1-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-1-class8-reflect",
+            "to": "jrn-career-0-0-1-class9-foundation",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "English and Languages: reading, writing and speaking clearly.",
+          "Social Science: civics, history and geography give context to news.",
+          "Mathematics: reading numbers, graphs and percentages.",
+          "Computer skills (where offered): using tools to write and present."
+        ],
+        "optionalSuggestions": [
+          "Practise reading a paragraph aloud.",
+          "Present a pretend news bulletin.",
+          "Join a school debate or speaking club."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Journalism programmes are generally open to several streams; verify each programme's and entrance exam's rules in Class 11-12."
+      }
+    },
+    "microPath": {
+      "jrn-career-0-0-1": {
+        "subjects": "English, Mass Media Studies, Multimedia, Psychology, Political Science",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_MULTIMEDIA",
+          "SUB_PSYCHOLOGY",
+          "SUB_POLITICAL_SCIENCE"
+        ],
+        "recommendedIds": [
+          "SUB_SOCIOLOGY",
+          "SUB_HISTORY"
+        ],
+        "id": "catalogue:jrn-career-0-0-1:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "jrn-career-0-0-1",
+        "careerTitle": "Broadcast News Reporter",
+        "careerKey": "broadcast news reporter",
+        "goalKey": "catalogue:jrn-career-0-0-1",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what broadcast news reporters do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "jrn-career-0-0-1-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a bulletin script, a speaking log and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "jrn-career-0-0-1-mp-w1",
+            "week": 1,
+            "goal": "Discover what broadcast news reporters do",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-1-mp-w1-t1",
+                "title": "Write what a broadcast reporter does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-1-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of a TV or radio reporter and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-1-mp-w1-t3",
+                "title": "List three differences between a newspaper story and a TV news report.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-1-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-1-mp-w2-t1",
+                "title": "Match four subjects (English, Languages, Social Science, Computer) to one broadcast task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-1-mp-w2-t2",
+                "title": "Practise reading a news paragraph aloud and note where you paused.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-1-mp-w2-t3",
+                "title": "Write a 30-second news script with a headline and two facts.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-1-mp-w3",
+            "week": 3,
+            "goal": "Try a pretend bulletin",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-1-mp-w3-t1",
+                "title": "Record a 1-minute pretend bulletin on a phone with family consent.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-1-mp-w3-t2",
+                "title": "Play it back and note one thing that was clear and one to improve.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-1-mp-w3-t3",
+                "title": "Record it again and compare.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-1-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-1-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-1-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → journalism or mass media programme → broadcast reporter. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-1-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  },
+  "jrn-career-0-0-2": {
+    "pathway": {
+      "careerId": "jrn-career-0-0-2",
+      "title": "Investigative Journalist",
+      "family": "Humanities & Media",
+      "specialization": "Investigative & Long-form Reporting",
+      "category": "open",
+      "categoryLabel": "Open / Degree & Portfolio Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions",
+        "Institution-specific entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "A degree (3–4 years) is common but not mandatory; entry is portfolio-, internship- and byline-driven, with deep research skills. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "An investigative journalist works on in-depth stories that uncover matters of public interest, using documents, data, sources and long research cycles. There is no statutory licence; accuracy, verification and ethics are central. A degree in journalism, law, economics or political science plus reporting experience, a strong clip portfolio and specialised research skills drive entry.",
+      "interests": [
+        "Writer",
+        "Scientist / Researcher",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA Journalism / Mass Communication",
+        "BA/BA Hons Economics / Political Science / Law (LLB)",
+        "MA in Journalism / Media (optional)"
+      ],
+      "destination": {
+        "careerId": "jrn-career-0-0-2",
+        "title": "Investigative Journalist",
+        "icon": "🔍",
+        "category": "open",
+        "categoryLabel": "Open / Degree & Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "Degree common; portfolio- and byline-driven",
+        "detail": "An investigative journalist produces in-depth, verified stories in the public interest. No statutory licence is required; verification, ethics and a strong clip portfolio define entry."
+      },
+      "pathways": [
+        {
+          "id": "jrn-career-0-0-2-jmc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities/Commerce → CUET-UG or institute entrance → BA/BA Hons (Journalism, Economics, Political Science or Law) → long-form reporting clips → Investigative Journalist",
+          "summary": "The recommended route: study a journalism, economics, political science or law degree, develop deep research and verification skills, build long-form clips, then enter the profession.",
+          "fitReason": "Investigative work rewards research, legal and economic literacy plus reporting craft; a journalism, economics, political science or law degree provides these. No statutory licence is required.",
+          "degree": "BA Journalism / BA Economics / BA Political Science / LLB",
+          "topics": "long-form reporting, source and document work, verification and fact-checking, media law, data analysis, ethics",
+          "subjects": "English, Economics, Political Science, History, Legal Studies",
+          "subjectIds": [
+            "SUB_ECONOMICS",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_LEGAL_STUDIES"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_SOCIOLOGY",
+            "SUB_PSYCHOLOGY"
+          ],
+          "difficulty": "high",
+          "duration": "3 years for BA; 5 years for integrated LLB",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Scientist / Researcher",
+            "Business owner"
+          ],
+          "chain": [
+            "jrn-career-0-0-2-jmc-shortlist",
+            "jrn-career-0-0-2-jmc-prep",
+            "jrn-career-0-0-2-jmc-exam",
+            "jrn-career-0-0-2-jmc-degree",
+            "jrn-career-0-0-2-jmc-clips",
+            "jrn-career-0-0-2-jmc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "jrn-career-0-0-2-jmc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist journalism, economics, political science or law programmes",
+              "why": "Choose a degree that builds research, legal and economic literacy; compare CUET-UG, own tests or merit admission.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-2-jmc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the institute entrance test",
+              "why": "Prepare domain subjects and build general awareness and analytical reading.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-2-jmc-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the institute entrance process",
+              "why": "Admission varies by institution; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "jrn-career-0-0-2-jmc-degree",
+              "stage": "degree",
+              "title": "Complete a BA/BA Hons or LLB relevant to investigation",
+              "why": "Study research methods, media law, economics or political institutions; take journalism electives where offered.",
+              "icon": "🎓",
+              "time": "3–5 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-2-jmc-clips",
+              "stage": "project",
+              "title": "Produce long-form and investigative clips",
+              "why": "Write in-depth pieces, practise source and document verification, and publish or submit work to build a strong clip portfolio.",
+              "icon": "🛠️",
+              "time": "Throughout the degree and after",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-2-jmc-entry",
+              "stage": "entry",
+              "title": "Begin work as an investigative journalist",
+              "why": "Join a newsroom's investigations or long-form desk, or freelance on in-depth pieces; no statutory licence required.",
+              "icon": "🔍",
+              "time": "After degree",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Check facts carefully and stay fair. Investigating is about evidence, not accusing people."
+        }
+      ],
+      "graph": {
+        "start": "jrn-career-0-0-2-start",
+        "nodes": [
+          {
+            "id": "jrn-career-0-0-2-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For investigative reporting, English, Social Science (how institutions work), careful checking and patience matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-explore",
+            "stage": "exploration",
+            "title": "Explore how to check facts and find reliable sources",
+            "why": "Practise telling reliable from unreliable information, ask questions about claims you read, and solve fun research puzzles. Never investigate real people or private matters, and do not use this to snoop on anyone. Interview only family members, teachers or classmates who agree, never approach strangers, and do not share anything online without a parent's approval. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Social Science, Mathematics and Science build research, reasoning and analytical skills; languages build writing. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports investigation",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. English Core (301) is the fixed first language. Humanities or commerce combinations (Economics, Political Science, History, Legal Studies) build the research and legal literacy central to investigation. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "jrn-career-0-0-2-combo-a",
+                "label": "Route A — English + Economics + Political Science + Legal Studies",
+                "subjects": [
+                  "English",
+                  "Economics",
+                  "Political Science",
+                  "History",
+                  "Legal Studies"
+                ],
+                "subjectIds": [
+                  "SUB_ECONOMICS",
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_HISTORY",
+                  "SUB_LEGAL_STUDIES"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "030",
+                  "028",
+                  "027",
+                  "074"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Political Science",
+                    "subjectId": "SUB_POLITICAL_SCIENCE",
+                    "cbseCode": "028",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "History",
+                    "subjectId": "SUB_HISTORY",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Legal Studies",
+                    "subjectId": "SUB_LEGAL_STUDIES",
+                    "cbseCode": "074",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Economics",
+                  "Legal Studies"
+                ],
+                "recommendedIds": [
+                  "SUB_ECONOMICS",
+                  "SUB_LEGAL_STUDIES"
+                ],
+                "optional": [
+                  "Political Science",
+                  "History"
+                ],
+                "optionalIds": [
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_HISTORY"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "jrn-career-0-0-2-jmc"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Institution-specific entrance exams"
+                ],
+                "enablesCourses": [
+                  "BA Economics",
+                  "BA Political Science",
+                  "LLB"
+                ],
+                "reason": "Economics and legal studies build the analytical and legal literacy central to investigative work.",
+                "restrictions": "Legal Studies (074) availability depends on the school; subject-slot rules apply.",
+                "verification": "Confirm school availability of Legal Studies (074)."
+              }
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-2-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build research, analytical and legal foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-jmc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist journalism, economics, political science or law programmes",
+            "why": "Choose a degree building research, legal and economic literacy.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-jmc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the institute entrance test",
+            "why": "Prepare domain subjects and build analytical reading.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-jmc-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the institute entrance process",
+            "why": "Admission varies by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-2-jmc-degree",
+            "stage": "degree",
+            "title": "Complete a relevant BA/BA Hons or LLB",
+            "why": "Study research methods, media law, economics or political institutions.",
+            "icon": "🎓",
+            "time": "3–5 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-jmc-clips",
+            "stage": "project",
+            "title": "Produce long-form and investigative clips",
+            "why": "Write in-depth pieces and practise source and document verification.",
+            "icon": "🛠️",
+            "time": "Throughout the degree and after",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-2-jmc-entry",
+            "stage": "entry",
+            "title": "Begin work as an investigative journalist",
+            "why": "Join an investigations desk or freelance on in-depth pieces; no statutory licence required.",
+            "icon": "🔍",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "jrn-career-0-0-2-class9-foundation",
+            "to": "jrn-career-0-0-2-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-2-class10-boards",
+            "to": "jrn-career-0-0-2-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-2-subject-choice",
+            "to": "jrn-career-0-0-2-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-2-class11",
+            "to": "jrn-career-0-0-2-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-2-class12",
+            "to": "jrn-career-0-0-2-jmc-shortlist",
+            "pathway": "jrn-career-0-0-2-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-2-jmc-shortlist",
+            "to": "jrn-career-0-0-2-jmc-prep",
+            "pathway": "jrn-career-0-0-2-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-2-jmc-prep",
+            "to": "jrn-career-0-0-2-jmc-exam",
+            "pathway": "jrn-career-0-0-2-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-2-jmc-exam",
+            "to": "jrn-career-0-0-2-jmc-degree",
+            "pathway": "jrn-career-0-0-2-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-2-jmc-degree",
+            "to": "jrn-career-0-0-2-jmc-clips",
+            "pathway": "jrn-career-0-0-2-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-2-jmc-clips",
+            "to": "jrn-career-0-0-2-jmc-entry",
+            "pathway": "jrn-career-0-0-2-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-2-start",
+            "to": "jrn-career-0-0-2-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-2-middle-foundation",
+            "to": "jrn-career-0-0-2-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-2-explore",
+            "to": "jrn-career-0-0-2-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-2-class8-reflect",
+            "to": "jrn-career-0-0-2-class9-foundation",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "English and Languages: reading, writing and speaking clearly.",
+          "Social Science: civics, history and geography give context to news.",
+          "Mathematics: reading numbers, graphs and percentages.",
+          "Computer skills (where offered): using tools to write and present."
+        ],
+        "optionalSuggestions": [
+          "Check one claim from a message using two reliable sources.",
+          "Read about a famous news investigation.",
+          "Join a school quiz or research club."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Journalism programmes are generally open to several streams; verify each programme's and entrance exam's rules in Class 11-12."
+      }
+    },
+    "microPath": {
+      "jrn-career-0-0-2": {
+        "subjects": "English, Economics, Political Science, History, Legal Studies",
+        "subjectIds": [
+          "SUB_ECONOMICS",
+          "SUB_POLITICAL_SCIENCE",
+          "SUB_HISTORY",
+          "SUB_LEGAL_STUDIES"
+        ],
+        "recommendedIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_SOCIOLOGY",
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:jrn-career-0-0-2:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "jrn-career-0-0-2",
+        "careerTitle": "Investigative Journalist",
+        "careerKey": "investigative journalist",
+        "goalKey": "catalogue:jrn-career-0-0-2",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what investigative journalists do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "jrn-career-0-0-2-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a fact-check page, a source list and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "jrn-career-0-0-2-mp-w1",
+            "week": 1,
+            "goal": "Discover what investigative journalists do",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-2-mp-w1-t1",
+                "title": "Write what an investigative journalist does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-2-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of an investigative journalist and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-2-mp-w1-t3",
+                "title": "Write why checking facts matters before sharing something.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-2-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-2-mp-w2-t1",
+                "title": "Match four subjects (English, Social Science, Maths, Computer) to one research task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-2-mp-w2-t2",
+                "title": "List three signs that a piece of news might be unreliable.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-2-mp-w2-t3",
+                "title": "Write what a 'source' is and the difference between a reliable and an unreliable one.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-2-mp-w3",
+            "week": 3,
+            "goal": "Try a safe fact-checking activity",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-2-mp-w3-t1",
+                "title": "With a parent, take one claim from a forwarded message or ad and look for two reliable sources that confirm or disprove it.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-2-mp-w3-t2",
+                "title": "Write what you found and how sure you are.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-2-mp-w3-t3",
+                "title": "Explain your result to a family member in one minute.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-2-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-2-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-2-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → journalism or related degree → investigative journalist. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-2-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  },
+  "jrn-career-0-0-3": {
+    "pathway": {
+      "careerId": "jrn-career-0-0-3",
+      "title": "Data Journalist",
+      "family": "Humanities, Media & Data",
+      "specialization": "Data-driven & Computational Reporting",
+      "category": "open",
+      "categoryLabel": "Open / Degree & Skills Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions",
+        "Institution-specific entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "A degree (3–4 years) in journalism, statistics or computing is common; entry is skills-, portfolio- and internship-driven. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A data journalist finds, cleans, analyses and visualises data to support and tell news stories. There is no statutory licence. A journalism degree combined with mathematics/statistics/computing skills, or a data/statistics degree combined with reporting skills, plus a portfolio of data stories, drives entry.",
+      "interests": [
+        "Writer",
+        "Scientist / Researcher",
+        "Engineer"
+      ],
+      "degrees": [
+        "BA Journalism / Mass Communication",
+        "B.Sc Statistics / Data Science / BCA",
+        "BA Economics (with statistics)"
+      ],
+      "destination": {
+        "careerId": "jrn-career-0-0-3",
+        "title": "Data Journalist",
+        "icon": "📊",
+        "category": "open",
+        "categoryLabel": "Open / Degree & Skills Based",
+        "salaries": [],
+        "timeToCareer": "Degree common; skills- and portfolio-driven",
+        "detail": "A data journalist turns datasets into verified, clear news stories and visuals. No statutory licence is required; data skills, accuracy and a story portfolio define entry."
+      },
+      "pathways": [
+        {
+          "id": "jrn-career-0-0-3-jmc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Media + Maths/CS → CUET-UG or institute entrance → BA Journalism or B.Sc Statistics/Data Science → data-story portfolio → Data Journalist",
+          "summary": "The recommended route: combine journalism or media study with mathematics, statistics or computing, build a portfolio of data stories, then enter the profession.",
+          "fitReason": "Data journalism needs both reporting craft and quantitative skills. A journalism degree with maths/computing electives, or a statistics/data degree with reporting practice, both lead in with the right portfolio.",
+          "degree": "BA Journalism / Mass Communication or B.Sc Statistics / Data Science",
+          "topics": "data sourcing and cleaning, statistics, spreadsheets and scripts, data visualisation, fact-checking with data, story structure",
+          "subjects": "English, Mathematics, Computer Science, Economics, Mass Media Studies",
+          "subjectIds": [
+            "SUB_MATH",
+            "SUB_CS",
+            "SUB_ECONOMICS",
+            "SUB_MASS_MEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_DATA_SCIENCE",
+            "SUB_IP",
+            "SUB_STATISTICS"
+          ],
+          "difficulty": "moderate to high",
+          "duration": "3–4 years for degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Scientist / Researcher",
+            "Engineer"
+          ],
+          "chain": [
+            "jrn-career-0-0-3-jmc-shortlist",
+            "jrn-career-0-0-3-jmc-prep",
+            "jrn-career-0-0-3-jmc-exam",
+            "jrn-career-0-0-3-jmc-degree",
+            "jrn-career-0-0-3-jmc-portfolio",
+            "jrn-career-0-0-3-jmc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "jrn-career-0-0-3-jmc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist journalism, statistics or data programmes",
+              "why": "Choose a route balancing reporting craft and quantitative skills; compare CUET-UG, own tests or merit admission.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-3-jmc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the institute entrance test",
+              "why": "Prepare domain subjects and build basic spreadsheet and reasoning skills.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-3-jmc-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the institute entrance process",
+              "why": "Admission varies by institution; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "jrn-career-0-0-3-jmc-degree",
+              "stage": "degree",
+              "title": "Complete a BA Journalism or B.Sc Statistics/Data Science",
+              "why": "Study reporting and media, or statistics and computing, and take electives in the other area.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-3-jmc-portfolio",
+              "stage": "project",
+              "title": "Build a data-story portfolio",
+              "why": "Source, clean and analyse small public datasets and publish short data-driven stories with simple visualisations.",
+              "icon": "🛠️",
+              "time": "Throughout the degree and after",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-3-jmc-entry",
+              "stage": "entry",
+              "title": "Begin work as a data journalist",
+              "why": "Join a newsroom's data or graphics desk, or freelance on data stories; no statutory licence required.",
+              "icon": "📊",
+              "time": "After degree",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Look for the story in the numbers."
+        }
+      ],
+      "graph": {
+        "start": "jrn-career-0-0-3-start",
+        "nodes": [
+          {
+            "id": "jrn-career-0-0-3-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For data journalism, Mathematics (graphs and percentages), English and Social Science matter most, with computer skills where offered.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-explore",
+            "stage": "exploration",
+            "title": "Explore numbers, charts and stories behind them",
+            "why": "Notice numbers in the news (prices, scores, weather), collect small amounts of simple data, and draw charts. Collect only simple facts, never names or personal details. Interview only family members, teachers or classmates who agree, never approach strangers, and do not share anything online without a parent's approval. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Mathematics and Science build quantitative and logical skills; languages build writing. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports data journalism",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. English Core (301) is the fixed first language. Keep Mathematics with a computing subject (Computer Science or Informatics Practices) and add media or economics for the reporting side. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "jrn-career-0-0-3-combo-a",
+                "label": "Route A — English + Mathematics + Computer Science + Economics",
+                "subjects": [
+                  "English",
+                  "Mathematics",
+                  "Computer Science",
+                  "Economics",
+                  "Mass Media Studies"
+                ],
+                "subjectIds": [
+                  "SUB_MATH",
+                  "SUB_CS",
+                  "SUB_ECONOMICS",
+                  "SUB_MASS_MEDIA"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "041",
+                  "083",
+                  "030",
+                  "835"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Mathematics",
+                    "subjectId": "SUB_MATH",
+                    "cbseCode": "041",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Computer Science",
+                    "subjectId": "SUB_CS",
+                    "cbseCode": "083",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "recommendedIds": [
+                  "SUB_MATH",
+                  "SUB_CS"
+                ],
+                "optional": [
+                  "Economics",
+                  "Mass Media Studies"
+                ],
+                "optionalIds": [
+                  "SUB_ECONOMICS",
+                  "SUB_MASS_MEDIA"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "jrn-career-0-0-3-jmc"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Institution-specific entrance exams"
+                ],
+                "enablesCourses": [
+                  "B.Sc Statistics / Data Science",
+                  "BCA",
+                  "BA Journalism / Economics"
+                ],
+                "reason": "Combines quantitative and computing skills with economics and media context.",
+                "restrictions": "Computer Science (083) and Informatics Practices (065) must not be assumed to combine; skill-subject limits apply.",
+                "verification": "Confirm school availability of Mass Media Studies (835)."
+              }
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-3-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build quantitative, computing and writing foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-jmc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist journalism, statistics or data programmes",
+            "why": "Choose a route balancing reporting and quantitative skills.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-jmc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the institute entrance test",
+            "why": "Prepare domain subjects and build spreadsheet and reasoning skills.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-jmc-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the institute entrance process",
+            "why": "Admission varies by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-3-jmc-degree",
+            "stage": "degree",
+            "title": "Complete a BA Journalism or B.Sc Statistics/Data Science",
+            "why": "Study reporting and media, or statistics and computing, with electives in the other area.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-jmc-portfolio",
+            "stage": "project",
+            "title": "Build a data-story portfolio",
+            "why": "Analyse public datasets and publish short data-driven stories.",
+            "icon": "🛠️",
+            "time": "Throughout the degree and after",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-3-jmc-entry",
+            "stage": "entry",
+            "title": "Begin work as a data journalist",
+            "why": "Join a newsroom's data desk; no statutory licence required.",
+            "icon": "📊",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "jrn-career-0-0-3-class9-foundation",
+            "to": "jrn-career-0-0-3-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-3-class10-boards",
+            "to": "jrn-career-0-0-3-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-3-subject-choice",
+            "to": "jrn-career-0-0-3-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-3-class11",
+            "to": "jrn-career-0-0-3-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-3-class12",
+            "to": "jrn-career-0-0-3-jmc-shortlist",
+            "pathway": "jrn-career-0-0-3-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-3-jmc-shortlist",
+            "to": "jrn-career-0-0-3-jmc-prep",
+            "pathway": "jrn-career-0-0-3-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-3-jmc-prep",
+            "to": "jrn-career-0-0-3-jmc-exam",
+            "pathway": "jrn-career-0-0-3-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-3-jmc-exam",
+            "to": "jrn-career-0-0-3-jmc-degree",
+            "pathway": "jrn-career-0-0-3-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-3-jmc-degree",
+            "to": "jrn-career-0-0-3-jmc-portfolio",
+            "pathway": "jrn-career-0-0-3-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-3-jmc-portfolio",
+            "to": "jrn-career-0-0-3-jmc-entry",
+            "pathway": "jrn-career-0-0-3-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-3-start",
+            "to": "jrn-career-0-0-3-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-3-middle-foundation",
+            "to": "jrn-career-0-0-3-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-3-explore",
+            "to": "jrn-career-0-0-3-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-3-class8-reflect",
+            "to": "jrn-career-0-0-3-class9-foundation",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Mathematics: percentages, averages and graphs.",
+          "English: explaining what data means.",
+          "Social Science: understanding what the numbers are about.",
+          "Computer skills (where offered): spreadsheets and charts."
+        ],
+        "optionalSuggestions": [
+          "Draw a graph from a news story.",
+          "Track the weather for a month.",
+          "Try a simple spreadsheet with a parent."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Journalism programmes are generally open to several streams; verify each programme's and entrance exam's rules in Class 11-12."
+      }
+    },
+    "microPath": {
+      "jrn-career-0-0-3": {
+        "subjects": "English, Mathematics, Computer Science, Economics, Mass Media Studies",
+        "subjectIds": [
+          "SUB_MATH",
+          "SUB_CS",
+          "SUB_ECONOMICS",
+          "SUB_MASS_MEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_DATA_SCIENCE",
+          "SUB_IP"
+        ],
+        "id": "catalogue:jrn-career-0-0-3:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "jrn-career-0-0-3",
+        "careerTitle": "Data Journalist",
+        "careerKey": "data journalist",
+        "goalKey": "catalogue:jrn-career-0-0-3",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what data journalists do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "jrn-career-0-0-3-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a class survey, a chart and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "jrn-career-0-0-3-mp-w1",
+            "week": 1,
+            "goal": "Discover what data journalists do",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-3-mp-w1-t1",
+                "title": "Write what a data journalist does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-3-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of a data journalist and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-3-mp-w1-t3",
+                "title": "Find a chart in a newspaper and write what it shows.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-3-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-3-mp-w2-t1",
+                "title": "Match four subjects (Maths, English, Social Science, Computer) to one data task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-3-mp-w2-t2",
+                "title": "Solve five problems on percentages and averages.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-3-mp-w2-t3",
+                "title": "Write how a graph can be misleading if the axis starts in the wrong place.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-3-mp-w3",
+            "week": 3,
+            "goal": "Try a small data story",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-3-mp-w3-t1",
+                "title": "Run a simple class or family survey on a harmless question (such as favourite fruit) without names.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-3-mp-w3-t2",
+                "title": "Draw a bar chart of the results by hand or in a spreadsheet.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-3-mp-w3-t3",
+                "title": "Write a 100-word story saying what it shows.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-3-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-3-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-3-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → journalism, statistics or related degree → data journalist. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-3-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  },
+  "jrn-career-0-0-4": {
+    "pathway": {
+      "careerId": "jrn-career-0-0-4",
+      "title": "Sports Journalist",
+      "family": "Humanities & Media",
+      "specialization": "Sports Reporting & Commentary",
+      "category": "open",
+      "categoryLabel": "Open / Degree & Portfolio Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions",
+        "Institution-specific entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "A BA Journalism/Mass Communication (3 years) is common; entry is degree-, internship- and clip-driven, aided by sports knowledge. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A sports journalist reports on matches, athletes, teams and the business of sport across print, web, broadcast and social media. There is no statutory licence. A journalism or mass communication degree plus sports knowledge, reporting internships and a clip portfolio drive entry; some institutes run their own entrance tests.",
+      "interests": [
+        "Writer",
+        "Artist / Creator",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA Journalism / Mass Communication",
+        "BA English / BA Physical Education",
+        "MA Mass Communication (optional)"
+      ],
+      "destination": {
+        "careerId": "jrn-career-0-0-4",
+        "title": "Sports Journalist",
+        "icon": "🏏",
+        "category": "open",
+        "categoryLabel": "Open / Degree & Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "Degree common; internship- and clip-driven",
+        "detail": "A sports journalist reports and analyses sport across media. No statutory licence is required; reporting craft, sports knowledge and a clip portfolio define entry."
+      },
+      "pathways": [
+        {
+          "id": "jrn-career-0-0-4-jmc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities/Media → CUET-UG or institute entrance → BA Journalism/Mass Communication → sports-reporting internship & clips → Sports Journalist",
+          "summary": "The recommended route: study humanities or media subjects, enter a journalism degree, build sports-reporting clips through internships, then enter the profession.",
+          "fitReason": "A journalism degree provides reporting craft and media law and ethics; sports knowledge is an added advantage, not a statutory requirement.",
+          "degree": "BA Journalism / Mass Communication",
+          "topics": "match and feature writing, live commentary and analysis, interviewing athletes, sports business, digital and social sports media",
+          "subjects": "English, Mass Media Studies, Physical Education, Psychology, Economics",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_PE",
+            "SUB_PSYCHOLOGY",
+            "SUB_ECONOMICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_HISTORY",
+            "SUB_SOCIOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "3 years for BA",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "jrn-career-0-0-4-jmc-shortlist",
+            "jrn-career-0-0-4-jmc-prep",
+            "jrn-career-0-0-4-jmc-exam",
+            "jrn-career-0-0-4-jmc-degree",
+            "jrn-career-0-0-4-jmc-internship",
+            "jrn-career-0-0-4-jmc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "jrn-career-0-0-4-jmc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist journalism programmes",
+              "why": "Compare universities admitting via CUET-UG, own tests or merit, and check for sports-media options.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-4-jmc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the institute entrance test",
+              "why": "Prepare domain subjects, build general and sports awareness, and start writing match reports.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-4-jmc-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the institute entrance process",
+              "why": "Admission varies by institution; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "jrn-career-0-0-4-jmc-degree",
+              "stage": "degree",
+              "title": "Complete a BA Journalism/Mass Communication",
+              "why": "Study news and feature writing, reporting, media law and ethics, and digital media.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-4-jmc-internship",
+              "stage": "experience",
+              "title": "Complete sports-reporting internships and build clips",
+              "why": "Cover matches or events for student or local media under senior reporters and build a sports clip portfolio.",
+              "icon": "🏭",
+              "time": "Weeks to months during the degree",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-4-jmc-entry",
+              "stage": "entry",
+              "title": "Begin work as a sports journalist",
+              "why": "Start as a sports reporter, desk writer or digital sports content producer; no statutory licence required.",
+              "icon": "🏏",
+              "time": "After degree",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Love the game and report it fairly and accurately."
+        }
+      ],
+      "graph": {
+        "start": "jrn-career-0-0-4-start",
+        "nodes": [
+          {
+            "id": "jrn-career-0-0-4-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For sports journalism, English, Physical Education and Well-being, Mathematics (scores and statistics) and love of a sport matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-explore",
+            "stage": "exploration",
+            "title": "Explore sports, match reports and statistics",
+            "why": "Watch matches with family, learn rules and scoring, and write short match reports and player profiles. Report scores fairly and respect all teams and players. Interview only family members, teachers or classmates who agree, never approach strangers, and do not share anything online without a parent's approval. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Languages and Social Science build writing; Physical Education builds sports knowledge. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports sports journalism",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. English Core (301) is the fixed first language. Media or humanities combinations (Mass Media Studies, Physical Education, Psychology, Economics) support sports reporting. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "jrn-career-0-0-4-combo-a",
+                "label": "Route A — English + Mass Media Studies + Physical Education + Psychology",
+                "subjects": [
+                  "English",
+                  "Mass Media Studies",
+                  "Physical Education",
+                  "Psychology",
+                  "Economics"
+                ],
+                "subjectIds": [
+                  "SUB_MASS_MEDIA",
+                  "SUB_PE",
+                  "SUB_PSYCHOLOGY",
+                  "SUB_ECONOMICS"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "835",
+                  "048",
+                  "037",
+                  "030"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Physical Education",
+                    "subjectId": "SUB_PE",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Psychology",
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Mass Media Studies",
+                  "Physical Education"
+                ],
+                "recommendedIds": [
+                  "SUB_MASS_MEDIA",
+                  "SUB_PE"
+                ],
+                "optional": [
+                  "Psychology",
+                  "Economics"
+                ],
+                "optionalIds": [
+                  "SUB_PSYCHOLOGY",
+                  "SUB_ECONOMICS"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "jrn-career-0-0-4-jmc"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Institution-specific entrance exams"
+                ],
+                "enablesCourses": [
+                  "BA Journalism / Mass Communication",
+                  "BA Physical Education"
+                ],
+                "reason": "Media skills plus sports knowledge and sports-business context support sports reporting.",
+                "restrictions": "Skill-subject limits apply; availability depends on the board and school.",
+                "verification": "Confirm school availability of Mass Media Studies (835) and Physical Education (048)."
+              }
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-4-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build writing, media and sports foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-jmc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist journalism programmes",
+            "why": "Compare CUET-UG, own tests or merit admission.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-jmc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the institute entrance test",
+            "why": "Prepare domain subjects and build sports awareness.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-jmc-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the institute entrance process",
+            "why": "Admission varies by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-4-jmc-degree",
+            "stage": "degree",
+            "title": "Complete a BA Journalism/Mass Communication",
+            "why": "Study news and feature writing, reporting, media law and ethics.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-jmc-internship",
+            "stage": "experience",
+            "title": "Complete sports-reporting internships and build clips",
+            "why": "Cover matches or events and build a sports clip portfolio.",
+            "icon": "🏭",
+            "time": "Weeks to months during the degree",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-4-jmc-entry",
+            "stage": "entry",
+            "title": "Begin work as a sports journalist",
+            "why": "Start as a sports reporter or digital sports content producer; no statutory licence required.",
+            "icon": "🏏",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "jrn-career-0-0-4-class9-foundation",
+            "to": "jrn-career-0-0-4-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-4-class10-boards",
+            "to": "jrn-career-0-0-4-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-4-subject-choice",
+            "to": "jrn-career-0-0-4-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-4-class11",
+            "to": "jrn-career-0-0-4-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-4-class12",
+            "to": "jrn-career-0-0-4-jmc-shortlist",
+            "pathway": "jrn-career-0-0-4-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-4-jmc-shortlist",
+            "to": "jrn-career-0-0-4-jmc-prep",
+            "pathway": "jrn-career-0-0-4-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-4-jmc-prep",
+            "to": "jrn-career-0-0-4-jmc-exam",
+            "pathway": "jrn-career-0-0-4-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-4-jmc-exam",
+            "to": "jrn-career-0-0-4-jmc-degree",
+            "pathway": "jrn-career-0-0-4-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-4-jmc-degree",
+            "to": "jrn-career-0-0-4-jmc-internship",
+            "pathway": "jrn-career-0-0-4-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-4-jmc-internship",
+            "to": "jrn-career-0-0-4-jmc-entry",
+            "pathway": "jrn-career-0-0-4-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-4-start",
+            "to": "jrn-career-0-0-4-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-4-middle-foundation",
+            "to": "jrn-career-0-0-4-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-4-explore",
+            "to": "jrn-career-0-0-4-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-4-class8-reflect",
+            "to": "jrn-career-0-0-4-class9-foundation",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "English: writing reports and profiles.",
+          "Physical Education and Well-being: understanding the sport.",
+          "Mathematics: scores, averages and statistics.",
+          "Social Science: how sport connects to places and history."
+        ],
+        "optionalSuggestions": [
+          "Write a report on a school match.",
+          "Keep scores for a game.",
+          "Join a school sports or magazine club."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Journalism programmes are generally open to several streams; verify each programme's and entrance exam's rules in Class 11-12."
+      }
+    },
+    "microPath": {
+      "jrn-career-0-0-4": {
+        "subjects": "English, Mass Media Studies, Physical Education, Psychology, Economics",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_PE",
+          "SUB_PSYCHOLOGY",
+          "SUB_ECONOMICS"
+        ],
+        "recommendedIds": [
+          "SUB_HISTORY",
+          "SUB_SOCIOLOGY"
+        ],
+        "id": "catalogue:jrn-career-0-0-4:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "jrn-career-0-0-4",
+        "careerTitle": "Sports Journalist",
+        "careerKey": "sports journalist",
+        "goalKey": "catalogue:jrn-career-0-0-4",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what sports journalists do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "jrn-career-0-0-4-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a match report, a scoreboard chart and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "jrn-career-0-0-4-mp-w1",
+            "week": 1,
+            "goal": "Discover what sports journalists do",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-4-mp-w1-t1",
+                "title": "Write what a sports journalist does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-4-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of a sports journalist and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-4-mp-w1-t3",
+                "title": "Write the 5 W's of a match you watched.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-4-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-4-mp-w2-t1",
+                "title": "Match four subjects (English, PE, Maths, Social Science) to one sports reporting task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-4-mp-w2-t2",
+                "title": "Calculate averages from a set of scores.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-4-mp-w2-t3",
+                "title": "Write a headline for a match in three different styles.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-4-mp-w3",
+            "week": 3,
+            "goal": "Try a sports-reporting activity",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-4-mp-w3-t1",
+                "title": "Watch a school or family game and keep notes on key moments.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-4-mp-w3-t2",
+                "title": "Write a 150-word match report with a headline.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-4-mp-w3-t3",
+                "title": "Ask a player or coach for one short comment with permission, and include it.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-4-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-4-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-4-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → journalism or sports media programme → sports journalist. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-4-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  },
+  "jrn-career-0-0-5": {
+    "pathway": {
+      "careerId": "jrn-career-0-0-5",
+      "title": "Political Correspondent",
+      "family": "Humanities & Media",
+      "specialization": "Politics, Governance & Policy Reporting",
+      "category": "open",
+      "categoryLabel": "Open / Degree & Portfolio Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions",
+        "Institution-specific entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "A degree (3 years) in journalism, political science or law is common; entry is degree-, internship- and clip-driven, with strong policy knowledge. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A political correspondent covers government, elections, policy and political institutions for print, web, broadcast or digital media. There is no statutory licence. A political science, journalism or law degree plus reporting internships, policy understanding and a clip portfolio drive entry; some institutes run their own entrance tests.",
+      "interests": [
+        "Writer",
+        "Scientist / Researcher",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA Journalism / Mass Communication",
+        "BA Political Science / BA Economics",
+        "LLB (integrated)"
+      ],
+      "destination": {
+        "careerId": "jrn-career-0-0-5",
+        "title": "Political Correspondent",
+        "icon": "🏛️",
+        "category": "open",
+        "categoryLabel": "Open / Degree & Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "Degree common; internship- and clip-driven",
+        "detail": "A political correspondent reports on government, elections and policy. No statutory licence is required; policy knowledge, accuracy and a clip portfolio define entry."
+      },
+      "pathways": [
+        {
+          "id": "jrn-career-0-0-5-jmc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities → CUET-UG or institute entrance → BA Political Science/Journalism or LLB → political-reporting internship & clips → Political Correspondent",
+          "summary": "The recommended route: study political science, journalism or law, build policy knowledge and reporting clips through internships, then enter the profession.",
+          "fitReason": "Political reporting rewards policy, institutional and legal knowledge; a political science, journalism or law degree provides these. No statutory licence is required.",
+          "degree": "BA Political Science / BA Journalism / LLB",
+          "topics": "institutions and governance, policy analysis, election reporting, media law, interviewing officials, fact-checking and verification",
+          "subjects": "English, Political Science, History, Economics, Legal Studies",
+          "subjectIds": [
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_ECONOMICS",
+            "SUB_LEGAL_STUDIES"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_SOCIOLOGY",
+            "SUB_PSYCHOLOGY"
+          ],
+          "difficulty": "moderate to high",
+          "duration": "3 years for BA; 5 years for integrated LLB",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Scientist / Researcher",
+            "Business owner"
+          ],
+          "chain": [
+            "jrn-career-0-0-5-jmc-shortlist",
+            "jrn-career-0-0-5-jmc-prep",
+            "jrn-career-0-0-5-jmc-exam",
+            "jrn-career-0-0-5-jmc-degree",
+            "jrn-career-0-0-5-jmc-internship",
+            "jrn-career-0-0-5-jmc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "jrn-career-0-0-5-jmc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist political science, journalism or law programmes",
+              "why": "Choose a degree that builds policy, institutional and reporting knowledge; compare CUET-UG, own tests or merit admission.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-5-jmc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the institute entrance test",
+              "why": "Prepare domain subjects and build current-affairs and policy knowledge.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-5-jmc-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the institute entrance process",
+              "why": "Admission varies by institution; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "jrn-career-0-0-5-jmc-degree",
+              "stage": "degree",
+              "title": "Complete a BA Political Science/Journalism or LLB",
+              "why": "Study governance, institutions, policy, media law and reporting; take journalism or political electives where offered.",
+              "icon": "🎓",
+              "time": "3–5 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-5-jmc-internship",
+              "stage": "experience",
+              "title": "Complete political-reporting internships and build clips",
+              "why": "Cover government, policy or election stories under senior correspondents and build a clip portfolio.",
+              "icon": "🏭",
+              "time": "Weeks to months during the degree",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "jrn-career-0-0-5-jmc-entry",
+              "stage": "entry",
+              "title": "Begin work as a political correspondent",
+              "why": "Cover a beat (state, national, policy) for a newsroom or digital outlet; no statutory licence required.",
+              "icon": "🏛️",
+              "time": "After degree",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Practise explaining issues fairly, from more than one side."
+        }
+      ],
+      "graph": {
+        "start": "jrn-career-0-0-5-start",
+        "nodes": [
+          {
+            "id": "jrn-career-0-0-5-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For political reporting, Social Science (civics, history), English, careful fairness and Mathematics (reading data) matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-explore",
+            "stage": "exploration",
+            "title": "Explore how government works and how to report fairly",
+            "why": "Learn how local and national government works, practise explaining an issue from more than one side, and read news with a parent. Keep reporting neutral: describe what happened and what different people said, without taking sides. Interview only family members, teachers or classmates who agree, never approach strangers, and do not share anything online without a parent's approval. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Social Science builds civic and political understanding; languages build writing. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports political reporting",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. English Core (301) is the fixed first language. Humanities combinations (Political Science, History, Economics, Legal Studies) build the policy and institutional knowledge central to political reporting. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "jrn-career-0-0-5-combo-a",
+                "label": "Route A — English + Political Science + History + Economics",
+                "subjects": [
+                  "English",
+                  "Political Science",
+                  "History",
+                  "Economics",
+                  "Legal Studies"
+                ],
+                "subjectIds": [
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_HISTORY",
+                  "SUB_ECONOMICS",
+                  "SUB_LEGAL_STUDIES"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "028",
+                  "027",
+                  "030",
+                  "074"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Political Science",
+                    "subjectId": "SUB_POLITICAL_SCIENCE",
+                    "cbseCode": "028",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "History",
+                    "subjectId": "SUB_HISTORY",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Legal Studies",
+                    "subjectId": "SUB_LEGAL_STUDIES",
+                    "cbseCode": "074",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Political Science",
+                  "Legal Studies"
+                ],
+                "recommendedIds": [
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_LEGAL_STUDIES"
+                ],
+                "optional": [
+                  "History",
+                  "Economics"
+                ],
+                "optionalIds": [
+                  "SUB_HISTORY",
+                  "SUB_ECONOMICS"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "jrn-career-0-0-5-jmc"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Institution-specific entrance exams"
+                ],
+                "enablesCourses": [
+                  "BA Political Science",
+                  "BA Economics",
+                  "LLB"
+                ],
+                "reason": "Political science, history, economics and legal studies build the institutional and policy literacy central to political reporting.",
+                "restrictions": "Legal Studies (074) availability depends on the school; subject-slot rules apply.",
+                "verification": "Confirm school availability of Legal Studies (074)."
+              }
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-5-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build political, historical, economic and legal foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-jmc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist political science, journalism or law programmes",
+            "why": "Choose a degree building policy, institutional and reporting knowledge.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-jmc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the institute entrance test",
+            "why": "Prepare domain subjects and build current-affairs knowledge.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-jmc-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the institute entrance process",
+            "why": "Admission varies by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "jrn-career-0-0-5-jmc-degree",
+            "stage": "degree",
+            "title": "Complete a BA Political Science/Journalism or LLB",
+            "why": "Study governance, institutions, policy, media law and reporting.",
+            "icon": "🎓",
+            "time": "3–5 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-jmc-internship",
+            "stage": "experience",
+            "title": "Complete political-reporting internships and build clips",
+            "why": "Cover government, policy or election stories and build a clip portfolio.",
+            "icon": "🏭",
+            "time": "Weeks to months during the degree",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "jrn-career-0-0-5-jmc-entry",
+            "stage": "entry",
+            "title": "Begin work as a political correspondent",
+            "why": "Cover a state, national or policy beat; no statutory licence required.",
+            "icon": "🏛️",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "jrn-career-0-0-5-class9-foundation",
+            "to": "jrn-career-0-0-5-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-5-class10-boards",
+            "to": "jrn-career-0-0-5-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-5-subject-choice",
+            "to": "jrn-career-0-0-5-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-5-class11",
+            "to": "jrn-career-0-0-5-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-5-class12",
+            "to": "jrn-career-0-0-5-jmc-shortlist",
+            "pathway": "jrn-career-0-0-5-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-5-jmc-shortlist",
+            "to": "jrn-career-0-0-5-jmc-prep",
+            "pathway": "jrn-career-0-0-5-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-5-jmc-prep",
+            "to": "jrn-career-0-0-5-jmc-exam",
+            "pathway": "jrn-career-0-0-5-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-5-jmc-exam",
+            "to": "jrn-career-0-0-5-jmc-degree",
+            "pathway": "jrn-career-0-0-5-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-5-jmc-degree",
+            "to": "jrn-career-0-0-5-jmc-internship",
+            "pathway": "jrn-career-0-0-5-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-5-jmc-internship",
+            "to": "jrn-career-0-0-5-jmc-entry",
+            "pathway": "jrn-career-0-0-5-jmc"
+          },
+          {
+            "from": "jrn-career-0-0-5-start",
+            "to": "jrn-career-0-0-5-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-5-middle-foundation",
+            "to": "jrn-career-0-0-5-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-5-explore",
+            "to": "jrn-career-0-0-5-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "jrn-career-0-0-5-class8-reflect",
+            "to": "jrn-career-0-0-5-class9-foundation",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "English and Languages: reading, writing and speaking clearly.",
+          "Social Science: civics, history and geography give context to news.",
+          "Mathematics: reading numbers, graphs and percentages.",
+          "Computer skills (where offered): using tools to write and present."
+        ],
+        "optionalSuggestions": [
+          "Learn how a law is made.",
+          "Read about a local civic issue with a parent.",
+          "Join a school council or debate club."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Journalism programmes are generally open to several streams; verify each programme's and entrance exam's rules in Class 11-12."
+      }
+    },
+    "microPath": {
+      "jrn-career-0-0-5": {
+        "subjects": "English, Political Science, History, Economics, Legal Studies",
+        "subjectIds": [
+          "SUB_POLITICAL_SCIENCE",
+          "SUB_HISTORY",
+          "SUB_ECONOMICS",
+          "SUB_LEGAL_STUDIES"
+        ],
+        "recommendedIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_SOCIOLOGY",
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:jrn-career-0-0-5:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "jrn-career-0-0-5",
+        "careerTitle": "Political Correspondent",
+        "careerKey": "political correspondent",
+        "goalKey": "catalogue:jrn-career-0-0-5",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what political correspondents do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "jrn-career-0-0-5-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a civics notebook, a two-sided report and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "jrn-career-0-0-5-mp-w1",
+            "week": 1,
+            "goal": "Discover what political correspondents do",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-5-mp-w1-t1",
+                "title": "Write what a political correspondent does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-5-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of a political journalist and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-5-mp-w1-t3",
+                "title": "List three levels of government and one thing each does.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-5-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-5-mp-w2-t1",
+                "title": "Match four subjects (Social Science, English, Maths, Computer) to one task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-5-mp-w2-t2",
+                "title": "Read a news story about a public decision and list who said what.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-5-mp-w2-t3",
+                "title": "Write the difference between a fact and an opinion with two examples.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-5-mp-w3",
+            "week": 3,
+            "goal": "Try a fair-reporting activity",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-5-mp-w3-t1",
+                "title": "Pick a harmless school issue (such as a longer lunch break) and write what two sides might say about it.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-5-mp-w3-t2",
+                "title": "Write a short neutral report giving both views equal space.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-5-mp-w3-t3",
+                "title": "Ask a parent or teacher whether it felt fair.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "jrn-career-0-0-5-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "jrn-career-0-0-5-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-5-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → journalism or related degree → political correspondent. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "jrn-career-0-0-5-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  }
+}

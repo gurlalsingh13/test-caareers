@@ -1,0 +1,1864 @@
+{
+  "psy-career-0-0-0": {
+    "pathway": {
+      "careerId": "psy-career-0-0-0",
+      "title": "Clinical Psychologist",
+      "family": "Healthcare & Behavioural Sciences",
+      "specialization": "Clinical Psychology & Mental Health Assessment",
+      "category": "professional",
+      "categoryLabel": "Professional / Licensed Practice",
+      "exams": [
+        "CUET-UG",
+        "CUET-PG",
+        "University-specific entrance exams",
+        "RCI-recognised M.Phil Clinical Psychology institute entrance (NIMHANS, IHBAS, CIP Ranchi, LGBRIMH and other RCI-recognised institutes)",
+        "UGC-NET (research route)"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 8–9 years after Class 12: 3–4 year bachelor's, 2 year master's, then a 2 year RCI-recognised M.Phil in Clinical Psychology, followed by RCI Central Rehabilitation Register registration. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "Clinical psychologists assess, diagnose and provide psychotherapy for mental health conditions such as depression, anxiety, trauma and severe psychiatric disorders, using standardised tests and evidence-based therapies. Practice as a titled 'Clinical Psychologist' in India requires an RCI-recognised M.Phil (or PsyD where recognised) in Clinical Psychology and RCI CRR registration; an MA/M.Sc alone does not license clinical practice.",
+      "interests": [
+        "Counsellor",
+        "Scientist / Researcher",
+        "Teacher",
+        "Social worker"
+      ],
+      "degrees": [
+        "BA/B.Sc (Hons) Psychology",
+        "MA/M.Sc Psychology",
+        "M.Phil Clinical Psychology (RCI-recognised)",
+        "PsyD Clinical Psychology (where recognised)",
+        "PhD Psychology (research route)"
+      ],
+      "destination": {
+        "careerId": "psy-career-0-0-0",
+        "title": "Clinical Psychologist",
+        "icon": "🧠",
+        "category": "professional",
+        "categoryLabel": "Professional / Licensed Practice",
+        "salaries": [],
+        "timeToCareer": "About 8–9 years after Class 12 (BA + MA + RCI-recognised M.Phil + RCI registration)",
+        "detail": "A clinical psychologist assesses and treats mental health conditions and provides psychotherapy. RCI-recognised M.Phil/PsyD and RCI registration are required to use the title; specialisations include adult, child, neuropsychology, rehabilitation and health psychology."
+      },
+      "pathways": [
+        {
+          "id": "psy-career-0-0-0-cuet",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 with Psychology + CUET-UG → BA/B.Sc (Hons) Psychology → CUET-PG → MA/M.Sc Psychology → RCI-recognised M.Phil Clinical Psychology → RCI CRR registration → Clinical Psychologist",
+          "summary": "The primary route: study Psychology at Class 11–12 where offered, enter a BA/B.Sc (Hons) Psychology degree through CUET-UG, complete an MA/M.Sc Psychology, then a 2-year RCI-recognised M.Phil Clinical Psychology and register with the RCI to practice.",
+          "fitReason": "This is the standard recognised route to licensed clinical psychology practice in India. RCI-recognised M.Phil (or PsyD where recognised) plus CRR registration is the core professional requirement.",
+          "degree": "BA/B.Sc (Hons) Psychology → MA/M.Sc Psychology → M.Phil Clinical Psychology (RCI-recognised)",
+          "topics": "general psychology, research methods and statistics, psychopathology, psychological assessment, psychotherapy, developmental and social psychology, neuropsychology and ethics",
+          "subjects": "English, Psychology, plus supporting humanities or science subjects depending on the degree",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_SOCIOLOGY",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_ECONOMICS",
+            "SUB_BIOLOGY",
+            "SUB_HOME_SCIENCE"
+          ],
+          "difficulty": "high",
+          "duration": "About 7 years after Class 12 (3-year or 4-year bachelor's + 2-year master's + 2-year M.Phil)",
+          "totalCost": "Varies widely by institution; government/reputed institutes generally lower",
+          "examPresets": [
+            "CUET-UG",
+            "CUET-PG",
+            "RCI-recognised M.Phil Clinical Psychology institute entrance"
+          ],
+          "requiresExams": [
+            "CUET-UG",
+            "CUET-PG",
+            "RCI-recognised M.Phil Clinical Psychology institute entrance"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Counsellor",
+            "Scientist / Researcher",
+            "Teacher"
+          ],
+          "chain": [
+            "psy-career-0-0-0-cuet-shortlist",
+            "psy-career-0-0-0-cuet-ug-exam",
+            "psy-career-0-0-0-cuet-ug-degree",
+            "psy-career-0-0-0-cuet-pg-exam",
+            "psy-career-0-0-0-cuet-pg-degree",
+            "psy-career-0-0-0-cuet-mphil-exam",
+            "psy-career-0-0-0-cuet-mphil-degree",
+            "psy-career-0-0-0-cuet-registration",
+            "psy-career-0-0-0-cuet-entry"
+          ],
+          "nodes": [
+            {
+              "id": "psy-career-0-0-0-cuet-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BA/B.Sc (Hons) Psychology programmes and check CUET-UG eligibility",
+              "why": "Psychology is not offered by every school, so confirm availability before Class 11. Compare CUET-UG domain-subject requirements and whether each university admits on CUET or Class 12 merit.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-cuet-ug-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG in the required domain subjects",
+              "why": "CUET-UG is the main route to many central and state universities for a BA/B.Sc Psychology degree; some universities run their own tests or admit on Class 12 merit, so verify each prospectus.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-cuet-ug-degree",
+              "stage": "degree",
+              "title": "Complete BA/B.Sc (Hons) Psychology",
+              "why": "Study general psychology, research methods and statistics, psychopathology, assessment, and developmental, social and cognitive psychology. Check UGC recognition and that the department offers the courses needed for postgraduate study.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-cuet-pg-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-PG or a university's own entrance for MA/M.Sc Psychology",
+              "why": "Postgraduate admission uses CUET-PG at many universities and separate tests or merit-plus-interview at others. A recognised master's in Psychology is a prerequisite for the M.Phil route.",
+              "icon": "📝",
+              "time": "In the final year of the bachelor's",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-PG",
+              "examPresets": [
+                "CUET-PG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-cuet-pg-degree",
+              "stage": "degree",
+              "title": "Complete MA/M.Sc Psychology",
+              "why": "Complete the master's with clinical, assessment and research components. This is a prerequisite for RCI-recognised M.Phil Clinical Psychology but does not by itself license clinical practice.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-cuet-mphil-exam",
+              "stage": "entrance",
+              "title": "Appear for the entrance of an RCI-recognised M.Phil Clinical Psychology programme",
+              "why": "Admission to M.Phil Clinical Psychology is institute-level and highly competitive (for example NIMHANS, IHBAS, CIP Ranchi, LGBRIMH and other RCI-recognised institutes). Verify the current RCI-recognised list before applying.",
+              "icon": "📝",
+              "time": "After MA/M.Sc",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "RCI-recognised M.Phil Clinical Psychology institute entrance",
+              "examPresets": [
+                "RCI-recognised M.Phil Clinical Psychology institute entrance"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-cuet-mphil-degree",
+              "stage": "degree",
+              "title": "Complete the RCI-recognised M.Phil in Clinical Psychology",
+              "why": "Complete the 2-year programme including supervised clinical practicum, psychometric assessment, psychotherapy and a dissertation. This is the recognised professional qualification for the title.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-cuet-registration",
+              "stage": "certification",
+              "title": "Apply for RCI Central Rehabilitation Register registration",
+              "why": "Register with the RCI to legally use the title Clinical Psychologist. RCI rules are under revision, so verify current registration requirements and timelines before planning.",
+              "icon": "📜",
+              "time": "After M.Phil",
+              "cost": "Registration fees vary",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-cuet-entry",
+              "stage": "entry",
+              "title": "Begin practice as a clinical psychologist",
+              "why": "Work in hospitals, mental health institutions, rehabilitation centres, schools, NGOs or private practice within the scope of the registration held, and continue supervised or CPD practice as required.",
+              "icon": "🧠",
+              "time": "After registration",
+              "cost": "Pay varies by employer and setting",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Be curious about people and practise listening with kindness."
+        },
+        {
+          "id": "psy-career-0-0-0-state",
+          "type": "alternate",
+          "icon": "🏫",
+          "fit": 4,
+          "title": "Class 11–12 with Psychology + state/university admission or merit → BA Psychology → MA/M.Sc Psychology → RCI-recognised M.Phil Clinical Psychology → RCI registration → Clinical Psychologist",
+          "summary": "An alternative route where the bachelor's is entered through a state or university-specific process or Class 12 merit instead of CUET-UG; the professional stages after the bachelor's are the same.",
+          "fitReason": "A valid route to the same degree and profession. Admission is university- and state-specific; Psychology is not offered by every school.",
+          "degree": "BA Psychology → MA/M.Sc Psychology → M.Phil Clinical Psychology (RCI-recognised)",
+          "topics": "general psychology, research methods and statistics, psychopathology, psychological assessment, psychotherapy, developmental and social psychology, neuropsychology and ethics",
+          "subjects": "English, Psychology, plus supporting humanities or science subjects",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_SOCIOLOGY",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_ECONOMICS",
+            "SUB_HOME_SCIENCE"
+          ],
+          "difficulty": "high",
+          "duration": "About 7 years after Class 12",
+          "totalCost": "Varies by institution and state",
+          "examPresets": [
+            "Institution-specific entrance exams",
+            "CUET-PG"
+          ],
+          "requiresExams": [
+            "Institution-specific entrance exams",
+            "RCI-recognised M.Phil Clinical Psychology institute entrance"
+          ],
+          "exam": "Institution-specific entrance exams",
+          "interestPresets": [
+            "Counsellor",
+            "Scientist / Researcher",
+            "Teacher"
+          ],
+          "chain": [
+            "psy-career-0-0-0-state-shortlist",
+            "psy-career-0-0-0-state-ug-exam",
+            "psy-career-0-0-0-state-ug-degree",
+            "psy-career-0-0-0-state-pg-exam",
+            "psy-career-0-0-0-state-pg-degree",
+            "psy-career-0-0-0-state-mphil-exam",
+            "psy-career-0-0-0-state-mphil-degree",
+            "psy-career-0-0-0-state-registration",
+            "psy-career-0-0-0-state-entry"
+          ],
+          "nodes": [
+            {
+              "id": "psy-career-0-0-0-state-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BA Psychology programmes and their admission routes",
+              "why": "States and universities admit to BA Psychology through their own tests, CUET, or Class 12 merit. Compare eligibility, and confirm Psychology is offered in your Class 11–12 school.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-state-ug-exam",
+              "stage": "entrance",
+              "title": "Apply through the university's or state's admission process",
+              "why": "The process differs by university and state; some use CUET-UG, others a separate test or Class 12 merit. Qualifying does not guarantee a seat.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution-specific entrance exams",
+              "examPresets": [
+                "Institution-specific entrance exams",
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-state-ug-degree",
+              "stage": "degree",
+              "title": "Complete BA Psychology",
+              "why": "Study general psychology, research methods and statistics, psychopathology, assessment, and developmental, social and cognitive psychology.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-state-pg-exam",
+              "stage": "entrance",
+              "title": "Appear for MA/M.Sc Psychology admission",
+              "why": "Use CUET-PG or the university's own entrance or merit-plus-interview process to enter a recognised master's in Psychology.",
+              "icon": "📝",
+              "time": "Final year of the bachelor's",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-PG",
+              "examPresets": [
+                "CUET-PG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-state-pg-degree",
+              "stage": "degree",
+              "title": "Complete MA/M.Sc Psychology",
+              "why": "Complete the master's with clinical, assessment and research components; a prerequisite for the M.Phil route.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-state-mphil-exam",
+              "stage": "entrance",
+              "title": "Appear for an RCI-recognised M.Phil Clinical Psychology entrance",
+              "why": "Institute-level highly competitive entrances (NIMHANS, IHBAS, CIP Ranchi, LGBRIMH and others). Verify the current RCI-recognised list.",
+              "icon": "📝",
+              "time": "After MA/M.Sc",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "RCI-recognised M.Phil Clinical Psychology institute entrance",
+              "examPresets": [
+                "RCI-recognised M.Phil Clinical Psychology institute entrance"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-state-mphil-degree",
+              "stage": "degree",
+              "title": "Complete the RCI-recognised M.Phil in Clinical Psychology",
+              "why": "Complete supervised clinical practicum, assessment, psychotherapy and a dissertation over the 2-year programme.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-state-registration",
+              "stage": "certification",
+              "title": "Apply for RCI Central Rehabilitation Register registration",
+              "why": "Register with the RCI to use the title Clinical Psychologist; verify current RCI rules, which are under revision.",
+              "icon": "📜",
+              "time": "After M.Phil",
+              "cost": "Registration fees vary",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-state-entry",
+              "stage": "entry",
+              "title": "Begin practice as a clinical psychologist",
+              "why": "Work in hospitals, mental health institutions, rehabilitation centres, schools, NGOs or private practice within the scope of the registration held.",
+              "icon": "🧠",
+              "time": "After registration",
+              "cost": "Pay varies by employer and setting",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Be curious about people and practise listening with kindness."
+        },
+        {
+          "id": "psy-career-0-0-0-science",
+          "type": "alternate",
+          "icon": "🔬",
+          "fit": 4,
+          "title": "Class 11–12 with Biology/Science + B.Sc Psychology → M.Sc Psychology → RCI-recognised M.Phil Clinical Psychology → RCI registration → Clinical Psychologist",
+          "summary": "A science-leaning route where the bachelor's is a B.Sc Psychology (some universities prefer Biology or a science background); the postgraduate and professional stages are the same.",
+          "fitReason": "A valid route to the same profession, useful where a student holds science subjects; some B.Sc Psychology programmes have a science or Biology preference.",
+          "degree": "B.Sc Psychology → M.Sc Psychology → M.Phil Clinical Psychology (RCI-recognised)",
+          "topics": "general psychology, research methods and statistics, psychopathology, psychological assessment, psychotherapy, neuropsychology, physiology and ethics",
+          "subjects": "English, Psychology, Biology, Chemistry (science-leaning combination)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_BIOLOGY",
+            "SUB_CHEMISTRY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PHYSICS",
+            "SUB_HOME_SCIENCE",
+            "SUB_HEALTHCARE",
+            "SUB_YOGA"
+          ],
+          "difficulty": "high",
+          "duration": "About 7 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "CUET-PG"
+          ],
+          "requiresExams": [
+            "CUET-UG",
+            "RCI-recognised M.Phil Clinical Psychology institute entrance"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Counsellor",
+            "Teacher"
+          ],
+          "chain": [
+            "psy-career-0-0-0-science-shortlist",
+            "psy-career-0-0-0-science-ug-exam",
+            "psy-career-0-0-0-science-ug-degree",
+            "psy-career-0-0-0-science-pg-exam",
+            "psy-career-0-0-0-science-pg-degree",
+            "psy-career-0-0-0-science-mphil-exam",
+            "psy-career-0-0-0-science-mphil-degree",
+            "psy-career-0-0-0-science-registration",
+            "psy-career-0-0-0-science-entry"
+          ],
+          "nodes": [
+            {
+              "id": "psy-career-0-0-0-science-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist B.Sc Psychology programmes and check science preferences",
+              "why": "Compare whether each B.Sc Psychology programme prefers or requires Biology or a science background, and confirm Psychology is offered in Class 11–12.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-science-ug-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the university's B.Sc admission",
+              "why": "B.Sc Psychology admission uses CUET-UG or university-specific tests or merit; domain-subject requirements differ by programme.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-science-ug-degree",
+              "stage": "degree",
+              "title": "Complete B.Sc Psychology",
+              "why": "Study general, cognitive, developmental and social psychology with research methods, statistics and biological/physiological bases of behaviour.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-science-pg-exam",
+              "stage": "entrance",
+              "title": "Appear for M.Sc Psychology admission",
+              "why": "Use CUET-PG or the university's own entrance or merit process to enter a recognised M.Sc in Psychology.",
+              "icon": "📝",
+              "time": "Final year of the bachelor's",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-PG",
+              "examPresets": [
+                "CUET-PG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-science-pg-degree",
+              "stage": "degree",
+              "title": "Complete M.Sc Psychology",
+              "why": "Complete the master's with clinical, assessment and research components; a prerequisite for the M.Phil route.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-science-mphil-exam",
+              "stage": "entrance",
+              "title": "Appear for an RCI-recognised M.Phil Clinical Psychology entrance",
+              "why": "Institute-level highly competitive entrances (NIMHANS, IHBAS, CIP Ranchi, LGBRIMH and others); verify the current RCI-recognised list.",
+              "icon": "📝",
+              "time": "After M.Sc",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "RCI-recognised M.Phil Clinical Psychology institute entrance",
+              "examPresets": [
+                "RCI-recognised M.Phil Clinical Psychology institute entrance"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-science-mphil-degree",
+              "stage": "degree",
+              "title": "Complete the RCI-recognised M.Phil in Clinical Psychology",
+              "why": "Complete supervised clinical practicum, assessment, psychotherapy and a dissertation over the 2-year programme.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-science-registration",
+              "stage": "certification",
+              "title": "Apply for RCI Central Rehabilitation Register registration",
+              "why": "Register with the RCI to use the title Clinical Psychologist; verify current RCI rules, which are under revision.",
+              "icon": "📜",
+              "time": "After M.Phil",
+              "cost": "Registration fees vary",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-science-entry",
+              "stage": "entry",
+              "title": "Begin practice as a clinical psychologist",
+              "why": "Work in hospitals, mental health institutions, rehabilitation centres, schools, NGOs or private practice within the scope of the registration held.",
+              "icon": "🧠",
+              "time": "After registration",
+              "cost": "Pay varies by employer and setting",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Be curious about people and practise listening with kindness."
+        },
+        {
+          "id": "psy-career-0-0-0-psyd",
+          "type": "alternate",
+          "icon": "🏛️",
+          "fit": 3,
+          "title": "BA/B.Sc Psychology → MA/M.Sc Psychology → PsyD in Clinical Psychology (RCI-recognised, where offered) → RCI registration → Clinical Psychologist",
+          "summary": "An alternative professional doctorate route where the RCI-recognised PsyD replaces the M.Phil; it is offered by a limited set of institutions, so availability must be verified.",
+          "fitReason": "A valid route where a recognised PsyD is offered and accepted by the RCI; not offered by every institution, so check the current RCI-recognised list.",
+          "degree": "BA/B.Sc Psychology → MA/M.Sc Psychology → PsyD Clinical Psychology",
+          "topics": "advanced clinical assessment, psychotherapy, supervised practicum, research, ethics and professional practice",
+          "subjects": "English, Psychology, plus supporting subjects",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_SOCIOLOGY",
+            "SUB_BIOLOGY",
+            "SUB_HOME_SCIENCE"
+          ],
+          "difficulty": "high",
+          "duration": "About 8 years after Class 12 (bachelor's + master's + about 4–5 years PsyD, verify)",
+          "totalCost": "Often higher; varies substantially",
+          "examPresets": [
+            "CUET-UG",
+            "CUET-PG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "exam": "Institution-specific entrance exams",
+          "interestPresets": [
+            "Counsellor",
+            "Scientist / Researcher",
+            "Teacher"
+          ],
+          "chain": [
+            "psy-career-0-0-0-psyd-shortlist",
+            "psy-career-0-0-0-psyd-ug-exam",
+            "psy-career-0-0-0-psyd-ug-degree",
+            "psy-career-0-0-0-psyd-pg-exam",
+            "psy-career-0-0-0-psyd-pg-degree",
+            "psy-career-0-0-0-psyd-doc-degree",
+            "psy-career-0-0-0-psyd-registration",
+            "psy-career-0-0-0-psyd-entry"
+          ],
+          "nodes": [
+            {
+              "id": "psy-career-0-0-0-psyd-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist PsyD Clinical Psychology programmes and confirm RCI recognition",
+              "why": "Only RCI-recognised programmes count for the title; PsyD is offered by a limited set of institutes. Verify the current RCI-recognised list and each institute's admission process.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-psyd-ug-exam",
+              "stage": "entrance",
+              "title": "Enter a BA/B.Sc Psychology degree",
+              "why": "Use CUET-UG or a university-specific test or merit to enter a recognised bachelor's in Psychology.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-psyd-ug-degree",
+              "stage": "degree",
+              "title": "Complete BA/B.Sc Psychology",
+              "why": "Build foundations in general, developmental, social and cognitive psychology with research methods and statistics.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-psyd-pg-exam",
+              "stage": "entrance",
+              "title": "Enter MA/M.Sc Psychology",
+              "why": "Use CUET-PG or a university-specific process to enter a recognised master's in Psychology required for doctoral-level clinical training.",
+              "icon": "📝",
+              "time": "Final year of the bachelor's",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-PG",
+              "examPresets": [
+                "CUET-PG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-psyd-pg-degree",
+              "stage": "degree",
+              "title": "Complete MA/M.Sc Psychology",
+              "why": "Complete the master's with clinical, assessment and research components required for PsyD entry.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-psyd-doc-degree",
+              "stage": "degree",
+              "title": "Complete the RCI-recognised PsyD in Clinical Psychology",
+              "why": "Complete advanced clinical coursework, extensive supervised practicum, and a doctoral dissertation; verify duration and RCI recognition.",
+              "icon": "🎓",
+              "time": "About 4–5 years (verify)",
+              "cost": "Often higher; varies",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-psyd-registration",
+              "stage": "certification",
+              "title": "Apply for RCI Central Rehabilitation Register registration",
+              "why": "Register with the RCI to use the title Clinical Psychologist; verify current RCI rules.",
+              "icon": "📜",
+              "time": "After PsyD",
+              "cost": "Registration fees vary",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-psyd-entry",
+              "stage": "entry",
+              "title": "Begin practice as a clinical psychologist",
+              "why": "Work in hospitals, mental health institutions, rehabilitation centres, schools, NGOs or private practice within the scope of the registration held.",
+              "icon": "🧠",
+              "time": "After registration",
+              "cost": "Pay varies by employer and setting",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Be curious about people and practise listening with kindness."
+        },
+        {
+          "id": "psy-career-0-0-0-research",
+          "type": "alternate",
+          "icon": "🔬",
+          "fit": 3,
+          "title": "BA/B.Sc Psychology → MA/M.Sc Psychology → UGC-NET → PhD Psychology → research/academic career (does not by itself license clinical practice)",
+          "summary": "A research route into academic and research roles in psychology. It does not confer the Clinical Psychologist title; RCI-recognised M.Phil/PsyD and registration remain the clinical practice requirements.",
+          "fitReason": "A valid route to research and teaching careers, but it must not be presented as equivalent to the licensed clinical route.",
+          "degree": "BA/B.Sc Psychology → MA/M.Sc Psychology → PhD Psychology",
+          "topics": "research design, statistics and psychometrics, cognitive and behavioural neuroscience, psychological theory and academic writing",
+          "subjects": "English, Psychology, plus supporting subjects",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_APP_MATH",
+            "SUB_CS",
+            "SUB_IP"
+          ],
+          "difficulty": "high",
+          "duration": "About 9–10 years after Class 12 (bachelor's + master's + 4–5 year PhD, verify)",
+          "totalCost": "Varies; funding may be available",
+          "examPresets": [
+            "CUET-UG",
+            "CUET-PG",
+            "UGC-NET"
+          ],
+          "requiresExams": [
+            "UGC-NET"
+          ],
+          "exam": "UGC-NET",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher",
+            "Counsellor"
+          ],
+          "chain": [
+            "psy-career-0-0-0-research-shortlist",
+            "psy-career-0-0-0-research-ug-exam",
+            "psy-career-0-0-0-research-ug-degree",
+            "psy-career-0-0-0-research-pg-exam",
+            "psy-career-0-0-0-research-pg-degree",
+            "psy-career-0-0-0-research-net",
+            "psy-career-0-0-0-research-phd",
+            "psy-career-0-0-0-research-entry"
+          ],
+          "nodes": [
+            {
+              "id": "psy-career-0-0-0-research-shortlist",
+              "stage": "shortlist",
+              "title": "Understand the research/academic route",
+              "why": "Identify research-oriented master's programmes and PhD groups. Note that this route does not license clinical practice; keep it separate from the RCI route.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-research-ug-exam",
+              "stage": "entrance",
+              "title": "Enter a BA/B.Sc Psychology degree",
+              "why": "Use CUET-UG or a university-specific test or merit to enter a recognised bachelor's in Psychology.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-research-ug-degree",
+              "stage": "degree",
+              "title": "Complete BA/B.Sc Psychology",
+              "why": "Build foundations in general, developmental, social, cognitive and biological psychology with research methods and statistics.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-research-pg-exam",
+              "stage": "entrance",
+              "title": "Enter MA/M.Sc Psychology",
+              "why": "Use CUET-PG or a university-specific process to enter a research-oriented master's in Psychology.",
+              "icon": "📝",
+              "time": "Final year of the bachelor's",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-PG",
+              "examPresets": [
+                "CUET-PG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-research-pg-degree",
+              "stage": "degree",
+              "title": "Complete MA/M.Sc Psychology",
+              "why": "Complete the master's with strong research methods, statistics and a dissertation component.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-research-net",
+              "stage": "entrance",
+              "title": "Qualify UGC-NET (Psychology) for JRF and PhD eligibility",
+              "why": "UGC-NET in Psychology qualifies candidates for Junior Research Fellowship and is used by many universities for PhD admission and assistant-professor eligibility.",
+              "icon": "📝",
+              "time": "During or after the master's",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "UGC-NET",
+              "examPresets": [
+                "UGC-NET"
+              ]
+            },
+            {
+              "id": "psy-career-0-0-0-research-phd",
+              "stage": "degree",
+              "title": "Complete a PhD in Psychology",
+              "why": "Carry out independent research with a supervisor, producing a thesis and publications; pursue academic or research-career tracks.",
+              "icon": "🎓",
+              "time": "About 4–5 years (verify)",
+              "cost": "Varies; funding may be available",
+              "resources": []
+            },
+            {
+              "id": "psy-career-0-0-0-research-entry",
+              "stage": "entry",
+              "title": "Begin an academic or research career",
+              "why": "Work as a researcher, lecturer or postdoctoral fellow. This route does not confer the Clinical Psychologist title; clinical practice still requires the RCI route.",
+              "icon": "🔬",
+              "time": "After PhD",
+              "cost": "Pay varies by institution",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Be curious about people and practise listening with kindness."
+        }
+      ],
+      "graph": {
+        "start": "psy-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "psy-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For psychology, Science (Biology), Social Science, Mathematics (data) and Languages (listening and explaining kindly) matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-explore",
+            "stage": "exploration",
+            "title": "Explore feelings, behaviour and kindness",
+            "why": "Notice how people feel and behave, learn names for different emotions, practise listening carefully, and read kid-friendly books on how the mind works. Talk about feelings with trusted adults; and if you or a friend feel very sad or worried, tell a parent, teacher or school counsellor.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Class IX–X components are curriculum components, not streams. Science and humanities both support psychology; strong English and analytical skills matter most.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed. Review strengths before Class XI subject choice.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports psychology",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. Psychology programmes vary in eligibility; study English with Psychology where the school offers it, plus supporting humanities or science subjects. English Core (301) is treated as the fixed first language.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build English, Psychology and research/analytical foundations for undergraduate study.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and minimum-marks conditions of the chosen route; psychology is not offered by every school, so verify requirements early.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BA/B.Sc (Hons) Psychology programmes and check CUET-UG eligibility",
+            "why": "Psychology is not offered by every school, so confirm availability before Class 11. Compare CUET-UG domain-subject requirements and whether each university admits on CUET or Class 12 merit.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-ug-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG in the required domain subjects",
+            "why": "CUET-UG is the main route to many central and state universities for a BA/B.Sc Psychology degree; some universities run their own tests or admit on Class 12 merit, so verify each prospectus.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-ug-degree",
+            "stage": "degree",
+            "title": "Complete BA/B.Sc (Hons) Psychology",
+            "why": "Study general psychology, research methods and statistics, psychopathology, assessment, and developmental, social and cognitive psychology. Check UGC recognition and that the department offers the courses needed for postgraduate study.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-pg-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-PG or a university's own entrance for MA/M.Sc Psychology",
+            "why": "Postgraduate admission uses CUET-PG at many universities and separate tests or merit-plus-interview at others. A recognised master's in Psychology is a prerequisite for the M.Phil route.",
+            "icon": "📝",
+            "time": "In the final year of the bachelor's",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-PG",
+            "examPresets": [
+              "CUET-PG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-pg-degree",
+            "stage": "degree",
+            "title": "Complete MA/M.Sc Psychology",
+            "why": "Complete the master's with clinical, assessment and research components. This is a prerequisite for RCI-recognised M.Phil Clinical Psychology but does not by itself license clinical practice.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-mphil-exam",
+            "stage": "entrance",
+            "title": "Appear for the entrance of an RCI-recognised M.Phil Clinical Psychology programme",
+            "why": "Admission to M.Phil Clinical Psychology is institute-level and highly competitive (for example NIMHANS, IHBAS, CIP Ranchi, LGBRIMH and other RCI-recognised institutes). Verify the current RCI-recognised list before applying.",
+            "icon": "📝",
+            "time": "After MA/M.Sc",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "RCI-recognised M.Phil Clinical Psychology institute entrance",
+            "examPresets": [
+              "RCI-recognised M.Phil Clinical Psychology institute entrance"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-mphil-degree",
+            "stage": "degree",
+            "title": "Complete the RCI-recognised M.Phil in Clinical Psychology",
+            "why": "Complete the 2-year programme including supervised clinical practicum, psychometric assessment, psychotherapy and a dissertation. This is the recognised professional qualification for the title.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-registration",
+            "stage": "certification",
+            "title": "Apply for RCI Central Rehabilitation Register registration",
+            "why": "Register with the RCI to legally use the title Clinical Psychologist. RCI rules are under revision, so verify current registration requirements and timelines before planning.",
+            "icon": "📜",
+            "time": "After M.Phil",
+            "cost": "Registration fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-cuet-entry",
+            "stage": "entry",
+            "title": "Begin practice as a clinical psychologist",
+            "why": "Work in hospitals, mental health institutions, rehabilitation centres, schools, NGOs or private practice within the scope of the registration held, and continue supervised or CPD practice as required.",
+            "icon": "🧠",
+            "time": "After registration",
+            "cost": "Pay varies by employer and setting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "psy-career-0-0-0-state-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BA Psychology programmes and their admission routes",
+            "why": "States and universities admit to BA Psychology through their own tests, CUET, or Class 12 merit. Compare eligibility, and confirm Psychology is offered in your Class 11–12 school.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-state-ug-exam",
+            "stage": "entrance",
+            "title": "Apply through the university's or state's admission process",
+            "why": "The process differs by university and state; some use CUET-UG, others a separate test or Class 12 merit. Qualifying does not guarantee a seat.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution-specific entrance exams",
+            "examPresets": [
+              "Institution-specific entrance exams",
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-state-ug-degree",
+            "stage": "degree",
+            "title": "Complete BA Psychology",
+            "why": "Study general psychology, research methods and statistics, psychopathology, assessment, and developmental, social and cognitive psychology.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-state-pg-exam",
+            "stage": "entrance",
+            "title": "Appear for MA/M.Sc Psychology admission",
+            "why": "Use CUET-PG or the university's own entrance or merit-plus-interview process to enter a recognised master's in Psychology.",
+            "icon": "📝",
+            "time": "Final year of the bachelor's",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-PG",
+            "examPresets": [
+              "CUET-PG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-state-pg-degree",
+            "stage": "degree",
+            "title": "Complete MA/M.Sc Psychology",
+            "why": "Complete the master's with clinical, assessment and research components; a prerequisite for the M.Phil route.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-state-mphil-exam",
+            "stage": "entrance",
+            "title": "Appear for an RCI-recognised M.Phil Clinical Psychology entrance",
+            "why": "Institute-level highly competitive entrances (NIMHANS, IHBAS, CIP Ranchi, LGBRIMH and others). Verify the current RCI-recognised list.",
+            "icon": "📝",
+            "time": "After MA/M.Sc",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "RCI-recognised M.Phil Clinical Psychology institute entrance",
+            "examPresets": [
+              "RCI-recognised M.Phil Clinical Psychology institute entrance"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-state-mphil-degree",
+            "stage": "degree",
+            "title": "Complete the RCI-recognised M.Phil in Clinical Psychology",
+            "why": "Complete supervised clinical practicum, assessment, psychotherapy and a dissertation over the 2-year programme.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-state-registration",
+            "stage": "certification",
+            "title": "Apply for RCI Central Rehabilitation Register registration",
+            "why": "Register with the RCI to use the title Clinical Psychologist; verify current RCI rules, which are under revision.",
+            "icon": "📜",
+            "time": "After M.Phil",
+            "cost": "Registration fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-state-entry",
+            "stage": "entry",
+            "title": "Begin practice as a clinical psychologist",
+            "why": "Work in hospitals, mental health institutions, rehabilitation centres, schools, NGOs or private practice within the scope of the registration held.",
+            "icon": "🧠",
+            "time": "After registration",
+            "cost": "Pay varies by employer and setting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "psy-career-0-0-0-science-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist B.Sc Psychology programmes and check science preferences",
+            "why": "Compare whether each B.Sc Psychology programme prefers or requires Biology or a science background, and confirm Psychology is offered in Class 11–12.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-science-ug-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the university's B.Sc admission",
+            "why": "B.Sc Psychology admission uses CUET-UG or university-specific tests or merit; domain-subject requirements differ by programme.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-science-ug-degree",
+            "stage": "degree",
+            "title": "Complete B.Sc Psychology",
+            "why": "Study general, cognitive, developmental and social psychology with research methods, statistics and biological/physiological bases of behaviour.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-science-pg-exam",
+            "stage": "entrance",
+            "title": "Appear for M.Sc Psychology admission",
+            "why": "Use CUET-PG or the university's own entrance or merit process to enter a recognised M.Sc in Psychology.",
+            "icon": "📝",
+            "time": "Final year of the bachelor's",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-PG",
+            "examPresets": [
+              "CUET-PG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-science-pg-degree",
+            "stage": "degree",
+            "title": "Complete M.Sc Psychology",
+            "why": "Complete the master's with clinical, assessment and research components; a prerequisite for the M.Phil route.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-science-mphil-exam",
+            "stage": "entrance",
+            "title": "Appear for an RCI-recognised M.Phil Clinical Psychology entrance",
+            "why": "Institute-level highly competitive entrances (NIMHANS, IHBAS, CIP Ranchi, LGBRIMH and others); verify the current RCI-recognised list.",
+            "icon": "📝",
+            "time": "After M.Sc",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "RCI-recognised M.Phil Clinical Psychology institute entrance",
+            "examPresets": [
+              "RCI-recognised M.Phil Clinical Psychology institute entrance"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-science-mphil-degree",
+            "stage": "degree",
+            "title": "Complete the RCI-recognised M.Phil in Clinical Psychology",
+            "why": "Complete supervised clinical practicum, assessment, psychotherapy and a dissertation over the 2-year programme.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-science-registration",
+            "stage": "certification",
+            "title": "Apply for RCI Central Rehabilitation Register registration",
+            "why": "Register with the RCI to use the title Clinical Psychologist; verify current RCI rules, which are under revision.",
+            "icon": "📜",
+            "time": "After M.Phil",
+            "cost": "Registration fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-science-entry",
+            "stage": "entry",
+            "title": "Begin practice as a clinical psychologist",
+            "why": "Work in hospitals, mental health institutions, rehabilitation centres, schools, NGOs or private practice within the scope of the registration held.",
+            "icon": "🧠",
+            "time": "After registration",
+            "cost": "Pay varies by employer and setting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "psy-career-0-0-0-psyd-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist PsyD Clinical Psychology programmes and confirm RCI recognition",
+            "why": "Only RCI-recognised programmes count for the title; PsyD is offered by a limited set of institutes. Verify the current RCI-recognised list and each institute's admission process.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-psyd-ug-exam",
+            "stage": "entrance",
+            "title": "Enter a BA/B.Sc Psychology degree",
+            "why": "Use CUET-UG or a university-specific test or merit to enter a recognised bachelor's in Psychology.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-psyd-ug-degree",
+            "stage": "degree",
+            "title": "Complete BA/B.Sc Psychology",
+            "why": "Build foundations in general, developmental, social and cognitive psychology with research methods and statistics.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-psyd-pg-exam",
+            "stage": "entrance",
+            "title": "Enter MA/M.Sc Psychology",
+            "why": "Use CUET-PG or a university-specific process to enter a recognised master's in Psychology required for doctoral-level clinical training.",
+            "icon": "📝",
+            "time": "Final year of the bachelor's",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-PG",
+            "examPresets": [
+              "CUET-PG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-psyd-pg-degree",
+            "stage": "degree",
+            "title": "Complete MA/M.Sc Psychology",
+            "why": "Complete the master's with clinical, assessment and research components required for PsyD entry.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-psyd-doc-degree",
+            "stage": "degree",
+            "title": "Complete the RCI-recognised PsyD in Clinical Psychology",
+            "why": "Complete advanced clinical coursework, extensive supervised practicum, and a doctoral dissertation; verify duration and RCI recognition.",
+            "icon": "🎓",
+            "time": "About 4–5 years (verify)",
+            "cost": "Often higher; varies",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-psyd-registration",
+            "stage": "certification",
+            "title": "Apply for RCI Central Rehabilitation Register registration",
+            "why": "Register with the RCI to use the title Clinical Psychologist; verify current RCI rules.",
+            "icon": "📜",
+            "time": "After PsyD",
+            "cost": "Registration fees vary",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-psyd-entry",
+            "stage": "entry",
+            "title": "Begin practice as a clinical psychologist",
+            "why": "Work in hospitals, mental health institutions, rehabilitation centres, schools, NGOs or private practice within the scope of the registration held.",
+            "icon": "🧠",
+            "time": "After registration",
+            "cost": "Pay varies by employer and setting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "psy-career-0-0-0-research-shortlist",
+            "stage": "shortlist",
+            "title": "Understand the research/academic route",
+            "why": "Identify research-oriented master's programmes and PhD groups. Note that this route does not license clinical practice; keep it separate from the RCI route.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-research-ug-exam",
+            "stage": "entrance",
+            "title": "Enter a BA/B.Sc Psychology degree",
+            "why": "Use CUET-UG or a university-specific test or merit to enter a recognised bachelor's in Psychology.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-research-ug-degree",
+            "stage": "degree",
+            "title": "Complete BA/B.Sc Psychology",
+            "why": "Build foundations in general, developmental, social, cognitive and biological psychology with research methods and statistics.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-research-pg-exam",
+            "stage": "entrance",
+            "title": "Enter MA/M.Sc Psychology",
+            "why": "Use CUET-PG or a university-specific process to enter a research-oriented master's in Psychology.",
+            "icon": "📝",
+            "time": "Final year of the bachelor's",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-PG",
+            "examPresets": [
+              "CUET-PG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-research-pg-degree",
+            "stage": "degree",
+            "title": "Complete MA/M.Sc Psychology",
+            "why": "Complete the master's with strong research methods, statistics and a dissertation component.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-research-net",
+            "stage": "entrance",
+            "title": "Qualify UGC-NET (Psychology) for JRF and PhD eligibility",
+            "why": "UGC-NET in Psychology qualifies candidates for Junior Research Fellowship and is used by many universities for PhD admission and assistant-professor eligibility.",
+            "icon": "📝",
+            "time": "During or after the master's",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "UGC-NET",
+            "examPresets": [
+              "UGC-NET"
+            ]
+          },
+          {
+            "id": "psy-career-0-0-0-research-phd",
+            "stage": "degree",
+            "title": "Complete a PhD in Psychology",
+            "why": "Carry out independent research with a supervisor, producing a thesis and publications; pursue academic or research-career tracks.",
+            "icon": "🎓",
+            "time": "About 4–5 years (verify)",
+            "cost": "Varies; funding may be available",
+            "resources": []
+          },
+          {
+            "id": "psy-career-0-0-0-research-entry",
+            "stage": "entry",
+            "title": "Begin an academic or research career",
+            "why": "Work as a researcher, lecturer or postdoctoral fellow. This route does not confer the Clinical Psychologist title; clinical practice still requires the RCI route.",
+            "icon": "🔬",
+            "time": "After PhD",
+            "cost": "Pay varies by institution",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "psy-career-0-0-0-class9-foundation",
+            "to": "psy-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "psy-career-0-0-0-class10-boards",
+            "to": "psy-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "psy-career-0-0-0-subject-choice",
+            "to": "psy-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "psy-career-0-0-0-class11",
+            "to": "psy-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "psy-career-0-0-0-class12",
+            "to": "psy-career-0-0-0-cuet-shortlist",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-cuet-shortlist",
+            "to": "psy-career-0-0-0-cuet-ug-exam",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-cuet-ug-exam",
+            "to": "psy-career-0-0-0-cuet-ug-degree",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-cuet-ug-degree",
+            "to": "psy-career-0-0-0-cuet-pg-exam",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-cuet-pg-exam",
+            "to": "psy-career-0-0-0-cuet-pg-degree",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-cuet-pg-degree",
+            "to": "psy-career-0-0-0-cuet-mphil-exam",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-cuet-mphil-exam",
+            "to": "psy-career-0-0-0-cuet-mphil-degree",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-cuet-mphil-degree",
+            "to": "psy-career-0-0-0-cuet-registration",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-cuet-registration",
+            "to": "psy-career-0-0-0-cuet-entry",
+            "pathway": "psy-career-0-0-0-cuet"
+          },
+          {
+            "from": "psy-career-0-0-0-class12",
+            "to": "psy-career-0-0-0-state-shortlist",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-state-shortlist",
+            "to": "psy-career-0-0-0-state-ug-exam",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-state-ug-exam",
+            "to": "psy-career-0-0-0-state-ug-degree",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-state-ug-degree",
+            "to": "psy-career-0-0-0-state-pg-exam",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-state-pg-exam",
+            "to": "psy-career-0-0-0-state-pg-degree",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-state-pg-degree",
+            "to": "psy-career-0-0-0-state-mphil-exam",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-state-mphil-exam",
+            "to": "psy-career-0-0-0-state-mphil-degree",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-state-mphil-degree",
+            "to": "psy-career-0-0-0-state-registration",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-state-registration",
+            "to": "psy-career-0-0-0-state-entry",
+            "pathway": "psy-career-0-0-0-state"
+          },
+          {
+            "from": "psy-career-0-0-0-class12",
+            "to": "psy-career-0-0-0-science-shortlist",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-science-shortlist",
+            "to": "psy-career-0-0-0-science-ug-exam",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-science-ug-exam",
+            "to": "psy-career-0-0-0-science-ug-degree",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-science-ug-degree",
+            "to": "psy-career-0-0-0-science-pg-exam",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-science-pg-exam",
+            "to": "psy-career-0-0-0-science-pg-degree",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-science-pg-degree",
+            "to": "psy-career-0-0-0-science-mphil-exam",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-science-mphil-exam",
+            "to": "psy-career-0-0-0-science-mphil-degree",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-science-mphil-degree",
+            "to": "psy-career-0-0-0-science-registration",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-science-registration",
+            "to": "psy-career-0-0-0-science-entry",
+            "pathway": "psy-career-0-0-0-science"
+          },
+          {
+            "from": "psy-career-0-0-0-class12",
+            "to": "psy-career-0-0-0-psyd-shortlist",
+            "pathway": "psy-career-0-0-0-psyd"
+          },
+          {
+            "from": "psy-career-0-0-0-psyd-shortlist",
+            "to": "psy-career-0-0-0-psyd-ug-exam",
+            "pathway": "psy-career-0-0-0-psyd"
+          },
+          {
+            "from": "psy-career-0-0-0-psyd-ug-exam",
+            "to": "psy-career-0-0-0-psyd-ug-degree",
+            "pathway": "psy-career-0-0-0-psyd"
+          },
+          {
+            "from": "psy-career-0-0-0-psyd-ug-degree",
+            "to": "psy-career-0-0-0-psyd-pg-exam",
+            "pathway": "psy-career-0-0-0-psyd"
+          },
+          {
+            "from": "psy-career-0-0-0-psyd-pg-exam",
+            "to": "psy-career-0-0-0-psyd-pg-degree",
+            "pathway": "psy-career-0-0-0-psyd"
+          },
+          {
+            "from": "psy-career-0-0-0-psyd-pg-degree",
+            "to": "psy-career-0-0-0-psyd-doc-degree",
+            "pathway": "psy-career-0-0-0-psyd"
+          },
+          {
+            "from": "psy-career-0-0-0-psyd-doc-degree",
+            "to": "psy-career-0-0-0-psyd-registration",
+            "pathway": "psy-career-0-0-0-psyd"
+          },
+          {
+            "from": "psy-career-0-0-0-psyd-registration",
+            "to": "psy-career-0-0-0-psyd-entry",
+            "pathway": "psy-career-0-0-0-psyd"
+          },
+          {
+            "from": "psy-career-0-0-0-class12",
+            "to": "psy-career-0-0-0-research-shortlist",
+            "pathway": "psy-career-0-0-0-research"
+          },
+          {
+            "from": "psy-career-0-0-0-research-shortlist",
+            "to": "psy-career-0-0-0-research-ug-exam",
+            "pathway": "psy-career-0-0-0-research"
+          },
+          {
+            "from": "psy-career-0-0-0-research-ug-exam",
+            "to": "psy-career-0-0-0-research-ug-degree",
+            "pathway": "psy-career-0-0-0-research"
+          },
+          {
+            "from": "psy-career-0-0-0-research-ug-degree",
+            "to": "psy-career-0-0-0-research-pg-exam",
+            "pathway": "psy-career-0-0-0-research"
+          },
+          {
+            "from": "psy-career-0-0-0-research-pg-exam",
+            "to": "psy-career-0-0-0-research-pg-degree",
+            "pathway": "psy-career-0-0-0-research"
+          },
+          {
+            "from": "psy-career-0-0-0-research-pg-degree",
+            "to": "psy-career-0-0-0-research-net",
+            "pathway": "psy-career-0-0-0-research"
+          },
+          {
+            "from": "psy-career-0-0-0-research-net",
+            "to": "psy-career-0-0-0-research-phd",
+            "pathway": "psy-career-0-0-0-research"
+          },
+          {
+            "from": "psy-career-0-0-0-research-phd",
+            "to": "psy-career-0-0-0-research-entry",
+            "pathway": "psy-career-0-0-0-research"
+          },
+          {
+            "from": "psy-career-0-0-0-start",
+            "to": "psy-career-0-0-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "psy-career-0-0-0-middle-foundation",
+            "to": "psy-career-0-0-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "psy-career-0-0-0-explore",
+            "to": "psy-career-0-0-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "psy-career-0-0-0-class8-reflect",
+            "to": "psy-career-0-0-0-class9-foundation",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Science: the brain, senses and body.",
+          "Social Science: how people and societies behave.",
+          "Languages: listening and describing feelings.",
+          "Mathematics: simple data and graphs."
+        ],
+        "optionalSuggestions": [
+          "Keep a feelings notebook.",
+          "Practise listening to a friend without interrupting.",
+          "Join a school peer-support or wellbeing club if available."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Psychology degrees are open to several streams, and clinical psychology needs postgraduate study and recognised training (verify with the Rehabilitation Council of India later). Keep Science, Social Science and English strong."
+      }
+    },
+    "microPath": {
+      "subjects": "English, Psychology, plus supporting subjects",
+      "subjectIds": [
+        "SUB_PSYCHOLOGY"
+      ],
+      "recommendedIds": [
+        "SUB_SOCIOLOGY",
+        "SUB_BIOLOGY"
+      ],
+      "id": "catalogue:psy-career-0-0-0:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "psy-career-0-0-0",
+      "careerTitle": "Clinical Psychologist",
+      "careerKey": "clinical psychologist",
+      "goalKey": "catalogue:psy-career-0-0-0",
+      "monthId": "__MONTH__",
+      "longTermGoal": "Find out what clinical psychologists do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+      "shortTermGoals": [
+        {
+          "id": "psy-career-0-0-0-mp-goal-1",
+          "title": "Complete all four weeks and create a small notebook with a feelings notebook, a memory experiment and a reflection page.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "psy-career-0-0-0-mp-w1",
+          "week": 1,
+          "goal": "Discover what clinical psychologists do",
+          "tasks": [
+            {
+              "id": "psy-career-0-0-0-mp-w1-t1",
+              "title": "Write what a clinical psychologist does in your own words.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "psy-career-0-0-0-mp-w1-t2",
+              "title": "Read or watch a kid-friendly profile of a psychologist and note three tasks.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "psy-career-0-0-0-mp-w1-t3",
+              "title": "Write the difference between a psychologist and a psychiatrist in one line each.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "psy-career-0-0-0-mp-w2",
+          "week": 2,
+          "goal": "Connect school subjects to the work",
+          "tasks": [
+            {
+              "id": "psy-career-0-0-0-mp-w2-t1",
+              "title": "Match four subjects (Science, Social Science, Languages, Maths) to one psychology task each.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "psy-career-0-0-0-mp-w2-t2",
+              "title": "List six emotions and describe how each might feel in the body.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "psy-career-0-0-0-mp-w2-t3",
+              "title": "Write three ways to be a good listener.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "psy-career-0-0-0-mp-w3",
+          "week": 3,
+          "goal": "Try gentle, safe activities",
+          "tasks": [
+            {
+              "id": "psy-career-0-0-0-mp-w3-t1",
+              "title": "With family who agree, try a simple memory game: show 10 objects for 30 seconds, hide them, and see how many are recalled. Make it fun and keep no score against anyone.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "psy-career-0-0-0-mp-w3-t2",
+              "title": "Write one way to calm down when you feel upset (such as slow breathing).",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "psy-career-0-0-0-mp-w3-t3",
+              "title": "Draw a graph of the memory-game results and note what you noticed.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "psy-career-0-0-0-mp-w4",
+          "week": 4,
+          "goal": "Reflect and look ahead",
+          "tasks": [
+            {
+              "id": "psy-career-0-0-0-mp-w4-t1",
+              "title": "Write half a page on which activity you enjoyed most and why.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "psy-career-0-0-0-mp-w4-t2",
+              "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → psychology degree → postgraduate training → clinical psychologist. Ask a parent or teacher to check it.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "psy-career-0-0-0-mp-w4-t3",
+              "title": "List three questions about this career to ask a teacher, parent or school counsellor.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null,
+      "audience": "Class 6-8"
+    }
+  }
+}

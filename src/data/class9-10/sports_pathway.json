@@ -1,0 +1,4002 @@
+{
+  "sp-career-0-0-0": {
+    "pathway": {
+      "careerId": "sp-career-0-0-0",
+      "title": "Professional Cricketer",
+      "family": "Sports & Athletics",
+      "specialization": "Cricket (Professional Playing Career)",
+      "category": "talent",
+      "categoryLabel": "Talent / Trial & Performance Based",
+      "exams": [
+        "State/association age-group trials",
+        "BCCI-registered district/state selection trails",
+        "Ranji Trophy pathway (state senior selection)",
+        "IPL/auction & franchise selection",
+        "CUET-UG (for sports-quota degree admission)",
+        "Sports quota university admission"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 6–10 years of age-group cricket after Class 6–10 for a state senior (Ranji) debut; professional entry depends on performance in district/state selection, not on a fixed academic timeline",
+      "summary": "A professional cricketer plays representative cricket for a district, state or franchise and earns through match fees, central/state contracts, domestic tournaments and franchise leagues. Entry is by performance and selection through trials (age-group to senior), not by board marks; academic study (Class 12 and beyond) is pursued alongside and supports sports-quota degrees, alternate careers and financial security.",
+      "interests": [
+        "Sports / Athletic",
+        "Business owner",
+        "Entertainer / Performer"
+      ],
+      "degrees": [
+        "Class 12 (any stream; often with Physical Education)",
+        "Sports quota / merit degrees (B.P.Ed., B.A. Sports, B.Sc. Exercise & Sports Science)",
+        "Optional: sports-management or coaching diplomas after the playing career"
+      ],
+      "destination": {
+        "careerId": "sp-career-0-0-0",
+        "title": "Professional Cricketer",
+        "icon": "🏏",
+        "category": "talent",
+        "categoryLabel": "Talent / Trial & Performance Based",
+        "salaries": [],
+        "timeToCareer": "About 6–10 years of age-group cricket after Class 6–10 for a state senior (Ranji) debut",
+        "detail": "A professional cricketer plays and performs in representative cricket, progressing through academy, age-group, district, state and franchise levels. Selection is performance- and trial-based; academic study runs alongside it."
+      },
+      "pathways": [
+        {
+          "id": "sp-career-0-0-0-academy",
+          "type": "degree",
+          "icon": "🏏",
+          "fit": 5,
+          "title": "School & club cricket → district/state age-group trials → academy training → state senior (Ranji) / franchise → Professional Cricketer",
+          "summary": "The primary route: play through school, club and age-group cricket, get selected into district and state age-group squads, train in an academy, then progress to state senior and franchise cricket.",
+          "fitReason": "Cricket selection is performance- and trial-based; there is no academic entrance exam. Class 11–12 subjects (with Physical Education where available) are studied alongside training and support alternate or sports-quota degrees.",
+          "degree": "None required; Class 12 completion alongside training (Physical Education 048 is aligned)",
+          "topics": "batting, bowling, fielding, match awareness, fitness and conditioning, mental preparation, match analysis",
+          "subjects": "English, Physical Education (and the stream that suits the player)",
+          "subjectIds": [
+            "SUB_PE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_ECONOMICS",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ENTREPRENEURSHIP",
+            "SUB_PSYCHOLOGY",
+            "SUB_HOME_SCIENCE",
+            "SUB_FOOD_NUTRITION"
+          ],
+          "difficulty": "very high (selection is competitive and performance-based)",
+          "duration": "About 6–10 years after Class 6–10 to senior professional level",
+          "totalCost": "Varies by academy, district and state association; state/district programmes often subsidised",
+          "examPresets": [
+            "State/association age-group trials"
+          ],
+          "requiresExams": [
+            "State/association age-group trials"
+          ],
+          "exam": "State/association age-group trials",
+          "interestPresets": [
+            "Sports / Athletic"
+          ],
+          "chain": [
+            "sp-career-0-0-0-academy-school",
+            "sp-career-0-0-0-academy-club",
+            "sp-career-0-0-0-academy-trial",
+            "sp-career-0-0-0-academy-training",
+            "sp-career-0-0-0-academy-agegroup",
+            "sp-career-0-0-0-academy-senior",
+            "sp-career-0-0-0-academy-franchise",
+            "sp-career-0-0-0-academy-entry"
+          ],
+          "nodes": [
+            {
+              "id": "sp-career-0-0-0-academy-school",
+              "stage": "shortlist",
+              "title": "Play school, club and age-group cricket regularly",
+              "why": "Consistent match practice in school teams, local clubs and age-group leagues builds the skills and visibility that district and state selectors notice. Confirm the requirements and age-group structure of your state cricket association (BCCI-affiliated).",
+              "icon": "🏏",
+              "time": "Ongoing from Class 9–10 onward",
+              "cost": "Club and coaching fees vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-academy-club",
+              "stage": "exam-prep",
+              "title": "Enter district/state age-group trials",
+              "why": "Register for and attend the age-group trials and selection matches run by your district and state cricket associations. Selection is by performance and fitness, not academics.",
+              "icon": "📋",
+              "time": "Trial seasons each year",
+              "cost": "Registration and travel costs vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-academy-trial",
+              "stage": "entrance",
+              "title": "Get selected into a state/district age-group squad or academy",
+              "why": "Selected players train in academies under qualified coaches with access to facilities, fitness training and match exposure. Selection criteria and age groups differ by association — verify.",
+              "icon": "🎯",
+              "time": "After trial selection",
+              "cost": "Usually subsidised by the association; some academies charge",
+              "resources": [],
+              "examSlot": true,
+              "exam": "State/association age-group trials",
+              "examPresets": [
+                "State/association age-group trials"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-0-academy-training",
+              "stage": "degree",
+              "title": "Train through age-group cricket (U-14/U-16/U-19) alongside Class 11–12",
+              "why": "Progress through the age-group teams while completing Class 11–12. Physical Education (048) and allied subjects align with training; a balanced academic plan protects an alternate route.",
+              "icon": "📚",
+              "time": "Several years during school and college",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-academy-agegroup",
+              "stage": "project",
+              "title": "Perform consistently at age-group and emerging level",
+              "why": "Consistent performance, fitness and discipline drive promotion to higher age-group and emerging squads. Track your own match statistics and fitness to evidence progress.",
+              "icon": "📈",
+              "time": "Ongoing",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-academy-senior",
+              "stage": "experience",
+              "title": "Progress to state senior (Ranji Trophy) and emerging pathways",
+              "why": "State senior selection (domestic first-class cricket) is the key professional milestone; it is earned through age-group performance and senior selection trails. Some players also enter via emerging-player programmes.",
+              "icon": "🏆",
+              "time": "Usually late teens to early twenties",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-academy-franchise",
+              "stage": "certification",
+              "title": "Enter franchise/league cricket (auction or selection)",
+              "why": "Franchise leagues (including the IPL and domestic T20 leagues) select players by auction or performance. Domestic performance and fitness are the main criteria; there is no academic requirement.",
+              "icon": "🏏",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-academy-entry",
+              "stage": "entry",
+              "title": "Begin work as a professional cricketer",
+              "why": "Represent your team professionally with match fees and contracts. Careers are performance-dependent and relatively short, so most professionals also pursue education and post-playing roles (coaching, commentary, administration).",
+              "icon": "🏏",
+              "time": "After senior selection",
+              "cost": "Earnings vary by level, tournaments and contracts",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "sp-career-0-0-0-sportsdegree",
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 3,
+          "title": "Class 12 + sports-quota degree (B.P.Ed / B.A. Sports / B.Sc Exercise & Sports Science) → combine training & study → Professional Cricketer (with alternate route)",
+          "summary": "A parallel route where the player completes Class 12 and a sports-related degree through sports-quota or merit admission while continuing cricket, providing an alternate career if playing does not work out.",
+          "fitReason": "Playing selection is not degree-based; a sports degree supports fitness, coaching, rehabilitation and sports-science roles and provides financial security alongside a short playing career.",
+          "degree": "B.P.Ed / B.A. Sports / B.Sc Exercise & Sports Science (sports-quota or merit admission)",
+          "topics": "physical education, sports training and conditioning, sports psychology, nutrition, coaching methods, sports management basics",
+          "subjects": "English, Physical Education (048), and stream-appropriate electives",
+          "subjectIds": [
+            "SUB_PE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_HOME_SCIENCE",
+            "SUB_FOOD_NUTRITION",
+            "SUB_ECONOMICS",
+            "SUB_BUSINESS_STUDIES"
+          ],
+          "difficulty": "moderate (academic) plus very high (sporting) competition",
+          "duration": "3–4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Sports quota university admission"
+          ],
+          "requiresExams": [],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Sports / Athletic"
+          ],
+          "chain": [
+            "sp-career-0-0-0-sportsdegree-shortlist",
+            "sp-career-0-0-0-sportsdegree-prep",
+            "sp-career-0-0-0-sportsdegree-exam",
+            "sp-career-0-0-0-sportsdegree-degree",
+            "sp-career-0-0-0-sportsdegree-train",
+            "sp-career-0-0-0-sportsdegree-entry"
+          ],
+          "nodes": [
+            {
+              "id": "sp-career-0-0-0-sportsdegree-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist sports-quota and sports-science degree programmes",
+              "why": "Compare B.P.Ed, B.A. Sports, and B.Sc Exercise & Sports Science programmes at universities that admit on sports merit, sports quota or CUET-UG. Eligibility, quota rules and trial requirements differ by institution — verify each.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-sportsdegree-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the university's admission/trial process",
+              "why": "Prepare the domain subjects required and maintain athletic fitness for any sports-quota trials; some universities admit on Class 12 merit or their own test.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-sportsdegree-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the university-specific admission process",
+              "why": "Admission to sports degrees varies: some use CUET-UG, others their own tests, merit or sports trials. It is not a single national process.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Sports quota university admission"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-0-sportsdegree-degree",
+              "stage": "degree",
+              "title": "Complete the sports degree while continuing cricket training",
+              "why": "Study physical education, conditioning, sports psychology, nutrition and coaching, and continue high-performance cricket training and matches in parallel.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-sportsdegree-train",
+              "stage": "experience",
+              "title": "Keep progressing in age-group and senior cricket",
+              "why": "Balance the degree with ongoing trials and match performance; the degree protects an alternate route while the playing career develops.",
+              "icon": "🏏",
+              "time": "Throughout the degree",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-0-sportsdegree-entry",
+              "stage": "entry",
+              "title": "Enter professional cricket or an alternate sports role",
+              "why": "Continue toward senior professional selection, or use the degree for coaching, fitness, rehabilitation or sports-management roles if playing does not progress.",
+              "icon": "🏏",
+              "time": "After senior selection or degree",
+              "cost": "Earnings vary",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "sp-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "sp-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum while playing school, club and age-group cricket; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations while developing cricket basics",
+            "why": "Class IX–X components such as languages (R1–R3), Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education are curriculum components, not streams. Physical Education (048) and allied skill subjects align with athletic development. Advanced Mathematics and Advanced Science are additional optional subjects where a school offers them — not compulsory. In Class X, Vocational Education is Kaushal Vikas or one of the permitted Skill Subjects (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations alongside age-group cricket",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed subjects, along with any optional or additional board subject selected; R3, Art Education and Physical Education are internally assessed. Keep academics adequate to protect Class 11 and sports-quota options.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports training and alternate routes",
+            "why": "Cricket selection does not depend on Class 11 subjects, so the stream should suit the player's alternate academic path. Physical Education (048) aligns with training; Psychology, Home Science, Food Nutrition & Dietetics, Economics, Business Studies and Entrepreneurship support sports-science, coaching or management routes. English Core (301) is treated as the fixed first language; elective choices must follow the subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "sp-career-0-0-0-combo-a",
+                "label": "Route A — Physical Education with Humanities electives",
+                "subjects": [
+                  "English",
+                  "Physical Education",
+                  "Psychology",
+                  "Economics",
+                  "History"
+                ],
+                "subjectIds": [
+                  "SUB_PE",
+                  "SUB_PSYCHOLOGY",
+                  "SUB_ECONOMICS",
+                  "SUB_HISTORY"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "048",
+                  "037",
+                  "030",
+                  "027"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PE",
+                    "subject": "Physical Education",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "subject": "Psychology",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_ECONOMICS",
+                    "subject": "Economics",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_HISTORY",
+                    "subject": "History",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Physical Education",
+                  "Psychology"
+                ],
+                "recommendedIds": [
+                  "SUB_PE",
+                  "SUB_PSYCHOLOGY"
+                ],
+                "optional": [
+                  "Economics",
+                  "History"
+                ],
+                "optionalIds": [
+                  "SUB_ECONOMICS",
+                  "SUB_HISTORY"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-0-academy",
+                  "sp-career-0-0-0-sportsdegree"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Sports quota university admission"
+                ],
+                "enablesCourses": [
+                  "B.A. Sports / B.P.Ed (sports quota)",
+                  "B.A. Psychology / Economics"
+                ],
+                "reason": "Physical Education aligns with training and sports-quota admission; Psychology and Economics support sports-science and management alternate routes.",
+                "restrictions": "No B.Tech/JEE eligibility on this combination (no PCM). School availability of Physical Education alongside these subjects is not guaranteed.",
+                "verification": "Verify the school's offered combination and each university's sports-quota subject rules."
+              },
+              {
+                "id": "sp-career-0-0-0-combo-b",
+                "label": "Route B — Physical Education with Commerce electives",
+                "subjects": [
+                  "English",
+                  "Physical Education",
+                  "Business Studies",
+                  "Economics",
+                  "Entrepreneurship"
+                ],
+                "subjectIds": [
+                  "SUB_PE",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_ENTREPRENEURSHIP"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "048",
+                  "054",
+                  "030",
+                  "066"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PE",
+                    "subject": "Physical Education",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "subject": "Business Studies",
+                    "cbseCode": "054",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_ECONOMICS",
+                    "subject": "Economics",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_ENTREPRENEURSHIP",
+                    "subject": "Entrepreneurship",
+                    "cbseCode": "066",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Physical Education"
+                ],
+                "recommendedIds": [
+                  "SUB_PE"
+                ],
+                "optional": [
+                  "Business Studies",
+                  "Economics",
+                  "Entrepreneurship"
+                ],
+                "optionalIds": [
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_ENTREPRENEURSHIP"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-0-academy",
+                  "sp-career-0-0-0-sportsdegree"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Sports quota university admission"
+                ],
+                "enablesCourses": [
+                  "B.Com / BBA (sports management)",
+                  "B.P.Ed / B.A. Sports"
+                ],
+                "reason": "Commerce subjects support sports-management, brand and business alternate roles and financial literacy for a professional career.",
+                "restrictions": "Subject availability by school is not guaranteed; Physical Education may not be combinable with all Commerce electives at every school.",
+                "verification": "Verify the school's offered combination and each university's requirements."
+              },
+              {
+                "id": "sp-career-0-0-0-combo-c",
+                "label": "Route C — Physical Education with Nutrition/Science electives",
+                "subjects": [
+                  "English",
+                  "Physical Education",
+                  "Home Science",
+                  "Food Nutrition & Dietetics",
+                  "Psychology"
+                ],
+                "subjectIds": [
+                  "SUB_PE",
+                  "SUB_HOME_SCIENCE",
+                  "SUB_FOOD_NUTRITION",
+                  "SUB_PSYCHOLOGY"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "048",
+                  "064",
+                  "834",
+                  "037"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PE",
+                    "subject": "Physical Education",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_HOME_SCIENCE",
+                    "subject": "Home Science",
+                    "cbseCode": "064",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_FOOD_NUTRITION",
+                    "subject": "Food Nutrition & Dietetics",
+                    "cbseCode": "834",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "subject": "Psychology",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Physical Education",
+                  "Food Nutrition & Dietetics"
+                ],
+                "recommendedIds": [
+                  "SUB_PE",
+                  "SUB_FOOD_NUTRITION"
+                ],
+                "optional": [
+                  "Home Science",
+                  "Psychology"
+                ],
+                "optionalIds": [
+                  "SUB_HOME_SCIENCE",
+                  "SUB_PSYCHOLOGY"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-0-academy",
+                  "sp-career-0-0-0-sportsdegree"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Sports quota university admission"
+                ],
+                "enablesCourses": [
+                  "B.Sc Exercise & Sports Science",
+                  "Nutrition/dietetics diplomas"
+                ],
+                "reason": "Nutrition and psychology directly support athletic performance and sports-science alternate roles.",
+                "restrictions": "Skill-subject (834) availability and the permitted number of skill subjects depend on the board and school.",
+                "verification": "Verify school combination availability and each university's requirements."
+              }
+            ]
+          },
+          {
+            "id": "sp-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects while training",
+            "why": "Balance Class 11 academics with regular academy training, fitness and age-group matches.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations while training",
+            "why": "Complete Class 12 to keep sports-quota university options and alternate routes open; cricket selection itself does not require board marks.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-academy-school",
+            "stage": "shortlist",
+            "title": "Play school, club and age-group cricket regularly",
+            "why": "Consistent match practice in school teams, local clubs and age-group leagues builds the skills and visibility that district and state selectors notice. Confirm the requirements and age-group structure of your state cricket association (BCCI-affiliated).",
+            "icon": "🏏",
+            "time": "Ongoing from Class 9–10 onward",
+            "cost": "Club and coaching fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-academy-club",
+            "stage": "exam-prep",
+            "title": "Enter district/state age-group trials",
+            "why": "Register for and attend the age-group trials and selection matches run by your district and state cricket associations. Selection is by performance and fitness, not academics.",
+            "icon": "📋",
+            "time": "Trial seasons each year",
+            "cost": "Registration and travel costs vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-academy-trial",
+            "stage": "entrance",
+            "title": "Get selected into a state/district age-group squad or academy",
+            "why": "Selected players train in academies under qualified coaches with access to facilities, fitness training and match exposure. Selection criteria and age groups differ by association — verify.",
+            "icon": "🎯",
+            "time": "After trial selection",
+            "cost": "Usually subsidised by the association; some academies charge",
+            "resources": [],
+            "examSlot": true,
+            "exam": "State/association age-group trials",
+            "examPresets": [
+              "State/association age-group trials"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-0-academy-training",
+            "stage": "degree",
+            "title": "Train through age-group cricket (U-14/U-16/U-19) alongside Class 11–12",
+            "why": "Progress through the age-group teams while completing Class 11–12. Physical Education (048) and allied subjects align with training; a balanced academic plan protects an alternate route.",
+            "icon": "📚",
+            "time": "Several years during school and college",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-academy-agegroup",
+            "stage": "project",
+            "title": "Perform consistently at age-group and emerging level",
+            "why": "Consistent performance, fitness and discipline drive promotion to higher age-group and emerging squads. Track your own match statistics and fitness to evidence progress.",
+            "icon": "📈",
+            "time": "Ongoing",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-academy-senior",
+            "stage": "experience",
+            "title": "Progress to state senior (Ranji Trophy) and emerging pathways",
+            "why": "State senior selection (domestic first-class cricket) is the key professional milestone; it is earned through age-group performance and senior selection trails. Some players also enter via emerging-player programmes.",
+            "icon": "🏆",
+            "time": "Usually late teens to early twenties",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-academy-franchise",
+            "stage": "certification",
+            "title": "Enter franchise/league cricket (auction or selection)",
+            "why": "Franchise leagues (including the IPL and domestic T20 leagues) select players by auction or performance. Domestic performance and fitness are the main criteria; there is no academic requirement.",
+            "icon": "🏏",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-academy-entry",
+            "stage": "entry",
+            "title": "Begin work as a professional cricketer",
+            "why": "Represent your team professionally with match fees and contracts. Careers are performance-dependent and relatively short, so most professionals also pursue education and post-playing roles (coaching, commentary, administration).",
+            "icon": "🏏",
+            "time": "After senior selection",
+            "cost": "Earnings vary by level, tournaments and contracts",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "sp-career-0-0-0-sportsdegree-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist sports-quota and sports-science degree programmes",
+            "why": "Compare B.P.Ed, B.A. Sports, and B.Sc Exercise & Sports Science programmes at universities that admit on sports merit, sports quota or CUET-UG. Eligibility, quota rules and trial requirements differ by institution — verify each.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-sportsdegree-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the university's admission/trial process",
+            "why": "Prepare the domain subjects required and maintain athletic fitness for any sports-quota trials; some universities admit on Class 12 merit or their own test.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-sportsdegree-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the university-specific admission process",
+            "why": "Admission to sports degrees varies: some use CUET-UG, others their own tests, merit or sports trials. It is not a single national process.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Sports quota university admission"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-0-sportsdegree-degree",
+            "stage": "degree",
+            "title": "Complete the sports degree while continuing cricket training",
+            "why": "Study physical education, conditioning, sports psychology, nutrition and coaching, and continue high-performance cricket training and matches in parallel.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-sportsdegree-train",
+            "stage": "experience",
+            "title": "Keep progressing in age-group and senior cricket",
+            "why": "Balance the degree with ongoing trials and match performance; the degree protects an alternate route while the playing career develops.",
+            "icon": "🏏",
+            "time": "Throughout the degree",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-0-sportsdegree-entry",
+            "stage": "entry",
+            "title": "Enter professional cricket or an alternate sports role",
+            "why": "Continue toward senior professional selection, or use the degree for coaching, fitness, rehabilitation or sports-management roles if playing does not progress.",
+            "icon": "🏏",
+            "time": "After senior selection or degree",
+            "cost": "Earnings vary",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "sp-career-0-0-0-start",
+            "to": "sp-career-0-0-0-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-0-class9-foundation",
+            "to": "sp-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-0-class10-boards",
+            "to": "sp-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-0-class10-boards",
+            "to": "sp-career-0-0-0-academy-school",
+            "pathway": "sp-career-0-0-0-academy"
+          },
+          {
+            "from": "sp-career-0-0-0-subject-choice",
+            "to": "sp-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-0-class11",
+            "to": "sp-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-0-class12",
+            "to": "sp-career-0-0-0-sportsdegree-shortlist",
+            "pathway": "sp-career-0-0-0-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-0-sportsdegree-shortlist",
+            "to": "sp-career-0-0-0-sportsdegree-prep",
+            "pathway": "sp-career-0-0-0-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-0-sportsdegree-prep",
+            "to": "sp-career-0-0-0-sportsdegree-exam",
+            "pathway": "sp-career-0-0-0-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-0-sportsdegree-exam",
+            "to": "sp-career-0-0-0-sportsdegree-degree",
+            "pathway": "sp-career-0-0-0-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-0-sportsdegree-degree",
+            "to": "sp-career-0-0-0-sportsdegree-train",
+            "pathway": "sp-career-0-0-0-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-0-sportsdegree-train",
+            "to": "sp-career-0-0-0-sportsdegree-entry",
+            "pathway": "sp-career-0-0-0-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-0-academy-school",
+            "to": "sp-career-0-0-0-academy-club",
+            "pathway": "sp-career-0-0-0-academy"
+          },
+          {
+            "from": "sp-career-0-0-0-academy-club",
+            "to": "sp-career-0-0-0-academy-trial",
+            "pathway": "sp-career-0-0-0-academy"
+          },
+          {
+            "from": "sp-career-0-0-0-academy-trial",
+            "to": "sp-career-0-0-0-academy-training",
+            "pathway": "sp-career-0-0-0-academy"
+          },
+          {
+            "from": "sp-career-0-0-0-academy-training",
+            "to": "sp-career-0-0-0-academy-agegroup",
+            "pathway": "sp-career-0-0-0-academy"
+          },
+          {
+            "from": "sp-career-0-0-0-academy-agegroup",
+            "to": "sp-career-0-0-0-academy-senior",
+            "pathway": "sp-career-0-0-0-academy"
+          },
+          {
+            "from": "sp-career-0-0-0-academy-senior",
+            "to": "sp-career-0-0-0-academy-franchise",
+            "pathway": "sp-career-0-0-0-academy"
+          },
+          {
+            "from": "sp-career-0-0-0-academy-franchise",
+            "to": "sp-career-0-0-0-academy-entry",
+            "pathway": "sp-career-0-0-0-academy"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Physical Education, Psychology, English",
+      "subjectIds": [
+        "SUB_PE",
+        "SUB_PSYCHOLOGY"
+      ],
+      "recommendedIds": [
+        "SUB_FOOD_NUTRITION",
+        "SUB_ECONOMICS"
+      ],
+      "id": "catalogue:sp-career-0-0-0:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "sp-career-0-0-0",
+      "careerTitle": "Professional Cricketer",
+      "careerKey": "professional cricketer",
+      "goalKey": "catalogue:sp-career-0-0-0",
+      "monthId": "__MONTH__",
+      "longTermGoal": "Explore how a professional cricketer progresses from school and club cricket to district, state and franchise teams, understand the trial-and-selection system, improve personal fitness, and finish the four weeks with a clearer view of how to combine training with Class 11–12 study.",
+      "shortTermGoals": [
+        {
+          "id": "sp-career-0-0-0-mp-goal-1",
+          "title": "Complete all four weeks and create a cricketer exploration portfolio with a skill log, a fitness baseline, a route-comparison table and a reflection on combining training with Class 11 subjects.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "sp-career-0-0-0-mp-w1",
+          "week": 1,
+          "goal": "Discover what a professional cricketer does",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-0-mp-w1-t1",
+              "title": "Watch a full domestic or international match and write one page on the different roles (batter, bowler, wicketkeeper, fielder, captain) and what each must do.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-0-mp-w1-t2",
+              "title": "Read how district and state age-group selection works in your state cricket association (BCCI-affiliated) and write down the age-group structure and trial process.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-0-mp-w1-t3",
+              "title": "List three realities of a professional cricket career (such as performance pressure, fitness demands, short career span) and one common misconception you had.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-0-mp-w2",
+          "week": 2,
+          "goal": "Explore the academic foundations",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-0-mp-w2-t1",
+              "title": "Match five of your Class 9–10 subjects (such as Science, Mathematics, Social Science and PE) to cricket skills such as biomechanics, statistics, sportsmanship and fitness.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-0-mp-w2-t2",
+              "title": "Compare Class 11 subjects such as Physical Education, Psychology, Food Nutrition & Dietetics, Economics and Business Studies in a short table, noting how each supports a cricket or alternate sports career.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-0-mp-w2-t3",
+              "title": "Write down your current fitness level in five areas (running, strength, flexibility, reaction, endurance) using simple at-home tests and record the results.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-0-mp-w3",
+          "week": 3,
+          "goal": "Try safe cricket-related activities",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-0-mp-w3-t1",
+              "title": "Practise a skill (such as a basic batting stance, bowling action or catching) for 20 minutes on at least five days, record what improved, and do it in a safe open space.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-0-mp-w3-t2",
+              "title": "Do a safe fitness routine (running, push-ups, squats, planks) three times this week, recording your best counts, and note how training feels.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-0-mp-w3-t3",
+              "title": "Keep a simple match diary for one school or local game, noting your runs, wickets, catches and two things to improve.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-0-mp-w4",
+          "week": 4,
+          "goal": "Reflect and plan the next step",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-0-mp-w4-t1",
+              "title": "Make a table comparing routes: age-group trials to state senior, sports-quota degree alongside training, and an alternate sports role; add time and effort for each.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-0-mp-w4-t2",
+              "title": "Find out how sports-quota admission works at one university of interest and note the eligibility and trial requirements.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-0-mp-w4-t3",
+              "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options and training schedule with a parent, coach or teacher, and list questions to verify with your school and local association.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  },
+  "sp-career-0-0-1": {
+    "pathway": {
+      "careerId": "sp-career-0-0-1",
+      "title": "Professional Footballer",
+      "family": "Sports & Athletics",
+      "specialization": "Football (Professional Playing Career)",
+      "category": "talent",
+      "categoryLabel": "Talent / Trial & Performance Based",
+      "exams": [
+        "AIFF-affiliated academy trials",
+        "State/league club trials & academies",
+        "Youth league / I-League / Indian Super League (ISL) selection",
+        "Sports quota university admission"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 5–9 years of academy and youth football from Class 6–10 to a senior or professional club contract; entry is performance- and trial-based, not academic",
+      "summary": "A professional footballer plays for a club or representative team and earns through contracts, match fees, leagues and tournaments. Entry is through academy and trial selection (often AIFF-affiliated), not board marks; Class 11–12 study with Physical Education runs alongside and supports sports-quota degrees and alternate roles.",
+      "interests": [
+        "Sports / Athletic",
+        "Entertainer / Performer"
+      ],
+      "degrees": [
+        "Class 12 (any stream; often with Physical Education)",
+        "Sports quota / sports-science degrees (B.P.Ed, B.A. Sports, B.Sc Exercise & Sports Science)",
+        "Optional sports-management or coaching diplomas"
+      ],
+      "destination": {
+        "careerId": "sp-career-0-0-1",
+        "title": "Professional Footballer",
+        "icon": "⚽",
+        "category": "talent",
+        "categoryLabel": "Talent / Trial & Performance Based",
+        "salaries": [],
+        "timeToCareer": "About 5–9 years of academy and youth football from Class 6–10 to a senior or professional club contract",
+        "detail": "A professional footballer plays for a club or representative team, progressing through academy, youth, senior and league levels. Entry is trial- and performance-based; academic study runs alongside it."
+      },
+      "pathways": [
+        {
+          "id": "sp-career-0-0-1-academy",
+          "type": "degree",
+          "icon": "⚽",
+          "fit": 5,
+          "title": "School & club football → AIFF-affiliated academy trials → youth/league squads → senior & ISL/I-League → Professional Footballer",
+          "summary": "The primary route: play school and club football, get selected into an AIFF-affiliated academy, progress through youth and league squads, then to senior and professional-league football.",
+          "fitReason": "Football selection is trial- and performance-based with no academic entrance exam. Class 11–12 subjects (with Physical Education where available) are studied alongside training and support alternate or sports-quota routes.",
+          "degree": "None required; Class 12 completion alongside training (Physical Education 048 is aligned)",
+          "topics": "ball control, passing, shooting, defensive and attacking play, fitness and conditioning, tactical awareness, match analysis",
+          "subjects": "English, Physical Education (and the stream that suits the player)",
+          "subjectIds": [
+            "SUB_PE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_FOOD_NUTRITION",
+            "SUB_HOME_SCIENCE",
+            "SUB_ECONOMICS",
+            "SUB_BUSINESS_STUDIES"
+          ],
+          "difficulty": "very high (selection is competitive and performance-based)",
+          "duration": "About 5–9 years after Class 6–10 to senior professional level",
+          "totalCost": "Varies by academy and club; AIFF-affiliated academies may charge or offer scholarships",
+          "examPresets": [
+            "AIFF-affiliated academy trials"
+          ],
+          "requiresExams": [
+            "AIFF-affiliated academy trials"
+          ],
+          "exam": "AIFF-affiliated academy trials",
+          "interestPresets": [
+            "Sports / Athletic"
+          ],
+          "chain": [
+            "sp-career-0-0-1-academy-school",
+            "sp-career-0-0-1-academy-club",
+            "sp-career-0-0-1-academy-trial",
+            "sp-career-0-0-1-academy-training",
+            "sp-career-0-0-1-academy-youth",
+            "sp-career-0-0-1-academy-senior",
+            "sp-career-0-0-1-academy-entry"
+          ],
+          "nodes": [
+            {
+              "id": "sp-career-0-0-1-academy-school",
+              "stage": "shortlist",
+              "title": "Play school, local club and district football regularly",
+              "why": "Regular match and training practice in school teams, local clubs and district tournaments builds the skill and fitness that academy and club scouts look for.",
+              "icon": "⚽",
+              "time": "Ongoing from Class 9–10 onward",
+              "cost": "Club and coaching fees vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-academy-club",
+              "stage": "exam-prep",
+              "title": "Enter AIFF-affiliated academy and club trials",
+              "why": "Register for trials at AIFF-affiliated academies and clubs. Selection is by skill, fitness and match performance, not academics.",
+              "icon": "📋",
+              "time": "Trial seasons each year",
+              "cost": "Registration and travel costs vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-academy-trial",
+              "stage": "entrance",
+              "title": "Get selected into an AIFF-affiliated academy",
+              "why": "Selected players train in an academy with licensed coaches, facilities and youth-league exposure. Eligibility, age groups and fees differ by academy — verify with the academy and AIFF.",
+              "icon": "🎯",
+              "time": "After trial selection",
+              "cost": "Varies by academy; some offer scholarships",
+              "resources": [],
+              "examSlot": true,
+              "exam": "AIFF-affiliated academy trials",
+              "examPresets": [
+                "AIFF-affiliated academy trials"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-1-academy-training",
+              "stage": "degree",
+              "title": "Train through academy and youth football alongside Class 11–12",
+              "why": "Progress through youth squads and youth leagues while completing Class 11–12. Physical Education (048) and allied subjects align with training; a balanced academic plan protects an alternate route.",
+              "icon": "📚",
+              "time": "Several years during school and college",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-academy-youth",
+              "stage": "project",
+              "title": "Perform consistently in youth leagues and tournaments",
+              "why": "Consistent performance, fitness and discipline drive promotion to higher squads and league teams. Track your own match statistics and fitness.",
+              "icon": "📈",
+              "time": "Ongoing",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-academy-senior",
+              "stage": "experience",
+              "title": "Progress to senior club and league football (I-League / ISL)",
+              "why": "Senior and professional-league contracts are earned through youth performance, trials and club selection. There is no academic entrance requirement.",
+              "icon": "🏆",
+              "time": "Usually late teens to early twenties",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-academy-entry",
+              "stage": "entry",
+              "title": "Begin work as a professional footballer",
+              "why": "Represent your club professionally with contracts, match fees and league participation. Playing careers are performance-dependent and relatively short, so most professionals also pursue education and post-playing roles.",
+              "icon": "⚽",
+              "time": "After senior contract",
+              "cost": "Earnings vary by league, club and level",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "sp-career-0-0-1-sportsdegree",
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 3,
+          "title": "Class 12 + sports-quota degree (B.P.Ed / B.A. Sports / B.Sc Exercise & Sports Science) → combine training & study → Professional Footballer (with alternate route)",
+          "summary": "A parallel route where the player completes Class 12 and a sports-related degree while continuing football, providing an alternate career if playing does not progress.",
+          "fitReason": "Playing selection is not degree-based; a sports degree supports fitness, coaching, rehabilitation and sports-science roles and provides financial security alongside a short playing career.",
+          "degree": "B.P.Ed / B.A. Sports / B.Sc Exercise & Sports Science (sports-quota or merit admission)",
+          "topics": "physical education, sports training and conditioning, sports psychology, nutrition, coaching methods, sports management basics",
+          "subjects": "English, Physical Education (048), and stream-appropriate electives",
+          "subjectIds": [
+            "SUB_PE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_HOME_SCIENCE",
+            "SUB_FOOD_NUTRITION",
+            "SUB_ECONOMICS",
+            "SUB_BUSINESS_STUDIES"
+          ],
+          "difficulty": "moderate (academic) plus very high (sporting) competition",
+          "duration": "3–4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Sports quota university admission"
+          ],
+          "requiresExams": [],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Sports / Athletic"
+          ],
+          "chain": [
+            "sp-career-0-0-1-sportsdegree-shortlist",
+            "sp-career-0-0-1-sportsdegree-prep",
+            "sp-career-0-0-1-sportsdegree-exam",
+            "sp-career-0-0-1-sportsdegree-degree",
+            "sp-career-0-0-1-sportsdegree-train",
+            "sp-career-0-0-1-sportsdegree-entry"
+          ],
+          "nodes": [
+            {
+              "id": "sp-career-0-0-1-sportsdegree-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist sports-quota and sports-science degree programmes",
+              "why": "Compare B.P.Ed, B.A. Sports, and B.Sc Exercise & Sports Science programmes that admit on sports merit, sports quota or CUET-UG. Eligibility, quota rules and trial requirements differ by institution — verify each.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-sportsdegree-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the university's admission/trial process",
+              "why": "Prepare the domain subjects required and maintain athletic fitness for any sports-quota trials; some universities admit on Class 12 merit or their own test.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-sportsdegree-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the university-specific admission process",
+              "why": "Admission to sports degrees varies: some use CUET-UG, others their own tests, merit or sports trials. It is not a single national process.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Sports quota university admission"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-1-sportsdegree-degree",
+              "stage": "degree",
+              "title": "Complete the sports degree while continuing football training",
+              "why": "Study physical education, conditioning, sports psychology, nutrition and coaching, and continue football training and matches in parallel.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-sportsdegree-train",
+              "stage": "experience",
+              "title": "Keep progressing in academy and senior football",
+              "why": "Balance the degree with ongoing trials and match performance; the degree protects an alternate route while the playing career develops.",
+              "icon": "⚽",
+              "time": "Throughout the degree",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-1-sportsdegree-entry",
+              "stage": "entry",
+              "title": "Enter professional football or an alternate sports role",
+              "why": "Continue toward a senior professional contract, or use the degree for coaching, fitness, rehabilitation or sports-management roles if playing does not progress.",
+              "icon": "⚽",
+              "time": "After senior contract or degree",
+              "cost": "Earnings vary",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "sp-career-0-0-1-start",
+        "nodes": [
+          {
+            "id": "sp-career-0-0-1-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum while playing school, club and youth football; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations while developing football basics",
+            "why": "Class IX–X components such as languages (R1–R3), Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education are curriculum components, not streams. Physical Education (048) and allied skill subjects align with athletic development. Advanced Mathematics and Advanced Science are additional optional subjects where a school offers them — not compulsory. In Class X, Vocational Education is Kaushal Vikas or one of the permitted Skill Subjects (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations alongside youth football",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed subjects, along with any optional or additional board subject selected; R3, Art Education and Physical Education are internally assessed. Keep academics adequate to protect Class 11 and sports-quota options.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports training and alternate routes",
+            "why": "Football selection does not depend on Class 11 subjects, so the stream should suit the player's alternate academic path. Physical Education (048) aligns with training; Psychology, Home Science, Food Nutrition & Dietetics, Economics, Business Studies and Entrepreneurship support sports-science, coaching or management routes. English Core (301) is treated as the fixed first language; elective choices must follow the subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "sp-career-0-0-1-combo-a",
+                "label": "Route A — Physical Education with Humanities electives",
+                "subjects": [
+                  "English",
+                  "Physical Education",
+                  "Psychology",
+                  "Sociology",
+                  "History"
+                ],
+                "subjectIds": [
+                  "SUB_PE",
+                  "SUB_PSYCHOLOGY",
+                  "SUB_SOCIOLOGY",
+                  "SUB_HISTORY"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "048",
+                  "037",
+                  "039",
+                  "027"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PE",
+                    "subject": "Physical Education",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "subject": "Psychology",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_SOCIOLOGY",
+                    "subject": "Sociology",
+                    "cbseCode": "039",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_HISTORY",
+                    "subject": "History",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Physical Education",
+                  "Psychology"
+                ],
+                "recommendedIds": [
+                  "SUB_PE",
+                  "SUB_PSYCHOLOGY"
+                ],
+                "optional": [
+                  "Sociology",
+                  "History"
+                ],
+                "optionalIds": [
+                  "SUB_SOCIOLOGY",
+                  "SUB_HISTORY"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-1-academy",
+                  "sp-career-0-0-1-sportsdegree"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Sports quota university admission"
+                ],
+                "enablesCourses": [
+                  "B.A. Sports / B.P.Ed (sports quota)",
+                  "B.A. Psychology / Sociology"
+                ],
+                "reason": "Physical Education aligns with training and sports-quota admission; Psychology supports sports-science and performance alternate routes.",
+                "restrictions": "No engineering eligibility on this combination (no PCM). School availability of Physical Education alongside these subjects is not guaranteed.",
+                "verification": "Verify the school's offered combination and each university's sports-quota subject rules."
+              },
+              {
+                "id": "sp-career-0-0-1-combo-b",
+                "label": "Route B — Physical Education with Commerce electives",
+                "subjects": [
+                  "English",
+                  "Physical Education",
+                  "Business Studies",
+                  "Economics",
+                  "Marketing"
+                ],
+                "subjectIds": [
+                  "SUB_PE",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_MARKETING"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "048",
+                  "054",
+                  "030",
+                  "812"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PE",
+                    "subject": "Physical Education",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "subject": "Business Studies",
+                    "cbseCode": "054",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_ECONOMICS",
+                    "subject": "Economics",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_MARKETING",
+                    "subject": "Marketing",
+                    "cbseCode": "812",
+                    "category": "Skill"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Physical Education"
+                ],
+                "recommendedIds": [
+                  "SUB_PE"
+                ],
+                "optional": [
+                  "Business Studies",
+                  "Economics",
+                  "Marketing"
+                ],
+                "optionalIds": [
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_MARKETING"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-1-academy",
+                  "sp-career-0-0-1-sportsdegree"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Sports quota university admission"
+                ],
+                "enablesCourses": [
+                  "B.Com / BBA (sports management)",
+                  "B.P.Ed / B.A. Sports"
+                ],
+                "reason": "Commerce and marketing subjects support sports-management, brand and business alternate roles and financial literacy.",
+                "restrictions": "Subject availability by school is not guaranteed; Physical Education may not be combinable with all Commerce electives at every school.",
+                "verification": "Verify the school's offered combination and each university's requirements."
+              }
+            ]
+          },
+          {
+            "id": "sp-career-0-0-1-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects while training",
+            "why": "Balance Class 11 academics with regular academy training, fitness and youth matches.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations while training",
+            "why": "Complete Class 12 to keep sports-quota university options and alternate routes open; football selection itself does not require board marks.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-academy-school",
+            "stage": "shortlist",
+            "title": "Play school, local club and district football regularly",
+            "why": "Regular match and training practice in school teams, local clubs and district tournaments builds the skill and fitness that academy and club scouts look for.",
+            "icon": "⚽",
+            "time": "Ongoing from Class 9–10 onward",
+            "cost": "Club and coaching fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-academy-club",
+            "stage": "exam-prep",
+            "title": "Enter AIFF-affiliated academy and club trials",
+            "why": "Register for trials at AIFF-affiliated academies and clubs. Selection is by skill, fitness and match performance, not academics.",
+            "icon": "📋",
+            "time": "Trial seasons each year",
+            "cost": "Registration and travel costs vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-academy-trial",
+            "stage": "entrance",
+            "title": "Get selected into an AIFF-affiliated academy",
+            "why": "Selected players train in an academy with licensed coaches, facilities and youth-league exposure. Eligibility, age groups and fees differ by academy — verify with the academy and AIFF.",
+            "icon": "🎯",
+            "time": "After trial selection",
+            "cost": "Varies by academy; some offer scholarships",
+            "resources": [],
+            "examSlot": true,
+            "exam": "AIFF-affiliated academy trials",
+            "examPresets": [
+              "AIFF-affiliated academy trials"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-1-academy-training",
+            "stage": "degree",
+            "title": "Train through academy and youth football alongside Class 11–12",
+            "why": "Progress through youth squads and youth leagues while completing Class 11–12. Physical Education (048) and allied subjects align with training; a balanced academic plan protects an alternate route.",
+            "icon": "📚",
+            "time": "Several years during school and college",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-academy-youth",
+            "stage": "project",
+            "title": "Perform consistently in youth leagues and tournaments",
+            "why": "Consistent performance, fitness and discipline drive promotion to higher squads and league teams. Track your own match statistics and fitness.",
+            "icon": "📈",
+            "time": "Ongoing",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-academy-senior",
+            "stage": "experience",
+            "title": "Progress to senior club and league football (I-League / ISL)",
+            "why": "Senior and professional-league contracts are earned through youth performance, trials and club selection. There is no academic entrance requirement.",
+            "icon": "🏆",
+            "time": "Usually late teens to early twenties",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-academy-entry",
+            "stage": "entry",
+            "title": "Begin work as a professional footballer",
+            "why": "Represent your club professionally with contracts, match fees and league participation. Playing careers are performance-dependent and relatively short, so most professionals also pursue education and post-playing roles.",
+            "icon": "⚽",
+            "time": "After senior contract",
+            "cost": "Earnings vary by league, club and level",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "sp-career-0-0-1-sportsdegree-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist sports-quota and sports-science degree programmes",
+            "why": "Compare B.P.Ed, B.A. Sports, and B.Sc Exercise & Sports Science programmes that admit on sports merit, sports quota or CUET-UG. Eligibility, quota rules and trial requirements differ by institution — verify each.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-sportsdegree-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the university's admission/trial process",
+            "why": "Prepare the domain subjects required and maintain athletic fitness for any sports-quota trials; some universities admit on Class 12 merit or their own test.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-sportsdegree-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the university-specific admission process",
+            "why": "Admission to sports degrees varies: some use CUET-UG, others their own tests, merit or sports trials. It is not a single national process.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Sports quota university admission"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-1-sportsdegree-degree",
+            "stage": "degree",
+            "title": "Complete the sports degree while continuing football training",
+            "why": "Study physical education, conditioning, sports psychology, nutrition and coaching, and continue football training and matches in parallel.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-sportsdegree-train",
+            "stage": "experience",
+            "title": "Keep progressing in academy and senior football",
+            "why": "Balance the degree with ongoing trials and match performance; the degree protects an alternate route while the playing career develops.",
+            "icon": "⚽",
+            "time": "Throughout the degree",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-1-sportsdegree-entry",
+            "stage": "entry",
+            "title": "Enter professional football or an alternate sports role",
+            "why": "Continue toward a senior professional contract, or use the degree for coaching, fitness, rehabilitation or sports-management roles if playing does not progress.",
+            "icon": "⚽",
+            "time": "After senior contract or degree",
+            "cost": "Earnings vary",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "sp-career-0-0-1-start",
+            "to": "sp-career-0-0-1-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-1-class9-foundation",
+            "to": "sp-career-0-0-1-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-1-class10-boards",
+            "to": "sp-career-0-0-1-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-1-class10-boards",
+            "to": "sp-career-0-0-1-academy-school",
+            "pathway": "sp-career-0-0-1-academy"
+          },
+          {
+            "from": "sp-career-0-0-1-subject-choice",
+            "to": "sp-career-0-0-1-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-1-class11",
+            "to": "sp-career-0-0-1-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-1-class12",
+            "to": "sp-career-0-0-1-sportsdegree-shortlist",
+            "pathway": "sp-career-0-0-1-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-1-sportsdegree-shortlist",
+            "to": "sp-career-0-0-1-sportsdegree-prep",
+            "pathway": "sp-career-0-0-1-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-1-sportsdegree-prep",
+            "to": "sp-career-0-0-1-sportsdegree-exam",
+            "pathway": "sp-career-0-0-1-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-1-sportsdegree-exam",
+            "to": "sp-career-0-0-1-sportsdegree-degree",
+            "pathway": "sp-career-0-0-1-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-1-sportsdegree-degree",
+            "to": "sp-career-0-0-1-sportsdegree-train",
+            "pathway": "sp-career-0-0-1-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-1-sportsdegree-train",
+            "to": "sp-career-0-0-1-sportsdegree-entry",
+            "pathway": "sp-career-0-0-1-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-1-academy-school",
+            "to": "sp-career-0-0-1-academy-club",
+            "pathway": "sp-career-0-0-1-academy"
+          },
+          {
+            "from": "sp-career-0-0-1-academy-club",
+            "to": "sp-career-0-0-1-academy-trial",
+            "pathway": "sp-career-0-0-1-academy"
+          },
+          {
+            "from": "sp-career-0-0-1-academy-trial",
+            "to": "sp-career-0-0-1-academy-training",
+            "pathway": "sp-career-0-0-1-academy"
+          },
+          {
+            "from": "sp-career-0-0-1-academy-training",
+            "to": "sp-career-0-0-1-academy-youth",
+            "pathway": "sp-career-0-0-1-academy"
+          },
+          {
+            "from": "sp-career-0-0-1-academy-youth",
+            "to": "sp-career-0-0-1-academy-senior",
+            "pathway": "sp-career-0-0-1-academy"
+          },
+          {
+            "from": "sp-career-0-0-1-academy-senior",
+            "to": "sp-career-0-0-1-academy-entry",
+            "pathway": "sp-career-0-0-1-academy"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Physical Education, Psychology, English",
+      "subjectIds": [
+        "SUB_PE",
+        "SUB_PSYCHOLOGY"
+      ],
+      "recommendedIds": [
+        "SUB_FOOD_NUTRITION",
+        "SUB_BUSINESS_STUDIES"
+      ],
+      "id": "catalogue:sp-career-0-0-1:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "sp-career-0-0-1",
+      "careerTitle": "Professional Footballer",
+      "careerKey": "professional footballer",
+      "goalKey": "catalogue:sp-career-0-0-1",
+      "monthId": "__MONTH__",
+      "longTermGoal": "Explore how a professional footballer progresses through academy and youth football to senior and league contracts, understand the trial-and-selection system, improve personal fitness, and finish the four weeks with a clearer view of combining training with Class 11–12 study.",
+      "shortTermGoals": [
+        {
+          "id": "sp-career-0-0-1-mp-goal-1",
+          "title": "Complete all four weeks and create a footballer exploration portfolio with a positions map, a fitness baseline, a skill practice log and a reflection on combining training with Class 11 subjects.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "sp-career-0-0-1-mp-w1",
+          "week": 1,
+          "goal": "Discover what a professional footballer does",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-1-mp-w1-t1",
+              "title": "Watch a full football match and write one page on the different positions (goalkeeper, defender, midfielder, forward) and what each must do.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-1-mp-w1-t2",
+              "title": "Read how AIFF-affiliated academy and club trials work in your region and write down the trial process and age-group structure.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-1-mp-w1-t3",
+              "title": "List three realities of a professional football career (such as fitness demands, competition for contracts, short career span) and one misconception you had.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-1-mp-w2",
+          "week": 2,
+          "goal": "Explore the academic foundations",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-1-mp-w2-t1",
+              "title": "Match five of your Class 9–10 subjects (such as Science, Mathematics, Social Science and PE) to football skills such as biomechanics, statistics, tactics and fitness.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-1-mp-w2-t2",
+              "title": "Compare Class 11 subjects such as Physical Education, Psychology, Food Nutrition & Dietetics, Economics and Business Studies in a short table, noting how each supports a football or alternate sports career.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-1-mp-w2-t3",
+              "title": "Write down your current fitness level in five areas (running, strength, flexibility, agility, endurance) using simple at-home tests and record the results.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-1-mp-w3",
+          "week": 3,
+          "goal": "Try safe football-related activities",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-1-mp-w3-t1",
+              "title": "Practise a skill (such as passing, dribbling, shooting or ball control) for 20 minutes on at least five days in a safe open space, recording what improved.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-1-mp-w3-t2",
+              "title": "Do a safe fitness routine (running, push-ups, squats, planks) three times this week, recording your best counts, and note how training feels.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-1-mp-w3-t3",
+              "title": "Keep a simple match diary for one school or local game, noting your passes, goals, tackles and two things to improve.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-1-mp-w4",
+          "week": 4,
+          "goal": "Reflect and plan the next step",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-1-mp-w4-t1",
+              "title": "Make a table comparing routes: academy trials to senior/league, sports-quota degree alongside training, and an alternate sports role; add time and effort for each.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-1-mp-w4-t2",
+              "title": "Find out how sports-quota admission works at one university of interest and note the eligibility and trial requirements.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-1-mp-w4-t3",
+              "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options and training schedule with a parent, coach or teacher, and list questions to verify with your school and local association.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  },
+  "sp-career-0-0-2": {
+    "pathway": {
+      "careerId": "sp-career-0-0-2",
+      "title": "Sports Physiotherapist",
+      "family": "Sports & Athletics / Healthcare",
+      "specialization": "Sports Physiotherapy & Rehabilitation",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based",
+      "exams": [
+        "NEET (for MBBS route, optional)",
+        "University/state physiotherapy entrance tests",
+        "CUET-UG (where used for BPT admission)",
+        "Institution-specific admission tests",
+        "State/centre physiotherapy council registration"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 4.5 years after Class 12 for BPT (Bachelor of Physiotherapy), plus internship and council registration; postgraduate (MPT) specialisation adds about 2 years",
+      "summary": "A sports physiotherapist prevents, assesses and rehabilitates sports injuries and helps athletes recover and perform. The entry qualification is a BPT (Bachelor of Physiotherapy), often followed by an MPT specialisation in sports physiotherapy, with registration with the physiotherapy council/board for clinical practice. This is a healthcare qualification route (science-based), distinct from playing careers.",
+      "interests": [
+        "Scientist / Researcher",
+        "Sports / Athletic",
+        "Healthcare / Caregiving"
+      ],
+      "degrees": [
+        "BPT (Bachelor of Physiotherapy)",
+        "MPT (Master of Physiotherapy) in Sports Physiotherapy",
+        "Optional: MBBS → MD (Physical Medicine & Rehabilitation) for a medical route"
+      ],
+      "destination": {
+        "careerId": "sp-career-0-0-2",
+        "title": "Sports Physiotherapist",
+        "icon": "🩺",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "About 4.5 years after Class 12 for BPT, plus internship and council registration",
+        "detail": "A sports physiotherapist assesses and treats sports injuries, guides rehabilitation and supports athletic performance. Entry requires a BPT degree and physiotherapy council registration; postgraduate sports specialisation is common."
+      },
+      "pathways": [
+        {
+          "id": "sp-career-0-0-2-bpt",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 PCB → physiotherapy entrance test / CUET-UG → BPT → internship & registration → MPT Sports Physiotherapy → Sports Physiotherapist",
+          "summary": "The primary route: study Physics, Chemistry and Biology in Classes 11–12, qualify through a physiotherapy entrance test or CUET-UG, complete the 4.5-year BPT (with internship), register with the physiotherapy council, and optionally pursue MPT in Sports Physiotherapy.",
+          "fitReason": "BPT is the standard entry qualification for physiotherapy practice in India; council registration is required to practise clinically. Sports physiotherapy practice usually develops through postgraduate specialisation and sports-team experience.",
+          "degree": "BPT (Bachelor of Physiotherapy), optionally followed by MPT (Sports Physiotherapy)",
+          "topics": "anatomy, physiology, biomechanics, exercise therapy, electrotherapy, physiotherapy assessment and treatment, sports injury rehabilitation",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PE",
+            "SUB_PSYCHOLOGY",
+            "SUB_HOME_SCIENCE",
+            "SUB_HEALTHCARE",
+            "SUB_FOOD_NUTRITION"
+          ],
+          "difficulty": "high",
+          "duration": "About 4.5 years after Class 12 for BPT (including internship), plus about 2 years for MPT",
+          "totalCost": "Varies by institution; government institutes generally lower",
+          "examPresets": [
+            "University/state physiotherapy entrance tests",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "University/state physiotherapy entrance tests"
+          ],
+          "exam": "University/state physiotherapy entrance tests",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Sports / Athletic",
+            "Healthcare / Caregiving"
+          ],
+          "chain": [
+            "sp-career-0-0-2-bpt-shortlist",
+            "sp-career-0-0-2-bpt-prep",
+            "sp-career-0-0-2-bpt-exam",
+            "sp-career-0-0-2-bpt-degree",
+            "sp-career-0-0-2-bpt-internship",
+            "sp-career-0-0-2-bpt-registration",
+            "sp-career-0-0-2-bpt-mpt-exam",
+            "sp-career-0-0-2-bpt-mpt-degree",
+            "sp-career-0-0-2-bpt-sportsexp",
+            "sp-career-0-0-2-bpt-entry"
+          ],
+          "nodes": [
+            {
+              "id": "sp-career-0-0-2-bpt-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BPT programmes and confirm their admission routes",
+              "why": "Compare BPT programmes at government, private and deemed universities. Admission uses university/state physiotherapy entrance tests, CUET-UG, or Class 12 merit depending on the institution — verify each. Confirm the programme includes the mandatory clinical internship.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the physiotherapy entrance test or CUET-UG",
+              "why": "Prepare Physics, Chemistry and Biology for the relevant entrance test; many physiotherapy admission tests are biology-and-physics focused. Some institutions admit on Class 12 marks.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-exam",
+              "stage": "entrance",
+              "title": "Appear for the physiotherapy entrance test or CUET-UG",
+              "why": "Qualify for BPT admission through the institution's accepted test or merit process. There is no single national physiotherapy entrance exam; routes differ by institution and state.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "University/state physiotherapy entrance tests",
+              "examPresets": [
+                "University/state physiotherapy entrance tests",
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-degree",
+              "stage": "degree",
+              "title": "Complete BPT (Bachelor of Physiotherapy)",
+              "why": "Study anatomy, physiology, biomechanics, exercise therapy, electrotherapy and physiotherapy assessment and treatment in an approved programme and pass the university examinations.",
+              "icon": "🎓",
+              "time": "About 4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-internship",
+              "stage": "experience",
+              "title": "Complete the mandatory clinical internship",
+              "why": "Gain supervised clinical experience in hospitals, orthopaedic and rehabilitation settings as required by the programme and the physiotherapy council/board.",
+              "icon": "🏥",
+              "time": "About 6 months (programme-specific)",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-registration",
+              "stage": "certification",
+              "title": "Register with the physiotherapy council/board",
+              "why": "Register with the relevant state or central physiotherapy council/board to practise physiotherapy. Requirements differ by state and are set by the regulatory body — verify.",
+              "icon": "📜",
+              "time": "After BPT and internship",
+              "cost": "Registration fees vary by state",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-mpt-exam",
+              "stage": "entrance",
+              "title": "Qualify an MPT entrance exam (optional progression)",
+              "why": "MPT admission uses institution-specific entrance tests or qualifying marks; a Sports Physiotherapy specialisation builds the expertise for sports-team work.",
+              "icon": "📝",
+              "time": "After BPT",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution-specific admission tests",
+              "examPresets": [
+                "Institution-specific admission tests"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-mpt-degree",
+              "stage": "degree",
+              "title": "Complete MPT with a Sports Physiotherapy specialisation (optional)",
+              "why": "Deepen knowledge of sports injury prevention, assessment, rehabilitation and performance support, which is the core of sports physiotherapy practice.",
+              "icon": "🎓",
+              "time": "About 2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-sportsexp",
+              "stage": "experience",
+              "title": "Gain experience with sports teams, academies or sports-medicine clinics",
+              "why": "Work with athletes under senior physiotherapists in sports teams, academies or sports-medicine settings to build practical rehabilitation and on-field experience.",
+              "icon": "🏆",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-bpt-entry",
+              "stage": "entry",
+              "title": "Begin work as a sports physiotherapist",
+              "why": "Work in sports teams, academies, sports-medicine clinics, rehabilitation centres or hospitals, assessing and rehabilitating sports injuries and supporting performance.",
+              "icon": "🩺",
+              "time": "After BPT, registration and relevant experience",
+              "cost": "Pay varies by employer, location and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "sp-career-0-0-2-mbbs",
+          "type": "alternate",
+          "icon": "🩺",
+          "fit": 3,
+          "title": "Class 11–12 PCB + NEET → MBBS → MD (Physical Medicine & Rehabilitation) → Sports Medicine Physician (medical route)",
+          "summary": "A medical route to sports-medicine practice: qualify through NEET, complete MBBS, then a postgraduate specialisation in Physical Medicine & Rehabilitation or sports medicine.",
+          "fitReason": "This is a distinct physician route requiring NEET and MBBS; it is more demanding and longer than BPT. Included because it is a recognised sports-medicine career, but it must not be treated as equivalent to physiotherapy.",
+          "degree": "MBBS, then MD (Physical Medicine & Rehabilitation / Sports Medicine)",
+          "topics": "anatomy, physiology, biomechanics, sports injury diagnosis and treatment, rehabilitation medicine",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [],
+          "difficulty": "very high",
+          "duration": "About 5.5 years MBBS plus about 3 years MD",
+          "totalCost": "Varies; government seats lower",
+          "examPresets": [
+            "NEET"
+          ],
+          "requiresExams": [
+            "NEET"
+          ],
+          "exam": "NEET",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Sports / Athletic",
+            "Healthcare / Caregiving"
+          ],
+          "chain": [
+            "sp-career-0-0-2-mbbs-shortlist",
+            "sp-career-0-0-2-mbbs-prep",
+            "sp-career-0-0-2-mbbs-exam",
+            "sp-career-0-0-2-mbbs-degree",
+            "sp-career-0-0-2-mbbs-pg-exam",
+            "sp-career-0-0-2-mbbs-pg-degree",
+            "sp-career-0-0-2-mbbs-entry"
+          ],
+          "nodes": [
+            {
+              "id": "sp-career-0-0-2-mbbs-shortlist",
+              "stage": "shortlist",
+              "title": "Understand NEET eligibility and shortlist MBBS programmes",
+              "why": "NEET-UG is the route to MBBS admission. Check the current NTA NEET bulletin for eligibility, then compare institutions, cut-offs and fees.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-mbbs-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for NEET-UG",
+              "why": "Master Class 11–12 Physics, Chemistry and Biology at depth, practise NCERT-based and previous-year questions, and take timed mocks.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-mbbs-exam",
+              "stage": "entrance",
+              "title": "Appear for NEET-UG and counselling",
+              "why": "NEET-UG (NTA) is the single route to MBBS admission in India. Qualifying alone does not guarantee a seat; rank, category and seat availability matter.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NEET",
+              "examPresets": [
+                "NEET"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-2-mbbs-degree",
+              "stage": "degree",
+              "title": "Complete MBBS",
+              "why": "Complete the MBBS degree including clinical training and internship to be eligible for postgraduate admission and medical registration.",
+              "icon": "🎓",
+              "time": "About 5.5 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-mbbs-pg-exam",
+              "stage": "entrance",
+              "title": "Qualify NEET-PG for postgraduate admission",
+              "why": "NEET-PG is the route to MD postgraduate seats; specialisation in Physical Medicine & Rehabilitation or sports medicine follows.",
+              "icon": "📝",
+              "time": "After MBBS",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NEET",
+              "examPresets": [
+                "NEET"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-2-mbbs-pg-degree",
+              "stage": "degree",
+              "title": "Complete MD in Physical Medicine & Rehabilitation / Sports Medicine",
+              "why": "Specialise in diagnosis, treatment and rehabilitation of sports and musculoskeletal conditions.",
+              "icon": "🎓",
+              "time": "About 3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-2-mbbs-entry",
+              "stage": "entry",
+              "title": "Begin work as a sports-medicine physician",
+              "why": "Work as a physician in sports medicine, treating and rehabilitating athletes. This is a distinct medical route from physiotherapy.",
+              "icon": "🩺",
+              "time": "After MD and medical registration",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "sp-career-0-0-2-start",
+        "nodes": [
+          {
+            "id": "sp-career-0-0-2-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage. Biology and Science are the key foundations for physiotherapy.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations (compulsory, optional and additional subjects)",
+            "why": "Class IX–X components such as languages (R1–R3), Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education are curriculum components, not streams. Science and Biology are the key foundations for physiotherapy and medical routes. Advanced Mathematics and Advanced Science are additional optional subjects where a school offers them — not compulsory. In Class X, Vocational Education is Kaushal Vikas or one of the permitted Skill Subjects (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed subjects, along with any optional or additional board subject selected; R3, Art Education and Physical Education are internally assessed. Review strengths in Science and Biology before selecting Class XI subjects.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that keeps the physiotherapy/medical routes open",
+            "why": "BPT and MBBS admission generally require Physics, Chemistry and Biology in Class 12; keeping PCB is the conservative choice. Physical Education (048) and allied subjects are useful recommended additions for a sports-focus. English Core (301) is treated as the fixed first language; elective choices must follow the subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "sp-career-0-0-2-combo-a",
+                "label": "Route A — Core PCB with Physical Education",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Biology",
+                  "Physical Education"
+                ],
+                "subjectIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY",
+                  "SUB_PE"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "042",
+                  "043",
+                  "044",
+                  "048"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PHYSICS",
+                    "subject": "Physics",
+                    "cbseCode": "042",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_CHEMISTRY",
+                    "subject": "Chemistry",
+                    "cbseCode": "043",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_BIOLOGY",
+                    "subject": "Biology",
+                    "cbseCode": "044",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_PE",
+                    "subject": "Physical Education",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "essentialIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY"
+                ],
+                "recommended": [
+                  "Physical Education"
+                ],
+                "recommendedIds": [
+                  "SUB_PE"
+                ],
+                "optional": [],
+                "optionalIds": [],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-2-bpt",
+                  "sp-career-0-0-2-mbbs"
+                ],
+                "entranceExams": [
+                  "University/state physiotherapy entrance tests",
+                  "CUET-UG",
+                  "NEET"
+                ],
+                "enablesCourses": [
+                  "BPT",
+                  "MBBS"
+                ],
+                "reason": "PCB keeps both BPT and MBBS routes open; Physical Education adds fitness and sports understanding relevant to sports physiotherapy.",
+                "restrictions": "Physics, Chemistry and Biology are the required foundational subjects for BPT and MBBS; Physical Education is recommended, not mandatory. School availability of PCB plus Physical Education is not guaranteed.",
+                "verification": "Verify each university's BPT subject requirement and the current NEET bulletin."
+              },
+              {
+                "id": "sp-career-0-0-2-combo-b",
+                "label": "Route B — Core PCB with Psychology",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Biology",
+                  "Psychology"
+                ],
+                "subjectIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY",
+                  "SUB_PSYCHOLOGY"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "042",
+                  "043",
+                  "044",
+                  "037"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PHYSICS",
+                    "subject": "Physics",
+                    "cbseCode": "042",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_CHEMISTRY",
+                    "subject": "Chemistry",
+                    "cbseCode": "043",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_BIOLOGY",
+                    "subject": "Biology",
+                    "cbseCode": "044",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "subject": "Psychology",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "essentialIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY"
+                ],
+                "recommended": [
+                  "Psychology"
+                ],
+                "recommendedIds": [
+                  "SUB_PSYCHOLOGY"
+                ],
+                "optional": [],
+                "optionalIds": [],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-2-bpt",
+                  "sp-career-0-0-2-mbbs"
+                ],
+                "entranceExams": [
+                  "University/state physiotherapy entrance tests",
+                  "CUET-UG",
+                  "NEET"
+                ],
+                "enablesCourses": [
+                  "BPT",
+                  "MBBS"
+                ],
+                "reason": "Psychology supports the psychological side of injury rehabilitation and athlete performance.",
+                "restrictions": "PCB is required; Psychology is recommended, not mandatory. School availability not guaranteed.",
+                "verification": "Verify each university's BPT subject requirement and the current NEET bulletin."
+              },
+              {
+                "id": "sp-career-0-0-2-combo-c",
+                "label": "Route C — Core PCB with Healthcare (skill)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Biology",
+                  "Healthcare"
+                ],
+                "subjectIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY",
+                  "SUB_HEALTHCARE"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "042",
+                  "043",
+                  "044",
+                  "813"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PHYSICS",
+                    "subject": "Physics",
+                    "cbseCode": "042",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_CHEMISTRY",
+                    "subject": "Chemistry",
+                    "cbseCode": "043",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_BIOLOGY",
+                    "subject": "Biology",
+                    "cbseCode": "044",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_HEALTHCARE",
+                    "subject": "Healthcare",
+                    "cbseCode": "813",
+                    "category": "Skill"
+                  }
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "essentialIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_BIOLOGY"
+                ],
+                "recommended": [
+                  "Healthcare"
+                ],
+                "recommendedIds": [
+                  "SUB_HEALTHCARE"
+                ],
+                "optional": [],
+                "optionalIds": [],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-2-bpt",
+                  "sp-career-0-0-2-mbbs"
+                ],
+                "entranceExams": [
+                  "University/state physiotherapy entrance tests",
+                  "CUET-UG",
+                  "NEET"
+                ],
+                "enablesCourses": [
+                  "BPT",
+                  "MBBS"
+                ],
+                "reason": "Healthcare skill subject introduces clinical and patient-care basics useful for physiotherapy; not an admission requirement.",
+                "restrictions": "PCB is required; Healthcare is a skill subject whose availability depends on the board and school.",
+                "verification": "Verify school combination availability and each university's BPT requirement."
+              }
+            ]
+          },
+          {
+            "id": "sp-career-0-0-2-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build Physics, Chemistry and Biology foundations and begin entrance preparation alongside the chosen elective(s).",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and minimum-marks conditions of the chosen route; board marks alone do not replace entrance exams where those are required.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BPT programmes and confirm their admission routes",
+            "why": "Compare BPT programmes at government, private and deemed universities. Admission uses university/state physiotherapy entrance tests, CUET-UG, or Class 12 merit depending on the institution — verify each. Confirm the programme includes the mandatory clinical internship.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the physiotherapy entrance test or CUET-UG",
+            "why": "Prepare Physics, Chemistry and Biology for the relevant entrance test; many physiotherapy admission tests are biology-and-physics focused. Some institutions admit on Class 12 marks.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-exam",
+            "stage": "entrance",
+            "title": "Appear for the physiotherapy entrance test or CUET-UG",
+            "why": "Qualify for BPT admission through the institution's accepted test or merit process. There is no single national physiotherapy entrance exam; routes differ by institution and state.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "University/state physiotherapy entrance tests",
+            "examPresets": [
+              "University/state physiotherapy entrance tests",
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-degree",
+            "stage": "degree",
+            "title": "Complete BPT (Bachelor of Physiotherapy)",
+            "why": "Study anatomy, physiology, biomechanics, exercise therapy, electrotherapy and physiotherapy assessment and treatment in an approved programme and pass the university examinations.",
+            "icon": "🎓",
+            "time": "About 4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-internship",
+            "stage": "experience",
+            "title": "Complete the mandatory clinical internship",
+            "why": "Gain supervised clinical experience in hospitals, orthopaedic and rehabilitation settings as required by the programme and the physiotherapy council/board.",
+            "icon": "🏥",
+            "time": "About 6 months (programme-specific)",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-registration",
+            "stage": "certification",
+            "title": "Register with the physiotherapy council/board",
+            "why": "Register with the relevant state or central physiotherapy council/board to practise physiotherapy. Requirements differ by state and are set by the regulatory body — verify.",
+            "icon": "📜",
+            "time": "After BPT and internship",
+            "cost": "Registration fees vary by state",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-mpt-exam",
+            "stage": "entrance",
+            "title": "Qualify an MPT entrance exam (optional progression)",
+            "why": "MPT admission uses institution-specific entrance tests or qualifying marks; a Sports Physiotherapy specialisation builds the expertise for sports-team work.",
+            "icon": "📝",
+            "time": "After BPT",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution-specific admission tests",
+            "examPresets": [
+              "Institution-specific admission tests"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-mpt-degree",
+            "stage": "degree",
+            "title": "Complete MPT with a Sports Physiotherapy specialisation (optional)",
+            "why": "Deepen knowledge of sports injury prevention, assessment, rehabilitation and performance support, which is the core of sports physiotherapy practice.",
+            "icon": "🎓",
+            "time": "About 2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-sportsexp",
+            "stage": "experience",
+            "title": "Gain experience with sports teams, academies or sports-medicine clinics",
+            "why": "Work with athletes under senior physiotherapists in sports teams, academies or sports-medicine settings to build practical rehabilitation and on-field experience.",
+            "icon": "🏆",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-bpt-entry",
+            "stage": "entry",
+            "title": "Begin work as a sports physiotherapist",
+            "why": "Work in sports teams, academies, sports-medicine clinics, rehabilitation centres or hospitals, assessing and rehabilitating sports injuries and supporting performance.",
+            "icon": "🩺",
+            "time": "After BPT, registration and relevant experience",
+            "cost": "Pay varies by employer, location and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "sp-career-0-0-2-mbbs-shortlist",
+            "stage": "shortlist",
+            "title": "Understand NEET eligibility and shortlist MBBS programmes",
+            "why": "NEET-UG is the route to MBBS admission. Check the current NTA NEET bulletin for eligibility, then compare institutions, cut-offs and fees.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-mbbs-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for NEET-UG",
+            "why": "Master Class 11–12 Physics, Chemistry and Biology at depth, practise NCERT-based and previous-year questions, and take timed mocks.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-mbbs-exam",
+            "stage": "entrance",
+            "title": "Appear for NEET-UG and counselling",
+            "why": "NEET-UG (NTA) is the single route to MBBS admission in India. Qualifying alone does not guarantee a seat; rank, category and seat availability matter.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NEET",
+            "examPresets": [
+              "NEET"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-2-mbbs-degree",
+            "stage": "degree",
+            "title": "Complete MBBS",
+            "why": "Complete the MBBS degree including clinical training and internship to be eligible for postgraduate admission and medical registration.",
+            "icon": "🎓",
+            "time": "About 5.5 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-mbbs-pg-exam",
+            "stage": "entrance",
+            "title": "Qualify NEET-PG for postgraduate admission",
+            "why": "NEET-PG is the route to MD postgraduate seats; specialisation in Physical Medicine & Rehabilitation or sports medicine follows.",
+            "icon": "📝",
+            "time": "After MBBS",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NEET",
+            "examPresets": [
+              "NEET"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-2-mbbs-pg-degree",
+            "stage": "degree",
+            "title": "Complete MD in Physical Medicine & Rehabilitation / Sports Medicine",
+            "why": "Specialise in diagnosis, treatment and rehabilitation of sports and musculoskeletal conditions.",
+            "icon": "🎓",
+            "time": "About 3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-2-mbbs-entry",
+            "stage": "entry",
+            "title": "Begin work as a sports-medicine physician",
+            "why": "Work as a physician in sports medicine, treating and rehabilitating athletes. This is a distinct medical route from physiotherapy.",
+            "icon": "🩺",
+            "time": "After MD and medical registration",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "sp-career-0-0-2-start",
+            "to": "sp-career-0-0-2-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-2-class9-foundation",
+            "to": "sp-career-0-0-2-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-2-class10-boards",
+            "to": "sp-career-0-0-2-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-2-subject-choice",
+            "to": "sp-career-0-0-2-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-2-class11",
+            "to": "sp-career-0-0-2-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-2-class12",
+            "to": "sp-career-0-0-2-bpt-shortlist",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-shortlist",
+            "to": "sp-career-0-0-2-bpt-prep",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-prep",
+            "to": "sp-career-0-0-2-bpt-exam",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-exam",
+            "to": "sp-career-0-0-2-bpt-degree",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-degree",
+            "to": "sp-career-0-0-2-bpt-internship",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-internship",
+            "to": "sp-career-0-0-2-bpt-registration",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-registration",
+            "to": "sp-career-0-0-2-bpt-mpt-exam",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-mpt-exam",
+            "to": "sp-career-0-0-2-bpt-mpt-degree",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-mpt-degree",
+            "to": "sp-career-0-0-2-bpt-sportsexp",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-sportsexp",
+            "to": "sp-career-0-0-2-bpt-entry",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-bpt-registration",
+            "to": "sp-career-0-0-2-bpt-entry",
+            "pathway": "sp-career-0-0-2-bpt"
+          },
+          {
+            "from": "sp-career-0-0-2-class12",
+            "to": "sp-career-0-0-2-mbbs-shortlist",
+            "pathway": "sp-career-0-0-2-mbbs"
+          },
+          {
+            "from": "sp-career-0-0-2-mbbs-shortlist",
+            "to": "sp-career-0-0-2-mbbs-prep",
+            "pathway": "sp-career-0-0-2-mbbs"
+          },
+          {
+            "from": "sp-career-0-0-2-mbbs-prep",
+            "to": "sp-career-0-0-2-mbbs-exam",
+            "pathway": "sp-career-0-0-2-mbbs"
+          },
+          {
+            "from": "sp-career-0-0-2-mbbs-exam",
+            "to": "sp-career-0-0-2-mbbs-degree",
+            "pathway": "sp-career-0-0-2-mbbs"
+          },
+          {
+            "from": "sp-career-0-0-2-mbbs-degree",
+            "to": "sp-career-0-0-2-mbbs-pg-exam",
+            "pathway": "sp-career-0-0-2-mbbs"
+          },
+          {
+            "from": "sp-career-0-0-2-mbbs-pg-exam",
+            "to": "sp-career-0-0-2-mbbs-pg-degree",
+            "pathway": "sp-career-0-0-2-mbbs"
+          },
+          {
+            "from": "sp-career-0-0-2-mbbs-pg-degree",
+            "to": "sp-career-0-0-2-mbbs-entry",
+            "pathway": "sp-career-0-0-2-mbbs"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Physics, Chemistry, Biology, English",
+      "subjectIds": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_BIOLOGY"
+      ],
+      "recommendedIds": [
+        "SUB_PE",
+        "SUB_PSYCHOLOGY",
+        "SUB_HEALTHCARE"
+      ],
+      "id": "catalogue:sp-career-0-0-2:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "sp-career-0-0-2",
+      "careerTitle": "Sports Physiotherapist",
+      "careerKey": "sports physiotherapist",
+      "goalKey": "catalogue:sp-career-0-0-2",
+      "monthId": "__MONTH__",
+      "longTermGoal": "Explore how a sports physiotherapist prevents, assesses and rehabilitates sports injuries, understand the BPT and medical routes and their entrance exams, try safe anatomy and rehabilitation activities, and finish the four weeks with a clearer view of Class 11–12 subject choices.",
+      "shortTermGoals": [
+        {
+          "id": "sp-career-0-0-2-mp-goal-1",
+          "title": "Complete all four weeks and create a sports-physiotherapy exploration portfolio with an injury log, an anatomy map, a route-comparison table and a reflection on Class 11 subject choices.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "sp-career-0-0-2-mp-w1",
+          "week": 1,
+          "goal": "Discover what a sports physiotherapist does",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-2-mp-w1-t1",
+              "title": "Write down two common sports injuries (such as a sprained ankle and a hamstring strain), their typical causes and how a physiotherapist would help a player recover.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-2-mp-w1-t2",
+              "title": "Watch a beginner-friendly video about a sports physiotherapist's day from a recognised physiotherapy or sports-medicine source and note four tasks.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-2-mp-w1-t3",
+              "title": "List three differences between a sports physiotherapist, a sports-medicine doctor and a personal trainer, and one misconception you had.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-2-mp-w2",
+          "week": 2,
+          "goal": "Explore the academic foundations",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-2-mp-w2-t1",
+              "title": "List five Class 9–10 Science topics (such as the human skeleton, muscles, joints, circulation) and write one line on how each relates to physiotherapy.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-2-mp-w2-t2",
+              "title": "Compare Class 11–12 Physics, Chemistry, Biology, Physical Education, Psychology and Healthcare in a short table, noting which parts relate to the body and rehabilitation.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-2-mp-w2-t3",
+              "title": "Draw a labelled diagram of the major bones and muscles of the lower leg and foot, and note which ones are commonly injured in sport.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-2-mp-w3",
+          "week": 3,
+          "goal": "Try safe practical activities",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-2-mp-w3-t1",
+              "title": "Learn the RICE first-aid principle (rest, ice, compression, elevation) for a minor injury and write a short guide; never attempt to treat a real injury without an adult or professional.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-2-mp-w3-t2",
+              "title": "Do a safe range-of-motion exercise for the shoulder, knee and ankle (such as gentle stretching), record which directions move freely, and stop if anything hurts.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-2-mp-w3-t3",
+              "title": "Keep a one-week log of your physical activity and any aches, and write how a physiotherapist might use such information to plan rehabilitation.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-2-mp-w4",
+          "week": 4,
+          "goal": "Compare routes and reflect on your next educational decision",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-2-mp-w4-t1",
+              "title": "Make a table comparing the BPT route and the MBBS/MD sports-medicine route, noting entrance exam, duration, cost and the type of work each leads to.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-2-mp-w4-t2",
+              "title": "Find out how physiotherapy registration works in your state and note which body regulates it, and check one university's BPT admission route.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-2-mp-w4-t3",
+              "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  },
+  "sp-career-0-0-3": {
+    "pathway": {
+      "careerId": "sp-career-0-0-3",
+      "title": "Sports Coach",
+      "family": "Sports & Athletics",
+      "specialization": "Coaching & Athlete Development",
+      "category": "merit",
+      "categoryLabel": "Merit / Degree & Certification Based",
+      "exams": [
+        "CUET-UG (for sports degrees)",
+        "University/merit admission",
+        "Sports authority / federation coaching certification courses (e.g., NIS diploma)",
+        "National/state federation coaching courses"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 3–4 years after Class 12 for a sports degree or NIS coaching diploma, plus federation coaching courses and coaching experience",
+      "summary": "A sports coach trains, guides and develops athletes in a sport, planning training, tactics, fitness and mental preparation. Entry is typically through a sports degree (B.P.Ed, B.A. Sports) or a recognised coaching diploma (such as the NIS diploma), coaching-certification courses from the sports authority or federation, and practical coaching experience. There is no single national entrance exam; routes differ by institution and federation.",
+      "interests": [
+        "Sports / Athletic",
+        "Teaching / Mentoring",
+        "Business owner"
+      ],
+      "degrees": [
+        "B.P.Ed / B.A. Sports / B.Sc Exercise & Sports Science",
+        "NIS Coaching Diploma and federation coaching courses",
+        "M.P.Ed (optional progression)"
+      ],
+      "destination": {
+        "careerId": "sp-career-0-0-3",
+        "title": "Sports Coach",
+        "icon": "🧑‍🏫",
+        "category": "merit",
+        "categoryLabel": "Merit / Degree & Certification Based",
+        "salaries": [],
+        "timeToCareer": "About 3–4 years after Class 12 for a sports degree or NIS coaching diploma, plus federation coaching courses",
+        "detail": "A sports coach plans and leads athlete training, tactics, fitness and development. Entry is through sports degrees, recognised coaching diplomas, federation coaching courses and practical experience."
+      },
+      "pathways": [
+        {
+          "id": "sp-career-0-0-3-sportsdegree",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 + sports degree (B.P.Ed / B.A. Sports) via CUET-UG or merit → coaching certification & experience → Sports Coach",
+          "summary": "The primary route: complete Class 11–12, enter a sports degree through CUET-UG, merit or sports quota, add coaching certification and practical coaching experience, then work as a coach.",
+          "fitReason": "A sports degree (B.P.Ed / B.A. Sports) plus coaching certification and experience is the standard route to coaching roles in schools, academies, clubs and sports bodies.",
+          "degree": "B.P.Ed / B.A. Sports / B.Sc Exercise & Sports Science",
+          "topics": "sports training and conditioning, coaching methods, sports psychology, anatomy and physiology, sports management, sports pedagogy",
+          "subjects": "English, Physical Education (048), and stream-appropriate electives",
+          "subjectIds": [
+            "SUB_PE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_HOME_SCIENCE",
+            "SUB_FOOD_NUTRITION",
+            "SUB_ECONOMICS",
+            "SUB_BUSINESS_STUDIES"
+          ],
+          "difficulty": "moderate",
+          "duration": "3–4 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Sports quota university admission"
+          ],
+          "requiresExams": [],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Sports / Athletic",
+            "Teaching / Mentoring"
+          ],
+          "chain": [
+            "sp-career-0-0-3-sportsdegree-shortlist",
+            "sp-career-0-0-3-sportsdegree-prep",
+            "sp-career-0-0-3-sportsdegree-exam",
+            "sp-career-0-0-3-sportsdegree-degree",
+            "sp-career-0-0-3-sportsdegree-coaching",
+            "sp-career-0-0-3-sportsdegree-experience",
+            "sp-career-0-0-3-sportsdegree-entry"
+          ],
+          "nodes": [
+            {
+              "id": "sp-career-0-0-3-sportsdegree-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist sports degree and coaching programmes",
+              "why": "Compare B.P.Ed, B.A. Sports, B.Sc Exercise & Sports Science, and NIS coaching diploma options. Admission uses CUET-UG, merit, or sports quota depending on the institution — verify each.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-sportsdegree-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the institution's admission process",
+              "why": "Prepare the domain subjects required and maintain athletic fitness for any sports-quota trials; some institutions admit on Class 12 merit.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-sportsdegree-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the institution-specific admission process",
+              "why": "Admission to sports degrees varies: some use CUET-UG, others their own tests, merit or sports trials. It is not a single national process.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Sports quota university admission"
+              ]
+            },
+            {
+              "id": "sp-career-0-0-3-sportsdegree-degree",
+              "stage": "degree",
+              "title": "Complete the sports degree (B.P.Ed / B.A. Sports)",
+              "why": "Study sports training and conditioning, coaching methods, sports psychology, anatomy and physiology, and sports management in an approved programme.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-sportsdegree-coaching",
+              "stage": "certification",
+              "title": "Complete coaching certification (e.g., NIS diploma or federation coaching courses)",
+              "why": "Recognised coaching certification from the sports authority or the relevant national federation is widely required or preferred for formal coaching roles. Course availability and prerequisites differ — verify.",
+              "icon": "📜",
+              "time": "Varies by course",
+              "cost": "Fees vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-sportsdegree-experience",
+              "stage": "experience",
+              "title": "Gain practical coaching experience in schools, academies or clubs",
+              "why": "Coach school teams, academies or local clubs under supervision to build practical training-planning and athlete-management experience.",
+              "icon": "🏟️",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-sportsdegree-entry",
+              "stage": "entry",
+              "title": "Begin work as a sports coach",
+              "why": "Work as a coach in schools, academies, clubs, sports bodies or private coaching settings, planning training and developing athletes.",
+              "icon": "🧑‍🏫",
+              "time": "After degree, certification and experience",
+              "cost": "Pay varies by employer, sport and level",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "sp-career-0-0-3-nis",
+          "type": "alternate",
+          "icon": "🏟️",
+          "fit": 3,
+          "title": "Class 12 → NIS coaching diploma / federation coaching courses → coaching experience → Sports Coach",
+          "summary": "A direct coaching route through the NIS coaching diploma or federation coaching-certification courses, leading to coaching roles without a full sports degree.",
+          "fitReason": "A valid route for those who want coaching specifically; the NIS diploma and federation courses are recognised coaching qualifications, but the scope and prerequisites differ from a university sports degree.",
+          "degree": "NIS Coaching Diploma / federation coaching certification (not a university degree)",
+          "topics": "coaching methods, training planning, sports-specific skills and tactics, fitness, sports safety",
+          "subjects": "After Class 12; no specific Class 11–12 subject combination is required on this route",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate",
+          "duration": "Diploma/courses vary (typically months to about 1–2 years)",
+          "totalCost": "Varies by course and institution",
+          "examPresets": [
+            "Sports authority / federation coaching certification courses"
+          ],
+          "requiresExams": [],
+          "exam": "Sports authority / federation coaching certification courses",
+          "interestPresets": [
+            "Sports / Athletic",
+            "Teaching / Mentoring"
+          ],
+          "chain": [
+            "sp-career-0-0-3-nis-shortlist",
+            "sp-career-0-0-3-nis-prep",
+            "sp-career-0-0-3-nis-course",
+            "sp-career-0-0-3-nis-experience",
+            "sp-career-0-0-3-nis-entry"
+          ],
+          "nodes": [
+            {
+              "id": "sp-career-0-0-3-nis-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist NIS coaching diploma and federation coaching courses",
+              "why": "Compare the NIS coaching diploma and the relevant national federation's coaching-certification courses. Check eligibility, duration, fees and whether a sports degree or playing experience is preferred — verify.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-nis-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the coaching course admission",
+              "why": "Build sports knowledge and meet any eligibility requirements (such as age, playing experience or fitness) for the coaching course.",
+              "icon": "📚",
+              "time": "Weeks to months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-nis-course",
+              "stage": "certification",
+              "title": "Complete the NIS coaching diploma or federation coaching course",
+              "why": "Complete the recognised coaching qualification covering training planning, coaching methods, sports-specific skills and safety.",
+              "icon": "📜",
+              "time": "Varies by course",
+              "cost": "Fees vary",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-nis-experience",
+              "stage": "experience",
+              "title": "Gain practical coaching experience",
+              "why": "Coach school teams, academies or clubs under supervision to build practical experience and credibility.",
+              "icon": "🏟️",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "sp-career-0-0-3-nis-entry",
+              "stage": "entry",
+              "title": "Begin work as a sports coach",
+              "why": "Work as a coach in schools, academies, clubs or sports bodies. This route leads to coaching roles; a university degree is a separate, broader option.",
+              "icon": "🧑‍🏫",
+              "time": "After course and experience",
+              "cost": "Pay varies by employer, sport and level",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "sp-career-0-0-3-start",
+        "nodes": [
+          {
+            "id": "sp-career-0-0-3-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum while developing skills in the sport you may coach; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations (compulsory, optional and additional subjects)",
+            "why": "Class IX–X components such as languages (R1–R3), Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education are curriculum components, not streams. Physical Education (048) and allied subjects align with coaching and sports-science study. Advanced Mathematics and Advanced Science are additional optional subjects where a school offers them — not compulsory. In Class X, Vocational Education is Kaushal Vikas or one of the permitted Skill Subjects (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed subjects, along with any optional or additional board subject selected; R3, Art Education and Physical Education are internally assessed. Keep academics adequate to protect Class 11 and sports-degree options.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports coaching and sports-science routes",
+            "why": "Coaching degrees generally do not require a single stream, so the combination should suit the student's interest. Physical Education (048) aligns with coaching; Psychology, Home Science, Food Nutrition & Dietetics, Economics, Business Studies and Entrepreneurship support sports-science, sports-management and coaching routes. English Core (301) is treated as the fixed first language; elective choices must follow the subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "sp-career-0-0-3-combo-a",
+                "label": "Route A — Physical Education with Humanities electives",
+                "subjects": [
+                  "English",
+                  "Physical Education",
+                  "Psychology",
+                  "Sociology",
+                  "History"
+                ],
+                "subjectIds": [
+                  "SUB_PE",
+                  "SUB_PSYCHOLOGY",
+                  "SUB_SOCIOLOGY",
+                  "SUB_HISTORY"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "048",
+                  "037",
+                  "039",
+                  "027"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PE",
+                    "subject": "Physical Education",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "subject": "Psychology",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_SOCIOLOGY",
+                    "subject": "Sociology",
+                    "cbseCode": "039",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_HISTORY",
+                    "subject": "History",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Physical Education",
+                  "Psychology"
+                ],
+                "recommendedIds": [
+                  "SUB_PE",
+                  "SUB_PSYCHOLOGY"
+                ],
+                "optional": [
+                  "Sociology",
+                  "History"
+                ],
+                "optionalIds": [
+                  "SUB_SOCIOLOGY",
+                  "SUB_HISTORY"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-3-sportsdegree",
+                  "sp-career-0-0-3-nis"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Sports quota university admission"
+                ],
+                "enablesCourses": [
+                  "B.P.Ed / B.A. Sports / B.Sc Exercise & Sports Science"
+                ],
+                "reason": "Physical Education aligns with coaching; Psychology supports athlete development and sports psychology.",
+                "restrictions": "School availability of Physical Education alongside these subjects is not guaranteed.",
+                "verification": "Verify the school's offered combination and each university's requirements."
+              },
+              {
+                "id": "sp-career-0-0-3-combo-b",
+                "label": "Route B — Physical Education with Commerce electives",
+                "subjects": [
+                  "English",
+                  "Physical Education",
+                  "Business Studies",
+                  "Economics",
+                  "Entrepreneurship"
+                ],
+                "subjectIds": [
+                  "SUB_PE",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_ENTREPRENEURSHIP"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "048",
+                  "054",
+                  "030",
+                  "066"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subjectId": null,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language per application convention (not one of the 47 elective subjects)"
+                  },
+                  {
+                    "slot": 2,
+                    "subjectId": "SUB_PE",
+                    "subject": "Physical Education",
+                    "cbseCode": "048",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "subject": "Business Studies",
+                    "cbseCode": "054",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subjectId": "SUB_ECONOMICS",
+                    "subject": "Economics",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subjectId": "SUB_ENTREPRENEURSHIP",
+                    "subject": "Entrepreneurship",
+                    "cbseCode": "066",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Physical Education"
+                ],
+                "recommendedIds": [
+                  "SUB_PE"
+                ],
+                "optional": [
+                  "Business Studies",
+                  "Economics",
+                  "Entrepreneurship"
+                ],
+                "optionalIds": [
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_ENTREPRENEURSHIP"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "sp-career-0-0-3-sportsdegree",
+                  "sp-career-0-0-3-nis"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Sports quota university admission"
+                ],
+                "enablesCourses": [
+                  "B.P.Ed / B.A. Sports",
+                  "B.Com / BBA (sports management)"
+                ],
+                "reason": "Commerce subjects support sports-management and running a private coaching business.",
+                "restrictions": "Subject availability by school is not guaranteed; Physical Education may not be combinable with all Commerce electives at every school.",
+                "verification": "Verify the school's offered combination and each university's requirements."
+              }
+            ]
+          },
+          {
+            "id": "sp-career-0-0-3-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build academic foundations and continue developing skills in the sport you may coach.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Complete Class 12 to keep sports-degree and coaching-course options open.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-sportsdegree-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist sports degree and coaching programmes",
+            "why": "Compare B.P.Ed, B.A. Sports, B.Sc Exercise & Sports Science, and NIS coaching diploma options. Admission uses CUET-UG, merit, or sports quota depending on the institution — verify each.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-sportsdegree-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the institution's admission process",
+            "why": "Prepare the domain subjects required and maintain athletic fitness for any sports-quota trials; some institutions admit on Class 12 merit.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-sportsdegree-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the institution-specific admission process",
+            "why": "Admission to sports degrees varies: some use CUET-UG, others their own tests, merit or sports trials. It is not a single national process.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Sports quota university admission"
+            ]
+          },
+          {
+            "id": "sp-career-0-0-3-sportsdegree-degree",
+            "stage": "degree",
+            "title": "Complete the sports degree (B.P.Ed / B.A. Sports)",
+            "why": "Study sports training and conditioning, coaching methods, sports psychology, anatomy and physiology, and sports management in an approved programme.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-sportsdegree-coaching",
+            "stage": "certification",
+            "title": "Complete coaching certification (e.g., NIS diploma or federation coaching courses)",
+            "why": "Recognised coaching certification from the sports authority or the relevant national federation is widely required or preferred for formal coaching roles. Course availability and prerequisites differ — verify.",
+            "icon": "📜",
+            "time": "Varies by course",
+            "cost": "Fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-sportsdegree-experience",
+            "stage": "experience",
+            "title": "Gain practical coaching experience in schools, academies or clubs",
+            "why": "Coach school teams, academies or local clubs under supervision to build practical training-planning and athlete-management experience.",
+            "icon": "🏟️",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-sportsdegree-entry",
+            "stage": "entry",
+            "title": "Begin work as a sports coach",
+            "why": "Work as a coach in schools, academies, clubs, sports bodies or private coaching settings, planning training and developing athletes.",
+            "icon": "🧑‍🏫",
+            "time": "After degree, certification and experience",
+            "cost": "Pay varies by employer, sport and level",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "sp-career-0-0-3-nis-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist NIS coaching diploma and federation coaching courses",
+            "why": "Compare the NIS coaching diploma and the relevant national federation's coaching-certification courses. Check eligibility, duration, fees and whether a sports degree or playing experience is preferred — verify.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-nis-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the coaching course admission",
+            "why": "Build sports knowledge and meet any eligibility requirements (such as age, playing experience or fitness) for the coaching course.",
+            "icon": "📚",
+            "time": "Weeks to months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-nis-course",
+            "stage": "certification",
+            "title": "Complete the NIS coaching diploma or federation coaching course",
+            "why": "Complete the recognised coaching qualification covering training planning, coaching methods, sports-specific skills and safety.",
+            "icon": "📜",
+            "time": "Varies by course",
+            "cost": "Fees vary",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-nis-experience",
+            "stage": "experience",
+            "title": "Gain practical coaching experience",
+            "why": "Coach school teams, academies or clubs under supervision to build practical experience and credibility.",
+            "icon": "🏟️",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "sp-career-0-0-3-nis-entry",
+            "stage": "entry",
+            "title": "Begin work as a sports coach",
+            "why": "Work as a coach in schools, academies, clubs or sports bodies. This route leads to coaching roles; a university degree is a separate, broader option.",
+            "icon": "🧑‍🏫",
+            "time": "After course and experience",
+            "cost": "Pay varies by employer, sport and level",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "sp-career-0-0-3-start",
+            "to": "sp-career-0-0-3-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-3-class9-foundation",
+            "to": "sp-career-0-0-3-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-3-class10-boards",
+            "to": "sp-career-0-0-3-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-3-subject-choice",
+            "to": "sp-career-0-0-3-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-3-class11",
+            "to": "sp-career-0-0-3-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "sp-career-0-0-3-class12",
+            "to": "sp-career-0-0-3-sportsdegree-shortlist",
+            "pathway": "sp-career-0-0-3-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-3-sportsdegree-shortlist",
+            "to": "sp-career-0-0-3-sportsdegree-prep",
+            "pathway": "sp-career-0-0-3-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-3-sportsdegree-prep",
+            "to": "sp-career-0-0-3-sportsdegree-exam",
+            "pathway": "sp-career-0-0-3-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-3-sportsdegree-exam",
+            "to": "sp-career-0-0-3-sportsdegree-degree",
+            "pathway": "sp-career-0-0-3-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-3-sportsdegree-degree",
+            "to": "sp-career-0-0-3-sportsdegree-coaching",
+            "pathway": "sp-career-0-0-3-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-3-sportsdegree-coaching",
+            "to": "sp-career-0-0-3-sportsdegree-experience",
+            "pathway": "sp-career-0-0-3-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-3-sportsdegree-experience",
+            "to": "sp-career-0-0-3-sportsdegree-entry",
+            "pathway": "sp-career-0-0-3-sportsdegree"
+          },
+          {
+            "from": "sp-career-0-0-3-class12",
+            "to": "sp-career-0-0-3-nis-shortlist",
+            "pathway": "sp-career-0-0-3-nis"
+          },
+          {
+            "from": "sp-career-0-0-3-nis-shortlist",
+            "to": "sp-career-0-0-3-nis-prep",
+            "pathway": "sp-career-0-0-3-nis"
+          },
+          {
+            "from": "sp-career-0-0-3-nis-prep",
+            "to": "sp-career-0-0-3-nis-course",
+            "pathway": "sp-career-0-0-3-nis"
+          },
+          {
+            "from": "sp-career-0-0-3-nis-course",
+            "to": "sp-career-0-0-3-nis-experience",
+            "pathway": "sp-career-0-0-3-nis"
+          },
+          {
+            "from": "sp-career-0-0-3-nis-experience",
+            "to": "sp-career-0-0-3-nis-entry",
+            "pathway": "sp-career-0-0-3-nis"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Physical Education, Psychology, English",
+      "subjectIds": [
+        "SUB_PE",
+        "SUB_PSYCHOLOGY"
+      ],
+      "recommendedIds": [
+        "SUB_FOOD_NUTRITION",
+        "SUB_BUSINESS_STUDIES"
+      ],
+      "id": "catalogue:sp-career-0-0-3:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "sp-career-0-0-3",
+      "careerTitle": "Sports Coach",
+      "careerKey": "sports coach",
+      "goalKey": "catalogue:sp-career-0-0-3",
+      "monthId": "__MONTH__",
+      "longTermGoal": "Explore how a sports coach plans training, develops athletes and manages teams, understand the sports-degree and coaching-certification routes, try safe coaching-planning activities, and finish the four weeks with a clearer view of Class 11–12 subject choices.",
+      "shortTermGoals": [
+        {
+          "id": "sp-career-0-0-3-mp-goal-1",
+          "title": "Complete all four weeks and create a coaching exploration portfolio with a training-plan exercise, a coaching-skills log, a route-comparison table and a reflection on Class 11 subject choices.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "sp-career-0-0-3-mp-w1",
+          "week": 1,
+          "goal": "Discover what a sports coach does",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-3-mp-w1-t1",
+              "title": "Watch part of a coached sports session or match and write one page on what the coach does before, during and after it.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-3-mp-w1-t2",
+              "title": "Write down three things a coach must manage (training, tactics, athlete fitness and mindsets) and one skill a good coach needs for each.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-3-mp-w1-t3",
+              "title": "Find out how a recognised coaching qualification (such as the NIS diploma or a federation course) works and write down its entry requirements.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-3-mp-w2",
+          "week": 2,
+          "goal": "Explore the academic foundations",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-3-mp-w2-t1",
+              "title": "List five Class 9–10 subjects or topics (such as anatomy in Science, statistics in Mathematics, teamwork in Social Science, and PE) and match each to a coaching skill.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-3-mp-w2-t2",
+              "title": "Compare Class 11 subjects such as Physical Education, Psychology, Food Nutrition & Dietetics, Economics and Business Studies in a short table, noting how each supports coaching.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-3-mp-w2-t3",
+              "title": "Write down what you already know about one sport's rules and basic skills, and one area you would need to learn more about to coach it.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-3-mp-w3",
+          "week": 3,
+          "goal": "Try safe coaching-related activities",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-3-mp-w3-t1",
+              "title": "Write a one-session training plan for a beginner (warm-up, two skill drills, a game, cool-down) and run it safely with a friend or family member.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-3-mp-w3-t2",
+              "title": "Coach a friend through one skill drill, give one clear piece of feedback, and write what worked and what was hard.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-3-mp-w3-t3",
+              "title": "Keep a coaching-skills journal for a week, noting communication, observation and planning moments you notice in your own sport or practice.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "sp-career-0-0-3-mp-w4",
+          "week": 4,
+          "goal": "Compare routes and reflect on your next educational decision",
+          "tasks": [
+            {
+              "id": "sp-career-0-0-3-mp-w4-t1",
+              "title": "Make a table comparing the sports-degree route and the NIS/federation coaching-course route, noting entrance, duration, cost and typical coaching roles for each.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-3-mp-w4-t2",
+              "title": "Find out how coaching certification works in the sport you are most interested in and note which body issues it.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "sp-career-0-0-3-mp-w4-t3",
+              "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  }
+}

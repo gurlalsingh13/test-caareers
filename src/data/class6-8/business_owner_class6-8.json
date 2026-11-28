@@ -1,0 +1,2303 @@
+{
+  "business-owner-retail-01": {
+    "pathway": {
+      "careerId": "business-owner-retail-01",
+      "title": "Independent Retail Store Owner",
+      "family": "Business, Commerce & Entrepreneurship",
+      "specialization": "Brick-and-Mortar Retail & Small Business Management",
+      "category": "entrepreneurship",
+      "categoryLabel": "Entrepreneurship / Business Ownership",
+      "exams": [
+        "CUET-UG",
+        "CAT",
+        "MAT"
+      ],
+      "salaries": [],
+      "timeToCareer": "3 to 5 years after Class 12 via a business degree, or direct entry post-school with family business experience. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "An independent retail store owner manages inventory, store operations, customer service, supply chain logistics, and retail marketing to run a profitable local business.",
+      "interests": [
+        "Business",
+        "Sales & Marketing",
+        "Operations",
+        "Finance"
+      ],
+      "degrees": [
+        "B.Com (Bachelor of Commerce)",
+        "BBA (Bachelor of Business Administration)",
+        "Diploma in Retail Management"
+      ],
+      "destination": {
+        "careerId": "business-owner-retail-01",
+        "title": "Independent Retail Store Owner",
+        "icon": "🛍️",
+        "category": "entrepreneurship",
+        "categoryLabel": "Entrepreneurship / Business Ownership",
+        "salaries": [],
+        "timeToCareer": "Variable; immediate entry upon capital arrangement or 3 years via professional business education.",
+        "detail": "Focuses on daily merchandising, cash flow management, vendor negotiations, retail technology integration, and customer relationship management."
+      },
+      "pathways": [
+        {
+          "id": "business-owner-retail-01-bcom",
+          "type": "degree",
+          "icon": "📈",
+          "fit": 5,
+          "title": "Class 11–12 Commerce (Accountancy, Business Studies, Economics, Applied Mathematics) → CUET-UG → B.Com / BBA → Retail Enterprise Setup",
+          "summary": "The standard academic and professional route combining commerce principles with business administration for retail management.",
+          "fitReason": "Provides direct knowledge of accounting, taxation, and business management vital for store operations.",
+          "degree": "B.Com / BBA",
+          "topics": "financial accounting, retail marketing, inventory control, business law, microeconomics",
+          "subjects": "English Core, Accountancy, Business Studies, Economics, Applied Mathematics",
+          "subjectIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_APP_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_APP_MATH",
+            "SUB_MARKETING"
+          ],
+          "difficulty": "medium",
+          "duration": "3 years undergraduate degree",
+          "totalCost": "Varies by institution (Central/State universities vs. private colleges)",
+          "examPresets": [
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Business",
+            "Finance"
+          ],
+          "chain": [
+            "retail-p1-shortlist",
+            "retail-p1-prep",
+            "retail-p1-exam",
+            "retail-p1-degree",
+            "retail-p1-launch"
+          ],
+          "nodes": [
+            {
+              "id": "retail-p1-shortlist",
+              "stage": "shortlist",
+              "title": "Identify Commerce Stream & Target Universities",
+              "icon": "🧭",
+              "why": "Select Commerce with Applied Mathematics to build financial literacy for inventory tracking and profit-loss calculation.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "retail-p1-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for Class 12 Boards and CUET-UG",
+              "icon": "📚",
+              "why": "Master Accountancy and Business Studies concepts required for university entrance exams.",
+              "time": "1 year",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "retail-p1-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG",
+              "icon": "📝",
+              "why": "Secure admission into premier central or state commerce colleges offering B.Com or BBA.",
+              "time": "Class 12 exam season",
+              "cost": "NTA application fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "retail-p1-degree",
+              "stage": "degree",
+              "title": "Complete Undergraduate Degree (B.Com/BBA)",
+              "icon": "🎓",
+              "why": "Gain practical understanding of corporate finance, retail supply chains, and consumer behavior.",
+              "time": "3 years",
+              "cost": "Standard university tuition",
+              "resources": []
+            },
+            {
+              "id": "retail-p1-launch",
+              "stage": "entry",
+              "title": "Launch or Take Over Independent Retail Business",
+              "icon": "🏪",
+              "why": "Apply financial and operational skills to manage stock, vendor credit, and localized marketing.",
+              "time": "Post graduation",
+              "cost": "Capital dependent",
+              "resources": []
+            }
+          ],
+          "class68Note": "Business starts with noticing what people need. Practise noticing, asking and counting."
+        }
+      ],
+      "graph": {
+        "start": "retail-start",
+        "nodes": [
+          {
+            "id": "retail-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "business-owner-retail-01-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For running a shop, Mathematics (money, percentages, measurement), English and Languages (talking to customers) and Social Science (how local markets work) matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "business-owner-retail-01-explore",
+            "stage": "exploration",
+            "title": "Explore local shops, money and customers",
+            "why": "Visit a neighbourhood shop with a parent, notice how things are arranged and priced, ask a shopkeeper (with permission) what they find hardest, and practise handling pocket money and simple bills. Business ideas for children should always be tried with an adult's guidance.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "business-owner-retail-01-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "business-owner-retail-01-class9-10-foundation",
+            "stage": "school",
+            "title": "Class 9-10 Foundation",
+            "why": "Establish basic mathematical and economic understanding through compulsory CBSE subjects.",
+            "icon": "🚪",
+            "time": "2 years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "retail-p1-shortlist",
+            "stage": "shortlist",
+            "title": "Identify Commerce Stream & Target Universities",
+            "icon": "🧭",
+            "why": "Select Commerce with Applied Mathematics to build financial literacy for inventory tracking and profit-loss calculation.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "retail-p1-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for Class 12 Boards and CUET-UG",
+            "icon": "📚",
+            "why": "Master Accountancy and Business Studies concepts required for university entrance exams.",
+            "time": "1 year",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "retail-p1-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG",
+            "icon": "📝",
+            "why": "Secure admission into premier central or state commerce colleges offering B.Com or BBA.",
+            "time": "Class 12 exam season",
+            "cost": "NTA application fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "retail-p1-degree",
+            "stage": "degree",
+            "title": "Complete Undergraduate Degree (B.Com/BBA)",
+            "icon": "🎓",
+            "why": "Gain practical understanding of corporate finance, retail supply chains, and consumer behavior.",
+            "time": "3 years",
+            "cost": "Standard university tuition",
+            "resources": []
+          },
+          {
+            "id": "retail-p1-launch",
+            "stage": "entry",
+            "title": "Launch or Take Over Independent Retail Business",
+            "icon": "🏪",
+            "why": "Apply financial and operational skills to manage stock, vendor credit, and localized marketing.",
+            "time": "Post graduation",
+            "cost": "Capital dependent",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "retail-start",
+            "to": "business-owner-retail-01-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-retail-01-middle-foundation",
+            "to": "business-owner-retail-01-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-retail-01-explore",
+            "to": "business-owner-retail-01-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-retail-01-class8-reflect",
+            "to": "business-owner-retail-01-class9-10-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-retail-01-class9-10-foundation",
+            "to": "retail-p1-shortlist",
+            "pathway": "business-owner-retail-01-bcom"
+          },
+          {
+            "from": "retail-p1-shortlist",
+            "to": "retail-p1-prep",
+            "pathway": "business-owner-retail-01-bcom"
+          },
+          {
+            "from": "retail-p1-prep",
+            "to": "retail-p1-exam",
+            "pathway": "business-owner-retail-01-bcom"
+          },
+          {
+            "from": "retail-p1-exam",
+            "to": "retail-p1-degree",
+            "pathway": "business-owner-retail-01-bcom"
+          },
+          {
+            "from": "retail-p1-degree",
+            "to": "retail-p1-launch",
+            "pathway": "business-owner-retail-01-bcom"
+          }
+        ]
+      },
+      "chain": [
+        "retail-p1-shortlist",
+        "retail-p1-prep",
+        "retail-p1-exam",
+        "retail-p1-degree",
+        "retail-p1-launch"
+      ],
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Mathematics: money, percentages, profit and loss.",
+          "Languages: speaking clearly and politely to customers.",
+          "Social Science: how markets, trade and local economies work.",
+          "Art Education: design of displays and signs."
+        ],
+        "optionalSuggestions": [
+          "Help at a family shop or stall, with an adult.",
+          "Track your pocket money for a month.",
+          "Play shop-shop with friends using price lists and bills."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Commerce is a Class 11 option that you will choose after Class 10; Mathematics and English help in every case."
+      }
+    },
+    "microPath": {
+      "business-owner-retail-01": {
+        "subjects": "Accountancy, Business Studies, Economics, Applied Mathematics",
+        "subjectIds": [
+          "SUB_ACCOUNTANCY",
+          "SUB_BUSINESS_STUDIES"
+        ],
+        "recommendedIds": [
+          "SUB_ECONOMICS",
+          "SUB_APP_MATH"
+        ],
+        "id": "catalogue:business-owner-retail-01:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "business-owner-retail-01",
+        "careerTitle": "Independent Retail Store Owner",
+        "careerKey": "independent-retail-store-owner",
+        "goalKey": "catalogue:business-owner-retail-01",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Understand how a local shop works, practise money skills, and finish four weeks with a clearer idea of whether business interests you.",
+        "shortTermGoals": [
+          {
+            "id": "retail-mp-goal-1",
+            "title": "Complete all four weeks and create a small shop notebook with a shop map, a price list and bill, and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "retail-mp-w1",
+            "week": 1,
+            "goal": "Discover how a local shop works",
+            "tasks": [
+              {
+                "id": "retail-mp-w1-t1",
+                "title": "With a parent, visit a local shop and sketch a map showing where different products are kept.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w1-t2",
+                "title": "With the shopkeeper's permission, ask two polite questions, such as how they choose what to sell and what customers ask for most.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w1-t3",
+                "title": "List five things a shop owner has to do besides selling (ordering, counting stock, paying staff, keeping accounts).",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "retail-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to business",
+            "tasks": [
+              {
+                "id": "retail-mp-w2-t1",
+                "title": "Solve five Mathematics problems on profit, loss and percentage discounts.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w2-t2",
+                "title": "Write one sentence each on how Languages, Maths, Social Science and Art help a shop owner.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w2-t3",
+                "title": "Write what a 'customer need' is and give three examples from your neighbourhood.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "retail-mp-w3",
+            "week": 3,
+            "goal": "Try a pretend shop",
+            "tasks": [
+              {
+                "id": "retail-mp-w3-t1",
+                "title": "Make a price list for 10 pretend items and a simple bill format.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w3-t2",
+                "title": "Play shop with family: write each sale in a notebook, then count total sales and spending.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w3-t3",
+                "title": "Work out the pretend profit for the day and write one way to improve it.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "retail-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "retail-mp-w4-t1",
+                "title": "Write half a page on what you enjoyed most about running a shop.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → B.Com/BBA → running a business. Ask a parent to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w4-t3",
+                "title": "List three questions to ask a shopkeeper, parent or teacher.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  },
+  "business-owner-tech-startup-02": {
+    "pathway": {
+      "careerId": "business-owner-tech-startup-02",
+      "title": "Tech Startup Founder / SaaS Entrepreneur",
+      "family": "Business, Technology & Innovation",
+      "specialization": "Software-as-a-Service (SaaS) & Digital Product Ventures",
+      "category": "entrepreneurship",
+      "categoryLabel": "Entrepreneurship / Business Ownership",
+      "exams": [
+        "JEE Main",
+        "CUET-UG",
+        "CAT"
+      ],
+      "salaries": [],
+      "timeToCareer": "4 to 6 years via technical or management degrees, or direct venture building during undergraduate studies. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A tech startup founder builds scalable software products, identifies market gaps in digital infrastructure, secures venture or bootstrap funding, and scales user acquisition.",
+      "interests": [
+        "Technology",
+        "Software Development",
+        "Product Design",
+        "Venture Capital"
+      ],
+      "degrees": [
+        "B.Tech in Computer Science Engineering",
+        "BBA in Entrepreneurship",
+        "B.Sc Computer Science"
+      ],
+      "destination": {
+        "careerId": "business-owner-tech-startup-02",
+        "title": "Tech Startup Founder / SaaS Entrepreneur",
+        "icon": "💻",
+        "category": "entrepreneurship",
+        "categoryLabel": "Entrepreneurship / Business Ownership",
+        "salaries": [],
+        "timeToCareer": "Immediate upon product launch or concurrent with undergraduate studies.",
+        "detail": "Focuses on minimum viable product (MVP) development, software architecture, agile iteration, Go-To-Market strategies, and investor pitching."
+      },
+      "pathways": [
+        {
+          "id": "business-owner-tech-startup-02-btech",
+          "type": "degree",
+          "icon": "⚡",
+          "fit": 5,
+          "title": "Class 11–12 PCM with Computer Science → JEE Main / CUET-UG → B.Tech CSE → Tech Venture Incubation",
+          "summary": "The technical route for founders who wish to build and scale their own core software infrastructure.",
+          "fitReason": "Provides deep technical expertise necessary to architect software products and lead early engineering teams.",
+          "degree": "B.Tech Computer Science Engineering",
+          "topics": "data structures, algorithms, full-stack web development, cloud computing, software engineering",
+          "subjects": "English Core, Physics, Chemistry, Mathematics, Computer Science",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_CS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_CS",
+            "SUB_AI"
+          ],
+          "difficulty": "high",
+          "duration": "4 years undergraduate degree",
+          "totalCost": "Varies by institute (IITs, NITs, private universities)",
+          "examPresets": [
+            "JEE Main"
+          ],
+          "requiresExams": [
+            "JEE Main"
+          ],
+          "exam": "JEE Main",
+          "interestPresets": [
+            "Technology",
+            "Software Development"
+          ],
+          "chain": [
+            "tech-p1-shortlist",
+            "tech-p1-prep",
+            "tech-p1-exam",
+            "tech-p1-degree",
+            "tech-p1-launch"
+          ],
+          "nodes": [
+            {
+              "id": "tech-p1-shortlist",
+              "stage": "shortlist",
+              "title": "Select PCM with Computer Science Stream",
+              "icon": "🧭",
+              "why": "Builds analytical and computational foundations required for engineering entrance examinations.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "tech-p1-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for JEE Main and Advanced",
+              "icon": "📚",
+              "why": "Master advanced physics, chemistry, and mathematics problem-solving.",
+              "time": "2 years",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "tech-p1-exam",
+              "stage": "entrance",
+              "title": "Appear for JEE Main",
+              "icon": "📝",
+              "why": "Qualify for admission into top-tier technology institutes.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main",
+              "examPresets": [
+                "JEE Main"
+              ]
+            },
+            {
+              "id": "tech-p1-degree",
+              "stage": "degree",
+              "title": "Complete B.Tech in Computer Science",
+              "icon": "🎓",
+              "why": "Gain software engineering expertise and collaborate with peer co-founders during college hackathons.",
+              "time": "4 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "tech-p1-launch",
+              "stage": "entry",
+              "title": "Launch Tech Startup / SaaS Venture",
+              "icon": "🚀",
+              "why": "Build MVP, secure incubator backing, and scale software product to market.",
+              "time": "Post graduation or during college",
+              "cost": "Bootstrapped or funded",
+              "resources": []
+            }
+          ],
+          "class68Note": "Start by spotting real problems and sketching small ideas. No coding experience is needed yet."
+        }
+      ],
+      "graph": {
+        "start": "tech-start",
+        "nodes": [
+          {
+            "id": "tech-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "business-owner-tech-startup-02-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For technology startups, Mathematics (logic and problem-solving), Science, English (explaining ideas) and basic computer skills matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "business-owner-tech-startup-02-explore",
+            "stage": "exploration",
+            "title": "Explore apps, problem-solving and simple coding",
+            "why": "Notice which apps help people and what problems they solve, try a beginner coding tool such as Scratch (with a parent's permission, and never sharing personal details online), sketch app ideas on paper, and join a school computer or robotics club. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "business-owner-tech-startup-02-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "business-owner-tech-startup-02-class9-10-foundation",
+            "stage": "school",
+            "title": "Class 9-10 Foundation",
+            "why": "Focus on core mathematics and foundational science concepts.",
+            "icon": "🚪",
+            "time": "2 years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "tech-p1-shortlist",
+            "stage": "shortlist",
+            "title": "Select PCM with Computer Science Stream",
+            "icon": "🧭",
+            "why": "Builds analytical and computational foundations required for engineering entrance examinations.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "tech-p1-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for JEE Main and Advanced",
+            "icon": "📚",
+            "why": "Master advanced physics, chemistry, and mathematics problem-solving.",
+            "time": "2 years",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "tech-p1-exam",
+            "stage": "entrance",
+            "title": "Appear for JEE Main",
+            "icon": "📝",
+            "why": "Qualify for admission into top-tier technology institutes.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main",
+            "examPresets": [
+              "JEE Main"
+            ]
+          },
+          {
+            "id": "tech-p1-degree",
+            "stage": "degree",
+            "title": "Complete B.Tech in Computer Science",
+            "icon": "🎓",
+            "why": "Gain software engineering expertise and collaborate with peer co-founders during college hackathons.",
+            "time": "4 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "tech-p1-launch",
+            "stage": "entry",
+            "title": "Launch Tech Startup / SaaS Venture",
+            "icon": "🚀",
+            "why": "Build MVP, secure incubator backing, and scale software product to market.",
+            "time": "Post graduation or during college",
+            "cost": "Bootstrapped or funded",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "tech-start",
+            "to": "business-owner-tech-startup-02-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-tech-startup-02-middle-foundation",
+            "to": "business-owner-tech-startup-02-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-tech-startup-02-explore",
+            "to": "business-owner-tech-startup-02-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-tech-startup-02-class8-reflect",
+            "to": "business-owner-tech-startup-02-class9-10-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-tech-startup-02-class9-10-foundation",
+            "to": "tech-p1-shortlist",
+            "pathway": "business-owner-tech-startup-02-btech"
+          },
+          {
+            "from": "tech-p1-shortlist",
+            "to": "tech-p1-prep",
+            "pathway": "business-owner-tech-startup-02-btech"
+          },
+          {
+            "from": "tech-p1-prep",
+            "to": "tech-p1-exam",
+            "pathway": "business-owner-tech-startup-02-btech"
+          },
+          {
+            "from": "tech-p1-exam",
+            "to": "tech-p1-degree",
+            "pathway": "business-owner-tech-startup-02-btech"
+          },
+          {
+            "from": "tech-p1-degree",
+            "to": "tech-p1-launch",
+            "pathway": "business-owner-tech-startup-02-btech"
+          }
+        ]
+      },
+      "chain": [
+        "tech-p1-shortlist",
+        "tech-p1-prep",
+        "tech-p1-exam",
+        "tech-p1-degree",
+        "tech-p1-launch"
+      ],
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Mathematics: logic, patterns and problem-solving.",
+          "Science: how technology uses physics and materials.",
+          "Languages: explaining an idea so others understand it.",
+          "Computer skills (where offered): learning how software works."
+        ],
+        "optionalSuggestions": [
+          "Try a beginner coding tool with a parent's permission.",
+          "Join a school computer or robotics club.",
+          "Sketch an idea for an app that solves a problem."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Technology routes usually build on Mathematics and Science in Class 11-12, chosen after Class 10, so keep both strong."
+      }
+    },
+    "microPath": {
+      "business-owner-tech-startup-02": {
+        "subjects": "Physics, Chemistry, Mathematics, Computer Science",
+        "subjectIds": [
+          "SUB_MATH",
+          "SUB_CS"
+        ],
+        "recommendedIds": [
+          "SUB_PHYSICS",
+          "SUB_AI"
+        ],
+        "id": "catalogue:business-owner-tech-startup-02:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "business-owner-tech-startup-02",
+        "careerTitle": "Tech Startup Founder / SaaS Entrepreneur",
+        "careerKey": "tech-startup-founder",
+        "goalKey": "catalogue:business-owner-tech-startup-02",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out how technology startups solve problems, try simple coding or sketching, and finish four weeks with a clearer idea of what you enjoy.",
+        "shortTermGoals": [
+          {
+            "id": "tech-mp-goal-1",
+            "title": "Complete all four weeks and create a startup idea notebook with an app sketch, a simple code or logic puzzle and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "tech-mp-w1",
+            "week": 1,
+            "goal": "Discover how startups solve problems",
+            "tasks": [
+              {
+                "id": "tech-mp-w1-t1",
+                "title": "Pick three apps you or your family use and write what problem each solves.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w1-t2",
+                "title": "Ask a family member about one daily problem that an app could help with.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w1-t3",
+                "title": "Write what a 'startup' is in one or two sentences, with an example.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "tech-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to technology",
+            "tasks": [
+              {
+                "id": "tech-mp-w2-t1",
+                "title": "Match four subjects (Maths, Science, English, Computer) to one task each in building an app.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w2-t2",
+                "title": "Solve three logic puzzles or number patterns and write how you worked them out.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w2-t3",
+                "title": "With a parent's permission, try a beginner coding activity (such as a short Scratch game) and note what you made.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "tech-mp-w3",
+            "week": 3,
+            "goal": "Try designing an idea",
+            "tasks": [
+              {
+                "id": "tech-mp-w3-t1",
+                "title": "On paper, sketch a simple app screen for a problem you chose, labelling each button.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w3-t2",
+                "title": "Explain your sketch to a family member and ask what is confusing.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w3-t3",
+                "title": "Change one thing in your sketch based on their feedback.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "tech-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "tech-mp-w4-t1",
+                "title": "Write half a page on what you enjoyed most: finding problems, sketching, coding or explaining ideas.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 (often with Mathematics) → degree → building a startup. Ask a parent to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w4-t3",
+                "title": "List three questions to ask a teacher, parent or someone who works in technology.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  },
+  "business-owner-franchise-03": {
+    "pathway": {
+      "careerId": "business-owner-franchise-03",
+      "title": "Franchise Business Owner / Multi-Unit Operator",
+      "family": "Business, Operations & Franchise Management",
+      "specialization": "Quick Service Restaurants (QSR) & Branded Retail Franchising",
+      "category": "entrepreneurship",
+      "categoryLabel": "Entrepreneurship / Business Ownership",
+      "exams": [
+        "CUET-UG",
+        "CAT"
+      ],
+      "salaries": [],
+      "timeToCareer": "3 to 4 years via business administration education combined with corporate franchise training programs. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A franchise business owner operates established brand units under license agreements, managing staff training, quality compliance, local store marketing, and unit economics.",
+      "interests": [
+        "Operations",
+        "Hospitality",
+        "Management",
+        "Brand Strategy"
+      ],
+      "degrees": [
+        "BBA in Marketing/Operations",
+        "B.Com in Business Management",
+        "Diploma in Hospitality and Franchise Operations"
+      ],
+      "destination": {
+        "careerId": "business-owner-franchise-03",
+        "title": "Franchise Business Owner / Multi-Unit Operator",
+        "icon": "🍔",
+        "category": "entrepreneurship",
+        "categoryLabel": "Entrepreneurship / Business Ownership",
+        "salaries": [],
+        "timeToCareer": "Immediate upon capital deployment and franchisor agreement approval.",
+        "detail": "Focuses on standardized Standard Operating Procedures (SOPs), staff recruitment, P&L monitoring, and local customer acquisition."
+      },
+      "pathways": [
+        {
+          "id": "business-owner-franchise-03-bba",
+          "type": "degree",
+          "icon": "🏢",
+          "fit": 5,
+          "title": "Class 11–12 Commerce or Humanities with Economics → CUET-UG → BBA → Franchise Operations & Scaling",
+          "summary": "The management-focused route emphasizing operational efficiency, marketing, and human resource management.",
+          "fitReason": "Provides direct training in corporate management, organizational behavior, and marketing strategy required for multi-unit operations.",
+          "degree": "Bachelor of Business Administration (BBA)",
+          "topics": "operations management, marketing management, financial accounting, human resources, business law",
+          "subjects": "English Core, Business Studies, Economics, Accountancy, Applied Mathematics",
+          "subjectIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_APP_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_APP_MATH",
+            "SUB_MARKETING"
+          ],
+          "difficulty": "medium",
+          "duration": "3 years undergraduate degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Operations",
+            "Management"
+          ],
+          "chain": [
+            "franchise-p1-shortlist",
+            "franchise-p1-prep",
+            "franchise-p1-exam",
+            "franchise-p1-degree",
+            "franchise-p1-launch"
+          ],
+          "nodes": [
+            {
+              "id": "franchise-p1-shortlist",
+              "stage": "shortlist",
+              "title": "Select Commerce or Business-Oriented Humanities Stream",
+              "icon": "🧭",
+              "why": "Builds foundation in economics, business communication, and commercial law.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "franchise-p1-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG General Test and Domain Subjects",
+              "icon": "📚",
+              "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+              "time": "1 year",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "franchise-p1-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG",
+              "icon": "📝",
+              "why": "Secure admission into top management institutes offering BBA.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "franchise-p1-degree",
+              "stage": "degree",
+              "title": "Complete Bachelor of Business Administration (BBA)",
+              "icon": "🎓",
+              "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+              "time": "3 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "franchise-p1-launch",
+              "stage": "entry",
+              "title": "Acquire and Operate Branded Franchise Unit",
+              "icon": "🤝",
+              "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+              "time": "Post graduation",
+              "cost": "Capital & franchise fee dependent",
+              "resources": []
+            }
+          ],
+          "class68Note": "Notice how big brands are built, and practise counting costs and prices."
+        },
+        {
+          "id": "business-owner-franchise-03-hosp",
+          "type": "degree",
+          "icon": "🏢",
+          "fit": 5,
+          "title": "Class 11–12 Commerce or Humanities with Economics → CUET-UG → BBA (Hospitality/Service Operations) → Franchise Operations & Scaling",
+          "summary": "The management-focused route emphasizing operational efficiency, marketing, and human resource management.",
+          "fitReason": "Provides direct training in corporate management, organizational behavior, and marketing strategy required for multi-unit operations.",
+          "degree": "Bachelor of Business Administration (BBA)",
+          "topics": "operations management, marketing management, financial accounting, human resources, business law",
+          "subjects": "English Core, Business Studies, Economics, Accountancy, Geography",
+          "subjectIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_GEOGRAPHY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_APP_MATH",
+            "SUB_MARKETING"
+          ],
+          "difficulty": "medium",
+          "duration": "3 years undergraduate degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Operations",
+            "Management"
+          ],
+          "chain": [
+            "franchise2-hosp-0",
+            "franchise2-hosp-1",
+            "franchise2-hosp-2",
+            "franchise2-hosp-3",
+            "franchise2-hosp-4"
+          ],
+          "nodes": [
+            {
+              "id": "franchise2-hosp-0",
+              "stage": "shortlist",
+              "title": "Select Commerce or Business-Oriented Humanities Stream",
+              "icon": "🧭",
+              "why": "Builds foundation in economics, business communication, and commercial law.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "franchise2-hosp-1",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG General Test and Domain Subjects",
+              "icon": "📚",
+              "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+              "time": "1 year",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "franchise2-hosp-2",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG",
+              "icon": "📝",
+              "why": "Secure admission into top management institutes offering BBA.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "franchise2-hosp-3",
+              "stage": "degree",
+              "title": "Complete Bachelor of Business Administration (BBA)",
+              "icon": "🎓",
+              "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+              "time": "3 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "franchise2-hosp-4",
+              "stage": "entry",
+              "title": "Acquire and Operate Branded Franchise Unit",
+              "icon": "🤝",
+              "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+              "time": "Post graduation",
+              "cost": "Capital & franchise fee dependent",
+              "resources": []
+            }
+          ],
+          "class68Note": "Notice how big brands are built, and practise counting costs and prices."
+        },
+        {
+          "id": "business-owner-franchise-03-tech",
+          "type": "degree",
+          "icon": "🏢",
+          "fit": 5,
+          "title": "Class 11–12 PCM with Computer Science → JEE Main/CUET-UG → B.Tech/BBA (Tech Retail) → Tech Franchise Operations & Scaling",
+          "summary": "The management-focused route emphasizing operational efficiency, marketing, and human resource management.",
+          "fitReason": "Provides direct training in corporate management, organizational behavior, and marketing strategy required for multi-unit operations.",
+          "degree": "Bachelor of Business Administration (BBA)",
+          "topics": "operations management, marketing management, financial accounting, human resources, business law",
+          "subjects": "English Core, Physics, Chemistry, Mathematics, Computer Science",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_CS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_APP_MATH",
+            "SUB_MARKETING"
+          ],
+          "difficulty": "medium",
+          "duration": "3 years undergraduate degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Operations",
+            "Management"
+          ],
+          "chain": [
+            "franchise2-tech-0",
+            "franchise2-tech-1",
+            "franchise2-tech-2",
+            "franchise2-tech-3",
+            "franchise2-tech-4"
+          ],
+          "nodes": [
+            {
+              "id": "franchise2-tech-0",
+              "stage": "shortlist",
+              "title": "Select Commerce or Business-Oriented Humanities Stream",
+              "icon": "🧭",
+              "why": "Builds foundation in economics, business communication, and commercial law.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "franchise2-tech-1",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG General Test and Domain Subjects",
+              "icon": "📚",
+              "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+              "time": "1 year",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "franchise2-tech-2",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG",
+              "icon": "📝",
+              "why": "Secure admission into top management institutes offering BBA.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "franchise2-tech-3",
+              "stage": "degree",
+              "title": "Complete Bachelor of Business Administration (BBA)",
+              "icon": "🎓",
+              "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+              "time": "3 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "franchise2-tech-4",
+              "stage": "entry",
+              "title": "Acquire and Operate Branded Franchise Unit",
+              "icon": "🤝",
+              "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+              "time": "Post graduation",
+              "cost": "Capital & franchise fee dependent",
+              "resources": []
+            }
+          ],
+          "class68Note": "Notice how big brands are built, and practise counting costs and prices."
+        }
+      ],
+      "graph": {
+        "start": "franchise-start",
+        "nodes": [
+          {
+            "id": "franchise-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "business-owner-franchise-03-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For running franchises, Mathematics (costs, percentages), English and Languages (managing people) and Social Science (markets) matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "business-owner-franchise-03-explore",
+            "stage": "exploration",
+            "title": "Explore brands, shops and how businesses are run",
+            "why": "Notice which shops belong to well-known brands and how they look the same everywhere, ask a parent how businesses make money, and practise simple budgeting. Business ideas for children should always be tried with an adult's guidance.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "business-owner-franchise-03-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "business-owner-franchise-03-class9-10-foundation",
+            "stage": "school",
+            "title": "Class 9-10 Foundation",
+            "why": "Build communication and basic quantitative skills.",
+            "icon": "🚪",
+            "time": "2 years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "franchise-p1-shortlist",
+            "stage": "shortlist",
+            "title": "Select Commerce or Business-Oriented Humanities Stream",
+            "icon": "🧭",
+            "why": "Builds foundation in economics, business communication, and commercial law.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "franchise-p1-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG General Test and Domain Subjects",
+            "icon": "📚",
+            "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+            "time": "1 year",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "franchise-p1-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG",
+            "icon": "📝",
+            "why": "Secure admission into top management institutes offering BBA.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "franchise-p1-degree",
+            "stage": "degree",
+            "title": "Complete Bachelor of Business Administration (BBA)",
+            "icon": "🎓",
+            "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+            "time": "3 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise-p1-launch",
+            "stage": "entry",
+            "title": "Acquire and Operate Branded Franchise Unit",
+            "icon": "🤝",
+            "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+            "time": "Post graduation",
+            "cost": "Capital & franchise fee dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise2-hosp-0",
+            "stage": "shortlist",
+            "title": "Select Commerce or Business-Oriented Humanities Stream",
+            "icon": "🧭",
+            "why": "Builds foundation in economics, business communication, and commercial law.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "franchise2-hosp-1",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG General Test and Domain Subjects",
+            "icon": "📚",
+            "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+            "time": "1 year",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "franchise2-hosp-2",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG",
+            "icon": "📝",
+            "why": "Secure admission into top management institutes offering BBA.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "franchise2-hosp-3",
+            "stage": "degree",
+            "title": "Complete Bachelor of Business Administration (BBA)",
+            "icon": "🎓",
+            "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+            "time": "3 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise2-hosp-4",
+            "stage": "entry",
+            "title": "Acquire and Operate Branded Franchise Unit",
+            "icon": "🤝",
+            "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+            "time": "Post graduation",
+            "cost": "Capital & franchise fee dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise2-tech-0",
+            "stage": "shortlist",
+            "title": "Select Commerce or Business-Oriented Humanities Stream",
+            "icon": "🧭",
+            "why": "Builds foundation in economics, business communication, and commercial law.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "franchise2-tech-1",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG General Test and Domain Subjects",
+            "icon": "📚",
+            "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+            "time": "1 year",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "franchise2-tech-2",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG",
+            "icon": "📝",
+            "why": "Secure admission into top management institutes offering BBA.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "franchise2-tech-3",
+            "stage": "degree",
+            "title": "Complete Bachelor of Business Administration (BBA)",
+            "icon": "🎓",
+            "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+            "time": "3 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise2-tech-4",
+            "stage": "entry",
+            "title": "Acquire and Operate Branded Franchise Unit",
+            "icon": "🤝",
+            "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+            "time": "Post graduation",
+            "cost": "Capital & franchise fee dependent",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "franchise-start",
+            "to": "business-owner-franchise-03-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-franchise-03-middle-foundation",
+            "to": "business-owner-franchise-03-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-franchise-03-explore",
+            "to": "business-owner-franchise-03-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-franchise-03-class8-reflect",
+            "to": "business-owner-franchise-03-class9-10-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-franchise-03-class9-10-foundation",
+            "to": "franchise-p1-shortlist",
+            "pathway": "business-owner-franchise-03-bba"
+          },
+          {
+            "from": "business-owner-franchise-03-class9-10-foundation",
+            "to": "franchise2-hosp-0",
+            "pathway": "business-owner-franchise-03-hosp"
+          },
+          {
+            "from": "business-owner-franchise-03-class9-10-foundation",
+            "to": "franchise2-tech-0",
+            "pathway": "business-owner-franchise-03-tech"
+          },
+          {
+            "from": "franchise-p1-shortlist",
+            "to": "franchise-p1-prep",
+            "pathway": "business-owner-franchise-03-bba"
+          },
+          {
+            "from": "franchise-p1-prep",
+            "to": "franchise-p1-exam",
+            "pathway": "business-owner-franchise-03-bba"
+          },
+          {
+            "from": "franchise-p1-exam",
+            "to": "franchise-p1-degree",
+            "pathway": "business-owner-franchise-03-bba"
+          },
+          {
+            "from": "franchise-p1-degree",
+            "to": "franchise-p1-launch",
+            "pathway": "business-owner-franchise-03-bba"
+          },
+          {
+            "from": "franchise2-hosp-0",
+            "to": "franchise2-hosp-1",
+            "pathway": "business-owner-franchise-03-hosp"
+          },
+          {
+            "from": "franchise2-hosp-1",
+            "to": "franchise2-hosp-2",
+            "pathway": "business-owner-franchise-03-hosp"
+          },
+          {
+            "from": "franchise2-hosp-2",
+            "to": "franchise2-hosp-3",
+            "pathway": "business-owner-franchise-03-hosp"
+          },
+          {
+            "from": "franchise2-hosp-3",
+            "to": "franchise2-hosp-4",
+            "pathway": "business-owner-franchise-03-hosp"
+          },
+          {
+            "from": "franchise2-tech-0",
+            "to": "franchise2-tech-1",
+            "pathway": "business-owner-franchise-03-tech"
+          },
+          {
+            "from": "franchise2-tech-1",
+            "to": "franchise2-tech-2",
+            "pathway": "business-owner-franchise-03-tech"
+          },
+          {
+            "from": "franchise2-tech-2",
+            "to": "franchise2-tech-3",
+            "pathway": "business-owner-franchise-03-tech"
+          },
+          {
+            "from": "franchise2-tech-3",
+            "to": "franchise2-tech-4",
+            "pathway": "business-owner-franchise-03-tech"
+          }
+        ]
+      },
+      "chain": [
+        "franchise-p1-shortlist",
+        "franchise-p1-prep",
+        "franchise-p1-exam",
+        "franchise-p1-degree",
+        "franchise-p1-launch"
+      ],
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Mathematics: costs, prices, percentages and profit.",
+          "Languages: clear communication when leading a team.",
+          "Social Science: markets, trade and how brands grow.",
+          "Art Education: designing logos, signs and displays."
+        ],
+        "optionalSuggestions": [
+          "Compare two branches of the same brand and note what is the same.",
+          "Help plan a family budget for a month.",
+          "Run a small stall at a school event, with an adult."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Business and management degrees can follow many Class 12 streams, but Mathematics and English help in all of them."
+      }
+    },
+    "microPath": {
+      "business-owner-franchise-03": {
+        "subjects": "Business Studies, Economics, Accountancy, Applied Mathematics",
+        "subjectIds": [
+          "SUB_BUSINESS_STUDIES",
+          "SUB_ECONOMICS"
+        ],
+        "recommendedIds": [
+          "SUB_ACCOUNTANCY",
+          "SUB_MARKETING"
+        ],
+        "id": "catalogue:business-owner-franchise-03:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "business-owner-franchise-03",
+        "careerTitle": "Franchise Business Owner / Multi-Unit Operator",
+        "careerKey": "franchise-business-owner",
+        "goalKey": "catalogue:business-owner-franchise-03",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Understand how franchise brands work, practise simple costing, and finish four weeks with a clearer idea of whether business management interests you.",
+        "shortTermGoals": [
+          {
+            "id": "franchise-mp-goal-1",
+            "title": "Complete all four weeks and create a small brand notebook with a brand comparison, a stall budget and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "franchise-mp-w1",
+            "week": 1,
+            "goal": "Discover how franchise brands work",
+            "tasks": [
+              {
+                "id": "franchise-mp-w1-t1",
+                "title": "Identify three brands you see in more than one place (food, education, fitness) and note what is the same in every outlet.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w1-t2",
+                "title": "Write the difference between owning your own shop and running a branded outlet, in your own words.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w1-t3",
+                "title": "List two benefits of a well-known brand and one challenge.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "franchise-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to business",
+            "tasks": [
+              {
+                "id": "franchise-mp-w2-t1",
+                "title": "Solve five Mathematics problems on cost price, selling price and percentage profit.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w2-t2",
+                "title": "Write one sentence each on how Languages, Maths, Social Science and Art help a business owner.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w2-t3",
+                "title": "Pick one brand logo and sketch why you think it is easy to remember.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "franchise-mp-w3",
+            "week": 3,
+            "goal": "Try a pretend stall",
+            "tasks": [
+              {
+                "id": "franchise-mp-w3-t1",
+                "title": "Plan a pretend lemonade or snack stall: list items, quantities and costs.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w3-t2",
+                "title": "Choose a selling price and work out the pretend profit if you sell 20 items.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w3-t3",
+                "title": "Write what you would change to make more profit.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "franchise-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "franchise-mp-w4-t1",
+                "title": "Write half a page on what you enjoyed most about running a pretend stall.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 → BBA or similar → managing a business. Ask a parent to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w4-t3",
+                "title": "List three questions to ask a parent, teacher or someone who runs a business.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  },
+  "business-owner-manufacturing-04": {
+    "pathway": {
+      "careerId": "business-owner-manufacturing-04",
+      "title": "Manufacturing SME Owner / Industrial Producer",
+      "family": "Business, Industrial Production & Supply Chain",
+      "specialization": "Small & Medium Enterprise (SME) Manufacturing & Heavy Fabrication",
+      "category": "entrepreneurship",
+      "categoryLabel": "Entrepreneurship / Business Ownership",
+      "exams": [
+        "JEE Main",
+        "CUET-UG"
+      ],
+      "salaries": [],
+      "timeToCareer": "4 to 5 years via engineering education or direct industrial apprenticeship under family enterprise. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A manufacturing SME owner manages raw material procurement, factory floor operations, industrial machinery maintenance, quality assurance, and B2B supply chains.",
+      "interests": [
+        "Manufacturing",
+        "Engineering",
+        "Supply Chain",
+        "Operations"
+      ],
+      "degrees": [
+        "B.E. / B.Tech in Mechanical or Industrial Engineering",
+        "B.Com / BBA in Operations Management"
+      ],
+      "destination": {
+        "careerId": "business-owner-manufacturing-04",
+        "title": "Manufacturing SME Owner / Industrial Producer",
+        "icon": "🏭",
+        "category": "entrepreneurship",
+        "categoryLabel": "Entrepreneurship / Business Ownership",
+        "salaries": [],
+        "timeToCareer": "Immediate upon plant setup or graduation.",
+        "detail": "Focuses on plant safety compliance, production efficiency, machine capacity utilization, industrial labor management, and B2B client contracting."
+      },
+      "pathways": [
+        {
+          "id": "business-owner-manufacturing-04-mech",
+          "type": "degree",
+          "icon": "⚙️",
+          "fit": 5,
+          "title": "Class 11–12 PCM with Engineering Graphics → JEE Main → B.Tech Mechanical Engineering → Industrial SME Ownership",
+          "summary": "The technical manufacturing route providing deep understanding of mechanical systems, materials science, and production lines.",
+          "fitReason": "Equips founders with technical know-how to evaluate industrial machinery, optimize shop floor output, and ensure product quality.",
+          "degree": "B.Tech Mechanical Engineering",
+          "topics": "machine design, thermodynamics, manufacturing processes, industrial engineering, supply chain",
+          "subjects": "English Core, Physics, Chemistry, Mathematics, Engineering Graphics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_ENG_GRAPHICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_ENG_GRAPHICS",
+            "SUB_ELECTRICAL_TECH"
+          ],
+          "difficulty": "high",
+          "duration": "4 years undergraduate degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "JEE Main"
+          ],
+          "requiresExams": [
+            "JEE Main"
+          ],
+          "exam": "JEE Main",
+          "interestPresets": [
+            "Manufacturing",
+            "Engineering"
+          ],
+          "chain": [
+            "mfg-p1-shortlist",
+            "mfg-p1-prep",
+            "mfg-p1-exam",
+            "mfg-p1-degree",
+            "mfg-p1-launch"
+          ],
+          "nodes": [
+            {
+              "id": "mfg-p1-shortlist",
+              "stage": "shortlist",
+              "title": "Select PCM with Engineering Graphics Stream",
+              "icon": "🧭",
+              "why": "Builds spatial reasoning and technical drawing skills required for mechanical manufacturing.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mfg-p1-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for JEE Main and Engineering Entrances",
+              "icon": "📚",
+              "why": "Master core physics and mathematics for engineering college admissions.",
+              "time": "2 years",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "mfg-p1-exam",
+              "stage": "entrance",
+              "title": "Appear for JEE Main",
+              "icon": "📝",
+              "why": "Qualify for admission into mechanical and industrial engineering programs.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main",
+              "examPresets": [
+                "JEE Main"
+              ]
+            },
+            {
+              "id": "mfg-p1-degree",
+              "stage": "degree",
+              "title": "Complete B.Tech in Mechanical Engineering",
+              "icon": "🎓",
+              "why": "Gain comprehensive knowledge of factory automation, material testing, and thermal systems.",
+              "time": "4 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "mfg-p1-launch",
+              "stage": "entry",
+              "title": "Establish or Take Over Manufacturing SME Plant",
+              "icon": "🛠️",
+              "why": "Deploy industrial machinery, manage shop floor labor, and fulfill B2B supply contracts.",
+              "time": "Post graduation",
+              "cost": "Capital intensive",
+              "resources": []
+            }
+          ],
+          "class68Note": "Ask 'how was this made?' about everyday objects, and try building small things safely."
+        }
+      ],
+      "graph": {
+        "start": "mfg-start",
+        "nodes": [
+          {
+            "id": "mfg-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "business-owner-manufacturing-04-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For manufacturing, Science (materials and forces), Mathematics (measurement and planning) and Art Education (drawing and design) matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "business-owner-manufacturing-04-explore",
+            "stage": "exploration",
+            "title": "Explore how things are made",
+            "why": "Look at everyday objects and ask how they were made, build simple things from cardboard or paper, watch kid-friendly videos of factory processes, and visit a craft centre or a safe factory open day with family. Stay away from machines and tools without adult supervision.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "business-owner-manufacturing-04-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "business-owner-manufacturing-04-class9-10-foundation",
+            "stage": "school",
+            "title": "Class 9-10 Foundation",
+            "why": "Establish scientific and mathematical foundations.",
+            "icon": "🚪",
+            "time": "2 years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mfg-p1-shortlist",
+            "stage": "shortlist",
+            "title": "Select PCM with Engineering Graphics Stream",
+            "icon": "🧭",
+            "why": "Builds spatial reasoning and technical drawing skills required for mechanical manufacturing.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mfg-p1-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for JEE Main and Engineering Entrances",
+            "icon": "📚",
+            "why": "Master core physics and mathematics for engineering college admissions.",
+            "time": "2 years",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "mfg-p1-exam",
+            "stage": "entrance",
+            "title": "Appear for JEE Main",
+            "icon": "📝",
+            "why": "Qualify for admission into mechanical and industrial engineering programs.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main",
+            "examPresets": [
+              "JEE Main"
+            ]
+          },
+          {
+            "id": "mfg-p1-degree",
+            "stage": "degree",
+            "title": "Complete B.Tech in Mechanical Engineering",
+            "icon": "🎓",
+            "why": "Gain comprehensive knowledge of factory automation, material testing, and thermal systems.",
+            "time": "4 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "mfg-p1-launch",
+            "stage": "entry",
+            "title": "Establish or Take Over Manufacturing SME Plant",
+            "icon": "🛠️",
+            "why": "Deploy industrial machinery, manage shop floor labor, and fulfill B2B supply contracts.",
+            "time": "Post graduation",
+            "cost": "Capital intensive",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "mfg-start",
+            "to": "business-owner-manufacturing-04-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-manufacturing-04-middle-foundation",
+            "to": "business-owner-manufacturing-04-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-manufacturing-04-explore",
+            "to": "business-owner-manufacturing-04-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-manufacturing-04-class8-reflect",
+            "to": "business-owner-manufacturing-04-class9-10-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "business-owner-manufacturing-04-class9-10-foundation",
+            "to": "mfg-p1-shortlist",
+            "pathway": "business-owner-manufacturing-04-mech"
+          },
+          {
+            "from": "mfg-p1-shortlist",
+            "to": "mfg-p1-prep",
+            "pathway": "business-owner-manufacturing-04-mech"
+          },
+          {
+            "from": "mfg-p1-prep",
+            "to": "mfg-p1-exam",
+            "pathway": "business-owner-manufacturing-04-mech"
+          },
+          {
+            "from": "mfg-p1-exam",
+            "to": "mfg-p1-degree",
+            "pathway": "business-owner-manufacturing-04-mech"
+          },
+          {
+            "from": "mfg-p1-degree",
+            "to": "mfg-p1-launch",
+            "pathway": "business-owner-manufacturing-04-mech"
+          }
+        ]
+      },
+      "chain": [
+        "mfg-p1-shortlist",
+        "mfg-p1-prep",
+        "mfg-p1-exam",
+        "mfg-p1-degree",
+        "mfg-p1-launch"
+      ],
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Science: materials, forces, energy and how machines work.",
+          "Mathematics: measurement, ratio and planning.",
+          "Art Education: drawing and designing objects.",
+          "Social Science: how industry and trade connect places."
+        ],
+        "optionalSuggestions": [
+          "Take apart a safe, unplugged toy with an adult to see how it works.",
+          "Build something from cardboard.",
+          "Join the school science or craft club."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Manufacturing and engineering routes usually build on Physics, Chemistry and Mathematics in Class 11-12, chosen after Class 10, so keep Science and Mathematics strong."
+      }
+    },
+    "microPath": {
+      "business-owner-manufacturing-04": {
+        "subjects": "Physics, Chemistry, Mathematics, Engineering Graphics",
+        "subjectIds": [
+          "SUB_PHYSICS",
+          "SUB_MATH"
+        ],
+        "recommendedIds": [
+          "SUB_ENG_GRAPHICS",
+          "SUB_CHEMISTRY"
+        ],
+        "id": "catalogue:business-owner-manufacturing-04:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "business-owner-manufacturing-04",
+        "careerTitle": "Manufacturing SME Owner / Industrial Producer",
+        "careerKey": "manufacturing-sme-owner",
+        "goalKey": "catalogue:business-owner-manufacturing-04",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out how things are made, plan a simple production line, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "mfg-mp-goal-1",
+            "title": "Complete all four weeks and create a notebook with a making-process chart, a line plan and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "mfg-mp-w1",
+            "week": 1,
+            "goal": "Discover how things are made",
+            "tasks": [
+              {
+                "id": "mfg-mp-w1-t1",
+                "title": "Pick a simple product (such as a notebook, biscuit or pencil) and write the steps in making it, from raw material to finished product.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w1-t2",
+                "title": "With a parent, find a short kid-friendly video of a factory process and note three steps you saw.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w1-t3",
+                "title": "List five everyday objects and the material each is made of.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mfg-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to making things",
+            "tasks": [
+              {
+                "id": "mfg-mp-w2-t1",
+                "title": "Match four subjects (Science, Maths, Art, Social Science) to one step in manufacturing.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w2-t2",
+                "title": "Measure three small objects and draw them to scale on paper.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w2-t3",
+                "title": "Write why strong and light materials matter for some products.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mfg-mp-w3",
+            "week": 3,
+            "goal": "Try planning a production line",
+            "tasks": [
+              {
+                "id": "mfg-mp-w3-t1",
+                "title": "With family, plan a mini line to make 10 paper boats or greeting cards: assign each person one step.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w3-t2",
+                "title": "Time how long each step takes and note the slowest step.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w3-t3",
+                "title": "Change one step to speed it up and write whether it worked.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mfg-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "mfg-mp-w4-t1",
+                "title": "Write half a page on which part of making things you enjoyed: designing, building or planning.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 (often PCM) → engineering degree → running a business. Ask a parent to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w4-t3",
+                "title": "List three questions to ask a teacher, parent or someone who works in manufacturing.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  }
+}

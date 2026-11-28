@@ -1,0 +1,1072 @@
+{
+  "av-career-0-0-0": {
+    "pathway": {
+      "careerId": "av-career-0-0-0",
+      "title": "Pilot (Aviation)",
+      "family": "Aviation & Transport",
+      "specialization": "Multi-specialisation",
+      "category": "licensing",
+      "categoryLabel": "Licensing / Training-Based",
+      "exams": [
+        "DGCA Ground Examinations",
+        "DGCA Class 1 / Class 2 Medical",
+        "DGCA Computer Number allotment",
+        "RTR (Aeronautical Radio Telephony)",
+        "DGCA Remote Pilot Training"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 2–3 years of flight training and licensing after Class 12 for CPL; drone (RPAS) pilot training is much shorter. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "Pilots fly aircraft for airlines, private owners, cargo, helicopters and drones. The airline route runs through DGCA licensing — ground theory, Class 1/2 medical, flight training and a Commercial Pilot Licence — while drone pilots follow a separate remote-pilot certification.",
+      "interests": [
+        "Pilot",
+        "Drone / RPAS Operator",
+        "Air Force / Defence"
+      ],
+      "degrees": [
+        "CPL (Commercial Pilot Licence)",
+        "PPL (Private Pilot Licence)",
+        "Helicopter CPL",
+        "DGCA Remote Pilot Certificate (Small Category)",
+        "B.Sc Aviation (optional academic degree)"
+      ],
+      "destination": {
+        "careerId": "av-career-0-0-0",
+        "title": "Pilot (Aviation)",
+        "icon": "✈️",
+        "category": "licensing",
+        "categoryLabel": "Licensing / Training-Based",
+        "salaries": [],
+        "timeToCareer": "About 2–3 years of training and licensing after Class 12 for CPL; drone pilot certification is shorter",
+        "detail": "A pilot operates aircraft for airlines, private owners, cargo, helicopters or drones. Entry is licence- and training-based through DGCA rather than a conventional degree entrance route."
+      },
+      "pathways": [
+        {
+          "id": "av-career-0-0-0-airline",
+          "type": "licence",
+          "icon": "🛫",
+          "fit": 5,
+          "title": "Class 11–12 Physics + Mathematics → DGCA CPL licence → 200-hour flight training → Commercial Airline Pilot",
+          "summary": "The standard route to flying commercial aircraft: study Physics and Mathematics in Class 11–12, meet DGCA Class 1 medical and subject requirements, complete ground examinations and CPL flight training, then build hours toward airline hiring.",
+          "fitReason": "Physics and Mathematics are the core qualifying subjects for DGCA pilot licensing, and CPL is the required licence for commercial flying.",
+          "degree": "Commercial Pilot Licence (CPL) — DGCA",
+          "topics": "air regulations, aviation meteorology, air navigation, technical general, technical specific, radio telephony, aircraft systems and flight training",
+          "subjects": "English, Mathematics, Physics, plus an optional elective",
+          "subjectIds": [
+            "SUB_MATH",
+            "SUB_PHYSICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CHEMISTRY",
+            "SUB_ENG_GRAPHICS"
+          ],
+          "difficulty": "high",
+          "duration": "About 2–3 years after Class 12, including ground training and 200 hours of flight training",
+          "totalCost": "Very high; varies substantially by flying school and country of training",
+          "examPresets": [
+            "DGCA Ground Examinations",
+            "DGCA Class 1 / Class 2 Medical"
+          ],
+          "requiresExams": [
+            "DGCA Ground Examinations",
+            "DGCA Class 1 / Class 2 Medical"
+          ],
+          "exam": "DGCA Ground Examinations",
+          "interestPresets": [
+            "Pilot",
+            "Air Force / Defence"
+          ],
+          "chain": [
+            "av-career-0-0-0-airline-shortlist",
+            "av-career-0-0-0-airline-medical",
+            "av-career-0-0-0-airline-ground",
+            "av-career-0-0-0-airline-training",
+            "av-career-0-0-0-airline-entry"
+          ],
+          "nodes": [
+            {
+              "id": "av-career-0-0-0-airline-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist DGCA-approved flying schools and routes",
+              "why": "Compare DGCA-approved flying training organisations, their CPL programmes, total cost, and whether training is in India or abroad (foreign licences must be validated).",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-airline-medical",
+              "stage": "certification",
+              "title": "Obtain DGCA Class 1 / Class 2 medical clearance",
+              "why": "Pass the DGCA medical examination to confirm you meet the physical and medical fitness standards for pilot licensing; Class 1 is required for CPL.",
+              "icon": "🩺",
+              "time": "Varies; medical standards must be met before and during training",
+              "cost": "Medical examination fees vary",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-airline-ground",
+              "stage": "exam-prep",
+              "title": "Clear DGCA ground examinations and get a Computer Number",
+              "why": "Study air regulations, navigation, meteorology and technical subjects, and obtain the DGCA Computer Number and RTR (radio telephony) as required.",
+              "icon": "📚",
+              "time": "6 months to 1 year",
+              "cost": "Ground school and examination fees vary",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-airline-training",
+              "stage": "experience",
+              "title": "Complete CPL flight training (about 200 hours)",
+              "why": "Complete the required dual and solo flying hours, night and cross-country flying, and pass the DGCA flight test to earn the CPL.",
+              "icon": "🛩️",
+              "time": "About 1–2 years",
+              "cost": "Very high; flight-hour costs dominate the total",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-airline-entry",
+              "stage": "entry",
+              "title": "Build hours and seek airline / commercial flying roles",
+              "why": "Accumulate the flying hours airlines require, then apply as a junior or co-pilot. Airline hiring also depends on type ratings, interviews and market conditions.",
+              "icon": "✈️",
+              "time": "After CPL and required hours",
+              "cost": "Type-rating and hour-building costs vary",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Learn how planes fly and how pilots use weather and maps."
+        },
+        {
+          "id": "av-career-0-0-0-private",
+          "type": "licence",
+          "icon": "🛩️",
+          "fit": 3,
+          "title": "Class 11–12 Physics + Mathematics → DGCA PPL → 40-hour flight training → Private Pilot (non-commercial)",
+          "summary": "A lighter licence for flying personal aircraft non-commercially: study Physics and Mathematics, clear DGCA ground and medical requirements, and complete about 40 hours of flight training for the PPL.",
+          "fitReason": "PPL is a distinct, lower-hour licence for private non-commercial flying and can be a first step toward a CPL.",
+          "degree": "Private Pilot Licence (PPL) — DGCA",
+          "topics": "basic air regulation, navigation, meteorology, radio telephony and about 40 hours of flight training",
+          "subjects": "English, Mathematics, Physics, plus an optional elective",
+          "subjectIds": [
+            "SUB_MATH",
+            "SUB_PHYSICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CHEMISTRY"
+          ],
+          "difficulty": "medium",
+          "duration": "About 6 months to 1 year, including about 40 hours of flight training",
+          "totalCost": "High; lower than CPL but still substantial",
+          "examPresets": [
+            "DGCA Ground Examinations",
+            "DGCA Class 2 Medical"
+          ],
+          "requiresExams": [
+            "DGCA Ground Examinations",
+            "DGCA Class 2 Medical"
+          ],
+          "exam": "DGCA Ground Examinations",
+          "interestPresets": [
+            "Pilot"
+          ],
+          "chain": [
+            "av-career-0-0-0-private-shortlist",
+            "av-career-0-0-0-private-medical",
+            "av-career-0-0-0-private-ground",
+            "av-career-0-0-0-private-training",
+            "av-career-0-0-0-private-entry"
+          ],
+          "nodes": [
+            {
+              "id": "av-career-0-0-0-private-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist flying clubs and schools for PPL",
+              "why": "Compare DGCA-approved flying schools offering the PPL, their cost, aircraft and instructor availability.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-private-medical",
+              "stage": "certification",
+              "title": "Obtain DGCA Class 2 medical clearance",
+              "why": "Pass the medical examination required for the private pilot licence.",
+              "icon": "🩺",
+              "time": "Varies",
+              "cost": "Medical fees vary",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-private-ground",
+              "stage": "exam-prep",
+              "title": "Clear PPL ground examinations",
+              "why": "Study the basic ground subjects and pass the DGCA examinations required for the PPL.",
+              "icon": "📚",
+              "time": "3–6 months",
+              "cost": "Ground school fees vary",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-private-training",
+              "stage": "experience",
+              "title": "Complete about 40 hours of PPL flight training",
+              "why": "Complete the required dual and solo flying and pass the PPL flight test.",
+              "icon": "🛩️",
+              "time": "Several months",
+              "cost": "Flight-hour costs dominate",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-private-entry",
+              "stage": "entry",
+              "title": "Fly privately or build toward a CPL",
+              "why": "Use the PPL for private non-commercial flying, or continue toward a CPL if your goal is a commercial flying career.",
+              "icon": "🛫",
+              "time": "After PPL",
+              "cost": "Ongoing flying and currency costs vary",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Learn how planes fly and how pilots use weather and maps."
+        },
+        {
+          "id": "av-career-0-0-0-helicopter",
+          "type": "licence",
+          "icon": "🚁",
+          "fit": 3,
+          "title": "Class 11–12 Physics + Mathematics → Helicopter CPL → helicopter flight training → Helicopter Pilot",
+          "summary": "A specialist route for rotorcraft: the same Physics and Mathematics foundation and DGCA ground and medical requirements, with helicopter-specific flight training leading to a helicopter CPL.",
+          "fitReason": "Helicopter flying requires a rotorcraft-specific CPL and training, though the qualifying subject foundation matches the fixed-wing route.",
+          "degree": "Helicopter Commercial Pilot Licence — DGCA",
+          "topics": "helicopter aerodynamics, rotorcraft systems, air regulation, navigation, meteorology and helicopter flight training",
+          "subjects": "English, Mathematics, Physics, plus an optional elective",
+          "subjectIds": [
+            "SUB_MATH",
+            "SUB_PHYSICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CHEMISTRY"
+          ],
+          "difficulty": "high",
+          "duration": "About 2–3 years after Class 12, including helicopter flight training",
+          "totalCost": "Very high; helicopter training is typically costlier than fixed-wing",
+          "examPresets": [
+            "DGCA Ground Examinations",
+            "DGCA Class 1 / Class 2 Medical"
+          ],
+          "requiresExams": [
+            "DGCA Ground Examinations",
+            "DGCA Class 1 / Class 2 Medical"
+          ],
+          "exam": "DGCA Ground Examinations",
+          "interestPresets": [
+            "Pilot",
+            "Air Force / Defence"
+          ],
+          "chain": [
+            "av-career-0-0-0-helicopter-shortlist",
+            "av-career-0-0-0-helicopter-medical",
+            "av-career-0-0-0-helicopter-ground",
+            "av-career-0-0-0-helicopter-training",
+            "av-career-0-0-0-helicopter-entry"
+          ],
+          "nodes": [
+            {
+              "id": "av-career-0-0-0-helicopter-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist helicopter training organisations",
+              "why": "Compare DGCA-approved helicopter flying schools, their rotorcraft type, cost and route to a helicopter CPL.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-helicopter-medical",
+              "stage": "certification",
+              "title": "Obtain DGCA Class 1 / Class 2 medical clearance",
+              "why": "Meet the medical fitness standards required for helicopter pilot licensing.",
+              "icon": "🩺",
+              "time": "Varies",
+              "cost": "Medical fees vary",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-helicopter-ground",
+              "stage": "exam-prep",
+              "title": "Clear DGCA ground examinations for helicopter rating",
+              "why": "Study the ground subjects and pass the examinations for the helicopter CPL.",
+              "icon": "📚",
+              "time": "6 months to 1 year",
+              "cost": "Ground school fees vary",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-helicopter-training",
+              "stage": "experience",
+              "title": "Complete helicopter flight training and the CPL flight test",
+              "why": "Complete the required helicopter flying hours and pass the DGCA flight test for the helicopter CPL.",
+              "icon": "🚁",
+              "time": "About 1–2 years",
+              "cost": "Very high; helicopter hours are costly",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-helicopter-entry",
+              "stage": "entry",
+              "title": "Build hours and seek helicopter pilot roles",
+              "why": "Work in charter, emergency services, tourism, corporate or utility helicopter flying once you hold the helicopter CPL and required hours.",
+              "icon": "🚁",
+              "time": "After helicopter CPL and required hours",
+              "cost": "Hour-building and insurance costs vary",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Learn how planes fly and how pilots use weather and maps."
+        },
+        {
+          "id": "av-career-0-0-0-drone",
+          "type": "licence",
+          "icon": "🛸",
+          "fit": 4,
+          "title": "Any Class 11–12 stream → DGCA Remote Pilot Training → Small-Category certificate → Drone / RPAS Pilot",
+          "summary": "A faster, less costly route into unmanned aviation: complete DGCA remote pilot training at an authorised school, pass the required online examination and obtain the Small-Category Remote Pilot Certificate.",
+          "fitReason": "Drone (RPAS) pilot certification does not require the Physics–Mathematics subject combination of manned pilot routes, so any Class 11 stream can pursue it.",
+          "degree": "DGCA Remote Pilot Certificate (Small Category)",
+          "topics": "drone regulations, airspace and safety, meteorology basics, payload and operations, emergency procedures and practical flight training",
+          "subjects": "English, plus any compatible elective combination",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_IP",
+            "SUB_WEB_APPS",
+            "SUB_AI",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "low",
+          "duration": "Typically a few weeks to a few months of training, depending on the course",
+          "totalCost": "Low to moderate compared with manned-pilot routes",
+          "examPresets": [
+            "DGCA Remote Pilot Training"
+          ],
+          "requiresExams": [
+            "DGCA Remote Pilot Training"
+          ],
+          "exam": "DGCA Remote Pilot Training",
+          "interestPresets": [
+            "Drone / RPAS Operator",
+            "Pilot",
+            "Technologist"
+          ],
+          "chain": [
+            "av-career-0-0-0-drone-shortlist",
+            "av-career-0-0-0-drone-training",
+            "av-career-0-0-0-drone-exam",
+            "av-career-0-0-0-drone-entry"
+          ],
+          "nodes": [
+            {
+              "id": "av-career-0-0-0-drone-shortlist",
+              "stage": "shortlist",
+              "title": "Choose an authorised remote pilot training organisation",
+              "why": "Confirm the training organisation is authorised under DGCA rules and check the course category, fees and whether it awards the Small-Category certificate.",
+              "icon": "🧭",
+              "time": "1–2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-drone-training",
+              "stage": "exam-prep",
+              "title": "Complete the remote pilot training course",
+              "why": "Complete the authorised ground and practical training covering drone regulations, safety, operations and flight practice.",
+              "icon": "🎓",
+              "time": "Weeks to a few months",
+              "cost": "Course fees vary by school",
+              "resources": []
+            },
+            {
+              "id": "av-career-0-0-0-drone-exam",
+              "stage": "entrance",
+              "title": "Pass the DGCA remote pilot examination and obtain the certificate",
+              "why": "Pass the required online examination and receive the Small-Category Remote Pilot Certificate with the assigned Remote Pilot ID.",
+              "icon": "📝",
+              "time": "After training",
+              "cost": "Examination and certificate fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "DGCA Remote Pilot Training",
+              "examPresets": [
+                "DGCA Remote Pilot Training"
+              ]
+            },
+            {
+              "id": "av-career-0-0-0-drone-entry",
+              "stage": "entry",
+              "title": "Work as a certified drone / RPAS pilot",
+              "why": "Operate drones commercially in surveying, agriculture, inspection, logistics, film and other sectors within the certified category and DGCA rules.",
+              "icon": "📡",
+              "time": "After certification",
+              "cost": "Equipment and operating costs vary",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Learn how planes fly and how pilots use weather and maps."
+        }
+      ],
+      "graph": {
+        "start": "av-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "av-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For aviation, Mathematics, Science (forces, air and weather), English (clear communication) and Geography (maps) matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-explore",
+            "stage": "exploration",
+            "title": "Explore flight, weather and maps",
+            "why": "Watch planes and birds, make paper planes, learn to read maps and compass directions, observe the weather, and visit an airport viewing area or science centre with family. Keep experiments to paper and cardboard only. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-class9-10-bridge",
+            "stage": "school",
+            "title": "Build Class 9-10 foundations",
+            "why": "Class 9-10: build strong Mathematics, Science and English and keep exploring. Confirm the options your school offers.",
+            "icon": "📗",
+            "time": "Class 9-10",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Build a foundation in Science, Mathematics and English, then review strengths and interests before choosing Class 11 subjects.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination aligned to your pilot type",
+            "icon": "🛩️",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. Manned-pilot routes (airline, private, helicopter) need Physics and Mathematics for DGCA licensing. The drone (RPAS) route does not require these, so any compatible stream can pursue it.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Manned Pilot Core (Airline / Private / Helicopter)",
+                "subjects": [
+                  "English",
+                  "Mathematics",
+                  "Physics",
+                  "Chemistry",
+                  "Optional elective"
+                ],
+                "essential": [
+                  "Mathematics",
+                  "Physics"
+                ],
+                "recommended": [
+                  "English"
+                ],
+                "optional": [
+                  "Chemistry",
+                  "Engineering Graphics"
+                ],
+                "reason": "Physics and Mathematics are the core qualifying subjects for DGCA pilot licensing on manned routes."
+              },
+              {
+                "label": "Route B — Drone / RPAS (Any Stream)",
+                "subjects": [
+                  "English",
+                  "Any compatible elective combination"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [],
+                "optional": [
+                  "Computer Science",
+                  "Informatics Practices",
+                  "Web Applications",
+                  "AI"
+                ],
+                "reason": "Drone pilot certification does not require the Physics–Mathematics combination; a technology or general stream supports the technical side of RPAS operations."
+              }
+            ]
+          },
+          {
+            "id": "av-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Study Mathematics and Physics (or your chosen drone-route subjects), strengthen understanding of forces, motion and navigation, and research aviation options.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete the qualifying subjects and meet the current DGCA subject and age requirements for the chosen pilot route.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-airline-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist DGCA-approved flying schools and routes",
+            "why": "Compare DGCA-approved flying training organisations, their CPL programmes, total cost, and whether training is in India or abroad (foreign licences must be validated).",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-airline-medical",
+            "stage": "certification",
+            "title": "Obtain DGCA Class 1 / Class 2 medical clearance",
+            "why": "Pass the DGCA medical examination to confirm you meet the physical and medical fitness standards for pilot licensing; Class 1 is required for CPL.",
+            "icon": "🩺",
+            "time": "Varies; medical standards must be met before and during training",
+            "cost": "Medical examination fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-airline-ground",
+            "stage": "exam-prep",
+            "title": "Clear DGCA ground examinations and get a Computer Number",
+            "why": "Study air regulations, navigation, meteorology and technical subjects, and obtain the DGCA Computer Number and RTR (radio telephony) as required.",
+            "icon": "📚",
+            "time": "6 months to 1 year",
+            "cost": "Ground school and examination fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-airline-training",
+            "stage": "experience",
+            "title": "Complete CPL flight training (about 200 hours)",
+            "why": "Complete the required dual and solo flying hours, night and cross-country flying, and pass the DGCA flight test to earn the CPL.",
+            "icon": "🛩️",
+            "time": "About 1–2 years",
+            "cost": "Very high; flight-hour costs dominate the total",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-airline-entry",
+            "stage": "entry",
+            "title": "Build hours and seek airline / commercial flying roles",
+            "why": "Accumulate the flying hours airlines require, then apply as a junior or co-pilot. Airline hiring also depends on type ratings, interviews and market conditions.",
+            "icon": "✈️",
+            "time": "After CPL and required hours",
+            "cost": "Type-rating and hour-building costs vary",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "av-career-0-0-0-private-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist flying clubs and schools for PPL",
+            "why": "Compare DGCA-approved flying schools offering the PPL, their cost, aircraft and instructor availability.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-private-medical",
+            "stage": "certification",
+            "title": "Obtain DGCA Class 2 medical clearance",
+            "why": "Pass the medical examination required for the private pilot licence.",
+            "icon": "🩺",
+            "time": "Varies",
+            "cost": "Medical fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-private-ground",
+            "stage": "exam-prep",
+            "title": "Clear PPL ground examinations",
+            "why": "Study the basic ground subjects and pass the DGCA examinations required for the PPL.",
+            "icon": "📚",
+            "time": "3–6 months",
+            "cost": "Ground school fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-private-training",
+            "stage": "experience",
+            "title": "Complete about 40 hours of PPL flight training",
+            "why": "Complete the required dual and solo flying and pass the PPL flight test.",
+            "icon": "🛩️",
+            "time": "Several months",
+            "cost": "Flight-hour costs dominate",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-private-entry",
+            "stage": "entry",
+            "title": "Fly privately or build toward a CPL",
+            "why": "Use the PPL for private non-commercial flying, or continue toward a CPL if your goal is a commercial flying career.",
+            "icon": "🛫",
+            "time": "After PPL",
+            "cost": "Ongoing flying and currency costs vary",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "av-career-0-0-0-helicopter-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist helicopter training organisations",
+            "why": "Compare DGCA-approved helicopter flying schools, their rotorcraft type, cost and route to a helicopter CPL.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-helicopter-medical",
+            "stage": "certification",
+            "title": "Obtain DGCA Class 1 / Class 2 medical clearance",
+            "why": "Meet the medical fitness standards required for helicopter pilot licensing.",
+            "icon": "🩺",
+            "time": "Varies",
+            "cost": "Medical fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-helicopter-ground",
+            "stage": "exam-prep",
+            "title": "Clear DGCA ground examinations for helicopter rating",
+            "why": "Study the ground subjects and pass the examinations for the helicopter CPL.",
+            "icon": "📚",
+            "time": "6 months to 1 year",
+            "cost": "Ground school fees vary",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-helicopter-training",
+            "stage": "experience",
+            "title": "Complete helicopter flight training and the CPL flight test",
+            "why": "Complete the required helicopter flying hours and pass the DGCA flight test for the helicopter CPL.",
+            "icon": "🚁",
+            "time": "About 1–2 years",
+            "cost": "Very high; helicopter hours are costly",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-helicopter-entry",
+            "stage": "entry",
+            "title": "Build hours and seek helicopter pilot roles",
+            "why": "Work in charter, emergency services, tourism, corporate or utility helicopter flying once you hold the helicopter CPL and required hours.",
+            "icon": "🚁",
+            "time": "After helicopter CPL and required hours",
+            "cost": "Hour-building and insurance costs vary",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "av-career-0-0-0-drone-shortlist",
+            "stage": "shortlist",
+            "title": "Choose an authorised remote pilot training organisation",
+            "why": "Confirm the training organisation is authorised under DGCA rules and check the course category, fees and whether it awards the Small-Category certificate.",
+            "icon": "🧭",
+            "time": "1–2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-drone-training",
+            "stage": "exam-prep",
+            "title": "Complete the remote pilot training course",
+            "why": "Complete the authorised ground and practical training covering drone regulations, safety, operations and flight practice.",
+            "icon": "🎓",
+            "time": "Weeks to a few months",
+            "cost": "Course fees vary by school",
+            "resources": []
+          },
+          {
+            "id": "av-career-0-0-0-drone-exam",
+            "stage": "entrance",
+            "title": "Pass the DGCA remote pilot examination and obtain the certificate",
+            "why": "Pass the required online examination and receive the Small-Category Remote Pilot Certificate with the assigned Remote Pilot ID.",
+            "icon": "📝",
+            "time": "After training",
+            "cost": "Examination and certificate fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "DGCA Remote Pilot Training",
+            "examPresets": [
+              "DGCA Remote Pilot Training"
+            ]
+          },
+          {
+            "id": "av-career-0-0-0-drone-entry",
+            "stage": "entry",
+            "title": "Work as a certified drone / RPAS pilot",
+            "why": "Operate drones commercially in surveying, agriculture, inspection, logistics, film and other sectors within the certified category and DGCA rules.",
+            "icon": "📡",
+            "time": "After certification",
+            "cost": "Equipment and operating costs vary",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "av-career-0-0-0-class10-boards",
+            "to": "av-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "av-career-0-0-0-subject-choice",
+            "to": "av-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "av-career-0-0-0-class11",
+            "to": "av-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "av-career-0-0-0-class12",
+            "to": "av-career-0-0-0-airline-shortlist",
+            "pathway": "av-career-0-0-0-airline"
+          },
+          {
+            "from": "av-career-0-0-0-airline-shortlist",
+            "to": "av-career-0-0-0-airline-medical",
+            "pathway": "av-career-0-0-0-airline"
+          },
+          {
+            "from": "av-career-0-0-0-airline-medical",
+            "to": "av-career-0-0-0-airline-ground",
+            "pathway": "av-career-0-0-0-airline"
+          },
+          {
+            "from": "av-career-0-0-0-airline-ground",
+            "to": "av-career-0-0-0-airline-training",
+            "pathway": "av-career-0-0-0-airline"
+          },
+          {
+            "from": "av-career-0-0-0-airline-training",
+            "to": "av-career-0-0-0-airline-entry",
+            "pathway": "av-career-0-0-0-airline"
+          },
+          {
+            "from": "av-career-0-0-0-class12",
+            "to": "av-career-0-0-0-private-shortlist",
+            "pathway": "av-career-0-0-0-private"
+          },
+          {
+            "from": "av-career-0-0-0-private-shortlist",
+            "to": "av-career-0-0-0-private-medical",
+            "pathway": "av-career-0-0-0-private"
+          },
+          {
+            "from": "av-career-0-0-0-private-medical",
+            "to": "av-career-0-0-0-private-ground",
+            "pathway": "av-career-0-0-0-private"
+          },
+          {
+            "from": "av-career-0-0-0-private-ground",
+            "to": "av-career-0-0-0-private-training",
+            "pathway": "av-career-0-0-0-private"
+          },
+          {
+            "from": "av-career-0-0-0-private-training",
+            "to": "av-career-0-0-0-private-entry",
+            "pathway": "av-career-0-0-0-private"
+          },
+          {
+            "from": "av-career-0-0-0-class12",
+            "to": "av-career-0-0-0-helicopter-shortlist",
+            "pathway": "av-career-0-0-0-helicopter"
+          },
+          {
+            "from": "av-career-0-0-0-helicopter-shortlist",
+            "to": "av-career-0-0-0-helicopter-medical",
+            "pathway": "av-career-0-0-0-helicopter"
+          },
+          {
+            "from": "av-career-0-0-0-helicopter-medical",
+            "to": "av-career-0-0-0-helicopter-ground",
+            "pathway": "av-career-0-0-0-helicopter"
+          },
+          {
+            "from": "av-career-0-0-0-helicopter-ground",
+            "to": "av-career-0-0-0-helicopter-training",
+            "pathway": "av-career-0-0-0-helicopter"
+          },
+          {
+            "from": "av-career-0-0-0-helicopter-training",
+            "to": "av-career-0-0-0-helicopter-entry",
+            "pathway": "av-career-0-0-0-helicopter"
+          },
+          {
+            "from": "av-career-0-0-0-class12",
+            "to": "av-career-0-0-0-drone-shortlist",
+            "pathway": "av-career-0-0-0-drone"
+          },
+          {
+            "from": "av-career-0-0-0-drone-shortlist",
+            "to": "av-career-0-0-0-drone-training",
+            "pathway": "av-career-0-0-0-drone"
+          },
+          {
+            "from": "av-career-0-0-0-drone-training",
+            "to": "av-career-0-0-0-drone-exam",
+            "pathway": "av-career-0-0-0-drone"
+          },
+          {
+            "from": "av-career-0-0-0-drone-exam",
+            "to": "av-career-0-0-0-drone-entry",
+            "pathway": "av-career-0-0-0-drone"
+          },
+          {
+            "from": "av-career-0-0-0-start",
+            "to": "av-career-0-0-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "av-career-0-0-0-middle-foundation",
+            "to": "av-career-0-0-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "av-career-0-0-0-explore",
+            "to": "av-career-0-0-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "av-career-0-0-0-class8-reflect",
+            "to": "av-career-0-0-0-class9-10-bridge",
+            "pathway": "common"
+          },
+          {
+            "from": "av-career-0-0-0-class9-10-bridge",
+            "to": "av-career-0-0-0-class10-boards",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Mathematics: measurement, speed, distance and time.",
+          "Science: forces, air and weather.",
+          "English: speaking and writing clearly, which matters in aviation.",
+          "Social Science: geography, maps and directions."
+        ],
+        "optionalSuggestions": [
+          "Make and test paper planes.",
+          "Record the weather for a month.",
+          "Learn to read a map and a compass."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Commercial pilot training usually needs Class 12 with Physics and Mathematics and a medical fitness check. Verify the current DGCA rules later. Keep Science, Mathematics and English strong and look after your health and eyes with regular check-ups."
+      }
+    },
+    "microPath": {
+      "av-career-0-0-0": {
+        "subjects": "Mathematics, Physics, English",
+        "subjectIds": [
+          "SUB_MATH",
+          "SUB_PHYSICS"
+        ],
+        "recommendedIds": [
+          "SUB_CS",
+          "SUB_WEB_APPS"
+        ],
+        "id": "catalogue:av-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "av-career-0-0-0",
+        "careerTitle": "Pilot (Aviation)",
+        "careerKey": "pilot aviation",
+        "goalKey": "catalogue:av-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what pilots do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "av-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a flight-test notebook, a weather log and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "av-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what pilots do",
+            "tasks": [
+              {
+                "id": "av-career-0-0-0-mp-w1-t1",
+                "title": "Write what a pilot does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "av-career-0-0-0-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of a pilot and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "av-career-0-0-0-mp-w1-t3",
+                "title": "List five things a pilot checks before a flight (such as weather, fuel, route, plane and crew).",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "av-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "av-career-0-0-0-mp-w2-t1",
+                "title": "Match four subjects (Maths, Science, English, Geography) to one pilot task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "av-career-0-0-0-mp-w2-t2",
+                "title": "Write the four forces on a plane (lift, weight, thrust, drag) in your own words.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "av-career-0-0-0-mp-w2-t3",
+                "title": "Draw a map of a short route and mark north and the scale.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "av-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try safe flight and weather activities",
+            "tasks": [
+              {
+                "id": "av-career-0-0-0-mp-w3-t1",
+                "title": "Make three paper planes with different wing shapes and fly each three times in a safe space, measuring the distances.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "av-career-0-0-0-mp-w3-t2",
+                "title": "Record the weather each day for a week and draw a graph.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "av-career-0-0-0-mp-w3-t3",
+                "title": "Use a map and compass directions to describe a short walk with an adult.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "av-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "av-career-0-0-0-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "av-career-0-0-0-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 (PCM) → medical fitness and flying training → pilot. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "av-career-0-0-0-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  }
+}

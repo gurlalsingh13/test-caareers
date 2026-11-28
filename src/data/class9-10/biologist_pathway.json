@@ -1,0 +1,1346 @@
+{
+  "science-career-2-0-0": {
+    "pathway": {
+      "careerId": "science-career-2-0-0",
+      "title": "Biologist (Life-Science Research Scientist)",
+      "family": "Life Sciences",
+      "specialization": "Biology & Biotechnology",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Research",
+      "exams": [
+        "CUET",
+        "IISER Aptitude Test (IAT)",
+        "NEST",
+        "IIT JAM (Biotechnology)",
+        "CSIR-NET / UGC-NET (Life Sciences)",
+        "ICMR-JRF",
+        "DBT-BET",
+        "GATE (Biotechnology / Life Sciences)",
+        "JEE Main / Advanced",
+        "NEET",
+        "State entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 8–11 years after Class 12 for an independent research post (B.Sc + M.Sc or a five-year BS-MS, then a PhD and usually a postdoc); 6–8 years for biotechnology R&D roles",
+      "summary": "Biologists study living systems — cells, genes, proteins, microbes, plants and animals — to explain how life works and to solve problems in health, food and the environment. Research posts sit in CSIR laboratories such as CCMB, IGIB and NCL, in IISc and its associated institutes, in IISERs and universities, and in public and private R&D. Every route runs through Biology at Class 11–12, a life-science bachelor’s or integrated degree, and a PhD with a fellowship for independent research.",
+      "interests": [
+        "Scientist / Researcher",
+        "Teacher / Professor"
+      ],
+      "degrees": [
+        "B.Sc (Hons) Biological Sciences / Biochemistry / Botany / Zoology / Microbiology",
+        "BS-MS / Integrated M.Sc in Life Sciences (five years, IISER / NISER)",
+        "M.Sc Life Sciences / Biotechnology / Genetics (CUET-PG, IIT JAM Biotechnology)",
+        "B.Tech Biotechnology / Bioinformatics → M.Tech (GATE)",
+        "PhD (Life Sciences) + postdoctoral research",
+        "MBBS / B.V.Sc / BDS → MD or PhD for clinician-scientist research (a separate professional qualification)"
+      ],
+      "destination": {
+        "careerId": "science-career-2-0-0",
+        "title": "Biologist (Life-Science Research Scientist)",
+        "icon": "🧬",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Research",
+        "salaries": [],
+        "timeToCareer": "About 8–11 years after Class 12 for an independent research post (B.Sc + M.Sc or a five-year BS-MS, then a PhD and usually a postdoc); 6–8 years for biotechnology R&D roles",
+        "detail": "A life-science research scientist designs experiments on living material or biological data, runs them under biosafety and ethics rules, analyses the results and publishes them. The qualifying degree is a PhD in a life-science field; research posts are filled through fellowships, written tests and interviews. Working with patients or animals additionally requires the relevant professional registration and ethics approval, which is separate from the research degree."
+      },
+      "pathways": [
+        {
+          "id": "science-career-2-0-0-bsc-msc",
+          "type": "degree",
+          "icon": "🧬",
+          "fit": 5,
+          "title": "Class 11–12 PCB + CUET-UG → B.Sc Life Sciences → M.Sc → CSIR-NET / ICMR-JRF → PhD → Biologist",
+          "summary": "The university research route: a B.Sc (Hons) in a life-science subject through CUET-UG or state counselling, an M.Sc, then a national fellowship and a PhD in a research laboratory.",
+          "fitReason": "This is the widest and most affordable route into life-science research. The M.Sc project chooses your specialisation — molecular biology, genetics, microbiology, immunology or plant science — and the fellowship-funded PhD is what qualifies you for an independent scientist post.",
+          "degree": "B.Sc (Hons) Biological Sciences / Biochemistry / Botany / Zoology → M.Sc → PhD",
+          "topics": "cell biology, genetics, molecular biology, biochemistry, microbiology, immunology, physiology, ecology, biostatistics, laboratory techniques and a research dissertation",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_BIOTECH",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "3–4 years B.Sc + 2 years M.Sc + 4–6 years PhD, then usually 1–3 years postdoctoral work",
+          "totalCost": "Government and aided college fees are low; private university fees vary widely. Fellowships support the PhD stage.",
+          "examPresets": [
+            "CUET",
+            "IIT JAM (Biotechnology)",
+            "CSIR-NET / UGC-NET (Life Sciences)",
+            "ICMR-JRF",
+            "DBT-BET",
+            "Board marks only"
+          ],
+          "requiresExams": [
+            "CUET",
+            "CSIR-NET / UGC-NET (Life Sciences)"
+          ],
+          "exam": "CUET",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-2-0-0-bsc-msc-shortlist",
+            "science-career-2-0-0-bsc-msc-prep",
+            "science-career-2-0-0-bsc-msc-exam",
+            "science-career-2-0-0-bsc-msc-degree",
+            "science-career-2-0-0-bsc-msc-msc",
+            "science-career-2-0-0-bsc-msc-certification",
+            "science-career-2-0-0-bsc-msc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-2-0-0-bsc-msc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist life-science colleges and their admission route",
+              "why": "Compare universities and colleges offering B.Sc (Hons) or the four-year B.Sc (Research) in biological sciences, biochemistry, botany, zoology or microbiology. Check laboratory facilities, faculty research, fees, and whether admission is through CUET-UG, state counselling or board marks.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-bsc-msc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG domain tests and the Class 12 boards",
+              "why": "CUET-UG Biology, Chemistry and Physics domain tests follow the Class 12 syllabus, so board and entrance preparation overlap. Practise domain papers and the language test, and keep a timed mock schedule. IAT and NEST are parallel options for integrated science programmes.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-bsc-msc-exam",
+              "stage": "entrance",
+              "title": "Sit CUET-UG and complete university counselling",
+              "why": "Apply with your CUET-UG score through each university’s own counselling portal; allocation depends on score, category, subject mapping and institutional rules. Some colleges admit on board marks alone — verify which route your target college uses.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET",
+              "examPresets": [
+                "CUET",
+                "IIT JAM (Biotechnology)",
+                "CSIR-NET / UGC-NET (Life Sciences)",
+                "ICMR-JRF",
+                "DBT-BET",
+                "Board marks only"
+              ]
+            },
+            {
+              "id": "science-career-2-0-0-bsc-msc-degree",
+              "stage": "degree",
+              "title": "Complete the B.Sc with laboratory and project work",
+              "why": "Finish the undergraduate life-science curriculum with practicals and a project. A summer internship in a CSIR laboratory, an IISER or a university research group is the strongest preparation for a master’s and PhD application, and teaches biosafety and ethics practice early.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "College fees; scholarships vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-bsc-msc-msc",
+              "stage": "experience",
+              "title": "Complete M.Sc through CUET-PG or IIT JAM Biotechnology",
+              "why": "IIT JAM Biotechnology is the joint test for M.Sc Biotechnology at the IITs and is used by some other institutes; CUET-PG serves many universities. The M.Sc dissertation decides your research specialisation and your PhD options.",
+              "icon": "🔬",
+              "time": "2 years",
+              "cost": "Institute fees; fellowship support may follow",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-bsc-msc-certification",
+              "stage": "certification",
+              "title": "Qualify a research fellowship and complete the PhD",
+              "why": "CSIR-NET / UGC-NET (Life Sciences), ICMR-JRF for biomedical research and DBT-BET for biotechnology are the usual fellowship routes; institutes such as IISc, IBSc and JNCASR also run their own admission tests and interviews. Complete the thesis and publications, then the postdoctoral stage most scientist posts expect. Schemes and eligibility change — read the current notification.",
+              "icon": "📜",
+              "time": "4–6 years PhD + postdoctoral work",
+              "cost": "Fellowship stipend; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-bsc-msc-entry",
+              "stage": "entry",
+              "title": "Join a research laboratory as a life-science scientist",
+              "why": "Apply for scientist and faculty posts at CSIR laboratories, IISc and its associated institutes, IISERs, universities, and public or private R&D. Selection weighs the thesis, publications, techniques you can run and interview performance. Work involving human subjects or animals needs the applicable ethics approval and, for clinical work, professional registration.",
+              "icon": "🧬",
+              "time": "After the PhD and required experience",
+              "cost": "Pay varies by employer and grade",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "science-career-2-0-0-integrated",
+          "type": "degree",
+          "icon": "🔬",
+          "fit": 5,
+          "title": "Class 11–12 PCB / PCMB + IAT or NEST → BS-MS Life Sciences → integrated PhD → Biologist",
+          "summary": "The research-first route: a five-year BS-MS or Integrated M.Sc in biological sciences at an IISER or NISER, entered through IAT or NEST, followed by a PhD or an integrated doctoral programme.",
+          "fitReason": "Integrated science programmes put laboratory work and a dissertation early in the degree and feed directly into doctoral research. For a student certain about research, this removes one admission cycle and gives longer laboratory exposure.",
+          "degree": "BS-MS / Integrated M.Sc in Life Sciences (five years) → PhD",
+          "topics": "the integrated science core across biology, chemistry, physics and mathematics, then molecular biology, genetics, bioinformatics, structural biology, ecology and a master’s dissertation",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_BIOTECH",
+            "SUB_CS"
+          ],
+          "difficulty": "high",
+          "duration": "5 years BS-MS / Integrated M.Sc + 4–6 years PhD",
+          "totalCost": "Government institute fees are comparatively low; hostel and living costs apply. Scholarships such as INSPIRE may cover part of it — verify current eligibility.",
+          "examPresets": [
+            "IISER Aptitude Test (IAT)",
+            "NEST",
+            "CUET"
+          ],
+          "requiresExams": [
+            "IISER Aptitude Test (IAT)",
+            "NEST"
+          ],
+          "exam": "IISER Aptitude Test (IAT)",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-2-0-0-integrated-shortlist",
+            "science-career-2-0-0-integrated-prep",
+            "science-career-2-0-0-integrated-exam",
+            "science-career-2-0-0-integrated-degree",
+            "science-career-2-0-0-integrated-research",
+            "science-career-2-0-0-integrated-certification",
+            "science-career-2-0-0-integrated-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-2-0-0-integrated-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist IISER and NISER life-science tracks",
+              "why": "Compare the BS-MS and Integrated M.Sc biology tracks, the laboratories you can join, fees and hostel costs, then read the current IAT and NEST bulletins for eligibility, section rules and counselling. Also check institutes that run their own integrated PhD admission.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-integrated-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for IAT or NEST",
+              "why": "IAT tests Physics, Chemistry, Mathematics and Biology at Class 11–12 level; NEST has its own section pattern. Build NCERT-level depth across the subjects you will attempt, then timed practice and past papers. Confirm the current pattern before choosing sections.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-integrated-exam",
+              "stage": "entrance",
+              "title": "Sit IAT or NEST and join the counselling",
+              "why": "A qualifying score does not guarantee a seat: rank, category, the seat matrix and the institute’s counselling rules decide admission. Integrated doctoral programmes at research institutes may use a separate test and interview — verify each one.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "IISER Aptitude Test (IAT)",
+              "examPresets": [
+                "IISER Aptitude Test (IAT)",
+                "NEST",
+                "CUET"
+              ]
+            },
+            {
+              "id": "science-career-2-0-0-integrated-degree",
+              "stage": "degree",
+              "title": "Complete the five-year BS-MS in biological sciences",
+              "why": "Finish the science core, the biology specialisation courses, laboratory rotations and the master’s dissertation. Rotations across laboratories are the point of this degree: they let you choose a research group with evidence rather than guesswork.",
+              "icon": "🎓",
+              "time": "5 years",
+              "cost": "Institute fees; scholarship support varies",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-integrated-research",
+              "stage": "experience",
+              "title": "Enter a PhD or integrated doctoral programme",
+              "why": "Apply through institute interviews and national fellowships such as CSIR-NET JRF, ICMR-JRF, DBT-BET or DST-INSPIRE. Complete coursework, choose a problem, publish and defend the thesis. Fellowship rules and amounts change — check the current notification.",
+              "icon": "🧫",
+              "time": "4–6 years",
+              "cost": "Fellowship stipend; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-integrated-certification",
+              "stage": "certification",
+              "title": "Complete the doctorate and postdoctoral training",
+              "why": "The PhD is the qualifying research degree; independent scientist and faculty posts usually also expect postdoctoral experience and publications. There is no professional licence for a research biologist, but work with human subjects, animals or pathogens needs ethics and biosafety approvals.",
+              "icon": "📜",
+              "time": "1–3 years postdoctoral work",
+              "cost": "Postdoctoral salary or fellowship",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-integrated-entry",
+              "stage": "entry",
+              "title": "Take a scientist post in a life-science research institute",
+              "why": "Apply to CSIR laboratories, IISc and associated institutes, IISERs, universities and R&D organisations. Recruitment is through written tests, interviews and the research record; the grade and pay depend on the employer’s rules in force.",
+              "icon": "🔬",
+              "time": "After the PhD and required experience",
+              "cost": "Pay varies by employer and grade",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "science-career-2-0-0-biotech",
+          "type": "alternate",
+          "icon": "🧪",
+          "fit": 4,
+          "title": "Class 11–12 PCB / PCMB + JEE or state CET → B.Tech Biotechnology → GATE → M.Tech or R&D → Biotechnologist",
+          "summary": "An engineering route into applied life science: B.Tech Biotechnology or Bioinformatics, then GATE for an M.Tech or direct entry into industrial and council R&D.",
+          "fitReason": "Biotechnology engineering leads to real R&D work in vaccines, enzymes, diagnostics and agricultural biotechnology. It is an engineering qualification: posts that specify a PhD in a life science are not satisfied by a B.Tech alone, and many engineering programmes require Mathematics at Class 11–12.",
+          "degree": "B.Tech Biotechnology / Bioinformatics → M.Tech (GATE) or industrial R&D",
+          "topics": "bioprocess engineering, biochemical engineering, molecular biology and genetic engineering, bioinformatics, downstream processing, instrumentation and an industrial or research project",
+          "subjects": "English, Physics, Chemistry, Biology, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BIOTECH",
+            "SUB_CS",
+            "SUB_DATA_SCIENCE"
+          ],
+          "difficulty": "high",
+          "duration": "4 years B.Tech + 2 years M.Tech where pursued; R&D roles may start after the bachelor’s",
+          "totalCost": "Government engineering college fees are moderate; private fees vary widely. M.Tech students may receive a GATE-based stipend — verify current rules.",
+          "examPresets": [
+            "JEE Main / Advanced",
+            "State entrance exams",
+            "CUET",
+            "GATE (Biotechnology / Life Sciences)"
+          ],
+          "requiresExams": [
+            "JEE Main / Advanced",
+            "GATE (Biotechnology / Life Sciences)"
+          ],
+          "exam": "JEE Main / Advanced",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-2-0-0-biotech-shortlist",
+            "science-career-2-0-0-biotech-prep",
+            "science-career-2-0-0-biotech-exam",
+            "science-career-2-0-0-biotech-degree",
+            "science-career-2-0-0-biotech-gate",
+            "science-career-2-0-0-biotech-certification",
+            "science-career-2-0-0-biotech-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-2-0-0-biotech-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist biotechnology and bioinformatics engineering programmes",
+              "why": "Compare B.Tech Biotechnology, Bioinformatics and related branches at IITs, NITs, state and private universities. Check whether each programme requires Mathematics, Physics and Chemistry or accepts Biology in place of Mathematics — this differs by institute and decides your Class 11 combination.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-biotech-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for JEE, the state CET or CUET-UG as the institute requires",
+              "why": "JEE tests Physics, Chemistry and Mathematics; some biotechnology programmes admit through CUET-UG or a state CET with a Biology paper. Prepare for the test your target institutes actually use, and keep Class 12 board marks strong.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-biotech-exam",
+              "stage": "entrance",
+              "title": "Sit the entrance test and complete counselling",
+              "why": "Admission depends on rank or score, category, the seat matrix and the counselling rules of JEE/JoSAA, the state authority or the university. Confirm the subject-eligibility rule for the specific biotechnology programme before accepting a seat.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main / Advanced",
+              "examPresets": [
+                "JEE Main / Advanced",
+                "State entrance exams",
+                "CUET",
+                "GATE (Biotechnology / Life Sciences)"
+              ]
+            },
+            {
+              "id": "science-career-2-0-0-biotech-degree",
+              "stage": "degree",
+              "title": "Complete B.Tech Biotechnology with an industry or laboratory project",
+              "why": "Finish the engineering curriculum with bioprocess and molecular laboratory work, and choose a final-year project in a research laboratory or an R&D company. An internship in a vaccine, diagnostics or fermentation unit is the strongest preparation for an R&D role.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Institute fees vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-biotech-gate",
+              "stage": "experience",
+              "title": "Qualify GATE and enter M.Tech or an R&D role",
+              "why": "GATE Biotechnology or Life Sciences opens M.Tech programmes and is used by some public-sector and research organisations for recruitment. Alternatively, enter industrial R&D directly as a research associate or process-development executive and grow through project work.",
+              "icon": "🏭",
+              "time": "6–12 months preparation + 2 years M.Tech where pursued",
+              "cost": "Application fees; M.Tech stipend rules vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-biotech-certification",
+              "stage": "certification",
+              "title": "Complete the postgraduate degree or the required research training",
+              "why": "Finish the M.Tech dissertation or the employer’s research-training requirements. For independent scientist posts in council laboratories, a PhD is normally expected — many biotechnology graduates return to a PhD after industry experience.",
+              "icon": "📜",
+              "time": "2 years M.Tech, or employer-defined training",
+              "cost": "Institute fees or employer-funded",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-biotech-entry",
+              "stage": "entry",
+              "title": "Work in biotechnology R&D, process development or quality research",
+              "why": "Join a vaccine, diagnostics, enzyme, agricultural-biotech or contract-research organisation, or a public research establishment. Roles range from research associate to scientist; the scientist title in council laboratories usually requires a PhD, while industry titles depend on the employer.",
+              "icon": "🧪",
+              "time": "After the degree and required training",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "science-career-2-0-0-clinical-research",
+          "type": "alternate",
+          "icon": "🩺",
+          "fit": 3,
+          "title": "Class 11–12 PCB + NEET → MBBS / B.V.Sc / BDS → MD or PhD → Clinician-scientist",
+          "summary": "A clinical qualification first, then research: a medical, veterinary or dental degree through NEET, followed by postgraduate training and a research career in human or animal disease.",
+          "fitReason": "This route suits research on disease, drugs, vaccines and clinical outcomes, where a clinical degree is an advantage or a requirement. It is a DIFFERENT professional qualification from a life-science PhD: NEET leads to registration to practise, which the app already maps separately under the doctor career (med-career-0-0-0). Do not treat it as a shortcut to a biology research post.",
+          "degree": "MBBS / B.V.Sc & A.H. / BDS → MD / MS / PhD → clinical or translational research",
+          "topics": "the clinical curriculum of the chosen degree, then pathology, pharmacology, epidemiology, clinical trials, immunology or veterinary research methods and a research dissertation",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_PSYCHOLOGY",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "5.5 years for MBBS including internship (longer with MD/MS and a PhD); veterinary and dental durations differ",
+          "totalCost": "Varies substantially by government or private institution; postgraduate training usually carries a stipend.",
+          "examPresets": [
+            "NEET",
+            "State entrance exams"
+          ],
+          "requiresExams": [
+            "NEET"
+          ],
+          "exam": "NEET",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-2-0-0-clinical-research-shortlist",
+            "science-career-2-0-0-clinical-research-prep",
+            "science-career-2-0-0-clinical-research-exam",
+            "science-career-2-0-0-clinical-research-degree",
+            "science-career-2-0-0-clinical-research-registration",
+            "science-career-2-0-0-clinical-research-certification",
+            "science-career-2-0-0-clinical-research-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-2-0-0-clinical-research-shortlist",
+              "stage": "shortlist",
+              "title": "Decide whether a clinical degree is really what you want",
+              "why": "Compare the clinician-scientist path with the direct life-science research routes in this map. A clinical degree costs more years and leads first to registration to practise; research posts in council laboratories usually need a PhD in a life science. Read the current NEET-UG eligibility and the counselling rules.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-clinical-research-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for NEET-UG",
+              "why": "Build Class 11–12 Physics, Chemistry and Biology foundations, practise NCERT-based questions and take timed mock tests. NEET-UG is the common entrance for undergraduate medical admission; veterinary and dental seats use the same score under their own counselling rules.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-clinical-research-exam",
+              "stage": "entrance",
+              "title": "Sit NEET-UG and complete the relevant counselling",
+              "why": "Qualifying does not guarantee a seat: rank, category, seat availability and counselling rules decide admission. Confirm which authority counsels the degree you want — medical, veterinary and dental seats are allocated under different rules.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NEET",
+              "examPresets": [
+                "NEET",
+                "State entrance exams"
+              ]
+            },
+            {
+              "id": "science-career-2-0-0-clinical-research-degree",
+              "stage": "degree",
+              "title": "Complete the clinical degree and its internship",
+              "why": "Finish the prescribed academic and clinical curriculum and the compulsory internship for the chosen degree. Clinical postings teach you the disease side of research; keep a research interest alive through student projects and electives.",
+              "icon": "🎓",
+              "time": "Programme-specific; about 5.5 years for MBBS including internship",
+              "cost": "Depends on institution and seat",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-clinical-research-registration",
+              "stage": "experience",
+              "title": "Complete registration and postgraduate or research training",
+              "why": "Meet the applicable professional registration requirements for the degree, then pursue MD/MS, a PhD, or a research fellowship such as ICMR’s clinician-scientist schemes. Registration to practise and eligibility to lead research are separate requirements — verify both.",
+              "icon": "🏥",
+              "time": "3 years MD/MS, or 4–6 years PhD",
+              "cost": "Stipend or fellowship; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-clinical-research-certification",
+              "stage": "certification",
+              "title": "Complete the research qualification and ethics requirements",
+              "why": "Finish the postgraduate dissertation or doctoral thesis, and obtain the ethics and regulatory approvals that clinical research requires — institutional ethics committee approval and, for trials, the applicable regulatory permissions. These are mandatory for human-subject research.",
+              "icon": "📜",
+              "time": "Alongside postgraduate or doctoral training",
+              "cost": "Institutional processes; fees vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-2-0-0-clinical-research-entry",
+              "stage": "entry",
+              "title": "Work as a clinician-scientist in a hospital, institute or trial unit",
+              "why": "Join a medical college research unit, an ICMR institute, a clinical-trials organisation or a public-health research programme. The role combines patient-facing or veterinary practice with research; the clinical registration and the research qualification are both required, and neither replaces the other.",
+              "icon": "🩺",
+              "time": "After registration and the research qualification",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "science-career-2-0-0-start",
+        "nodes": [
+          {
+            "id": "science-career-2-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 10",
+            "icon": "🚪",
+            "why": "Begin in Class 10 with no stream assumed. Science, Mathematics and Social Science stay compulsory; the languages, vocational and optional choices you make now carry into Class 10. Life-science research needs the Science chapters on cells, life processes and diversity taken seriously, not an early specialisation.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Sit the Class 10 board examinations with Science as a strength subject, then review what you enjoyed — observing, dissecting diagrams, handling data or asking why — before choosing Class 11 subjects. Board marks matter for eligibility and some direct admissions but do not replace an entrance test.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination containing Physics, Chemistry and Biology",
+            "icon": "🧬",
+            "why": "Life-science degrees expect Physics, Chemistry and Biology at Class 11–12 with English Core (301) as the fixed first language. Mathematics widens the biotechnology, bioinformatics and engineering options; Biotechnology, Data Science and Artificial Intelligence are useful extras where the school offers them, never admission requirements. Confirm the school’s combination and slot rules before filling the form.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Core life-science preparation (PCB)",
+                "subjects": [
+                  "English",
+                  "Biology",
+                  "Physics",
+                  "Chemistry",
+                  "Physical Education"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [
+                  "English"
+                ],
+                "optional": [
+                  "Physical Education"
+                ],
+                "reason": "PCB is the standard preparation for B.Sc life sciences, CUET-UG domain tests and NEET. Physical Education is an additional school elective that keeps the load manageable; it is not a life-science admission requirement. Confirm the school offers this combination."
+              },
+              {
+                "label": "Route B — Life sciences with Mathematics (PCMB)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Biology"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [
+                  "Mathematics"
+                ],
+                "optional": [],
+                "reason": "PCMB keeps quantitative biology, biotechnology, bioinformatics and the B.Tech Biotechnology route open, since many engineering programmes require Mathematics. It is the heaviest combination — take it only if you want those extra doors. Biology remains the essential life-science subject."
+              },
+              {
+                "label": "Route C — Life sciences with Biotechnology",
+                "subjects": [
+                  "English",
+                  "Biology",
+                  "Physics",
+                  "Chemistry",
+                  "Biotechnology"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [],
+                "optional": [
+                  "Biotechnology"
+                ],
+                "reason": "Biotechnology (CBSE 045) adds molecular and applied-biology content that suits genetic engineering, fermentation and diagnostics interest. It is an academic elective offered by some schools, is not required for a B.Sc in Biology, and cannot replace Mathematics where an engineering programme demands it."
+              },
+              {
+                "label": "Route D — Life sciences with Data Science (skill subject)",
+                "subjects": [
+                  "English",
+                  "Biology",
+                  "Physics",
+                  "Chemistry",
+                  "Data Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [],
+                "optional": [
+                  "Data Science"
+                ],
+                "reason": "Data Science (CBSE 844) suits genomics, bioinformatics and ecological data work, which is where much of modern biology happens. It is school-specific and optional, and never substitutes for Mathematics in quantitative programmes. Artificial Intelligence (843) is a comparable alternative where offered — confirm availability and slot rules."
+              }
+            ]
+          },
+          {
+            "id": "science-career-2-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Build the Class 11 foundations in cell biology, biomolecules, plant and animal physiology, chemistry and the mathematics you will need for data. Start an observation notebook, and if research interests you, look at the National Standard Examination in Biology (NSEB) syllabus for your class level.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete Class 12 and the board examinations, then apply through your chosen route: CUET-UG for university life-science degrees, IAT or NEST for integrated science programmes, JEE or state CETs for biotechnology engineering, and NEET only if you intend a clinical degree. Read each bulletin’s current eligibility and subject rules.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-bsc-msc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist life-science colleges and their admission route",
+            "why": "Compare universities and colleges offering B.Sc (Hons) or the four-year B.Sc (Research) in biological sciences, biochemistry, botany, zoology or microbiology. Check laboratory facilities, faculty research, fees, and whether admission is through CUET-UG, state counselling or board marks.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-bsc-msc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG domain tests and the Class 12 boards",
+            "why": "CUET-UG Biology, Chemistry and Physics domain tests follow the Class 12 syllabus, so board and entrance preparation overlap. Practise domain papers and the language test, and keep a timed mock schedule. IAT and NEST are parallel options for integrated science programmes.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-bsc-msc-exam",
+            "stage": "entrance",
+            "title": "Sit CUET-UG and complete university counselling",
+            "why": "Apply with your CUET-UG score through each university’s own counselling portal; allocation depends on score, category, subject mapping and institutional rules. Some colleges admit on board marks alone — verify which route your target college uses.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET",
+            "examPresets": [
+              "CUET",
+              "IIT JAM (Biotechnology)",
+              "CSIR-NET / UGC-NET (Life Sciences)",
+              "ICMR-JRF",
+              "DBT-BET",
+              "Board marks only"
+            ]
+          },
+          {
+            "id": "science-career-2-0-0-bsc-msc-degree",
+            "stage": "degree",
+            "title": "Complete the B.Sc with laboratory and project work",
+            "why": "Finish the undergraduate life-science curriculum with practicals and a project. A summer internship in a CSIR laboratory, an IISER or a university research group is the strongest preparation for a master’s and PhD application, and teaches biosafety and ethics practice early.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "College fees; scholarships vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-bsc-msc-msc",
+            "stage": "experience",
+            "title": "Complete M.Sc through CUET-PG or IIT JAM Biotechnology",
+            "why": "IIT JAM Biotechnology is the joint test for M.Sc Biotechnology at the IITs and is used by some other institutes; CUET-PG serves many universities. The M.Sc dissertation decides your research specialisation and your PhD options.",
+            "icon": "🔬",
+            "time": "2 years",
+            "cost": "Institute fees; fellowship support may follow",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-bsc-msc-certification",
+            "stage": "certification",
+            "title": "Qualify a research fellowship and complete the PhD",
+            "why": "CSIR-NET / UGC-NET (Life Sciences), ICMR-JRF for biomedical research and DBT-BET for biotechnology are the usual fellowship routes; institutes such as IISc, IBSc and JNCASR also run their own admission tests and interviews. Complete the thesis and publications, then the postdoctoral stage most scientist posts expect. Schemes and eligibility change — read the current notification.",
+            "icon": "📜",
+            "time": "4–6 years PhD + postdoctoral work",
+            "cost": "Fellowship stipend; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-bsc-msc-entry",
+            "stage": "entry",
+            "title": "Join a research laboratory as a life-science scientist",
+            "why": "Apply for scientist and faculty posts at CSIR laboratories, IISc and its associated institutes, IISERs, universities, and public or private R&D. Selection weighs the thesis, publications, techniques you can run and interview performance. Work involving human subjects or animals needs the applicable ethics approval and, for clinical work, professional registration.",
+            "icon": "🧬",
+            "time": "After the PhD and required experience",
+            "cost": "Pay varies by employer and grade",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-2-0-0-integrated-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist IISER and NISER life-science tracks",
+            "why": "Compare the BS-MS and Integrated M.Sc biology tracks, the laboratories you can join, fees and hostel costs, then read the current IAT and NEST bulletins for eligibility, section rules and counselling. Also check institutes that run their own integrated PhD admission.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-integrated-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for IAT or NEST",
+            "why": "IAT tests Physics, Chemistry, Mathematics and Biology at Class 11–12 level; NEST has its own section pattern. Build NCERT-level depth across the subjects you will attempt, then timed practice and past papers. Confirm the current pattern before choosing sections.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-integrated-exam",
+            "stage": "entrance",
+            "title": "Sit IAT or NEST and join the counselling",
+            "why": "A qualifying score does not guarantee a seat: rank, category, the seat matrix and the institute’s counselling rules decide admission. Integrated doctoral programmes at research institutes may use a separate test and interview — verify each one.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "IISER Aptitude Test (IAT)",
+            "examPresets": [
+              "IISER Aptitude Test (IAT)",
+              "NEST",
+              "CUET"
+            ]
+          },
+          {
+            "id": "science-career-2-0-0-integrated-degree",
+            "stage": "degree",
+            "title": "Complete the five-year BS-MS in biological sciences",
+            "why": "Finish the science core, the biology specialisation courses, laboratory rotations and the master’s dissertation. Rotations across laboratories are the point of this degree: they let you choose a research group with evidence rather than guesswork.",
+            "icon": "🎓",
+            "time": "5 years",
+            "cost": "Institute fees; scholarship support varies",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-integrated-research",
+            "stage": "experience",
+            "title": "Enter a PhD or integrated doctoral programme",
+            "why": "Apply through institute interviews and national fellowships such as CSIR-NET JRF, ICMR-JRF, DBT-BET or DST-INSPIRE. Complete coursework, choose a problem, publish and defend the thesis. Fellowship rules and amounts change — check the current notification.",
+            "icon": "🧫",
+            "time": "4–6 years",
+            "cost": "Fellowship stipend; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-integrated-certification",
+            "stage": "certification",
+            "title": "Complete the doctorate and postdoctoral training",
+            "why": "The PhD is the qualifying research degree; independent scientist and faculty posts usually also expect postdoctoral experience and publications. There is no professional licence for a research biologist, but work with human subjects, animals or pathogens needs ethics and biosafety approvals.",
+            "icon": "📜",
+            "time": "1–3 years postdoctoral work",
+            "cost": "Postdoctoral salary or fellowship",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-integrated-entry",
+            "stage": "entry",
+            "title": "Take a scientist post in a life-science research institute",
+            "why": "Apply to CSIR laboratories, IISc and associated institutes, IISERs, universities and R&D organisations. Recruitment is through written tests, interviews and the research record; the grade and pay depend on the employer’s rules in force.",
+            "icon": "🔬",
+            "time": "After the PhD and required experience",
+            "cost": "Pay varies by employer and grade",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-2-0-0-biotech-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist biotechnology and bioinformatics engineering programmes",
+            "why": "Compare B.Tech Biotechnology, Bioinformatics and related branches at IITs, NITs, state and private universities. Check whether each programme requires Mathematics, Physics and Chemistry or accepts Biology in place of Mathematics — this differs by institute and decides your Class 11 combination.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-biotech-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for JEE, the state CET or CUET-UG as the institute requires",
+            "why": "JEE tests Physics, Chemistry and Mathematics; some biotechnology programmes admit through CUET-UG or a state CET with a Biology paper. Prepare for the test your target institutes actually use, and keep Class 12 board marks strong.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-biotech-exam",
+            "stage": "entrance",
+            "title": "Sit the entrance test and complete counselling",
+            "why": "Admission depends on rank or score, category, the seat matrix and the counselling rules of JEE/JoSAA, the state authority or the university. Confirm the subject-eligibility rule for the specific biotechnology programme before accepting a seat.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main / Advanced",
+            "examPresets": [
+              "JEE Main / Advanced",
+              "State entrance exams",
+              "CUET",
+              "GATE (Biotechnology / Life Sciences)"
+            ]
+          },
+          {
+            "id": "science-career-2-0-0-biotech-degree",
+            "stage": "degree",
+            "title": "Complete B.Tech Biotechnology with an industry or laboratory project",
+            "why": "Finish the engineering curriculum with bioprocess and molecular laboratory work, and choose a final-year project in a research laboratory or an R&D company. An internship in a vaccine, diagnostics or fermentation unit is the strongest preparation for an R&D role.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Institute fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-biotech-gate",
+            "stage": "experience",
+            "title": "Qualify GATE and enter M.Tech or an R&D role",
+            "why": "GATE Biotechnology or Life Sciences opens M.Tech programmes and is used by some public-sector and research organisations for recruitment. Alternatively, enter industrial R&D directly as a research associate or process-development executive and grow through project work.",
+            "icon": "🏭",
+            "time": "6–12 months preparation + 2 years M.Tech where pursued",
+            "cost": "Application fees; M.Tech stipend rules vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-biotech-certification",
+            "stage": "certification",
+            "title": "Complete the postgraduate degree or the required research training",
+            "why": "Finish the M.Tech dissertation or the employer’s research-training requirements. For independent scientist posts in council laboratories, a PhD is normally expected — many biotechnology graduates return to a PhD after industry experience.",
+            "icon": "📜",
+            "time": "2 years M.Tech, or employer-defined training",
+            "cost": "Institute fees or employer-funded",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-biotech-entry",
+            "stage": "entry",
+            "title": "Work in biotechnology R&D, process development or quality research",
+            "why": "Join a vaccine, diagnostics, enzyme, agricultural-biotech or contract-research organisation, or a public research establishment. Roles range from research associate to scientist; the scientist title in council laboratories usually requires a PhD, while industry titles depend on the employer.",
+            "icon": "🧪",
+            "time": "After the degree and required training",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-2-0-0-clinical-research-shortlist",
+            "stage": "shortlist",
+            "title": "Decide whether a clinical degree is really what you want",
+            "why": "Compare the clinician-scientist path with the direct life-science research routes in this map. A clinical degree costs more years and leads first to registration to practise; research posts in council laboratories usually need a PhD in a life science. Read the current NEET-UG eligibility and the counselling rules.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-clinical-research-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for NEET-UG",
+            "why": "Build Class 11–12 Physics, Chemistry and Biology foundations, practise NCERT-based questions and take timed mock tests. NEET-UG is the common entrance for undergraduate medical admission; veterinary and dental seats use the same score under their own counselling rules.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-clinical-research-exam",
+            "stage": "entrance",
+            "title": "Sit NEET-UG and complete the relevant counselling",
+            "why": "Qualifying does not guarantee a seat: rank, category, seat availability and counselling rules decide admission. Confirm which authority counsels the degree you want — medical, veterinary and dental seats are allocated under different rules.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NEET",
+            "examPresets": [
+              "NEET",
+              "State entrance exams"
+            ]
+          },
+          {
+            "id": "science-career-2-0-0-clinical-research-degree",
+            "stage": "degree",
+            "title": "Complete the clinical degree and its internship",
+            "why": "Finish the prescribed academic and clinical curriculum and the compulsory internship for the chosen degree. Clinical postings teach you the disease side of research; keep a research interest alive through student projects and electives.",
+            "icon": "🎓",
+            "time": "Programme-specific; about 5.5 years for MBBS including internship",
+            "cost": "Depends on institution and seat",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-clinical-research-registration",
+            "stage": "experience",
+            "title": "Complete registration and postgraduate or research training",
+            "why": "Meet the applicable professional registration requirements for the degree, then pursue MD/MS, a PhD, or a research fellowship such as ICMR’s clinician-scientist schemes. Registration to practise and eligibility to lead research are separate requirements — verify both.",
+            "icon": "🏥",
+            "time": "3 years MD/MS, or 4–6 years PhD",
+            "cost": "Stipend or fellowship; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-clinical-research-certification",
+            "stage": "certification",
+            "title": "Complete the research qualification and ethics requirements",
+            "why": "Finish the postgraduate dissertation or doctoral thesis, and obtain the ethics and regulatory approvals that clinical research requires — institutional ethics committee approval and, for trials, the applicable regulatory permissions. These are mandatory for human-subject research.",
+            "icon": "📜",
+            "time": "Alongside postgraduate or doctoral training",
+            "cost": "Institutional processes; fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-2-0-0-clinical-research-entry",
+            "stage": "entry",
+            "title": "Work as a clinician-scientist in a hospital, institute or trial unit",
+            "why": "Join a medical college research unit, an ICMR institute, a clinical-trials organisation or a public-health research programme. The role combines patient-facing or veterinary practice with research; the clinical registration and the research qualification are both required, and neither replaces the other.",
+            "icon": "🩺",
+            "time": "After registration and the research qualification",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "science-career-2-0-0-start",
+            "to": "science-career-2-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-2-0-0-class10-boards",
+            "to": "science-career-2-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-2-0-0-subject-choice",
+            "to": "science-career-2-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-2-0-0-class11",
+            "to": "science-career-2-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-2-0-0-class12",
+            "to": "science-career-2-0-0-bsc-msc-shortlist",
+            "pathway": "science-career-2-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-2-0-0-bsc-msc-shortlist",
+            "to": "science-career-2-0-0-bsc-msc-prep",
+            "pathway": "science-career-2-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-2-0-0-bsc-msc-prep",
+            "to": "science-career-2-0-0-bsc-msc-exam",
+            "pathway": "science-career-2-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-2-0-0-bsc-msc-exam",
+            "to": "science-career-2-0-0-bsc-msc-degree",
+            "pathway": "science-career-2-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-2-0-0-bsc-msc-degree",
+            "to": "science-career-2-0-0-bsc-msc-msc",
+            "pathway": "science-career-2-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-2-0-0-bsc-msc-msc",
+            "to": "science-career-2-0-0-bsc-msc-certification",
+            "pathway": "science-career-2-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-2-0-0-bsc-msc-certification",
+            "to": "science-career-2-0-0-bsc-msc-entry",
+            "pathway": "science-career-2-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-2-0-0-class12",
+            "to": "science-career-2-0-0-integrated-shortlist",
+            "pathway": "science-career-2-0-0-integrated"
+          },
+          {
+            "from": "science-career-2-0-0-integrated-shortlist",
+            "to": "science-career-2-0-0-integrated-prep",
+            "pathway": "science-career-2-0-0-integrated"
+          },
+          {
+            "from": "science-career-2-0-0-integrated-prep",
+            "to": "science-career-2-0-0-integrated-exam",
+            "pathway": "science-career-2-0-0-integrated"
+          },
+          {
+            "from": "science-career-2-0-0-integrated-exam",
+            "to": "science-career-2-0-0-integrated-degree",
+            "pathway": "science-career-2-0-0-integrated"
+          },
+          {
+            "from": "science-career-2-0-0-integrated-degree",
+            "to": "science-career-2-0-0-integrated-research",
+            "pathway": "science-career-2-0-0-integrated"
+          },
+          {
+            "from": "science-career-2-0-0-integrated-research",
+            "to": "science-career-2-0-0-integrated-certification",
+            "pathway": "science-career-2-0-0-integrated"
+          },
+          {
+            "from": "science-career-2-0-0-integrated-certification",
+            "to": "science-career-2-0-0-integrated-entry",
+            "pathway": "science-career-2-0-0-integrated"
+          },
+          {
+            "from": "science-career-2-0-0-class12",
+            "to": "science-career-2-0-0-biotech-shortlist",
+            "pathway": "science-career-2-0-0-biotech"
+          },
+          {
+            "from": "science-career-2-0-0-biotech-shortlist",
+            "to": "science-career-2-0-0-biotech-prep",
+            "pathway": "science-career-2-0-0-biotech"
+          },
+          {
+            "from": "science-career-2-0-0-biotech-prep",
+            "to": "science-career-2-0-0-biotech-exam",
+            "pathway": "science-career-2-0-0-biotech"
+          },
+          {
+            "from": "science-career-2-0-0-biotech-exam",
+            "to": "science-career-2-0-0-biotech-degree",
+            "pathway": "science-career-2-0-0-biotech"
+          },
+          {
+            "from": "science-career-2-0-0-biotech-degree",
+            "to": "science-career-2-0-0-biotech-gate",
+            "pathway": "science-career-2-0-0-biotech"
+          },
+          {
+            "from": "science-career-2-0-0-biotech-gate",
+            "to": "science-career-2-0-0-biotech-certification",
+            "pathway": "science-career-2-0-0-biotech"
+          },
+          {
+            "from": "science-career-2-0-0-biotech-certification",
+            "to": "science-career-2-0-0-biotech-entry",
+            "pathway": "science-career-2-0-0-biotech"
+          },
+          {
+            "from": "science-career-2-0-0-class12",
+            "to": "science-career-2-0-0-clinical-research-shortlist",
+            "pathway": "science-career-2-0-0-clinical-research"
+          },
+          {
+            "from": "science-career-2-0-0-clinical-research-shortlist",
+            "to": "science-career-2-0-0-clinical-research-prep",
+            "pathway": "science-career-2-0-0-clinical-research"
+          },
+          {
+            "from": "science-career-2-0-0-clinical-research-prep",
+            "to": "science-career-2-0-0-clinical-research-exam",
+            "pathway": "science-career-2-0-0-clinical-research"
+          },
+          {
+            "from": "science-career-2-0-0-clinical-research-exam",
+            "to": "science-career-2-0-0-clinical-research-degree",
+            "pathway": "science-career-2-0-0-clinical-research"
+          },
+          {
+            "from": "science-career-2-0-0-clinical-research-degree",
+            "to": "science-career-2-0-0-clinical-research-registration",
+            "pathway": "science-career-2-0-0-clinical-research"
+          },
+          {
+            "from": "science-career-2-0-0-clinical-research-registration",
+            "to": "science-career-2-0-0-clinical-research-certification",
+            "pathway": "science-career-2-0-0-clinical-research"
+          },
+          {
+            "from": "science-career-2-0-0-clinical-research-certification",
+            "to": "science-career-2-0-0-clinical-research-entry",
+            "pathway": "science-career-2-0-0-clinical-research"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "science-career-2-0-0": {
+        "subjects": "Biology, Chemistry, Physics, English",
+        "subjectIds": [
+          "SUB_BIOLOGY",
+          "SUB_CHEMISTRY",
+          "SUB_PHYSICS"
+        ],
+        "recommendedIds": [
+          "SUB_MATH",
+          "SUB_BIOTECH",
+          "SUB_DATA_SCIENCE"
+        ],
+        "id": "catalogue:science-career-2-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "science-career-2-0-0",
+        "careerTitle": "Biologist (Life-Science Research Scientist)",
+        "careerKey": "biologist life-science research scientist",
+        "goalKey": "catalogue:science-career-2-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Spend four weeks finding out whether life-science research suits you. Finish with an observation notebook, one controlled experiment with recorded data, a short note on a real research result, and a written Class 11 subject decision.",
+        "shortTermGoals": [
+          {
+            "id": "science-career-2-0-0-mp-goal-1",
+            "title": "Complete all four weeks and build a small biology portfolio: your DNA-extraction note, a germination experiment table and conclusion, a quadrat survey record, and a route-comparison sheet.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "science-career-2-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what life-science researchers do",
+            "tasks": [
+              {
+                "id": "science-career-2-0-0-mp-w1-t1",
+                "title": "Watch one public outreach video or read one research-news article from an Indian life-science institute such as CCMB, IGIB, NCL or NCBS, and list five things the researchers actually did — not the result, but the work.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-2-0-0-mp-w1-t2",
+                "title": "Pick one question about living things you cannot yet answer, such as why antibiotics stop working or how a seed knows which way is up, and write a one-page note separating what you know, what a trusted source says, and what remains open.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-2-0-0-mp-w1-t3",
+                "title": "Interview a biology teacher, a college student or a researcher, or read a published interview, and record three skills they say matter in a laboratory: careful observation, sterile technique, record-keeping, statistics or patience.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-2-0-0-mp-w2",
+            "week": 2,
+            "goal": "Connect school science to life-science research",
+            "tasks": [
+              {
+                "id": "science-career-2-0-0-mp-w2-t1",
+                "title": "From your Class 9–10 Science textbook, list the chapters on cells, tissues, life processes, diversity and health, and write one research question a biologist could ask from each chapter.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-2-0-0-mp-w2-t2",
+                "title": "Compare the four Class 11–12 combinations in this map — PCB, PCMB, PCB with Biotechnology, PCB with Data Science — and write which ones your school offers and what each keeps open, including whether Mathematics is needed for the biotechnology engineering route.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-2-0-0-mp-w2-t3",
+                "title": "Read one plain-language summary of a published biology study from an institute press release or a trusted science outlet, and write three sentences: what was tested, what was found, and one limitation the authors mention.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-2-0-0-mp-w3",
+            "week": 3,
+            "goal": "Run safe, beginner-friendly biological investigations",
+            "tasks": [
+              {
+                "id": "science-career-2-0-0-mp-w3-t1",
+                "title": "Extract visible DNA from a strawberry or banana using household soap, salt and chilled rubbing alcohol under adult supervision. Write the method in six steps, sketch what you saw, and explain what the white strands are and what the experiment cannot show.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-2-0-0-mp-w3-t2",
+                "title": "Run a controlled seed-germination experiment: three groups of ten seeds each, changing only one factor such as water amount or light, kept at the same temperature. Record daily counts for seven days in a table and write a conclusion that names your control group.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-2-0-0-mp-w3-t3",
+                "title": "Mark out a one-metre square in a garden, park or school ground and count the plant species and individuals inside it, repeating the survey in three different squares. Tabulate the results and write two sentences on why one square cannot represent the whole area.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-2-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and plan the Class 11 decision",
+            "tasks": [
+              {
+                "id": "science-career-2-0-0-mp-w4-t1",
+                "title": "Write half a page on what you enjoyed and what frustrated you in the extraction, germination and survey work, and say whether molecular, organism-level or ecological biology sounds most like you.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-2-0-0-mp-w4-t2",
+                "title": "Make a one-page comparison of the four routes in this map — B.Sc plus M.Sc, integrated BS-MS, B.Tech Biotechnology, and the clinical-degree route — listing the entrance test, the years, and the qualification each ends with. Note explicitly which route leads to registration to practise rather than to a research degree.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-2-0-0-mp-w4-t3",
+                "title": "Discuss your preferred combination with a parent, teacher or counsellor, confirm the school offers it, and write the next decision with a date: the Class 11 subject form, and which bulletin (CUET-UG, IAT or NEST) you will read first.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

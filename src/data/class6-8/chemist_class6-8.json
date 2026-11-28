@@ -1,0 +1,1427 @@
+{
+  "science-career-1-0-0": {
+    "pathway": {
+      "careerId": "science-career-1-0-0",
+      "title": "Chemist (Research Scientist)",
+      "family": "Chemical Sciences",
+      "specialization": "Chemistry",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Research",
+      "exams": [
+        "CUET",
+        "IISER Aptitude Test (IAT)",
+        "NEST",
+        "IIT JAM (Chemistry)",
+        "GATE (Chemistry)",
+        "CSIR-NET / UGC-NET (Chemical Sciences)",
+        "JEE Main / Advanced",
+        "GATE (Chemical Engineering)",
+        "GPAT",
+        "State entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 8–11 years after Class 12 for an independent research post (B.Sc + M.Sc or a five-year Integrated M.Sc, then a PhD and usually a postdoc); 6–8 years for process, materials or pharmaceutical R&D roles. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "Chemists design experiments on matter — synthesising molecules, analysing composition, developing catalysts, batteries, polymers and medicines — and turn the results into processes and products. Research posts sit in CSIR laboratories such as NCL Pune, IICT Hyderabad and PIL Bhubaneswar, in DRDO and ISRO materials divisions, in oil, pharmaceutical and speciality-chemical R&D, and in IIT, IISc and IISER academic groups. Every route starts with Chemistry at Class 11–12 and runs through a bachelor’s or integrated master’s degree, then a PhD or an R&D trainee route.",
+      "interests": [
+        "Scientist / Researcher",
+        "Teacher / Professor"
+      ],
+      "degrees": [
+        "B.Sc (Hons) / B.Sc (Research) Chemistry or Pharmaceutical Chemistry",
+        "Integrated M.Sc Chemistry (five years, IISER / NISER / central universities)",
+        "M.Sc Chemistry (two years, IIT JAM Chemistry for the IITs)",
+        "B.Tech Chemical / Petroleum / Polymer / Metallurgical Engineering → scientist-engineer route",
+        "B.Pharm / Pharm.D → M.Pharm (GPAT) → pharmaceutical R&D (a separately regulated profession)",
+        "PhD Chemistry + postdoctoral research"
+      ],
+      "destination": {
+        "careerId": "science-career-1-0-0",
+        "title": "Chemist (Research Scientist)",
+        "icon": "🧪",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Research",
+        "salaries": [],
+        "timeToCareer": "About 8–11 years after Class 12 for an independent research post (B.Sc + M.Sc or a five-year Integrated M.Sc, then a PhD and usually a postdoc); 6–8 years for process, materials or pharmaceutical R&D roles",
+        "detail": "A research chemist plans a synthesis or an analysis, runs it under laboratory safety rules, characterises the result with instruments, and publishes or patents what was learned. The qualifying degree for independent research is a PhD in Chemistry or a closely related field; scientist and scientist-engineer posts in national establishments are filled through written tests, interviews and the research or training record."
+      },
+      "pathways": [
+        {
+          "id": "science-career-1-0-0-bsc-msc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 PCM + CUET-UG → B.Sc Chemistry → M.Sc (IIT JAM) → GATE / CSIR-NET → PhD → Chemist",
+          "summary": "The university research route: B.Sc (Hons) Chemistry through CUET-UG or state counselling, M.Sc Chemistry through IIT JAM or CUET-PG, then a fellowship-funded PhD in a research laboratory.",
+          "fitReason": "This is the widest and most affordable route into chemistry research. The M.Sc specialisation — organic, inorganic, physical, analytical or computational — decides the research direction, and the PhD is what qualifies you for an independent scientist post.",
+          "degree": "B.Sc (Hons) Chemistry → M.Sc Chemistry → PhD Chemistry",
+          "topics": "organic reaction mechanisms and synthesis, inorganic and coordination chemistry, thermodynamics and kinetics, quantum chemistry and spectroscopy, analytical methods, laboratory safety and a research dissertation",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BIOLOGY",
+            "SUB_CS",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "3–4 years B.Sc + 2 years M.Sc + 4–6 years PhD, then usually 1–3 years postdoctoral work",
+          "totalCost": "Government and aided college fees are low; private university fees vary widely. Fellowships support the PhD stage.",
+          "examPresets": [
+            "CUET",
+            "IIT JAM (Chemistry)",
+            "GATE (Chemistry)",
+            "CSIR-NET / UGC-NET (Chemical Sciences)",
+            "Board marks only"
+          ],
+          "requiresExams": [
+            "CUET",
+            "IIT JAM (Chemistry)"
+          ],
+          "exam": "CUET",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-1-0-0-bsc-msc-shortlist",
+            "science-career-1-0-0-bsc-msc-prep",
+            "science-career-1-0-0-bsc-msc-exam",
+            "science-career-1-0-0-bsc-msc-degree",
+            "science-career-1-0-0-bsc-msc-msc",
+            "science-career-1-0-0-bsc-msc-certification",
+            "science-career-1-0-0-bsc-msc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-1-0-0-bsc-msc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist chemistry colleges and their admission route",
+              "why": "Compare universities and colleges offering B.Sc (Hons) or the four-year B.Sc (Research) in Chemistry or Pharmaceutical Chemistry. Check laboratory and instrument facilities, faculty research, fees, and whether admission is through CUET-UG, state counselling or board marks, including each programme’s Mathematics rule.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-bsc-msc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG domain tests and the Class 12 boards",
+              "why": "CUET-UG Chemistry, Physics and Mathematics domain tests follow the Class 12 syllabus, so board and entrance preparation overlap. Practise domain papers and the language test with a timed mock schedule. IAT and NEST are parallel options for integrated science programmes.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-bsc-msc-exam",
+              "stage": "entrance",
+              "title": "Sit CUET-UG and complete university counselling",
+              "why": "Apply with your CUET-UG score through each university’s own counselling portal; allocation depends on score, category, subject mapping and institutional rules. Some colleges admit on board marks alone — verify which route your target college uses.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET",
+              "examPresets": [
+                "CUET",
+                "IIT JAM (Chemistry)",
+                "GATE (Chemistry)",
+                "CSIR-NET / UGC-NET (Chemical Sciences)",
+                "Board marks only"
+              ]
+            },
+            {
+              "id": "science-career-1-0-0-bsc-msc-degree",
+              "stage": "degree",
+              "title": "Complete B.Sc Chemistry with laboratory and project work",
+              "why": "Finish the undergraduate chemistry curriculum with practicals in synthesis, analysis and instrumentation, plus a project. A summer internship in a CSIR laboratory such as NCL or IICT, or in an industrial R&D quality laboratory, is the strongest preparation for a master’s and PhD application.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "College fees; scholarships vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-bsc-msc-msc",
+              "stage": "experience",
+              "title": "Complete M.Sc Chemistry through IIT JAM or CUET-PG",
+              "why": "IIT JAM Chemistry is the joint admission test for M.Sc at the IITs and is used by some other institutes; CUET-PG serves many universities. The M.Sc dissertation chooses your specialisation and your PhD options, and instrument hands-on time matters more than marks.",
+              "icon": "🔬",
+              "time": "2 years",
+              "cost": "Institute fees; fellowship support may follow",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-bsc-msc-certification",
+              "stage": "certification",
+              "title": "Qualify a national fellowship and complete the PhD",
+              "why": "CSIR-NET / UGC-NET (Chemical Sciences), GATE Chemistry or DST-INSPIRE are the usual fellowship routes into a PhD; some institutes run their own test and interview. Complete the thesis and publications, then the postdoctoral stage most scientist posts expect. Schemes and eligibility change — read the current notification.",
+              "icon": "📜",
+              "time": "4–6 years PhD + postdoctoral work",
+              "cost": "Fellowship stipend; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-bsc-msc-entry",
+              "stage": "entry",
+              "title": "Join a research laboratory as a chemist",
+              "why": "Apply for scientist and faculty posts at CSIR laboratories, IITs, IISc, IISERs, universities, and industrial R&D in pharmaceuticals, speciality chemicals, energy materials or catalysis. Selection weighs the thesis, publications, the techniques you can run and interview performance; there is no professional licence for a research chemist.",
+              "icon": "🧪",
+              "time": "After the PhD and required experience",
+              "cost": "Pay varies by employer and grade",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Observe, ask questions and try small safe experiments. Curiosity is where chemists start."
+        },
+        {
+          "id": "science-career-1-0-0-integrated",
+          "type": "degree",
+          "icon": "⚗️",
+          "fit": 5,
+          "title": "Class 11–12 PCM + IAT or NEST → Integrated M.Sc Chemistry → PhD → Chemist",
+          "summary": "The research-first route: a five-year Integrated M.Sc or BS-MS in chemistry at an IISER, NISER or central university, entered through IAT or NEST, followed by a PhD.",
+          "fitReason": "Integrated programmes give longer laboratory exposure and a dissertation inside the same degree, removing one admission cycle. For a student certain about chemistry research, this is the most direct academic route to a scientist post.",
+          "degree": "Integrated M.Sc / BS-MS Chemistry (five years) → PhD Chemistry",
+          "topics": "the integrated science core, then advanced organic, inorganic and physical chemistry, spectroscopy and structural methods, computational chemistry, laboratory rotations and a master’s dissertation",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BIOLOGY",
+            "SUB_BIOTECH",
+            "SUB_CS"
+          ],
+          "difficulty": "high",
+          "duration": "5 years Integrated M.Sc / BS-MS + 4–6 years PhD",
+          "totalCost": "Government institute fees are comparatively low; hostel and living costs apply. Scholarships such as INSPIRE may cover part of it — verify current eligibility.",
+          "examPresets": [
+            "IISER Aptitude Test (IAT)",
+            "NEST",
+            "CUET"
+          ],
+          "requiresExams": [
+            "IISER Aptitude Test (IAT)",
+            "NEST"
+          ],
+          "exam": "IISER Aptitude Test (IAT)",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-1-0-0-integrated-shortlist",
+            "science-career-1-0-0-integrated-prep",
+            "science-career-1-0-0-integrated-exam",
+            "science-career-1-0-0-integrated-degree",
+            "science-career-1-0-0-integrated-research",
+            "science-career-1-0-0-integrated-certification",
+            "science-career-1-0-0-integrated-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-1-0-0-integrated-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist IISER and NISER chemistry tracks",
+              "why": "Compare the five-year chemistry tracks, the research groups and instruments you can access, fees and hostel costs, then read the current IAT and NEST bulletins for eligibility, section rules and counselling. Institute-specific integrated PhD routes should be checked separately.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-integrated-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for IAT or NEST",
+              "why": "IAT tests Physics, Chemistry, Mathematics and Biology at Class 11–12 level; NEST has its own section pattern. Build NCERT-level depth in the subjects you will attempt, then timed practice and past papers. Confirm the current pattern before choosing sections.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-integrated-exam",
+              "stage": "entrance",
+              "title": "Sit IAT or NEST and join the counselling",
+              "why": "A qualifying score does not guarantee a seat: rank, category, the seat matrix and the institute’s counselling rules decide admission. CUET-UG is the parallel route for central and state university integrated programmes where offered.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "IISER Aptitude Test (IAT)",
+              "examPresets": [
+                "IISER Aptitude Test (IAT)",
+                "NEST",
+                "CUET"
+              ]
+            },
+            {
+              "id": "science-career-1-0-0-integrated-degree",
+              "stage": "degree",
+              "title": "Complete the five-year Integrated M.Sc in Chemistry",
+              "why": "Finish the science core, the chemistry specialisation courses, laboratory rotations and the master’s dissertation. Rotations across research groups let you choose a PhD laboratory with evidence rather than guesswork.",
+              "icon": "🎓",
+              "time": "5 years",
+              "cost": "Institute fees; scholarship support varies",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-integrated-research",
+              "stage": "experience",
+              "title": "Enter a PhD programme with a fellowship",
+              "why": "Apply through institute interviews and national fellowships such as CSIR-NET JRF, GATE Chemistry or DST-INSPIRE. Complete coursework, choose a research problem, publish and defend the thesis. Fellowship rules and amounts change — check the current notification.",
+              "icon": "🧫",
+              "time": "4–6 years",
+              "cost": "Fellowship stipend; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-integrated-certification",
+              "stage": "certification",
+              "title": "Complete the doctorate and postdoctoral training",
+              "why": "The PhD is the qualifying research degree; independent scientist and faculty posts usually also expect postdoctoral experience and publications. Laboratory work additionally requires the institution’s safety training and chemical-handling authorisations.",
+              "icon": "📜",
+              "time": "1–3 years postdoctoral work",
+              "cost": "Postdoctoral salary or fellowship",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-integrated-entry",
+              "stage": "entry",
+              "title": "Take a scientist post in a chemistry research institute",
+              "why": "Apply to CSIR laboratories, IITs, IISc, IISERs, universities and industrial R&D. Recruitment is through written tests, interviews and the research record; grade and pay depend on the employer’s rules in force.",
+              "icon": "⚗️",
+              "time": "After the PhD and required experience",
+              "cost": "Pay varies by employer and grade",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Observe, ask questions and try small safe experiments. Curiosity is where chemists start."
+        },
+        {
+          "id": "science-career-1-0-0-chem-eng",
+          "type": "alternate",
+          "icon": "⚙️",
+          "fit": 4,
+          "title": "Class 11–12 PCM + JEE → B.Tech Chemical / Polymer / Metallurgical → GATE → M.Tech or scientist-engineer → R&D",
+          "summary": "An engineering route into chemical and materials R&D: a B.Tech in Chemical, Petroleum, Polymer or Metallurgical Engineering, then GATE for an M.Tech or a research establishment’s scientist-engineer recruitment.",
+          "fitReason": "Process development, scale-up, materials and energy R&D recruit engineering graduates through GATE and establishment training schemes. This is an engineering qualification: it leads to designing and running processes, and where a post specifies a PhD in Chemistry it does not substitute for one.",
+          "degree": "B.Tech Chemical / Petroleum / Polymer / Metallurgical Engineering → M.Tech (GATE) or scientist-engineer route",
+          "topics": "chemical engineering thermodynamics, fluid mechanics and heat transfer, reaction engineering and process control, separation processes, polymer or metallurgical processing, plant design and a research or industry project",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_ENG_GRAPHICS",
+            "SUB_ELECTRONICS_TECH"
+          ],
+          "difficulty": "high",
+          "duration": "4 years B.Tech + 2 years M.Tech where pursued, or 1–2 years establishment training",
+          "totalCost": "Government engineering college fees are moderate; private fees vary widely. M.Tech and training schemes may carry a stipend — verify current rules.",
+          "examPresets": [
+            "JEE Main / Advanced",
+            "State entrance exams",
+            "GATE (Chemical Engineering)",
+            "GATE (Chemistry)"
+          ],
+          "requiresExams": [
+            "JEE Main / Advanced",
+            "GATE (Chemical Engineering)"
+          ],
+          "exam": "JEE Main / Advanced",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-1-0-0-chem-eng-shortlist",
+            "science-career-1-0-0-chem-eng-prep",
+            "science-career-1-0-0-chem-eng-exam",
+            "science-career-1-0-0-chem-eng-degree",
+            "science-career-1-0-0-chem-eng-gate",
+            "science-career-1-0-0-chem-eng-certification",
+            "science-career-1-0-0-chem-eng-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-1-0-0-chem-eng-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist chemical and materials engineering branches",
+              "why": "Compare Chemical, Petroleum, Polymer, Metallurgical and Materials Engineering branches at IITs, NITs and government colleges, and read current recruitment notifications of research establishments and public-sector undertakings to see which degrees and GATE papers they accept.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-chem-eng-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for JEE Main and Advanced",
+              "why": "JEE tests Class 11–12 Physics, Chemistry and Mathematics, with Mathematics carrying the highest weight. Build concepts first, then timed problem practice and previous-year papers. A state CET is a parallel route for state colleges.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-chem-eng-exam",
+              "stage": "entrance",
+              "title": "Sit JEE and complete JoSAA or state counselling",
+              "why": "Admission depends on rank, category, the seat matrix and counselling rules. Mathematics at Class 11–12 is required for these branches, so a PCB combination closes this route. Qualifying JEE does not by itself give a scientist post — that comes later through GATE.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main / Advanced",
+              "examPresets": [
+                "JEE Main / Advanced",
+                "State entrance exams",
+                "GATE (Chemical Engineering)",
+                "GATE (Chemistry)"
+              ]
+            },
+            {
+              "id": "science-career-1-0-0-chem-eng-degree",
+              "stage": "degree",
+              "title": "Complete the B.Tech with a research or industry project",
+              "why": "Finish the engineering curriculum with laboratory and pilot-plant work, and choose a final-year project in catalysis, polymers, materials, energy or process simulation. An internship in a refinery, speciality-chemical unit or national laboratory is the strongest preparation for an R&D role.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Institute fees vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-chem-eng-gate",
+              "stage": "experience",
+              "title": "Qualify GATE and enter M.Tech or a scientist-engineer scheme",
+              "why": "GATE Chemical Engineering, Chemistry or the relevant engineering paper opens M.Tech programmes and is used by research establishments and public-sector undertakings for recruitment, followed by their own written test, interview and training. Schemes, paper codes and eligibility change — read the current notification.",
+              "icon": "🏭",
+              "time": "6–12 months preparation + 2 years M.Tech or 1–2 years training",
+              "cost": "Application fees; stipend rules vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-chem-eng-certification",
+              "stage": "certification",
+              "title": "Complete the postgraduate degree or establishment training",
+              "why": "Finish the M.Tech dissertation or the employer’s training assessments and appointment rules. Some research posts later encourage or require a PhD for promotion into independent research — check the service rules that apply.",
+              "icon": "📜",
+              "time": "2 years M.Tech, or employer-defined training",
+              "cost": "Institute fees or employer-funded",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-chem-eng-entry",
+              "stage": "entry",
+              "title": "Work as a scientist-engineer or R&D engineer in chemicals and materials",
+              "why": "Join a national research establishment, a public-sector undertaking or an industrial R&D centre working on processes, catalysts, polymers, metals, batteries or energy materials. The role is applied research, development and scale-up; the qualification is engineering plus training, not a chemistry PhD.",
+              "icon": "⚙️",
+              "time": "After the degree and required training",
+              "cost": "Pay varies by employer and grade",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Observe, ask questions and try small safe experiments. Curiosity is where chemists start."
+        },
+        {
+          "id": "science-career-1-0-0-pharma",
+          "type": "alternate",
+          "icon": "💊",
+          "fit": 3,
+          "title": "Class 11–12 PCB / PCM + state CET or CUET → B.Pharm / Pharm.D → GPAT → M.Pharm or PhD → Pharmaceutical R&D scientist",
+          "summary": "A pharmacy route into medicinal chemistry and drug-development research: a B.Pharm or Pharm.D, registration with the pharmacy regulator, then GPAT for M.Pharm and a research career in discovery, formulation or quality.",
+          "fitReason": "Medicinal chemistry and drug development are chemistry research fields, and pharmacy graduates work in them. But pharmacy is a SEPARATELY REGULATED profession: practice requires registration under the Pharmacy Act with the Pharmacy Council of India and the state council, which is neither a chemistry research degree nor the medical practice mapped by the app’s doctor career (med-career-0-0-0).",
+          "degree": "B.Pharm (four years) or Pharm.D (six years including internship) → M.Pharm / PhD",
+          "topics": "pharmaceutical chemistry and medicinal chemistry, pharmacology, pharmaceutics and formulation, pharmaceutical analysis, pharmacognosy, regulatory affairs and a research dissertation",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_BIOTECH",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "4 years B.Pharm or 6 years Pharm.D + 2 years M.Pharm where pursued; research posts may need a PhD",
+          "totalCost": "Varies substantially by government or private institution; registration and examination fees apply.",
+          "examPresets": [
+            "State entrance exams",
+            "CUET",
+            "GPAT"
+          ],
+          "requiresExams": [
+            "State entrance exams",
+            "GPAT"
+          ],
+          "exam": "State entrance exams",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-1-0-0-pharma-shortlist",
+            "science-career-1-0-0-pharma-prep",
+            "science-career-1-0-0-pharma-exam",
+            "science-career-1-0-0-pharma-degree",
+            "science-career-1-0-0-pharma-registration",
+            "science-career-1-0-0-pharma-certification",
+            "science-career-1-0-0-pharma-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-1-0-0-pharma-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist pharmacy colleges approved by the regulator",
+              "why": "Check that the college and the programme are approved by the Pharmacy Council of India and the relevant state authority, compare B.Pharm and Pharm.D, fees and hospital or industry training, and read the current admission rule — some states use a CET with Physics, Chemistry and Biology or Mathematics, others use CUET-UG.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-pharma-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the state CET or CUET-UG as the college requires",
+              "why": "Prepare Physics, Chemistry and Biology or Mathematics depending on the admission rule, and keep Class 12 board marks strong. Confirm the exact subject combination the target programme accepts before choosing your Class 11 subjects.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-pharma-exam",
+              "stage": "entrance",
+              "title": "Sit the entrance test and complete counselling",
+              "why": "Admission depends on score or rank, category, seat availability and the counselling rules of the state authority or university. Verify approval status of the seat you accept — an unapproved programme does not lead to registration.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "State entrance exams",
+              "examPresets": [
+                "State entrance exams",
+                "CUET",
+                "GPAT"
+              ]
+            },
+            {
+              "id": "science-career-1-0-0-pharma-degree",
+              "stage": "degree",
+              "title": "Complete B.Pharm or Pharm.D with practical training",
+              "why": "Finish the prescribed pharmaceutical curriculum, laboratory work and the practical or hospital training the programme requires. Industry or hospital internships during the degree are what make an R&D application credible.",
+              "icon": "🎓",
+              "time": "4 years B.Pharm; 6 years Pharm.D including internship",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-pharma-registration",
+              "stage": "experience",
+              "title": "Register with the pharmacy council and qualify GPAT",
+              "why": "Complete registration with the state pharmacy council under the Pharmacy Council of India framework as required to practise, and sit GPAT for M.Pharm admission and scholarship support. Registration to practise and eligibility for a research degree are separate requirements — verify both under the rules in force.",
+              "icon": "🏥",
+              "time": "After the degree; GPAT in the final year or after",
+              "cost": "Registration and examination fees vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-pharma-certification",
+              "stage": "certification",
+              "title": "Complete M.Pharm or a PhD in pharmaceutical sciences",
+              "why": "Finish the M.Pharm dissertation in medicinal chemistry, pharmaceutics, pharmacology or pharmaceutical analysis, or a PhD for independent research posts. Drug-development work additionally requires the applicable regulatory and ethics approvals for studies involving human subjects.",
+              "icon": "📜",
+              "time": "2 years M.Pharm, or 4–6 years PhD",
+              "cost": "Institute fees; scholarship support varies",
+              "resources": []
+            },
+            {
+              "id": "science-career-1-0-0-pharma-entry",
+              "stage": "entry",
+              "title": "Work in pharmaceutical R&D, formulation or quality research",
+              "why": "Join a drug-discovery, formulation, analytical-development or quality-control research group in a pharmaceutical company, a contract research organisation or a public research institute. Scientist titles in research groups usually require a PhD; registration remains a separate requirement for any pharmacy practice.",
+              "icon": "💊",
+              "time": "After the postgraduate degree and required training",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Observe, ask questions and try small safe experiments. Curiosity is where chemists start."
+        }
+      ],
+      "graph": {
+        "start": "science-career-1-0-0-start",
+        "nodes": [
+          {
+            "id": "science-career-1-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For chemistry, enjoy Science (matter, atoms, changes around us), Mathematics (measuring and patterns) and Languages (describing what you observe). Physics basics help too.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-explore",
+            "stage": "exploration",
+            "title": "Explore everyday chemistry safely",
+            "why": "Notice chemical changes at home (cooking, rusting, melting), keep a science notebook, try simple food-based experiments with an adult, and watch kid-friendly science videos. Never mix cleaning products or unknown chemicals, never taste or smell substances to test them, and keep heat and hot water for adults.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-class9-10-bridge",
+            "stage": "school",
+            "title": "Build Class 9-10 foundations",
+            "why": "Class 9-10: build strong Science and Mathematics habits and practise recording experiments neatly. Confirm the options your school offers.",
+            "icon": "📗",
+            "time": "Class 9-10",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Sit the Class 10 board examinations with Science and Mathematics as strength subjects, then review what you enjoyed — laboratory work, calculations or reading about materials — before choosing Class 11 subjects. Board marks matter for eligibility and some direct admissions but do not replace an entrance test.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination that keeps Chemistry with Physics",
+            "icon": "🧪",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. Chemistry degrees expect Physics and Chemistry at Class 11–12 with English Core (301) as the fixed first language; most B.Sc and M.Sc Chemistry programmes also expect Mathematics, and every engineering route requires it. Biology opens medicinal, pharmaceutical and biochemistry directions but closes engineering programmes that demand Mathematics. Biotechnology and Data Science are useful extras where the school offers them, never admission requirements. Confirm the school’s combination and slot rules.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Core chemistry preparation (PCM)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "English",
+                  "Computer Science"
+                ],
+                "optional": [],
+                "reason": "PCM keeps every chemistry degree open and also preserves the JEE engineering routes, which require Mathematics. Computer Science supports computational chemistry, instrument control and data analysis but is preparation, not an admission rule. Confirm the school offers this combination."
+              },
+              {
+                "label": "Route B — Chemistry with Biology (PCB)",
+                "subjects": [
+                  "English",
+                  "Biology",
+                  "Physics",
+                  "Chemistry",
+                  "Physical Education"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [
+                  "English"
+                ],
+                "optional": [
+                  "Physical Education"
+                ],
+                "reason": "PCB suits medicinal chemistry, biochemistry, pharmacy and pharmaceutical R&D. Be aware of the trade-off: without Mathematics, engineering programmes that require it are closed, and some B.Sc/M.Sc Chemistry programmes list Mathematics as an eligibility subject. Physical Education is an additional school elective, not a chemistry requirement. Verify the target programme’s subject rule before choosing."
+              },
+              {
+                "label": "Route C — Chemistry with Biotechnology",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Biotechnology"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [],
+                "optional": [
+                  "Biotechnology"
+                ],
+                "reason": "Biotechnology (CBSE 045) adds molecular and applied-biology content for students interested in biochemical, pharmaceutical or biomaterials research while keeping Mathematics. It is an academic elective offered by some schools and is not required for a chemistry degree. Confirm availability and the timetable."
+              },
+              {
+                "label": "Route D — Chemistry with Data Science (skill subject)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Data Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [],
+                "optional": [
+                  "Data Science"
+                ],
+                "reason": "Data Science (CBSE 844) suits computational chemistry, cheminformatics, materials screening and laboratory automation. It is school-specific and optional, and never substitutes for Mathematics (041). Artificial Intelligence (843) is a comparable alternative where offered — confirm availability and slot rules."
+              }
+            ]
+          },
+          {
+            "id": "science-career-1-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Build the Class 11 foundations in physical, inorganic and organic chemistry, plus the mathematics used for rates, equilibria and thermodynamics. Start a laboratory notebook of safe observations, and if research interests you, look at the National Standard Examination in Chemistry (NSEC) syllabus for your class level.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete Class 12 and the board examinations, then apply through your chosen route: CUET-UG for university chemistry degrees, IAT or NEST for integrated science programmes, JEE for chemical and materials engineering, or the state/CUET route for pharmacy. Read each bulletin’s current eligibility and subject rules.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-bsc-msc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist chemistry colleges and their admission route",
+            "why": "Compare universities and colleges offering B.Sc (Hons) or the four-year B.Sc (Research) in Chemistry or Pharmaceutical Chemistry. Check laboratory and instrument facilities, faculty research, fees, and whether admission is through CUET-UG, state counselling or board marks, including each programme’s Mathematics rule.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-bsc-msc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG domain tests and the Class 12 boards",
+            "why": "CUET-UG Chemistry, Physics and Mathematics domain tests follow the Class 12 syllabus, so board and entrance preparation overlap. Practise domain papers and the language test with a timed mock schedule. IAT and NEST are parallel options for integrated science programmes.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-bsc-msc-exam",
+            "stage": "entrance",
+            "title": "Sit CUET-UG and complete university counselling",
+            "why": "Apply with your CUET-UG score through each university’s own counselling portal; allocation depends on score, category, subject mapping and institutional rules. Some colleges admit on board marks alone — verify which route your target college uses.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET",
+            "examPresets": [
+              "CUET",
+              "IIT JAM (Chemistry)",
+              "GATE (Chemistry)",
+              "CSIR-NET / UGC-NET (Chemical Sciences)",
+              "Board marks only"
+            ]
+          },
+          {
+            "id": "science-career-1-0-0-bsc-msc-degree",
+            "stage": "degree",
+            "title": "Complete B.Sc Chemistry with laboratory and project work",
+            "why": "Finish the undergraduate chemistry curriculum with practicals in synthesis, analysis and instrumentation, plus a project. A summer internship in a CSIR laboratory such as NCL or IICT, or in an industrial R&D quality laboratory, is the strongest preparation for a master’s and PhD application.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "College fees; scholarships vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-bsc-msc-msc",
+            "stage": "experience",
+            "title": "Complete M.Sc Chemistry through IIT JAM or CUET-PG",
+            "why": "IIT JAM Chemistry is the joint admission test for M.Sc at the IITs and is used by some other institutes; CUET-PG serves many universities. The M.Sc dissertation chooses your specialisation and your PhD options, and instrument hands-on time matters more than marks.",
+            "icon": "🔬",
+            "time": "2 years",
+            "cost": "Institute fees; fellowship support may follow",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-bsc-msc-certification",
+            "stage": "certification",
+            "title": "Qualify a national fellowship and complete the PhD",
+            "why": "CSIR-NET / UGC-NET (Chemical Sciences), GATE Chemistry or DST-INSPIRE are the usual fellowship routes into a PhD; some institutes run their own test and interview. Complete the thesis and publications, then the postdoctoral stage most scientist posts expect. Schemes and eligibility change — read the current notification.",
+            "icon": "📜",
+            "time": "4–6 years PhD + postdoctoral work",
+            "cost": "Fellowship stipend; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-bsc-msc-entry",
+            "stage": "entry",
+            "title": "Join a research laboratory as a chemist",
+            "why": "Apply for scientist and faculty posts at CSIR laboratories, IITs, IISc, IISERs, universities, and industrial R&D in pharmaceuticals, speciality chemicals, energy materials or catalysis. Selection weighs the thesis, publications, the techniques you can run and interview performance; there is no professional licence for a research chemist.",
+            "icon": "🧪",
+            "time": "After the PhD and required experience",
+            "cost": "Pay varies by employer and grade",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-1-0-0-integrated-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist IISER and NISER chemistry tracks",
+            "why": "Compare the five-year chemistry tracks, the research groups and instruments you can access, fees and hostel costs, then read the current IAT and NEST bulletins for eligibility, section rules and counselling. Institute-specific integrated PhD routes should be checked separately.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-integrated-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for IAT or NEST",
+            "why": "IAT tests Physics, Chemistry, Mathematics and Biology at Class 11–12 level; NEST has its own section pattern. Build NCERT-level depth in the subjects you will attempt, then timed practice and past papers. Confirm the current pattern before choosing sections.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-integrated-exam",
+            "stage": "entrance",
+            "title": "Sit IAT or NEST and join the counselling",
+            "why": "A qualifying score does not guarantee a seat: rank, category, the seat matrix and the institute’s counselling rules decide admission. CUET-UG is the parallel route for central and state university integrated programmes where offered.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "IISER Aptitude Test (IAT)",
+            "examPresets": [
+              "IISER Aptitude Test (IAT)",
+              "NEST",
+              "CUET"
+            ]
+          },
+          {
+            "id": "science-career-1-0-0-integrated-degree",
+            "stage": "degree",
+            "title": "Complete the five-year Integrated M.Sc in Chemistry",
+            "why": "Finish the science core, the chemistry specialisation courses, laboratory rotations and the master’s dissertation. Rotations across research groups let you choose a PhD laboratory with evidence rather than guesswork.",
+            "icon": "🎓",
+            "time": "5 years",
+            "cost": "Institute fees; scholarship support varies",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-integrated-research",
+            "stage": "experience",
+            "title": "Enter a PhD programme with a fellowship",
+            "why": "Apply through institute interviews and national fellowships such as CSIR-NET JRF, GATE Chemistry or DST-INSPIRE. Complete coursework, choose a research problem, publish and defend the thesis. Fellowship rules and amounts change — check the current notification.",
+            "icon": "🧫",
+            "time": "4–6 years",
+            "cost": "Fellowship stipend; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-integrated-certification",
+            "stage": "certification",
+            "title": "Complete the doctorate and postdoctoral training",
+            "why": "The PhD is the qualifying research degree; independent scientist and faculty posts usually also expect postdoctoral experience and publications. Laboratory work additionally requires the institution’s safety training and chemical-handling authorisations.",
+            "icon": "📜",
+            "time": "1–3 years postdoctoral work",
+            "cost": "Postdoctoral salary or fellowship",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-integrated-entry",
+            "stage": "entry",
+            "title": "Take a scientist post in a chemistry research institute",
+            "why": "Apply to CSIR laboratories, IITs, IISc, IISERs, universities and industrial R&D. Recruitment is through written tests, interviews and the research record; grade and pay depend on the employer’s rules in force.",
+            "icon": "⚗️",
+            "time": "After the PhD and required experience",
+            "cost": "Pay varies by employer and grade",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-1-0-0-chem-eng-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist chemical and materials engineering branches",
+            "why": "Compare Chemical, Petroleum, Polymer, Metallurgical and Materials Engineering branches at IITs, NITs and government colleges, and read current recruitment notifications of research establishments and public-sector undertakings to see which degrees and GATE papers they accept.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-chem-eng-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for JEE Main and Advanced",
+            "why": "JEE tests Class 11–12 Physics, Chemistry and Mathematics, with Mathematics carrying the highest weight. Build concepts first, then timed problem practice and previous-year papers. A state CET is a parallel route for state colleges.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-chem-eng-exam",
+            "stage": "entrance",
+            "title": "Sit JEE and complete JoSAA or state counselling",
+            "why": "Admission depends on rank, category, the seat matrix and counselling rules. Mathematics at Class 11–12 is required for these branches, so a PCB combination closes this route. Qualifying JEE does not by itself give a scientist post — that comes later through GATE.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main / Advanced",
+            "examPresets": [
+              "JEE Main / Advanced",
+              "State entrance exams",
+              "GATE (Chemical Engineering)",
+              "GATE (Chemistry)"
+            ]
+          },
+          {
+            "id": "science-career-1-0-0-chem-eng-degree",
+            "stage": "degree",
+            "title": "Complete the B.Tech with a research or industry project",
+            "why": "Finish the engineering curriculum with laboratory and pilot-plant work, and choose a final-year project in catalysis, polymers, materials, energy or process simulation. An internship in a refinery, speciality-chemical unit or national laboratory is the strongest preparation for an R&D role.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Institute fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-chem-eng-gate",
+            "stage": "experience",
+            "title": "Qualify GATE and enter M.Tech or a scientist-engineer scheme",
+            "why": "GATE Chemical Engineering, Chemistry or the relevant engineering paper opens M.Tech programmes and is used by research establishments and public-sector undertakings for recruitment, followed by their own written test, interview and training. Schemes, paper codes and eligibility change — read the current notification.",
+            "icon": "🏭",
+            "time": "6–12 months preparation + 2 years M.Tech or 1–2 years training",
+            "cost": "Application fees; stipend rules vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-chem-eng-certification",
+            "stage": "certification",
+            "title": "Complete the postgraduate degree or establishment training",
+            "why": "Finish the M.Tech dissertation or the employer’s training assessments and appointment rules. Some research posts later encourage or require a PhD for promotion into independent research — check the service rules that apply.",
+            "icon": "📜",
+            "time": "2 years M.Tech, or employer-defined training",
+            "cost": "Institute fees or employer-funded",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-chem-eng-entry",
+            "stage": "entry",
+            "title": "Work as a scientist-engineer or R&D engineer in chemicals and materials",
+            "why": "Join a national research establishment, a public-sector undertaking or an industrial R&D centre working on processes, catalysts, polymers, metals, batteries or energy materials. The role is applied research, development and scale-up; the qualification is engineering plus training, not a chemistry PhD.",
+            "icon": "⚙️",
+            "time": "After the degree and required training",
+            "cost": "Pay varies by employer and grade",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-1-0-0-pharma-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist pharmacy colleges approved by the regulator",
+            "why": "Check that the college and the programme are approved by the Pharmacy Council of India and the relevant state authority, compare B.Pharm and Pharm.D, fees and hospital or industry training, and read the current admission rule — some states use a CET with Physics, Chemistry and Biology or Mathematics, others use CUET-UG.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-pharma-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the state CET or CUET-UG as the college requires",
+            "why": "Prepare Physics, Chemistry and Biology or Mathematics depending on the admission rule, and keep Class 12 board marks strong. Confirm the exact subject combination the target programme accepts before choosing your Class 11 subjects.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-pharma-exam",
+            "stage": "entrance",
+            "title": "Sit the entrance test and complete counselling",
+            "why": "Admission depends on score or rank, category, seat availability and the counselling rules of the state authority or university. Verify approval status of the seat you accept — an unapproved programme does not lead to registration.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "State entrance exams",
+            "examPresets": [
+              "State entrance exams",
+              "CUET",
+              "GPAT"
+            ]
+          },
+          {
+            "id": "science-career-1-0-0-pharma-degree",
+            "stage": "degree",
+            "title": "Complete B.Pharm or Pharm.D with practical training",
+            "why": "Finish the prescribed pharmaceutical curriculum, laboratory work and the practical or hospital training the programme requires. Industry or hospital internships during the degree are what make an R&D application credible.",
+            "icon": "🎓",
+            "time": "4 years B.Pharm; 6 years Pharm.D including internship",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-pharma-registration",
+            "stage": "experience",
+            "title": "Register with the pharmacy council and qualify GPAT",
+            "why": "Complete registration with the state pharmacy council under the Pharmacy Council of India framework as required to practise, and sit GPAT for M.Pharm admission and scholarship support. Registration to practise and eligibility for a research degree are separate requirements — verify both under the rules in force.",
+            "icon": "🏥",
+            "time": "After the degree; GPAT in the final year or after",
+            "cost": "Registration and examination fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-pharma-certification",
+            "stage": "certification",
+            "title": "Complete M.Pharm or a PhD in pharmaceutical sciences",
+            "why": "Finish the M.Pharm dissertation in medicinal chemistry, pharmaceutics, pharmacology or pharmaceutical analysis, or a PhD for independent research posts. Drug-development work additionally requires the applicable regulatory and ethics approvals for studies involving human subjects.",
+            "icon": "📜",
+            "time": "2 years M.Pharm, or 4–6 years PhD",
+            "cost": "Institute fees; scholarship support varies",
+            "resources": []
+          },
+          {
+            "id": "science-career-1-0-0-pharma-entry",
+            "stage": "entry",
+            "title": "Work in pharmaceutical R&D, formulation or quality research",
+            "why": "Join a drug-discovery, formulation, analytical-development or quality-control research group in a pharmaceutical company, a contract research organisation or a public research institute. Scientist titles in research groups usually require a PhD; registration remains a separate requirement for any pharmacy practice.",
+            "icon": "💊",
+            "time": "After the postgraduate degree and required training",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "science-career-1-0-0-class10-boards",
+            "to": "science-career-1-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-1-0-0-subject-choice",
+            "to": "science-career-1-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-1-0-0-class11",
+            "to": "science-career-1-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-1-0-0-class12",
+            "to": "science-career-1-0-0-bsc-msc-shortlist",
+            "pathway": "science-career-1-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-1-0-0-bsc-msc-shortlist",
+            "to": "science-career-1-0-0-bsc-msc-prep",
+            "pathway": "science-career-1-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-1-0-0-bsc-msc-prep",
+            "to": "science-career-1-0-0-bsc-msc-exam",
+            "pathway": "science-career-1-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-1-0-0-bsc-msc-exam",
+            "to": "science-career-1-0-0-bsc-msc-degree",
+            "pathway": "science-career-1-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-1-0-0-bsc-msc-degree",
+            "to": "science-career-1-0-0-bsc-msc-msc",
+            "pathway": "science-career-1-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-1-0-0-bsc-msc-msc",
+            "to": "science-career-1-0-0-bsc-msc-certification",
+            "pathway": "science-career-1-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-1-0-0-bsc-msc-certification",
+            "to": "science-career-1-0-0-bsc-msc-entry",
+            "pathway": "science-career-1-0-0-bsc-msc"
+          },
+          {
+            "from": "science-career-1-0-0-class12",
+            "to": "science-career-1-0-0-integrated-shortlist",
+            "pathway": "science-career-1-0-0-integrated"
+          },
+          {
+            "from": "science-career-1-0-0-integrated-shortlist",
+            "to": "science-career-1-0-0-integrated-prep",
+            "pathway": "science-career-1-0-0-integrated"
+          },
+          {
+            "from": "science-career-1-0-0-integrated-prep",
+            "to": "science-career-1-0-0-integrated-exam",
+            "pathway": "science-career-1-0-0-integrated"
+          },
+          {
+            "from": "science-career-1-0-0-integrated-exam",
+            "to": "science-career-1-0-0-integrated-degree",
+            "pathway": "science-career-1-0-0-integrated"
+          },
+          {
+            "from": "science-career-1-0-0-integrated-degree",
+            "to": "science-career-1-0-0-integrated-research",
+            "pathway": "science-career-1-0-0-integrated"
+          },
+          {
+            "from": "science-career-1-0-0-integrated-research",
+            "to": "science-career-1-0-0-integrated-certification",
+            "pathway": "science-career-1-0-0-integrated"
+          },
+          {
+            "from": "science-career-1-0-0-integrated-certification",
+            "to": "science-career-1-0-0-integrated-entry",
+            "pathway": "science-career-1-0-0-integrated"
+          },
+          {
+            "from": "science-career-1-0-0-class12",
+            "to": "science-career-1-0-0-chem-eng-shortlist",
+            "pathway": "science-career-1-0-0-chem-eng"
+          },
+          {
+            "from": "science-career-1-0-0-chem-eng-shortlist",
+            "to": "science-career-1-0-0-chem-eng-prep",
+            "pathway": "science-career-1-0-0-chem-eng"
+          },
+          {
+            "from": "science-career-1-0-0-chem-eng-prep",
+            "to": "science-career-1-0-0-chem-eng-exam",
+            "pathway": "science-career-1-0-0-chem-eng"
+          },
+          {
+            "from": "science-career-1-0-0-chem-eng-exam",
+            "to": "science-career-1-0-0-chem-eng-degree",
+            "pathway": "science-career-1-0-0-chem-eng"
+          },
+          {
+            "from": "science-career-1-0-0-chem-eng-degree",
+            "to": "science-career-1-0-0-chem-eng-gate",
+            "pathway": "science-career-1-0-0-chem-eng"
+          },
+          {
+            "from": "science-career-1-0-0-chem-eng-gate",
+            "to": "science-career-1-0-0-chem-eng-certification",
+            "pathway": "science-career-1-0-0-chem-eng"
+          },
+          {
+            "from": "science-career-1-0-0-chem-eng-certification",
+            "to": "science-career-1-0-0-chem-eng-entry",
+            "pathway": "science-career-1-0-0-chem-eng"
+          },
+          {
+            "from": "science-career-1-0-0-class12",
+            "to": "science-career-1-0-0-pharma-shortlist",
+            "pathway": "science-career-1-0-0-pharma"
+          },
+          {
+            "from": "science-career-1-0-0-pharma-shortlist",
+            "to": "science-career-1-0-0-pharma-prep",
+            "pathway": "science-career-1-0-0-pharma"
+          },
+          {
+            "from": "science-career-1-0-0-pharma-prep",
+            "to": "science-career-1-0-0-pharma-exam",
+            "pathway": "science-career-1-0-0-pharma"
+          },
+          {
+            "from": "science-career-1-0-0-pharma-exam",
+            "to": "science-career-1-0-0-pharma-degree",
+            "pathway": "science-career-1-0-0-pharma"
+          },
+          {
+            "from": "science-career-1-0-0-pharma-degree",
+            "to": "science-career-1-0-0-pharma-registration",
+            "pathway": "science-career-1-0-0-pharma"
+          },
+          {
+            "from": "science-career-1-0-0-pharma-registration",
+            "to": "science-career-1-0-0-pharma-certification",
+            "pathway": "science-career-1-0-0-pharma"
+          },
+          {
+            "from": "science-career-1-0-0-pharma-certification",
+            "to": "science-career-1-0-0-pharma-entry",
+            "pathway": "science-career-1-0-0-pharma"
+          },
+          {
+            "from": "science-career-1-0-0-start",
+            "to": "science-career-1-0-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-1-0-0-middle-foundation",
+            "to": "science-career-1-0-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-1-0-0-explore",
+            "to": "science-career-1-0-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-1-0-0-class8-reflect",
+            "to": "science-career-1-0-0-class9-10-bridge",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-1-0-0-class9-10-bridge",
+            "to": "science-career-1-0-0-class10-boards",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Science: matter, mixtures, acids and bases, and changes around us.",
+          "Mathematics: measuring, ratios and graphs for recording results.",
+          "Languages: writing clear observations and conclusions.",
+          "Social Science: how materials and industry shape the world."
+        ],
+        "optionalSuggestions": [
+          "Keep a notebook of changes you notice at home.",
+          "Join the school science club.",
+          "Do a food-based experiment with an adult."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Chemistry degrees usually build on Physics, Chemistry and Mathematics or Biology in Class 11-12, which you will choose after Class 10. Keep Science and Mathematics strong."
+      }
+    },
+    "microPath": {
+      "science-career-1-0-0": {
+        "subjects": "Chemistry, Physics, Mathematics, English",
+        "subjectIds": [
+          "SUB_CHEMISTRY",
+          "SUB_PHYSICS",
+          "SUB_MATH"
+        ],
+        "recommendedIds": [
+          "SUB_BIOLOGY",
+          "SUB_BIOTECH",
+          "SUB_DATA_SCIENCE"
+        ],
+        "id": "catalogue:science-career-1-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "science-career-1-0-0",
+        "careerTitle": "Chemist (Research Scientist)",
+        "careerKey": "chemist research scientist",
+        "goalKey": "catalogue:science-career-1-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what chemists do, try safe kitchen-style experiments, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "science-career-1-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a science notebook with experiment records, a crystal or colour result and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "science-career-1-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what chemists do",
+            "tasks": [
+              {
+                "id": "science-career-1-0-0-mp-w1-t1",
+                "title": "Read one kid-friendly article or watch one short video about a chemist's work and note what problem they were solving.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-1-0-0-mp-w1-t2",
+                "title": "List four areas of chemistry (such as food, medicines, materials, environment) and one thing a chemist could do in each.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-1-0-0-mp-w1-t3",
+                "title": "Write what makes a good scientist (curiosity, patience, careful recording, safety).",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-1-0-0-mp-w2",
+            "week": 2,
+            "goal": "Connect school science to chemistry",
+            "tasks": [
+              {
+                "id": "science-career-1-0-0-mp-w2-t1",
+                "title": "From your Science textbook, list three chapters on matter or changes and one 'why' question from each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-1-0-0-mp-w2-t2",
+                "title": "Sort ten household items into solids, liquids and gases, and note one property of each.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-1-0-0-mp-w2-t3",
+                "title": "Write one example of how Mathematics (a graph or an average) helps a chemist.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-1-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try safe experiments",
+            "tasks": [
+              {
+                "id": "science-career-1-0-0-mp-w3-t1",
+                "title": "With an adult, make a red-cabbage juice indicator and see how it changes colour with lemon juice and a pinch of baking soda. Do not taste or mix other items.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-1-0-0-mp-w3-t2",
+                "title": "Do paper chromatography: draw a dot with a washable marker on filter or coffee paper, stand it in a little water and record what colours appear.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-1-0-0-mp-w3-t3",
+                "title": "With an adult handling any warm water, grow sugar or salt crystals and take a photo each day for a week.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-1-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "science-career-1-0-0-mp-w4-t1",
+                "title": "Write half a page on which experiment you enjoyed most and what surprised you.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-1-0-0-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 (science) → B.Sc → M.Sc/PhD → researcher. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-1-0-0-mp-w4-t3",
+                "title": "List three questions about chemistry careers to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  }
+}

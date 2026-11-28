@@ -1,0 +1,158 @@
+{
+  "career": "Chemist (Research Scientist)",
+  "careerId": "science-career-1-0-0",
+  "catalogue_anchor": "science-career-1-0-0 exists in src/data/scienceLandscape.js as \"Organic Chemist\" (Chemistry → Organic chemistry). This package is an umbrella over the whole Chemistry family — organic, inorganic, physical, analytical, computational and green chemistry — so confirm the anchor against the live career catalogue before publishing.",
+  "subject_combinations_checked": 4,
+  "subject_combinations": [
+    {
+      "name": "Route A — Core chemistry preparation (PCM)",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Computer Science"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "other_subjects": [],
+      "note": "PCM keeps every chemistry degree open and also preserves the JEE engineering routes, which require Mathematics. Computer Science supports computational chemistry, instrument control and data analysis but is preparation, not an admission rule. Confirm the school offers this combination.",
+      "combination_id": "science-career-1-0-0-combo-a",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_CS"
+      ]
+    },
+    {
+      "name": "Route B — Chemistry with Biology (PCB)",
+      "slot_1": "English",
+      "slot_2": "Biology",
+      "slots_3_to_5": [
+        "Physics",
+        "Chemistry",
+        "Physical Education"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [
+        "Physical Education"
+      ],
+      "note": "PCB suits medicinal chemistry, biochemistry, pharmacy and pharmaceutical R&D. Be aware of the trade-off: without Mathematics, engineering programmes that require it are closed, and some B.Sc/M.Sc Chemistry programmes list Mathematics as an eligibility subject. Physical Education is an additional school elective, not a chemistry requirement. Verify the target programme’s subject rule before choosing.",
+      "combination_id": "science-career-1-0-0-combo-b",
+      "subject_ids": [
+        "SUB_BIOLOGY",
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_PE"
+      ]
+    },
+    {
+      "name": "Route C — Chemistry with Biotechnology",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Biotechnology"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "other_subjects": [
+        "Biotechnology"
+      ],
+      "note": "Biotechnology (CBSE 045) adds molecular and applied-biology content for students interested in biochemical, pharmaceutical or biomaterials research while keeping Mathematics. It is an academic elective offered by some schools and is not required for a chemistry degree. Confirm availability and the timetable.",
+      "combination_id": "science-career-1-0-0-combo-c",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_BIOTECH"
+      ]
+    },
+    {
+      "name": "Route D — Chemistry with Data Science (skill subject)",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Data Science"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "other_subjects": [
+        "Data Science"
+      ],
+      "note": "Data Science (CBSE 844) suits computational chemistry, cheminformatics, materials screening and laboratory automation. It is school-specific and optional, and never substitutes for Mathematics (041). Artificial Intelligence (843) is a comparable alternative where offered — confirm availability and slot rules.",
+      "combination_id": "science-career-1-0-0-combo-d",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_DATA_SCIENCE"
+      ]
+    }
+  ],
+  "subject_ids": {
+    "verified_from_live_subject_catalogue": [
+      "SUB_BIOLOGY",
+      "SUB_BIOTECH",
+      "SUB_CHEMISTRY",
+      "SUB_CS",
+      "SUB_ELECTRONICS_TECH",
+      "SUB_ENG_GRAPHICS",
+      "SUB_MATH",
+      "SUB_PE",
+      "SUB_PHYSICS"
+    ],
+    "not_in_the_47_subject_inventory_and_flagged": [],
+    "note": "English Core (CBSE 301) is the fixed first language of the application and is deliberately absent from subjectIds, which carry electives only."
+  },
+  "number_of_routes": 4,
+  "routes_note": "Four routes share one destination map: two academic research routes (B.Sc + M.Sc, and Integrated M.Sc), one chemical/materials engineering route through GATE, and one pharmacy route. The engineering route is a process-and-materials qualification, and the pharmacy route is a separately regulated profession under the Pharmacy Council of India — neither is an equivalent of a chemistry research PhD, and pharmacy is not the medical practice mapped by med-career-0-0-0.",
+  "entrance_exam_alternatives": 8,
+  "course_degree_alternatives": 4,
+  "graph_nodes": 33,
+  "graph_edges": 32,
+  "route_nodes": 28,
+  "shared_front_nodes": 5,
+  "micro_path_weeks": 4,
+  "tasks_per_week": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "micro_path_total_progress": 13,
+  "id_consistency": "Every node, edge, chain, combination, micro-path week, task and goal ID is prefixed with science-career-1-0-0 and was checked for uniqueness across the file; every chain entry and every edge endpoint resolves to an existing graph node.",
+  "academic_compatibility": "All four combinations keep Physics and Chemistry with English Core (301) in Slot 1. Mathematics is essential for the engineering routes and is an eligibility subject for many B.Sc/M.Sc Chemistry programmes; the PCB combination is included for medicinal and pharmaceutical directions with its restriction stated explicitly. Biotechnology (045), Data Science (844) and Artificial Intelligence (843) are optional extras, never admission requirements. Physical Education is written as SUB_PE, the code the live catalogue uses. Mathematics (041) is not paired with Applied Mathematics (241) anywhere in this package.",
+  "limitations": [
+    "The career ID science-career-1-0-0 is anchored to \"Organic Chemist\" in src/data/scienceLandscape.js; this package covers the wider Chemistry family, so confirm the anchor and title against the live career catalogue before publishing.",
+    "CUET-UG and CUET-PG subject mapping, IAT and NEST patterns, IIT JAM Chemistry eligibility, GATE Chemistry and Chemical Engineering paper codes, CSIR-NET/UGC-NET Chemical Sciences and GPAT rules change every cycle. They are named for orientation with instructions to read the current notification; none is a verified admission rule for a particular year.",
+    "Pharmacy admission rules differ by state and institution: some use a state CET with Physics, Chemistry and Biology or Mathematics, others use CUET-UG. Programme approval by the Pharmacy Council of India and registration with the state council must be verified for the specific college and under the rules in force.",
+    "Research-establishment and public-sector scientist-engineer recruitment uses establishment-specific notifications, GATE paper codes and service rules that are not verified here.",
+    "The reference schema carries no salary data for this occupation, so both salary arrays are left empty rather than inventing figures.",
+    "Biotechnology (045), Data Science (844) and Artificial Intelligence (843) are offered by a subset of schools; Computer Science (083) and Informatics Practices (065) are in the same computer-subject family and are not assumed selectable together.",
+    "The app’s EXAMS preset vocabulary has no bucket for institute-run science tests, so exams/exam/examPresets carry precise names such as \"IIT JAM (Chemistry)\" and \"GPAT\". The Class 9-10 renderer does not read these fields (checked in src/components), so the precise names are kept.",
+    "Micro-path activities are restricted to safe household chemistry: no heating of unknown chemicals, no mixing of cleaning products, no tasting or smelling of substances, and adult supervision for any warm-water step.",
+    "A PhD plus postdoctoral experience is the norm for independent research and faculty posts; a bachelor’s or master’s degree alone leads to quality-control, analyst or project-assistant roles, which are not the destination of this map."
+  ]
+}

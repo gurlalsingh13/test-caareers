@@ -1,0 +1,1910 @@
+{
+  "art-career-0-0-0": {
+    "pathway": {
+      "careerId": "art-career-0-0-0",
+      "title": "Artist (Visual & Creative Arts)",
+      "family": "Arts, Design & Creative Industries",
+      "specialization": "Multi-specialisation",
+      "category": "portfolio",
+      "categoryLabel": "Portfolio / Entrance-Exam Based",
+      "exams": [
+        "NID DAT",
+        "NIFT Entrance Exam",
+        "UCEED",
+        "NATA",
+        "JEE Paper 2",
+        "State design entrance exams",
+        "Institution-specific BFA admission"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 3–5 years after Class 12 for most bachelor's or diploma routes, plus a working portfolio; architecture (B.Arch) typically needs 5 years. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "Artists create visual work across painting, graphic design, animation, fashion, illustration, photography and spatial design. The field rewards a strong portfolio, creative skill and discipline; admission is usually portfolio- and exam-based rather than marks-only.",
+      "interests": [
+        "Artist",
+        "Designer",
+        "Animator",
+        "Fashion Designer",
+        "Photographer",
+        "Architect / Spatial Designer"
+      ],
+      "degrees": [
+        "BFA (Bachelor of Fine Arts)",
+        "B.Des (Bachelor of Design)",
+        "B.Sc Multimedia / Animation",
+        "B.Arch (Bachelor of Architecture)",
+        "Diploma in Applied Art / Design / Photography"
+      ],
+      "destination": {
+        "careerId": "art-career-0-0-0",
+        "title": "Artist (Visual & Creative Arts)",
+        "icon": "🎨",
+        "category": "portfolio",
+        "categoryLabel": "Portfolio / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "About 3–5 years after Class 12 for most routes, plus a working portfolio",
+        "detail": "An artist creates visual and creative work across multiple media and industries. Career paths include fine art, graphic design, animation, fashion, illustration, photography and architecture."
+      },
+      "pathways": [
+        {
+          "id": "art-career-0-0-0-fine-arts",
+          "type": "degree",
+          "icon": "🎨",
+          "fit": 5,
+          "title": "Creative humanities + portfolio → BFA (Fine Arts / Painting) → studio & exhibition work → Fine Artist",
+          "summary": "The classic route for painters, sculptors and studio artists: study Fine Arts in Class 11–12 or a creative humanities combination, build a strong portfolio, and clear a BFA admission.",
+          "fitReason": "Fine Arts is the direct academic foundation for a career as a practising fine artist, and BFA is the recognised undergraduate qualification.",
+          "degree": "Bachelor of Fine Arts (BFA) in Painting / Applied Art",
+          "topics": "drawing, painting, colour theory, composition, art history, sculpture, printmaking, professional studio practice",
+          "subjects": "English, Fine Arts / Painting, plus a creative or academic elective",
+          "subjectIds": [
+            "SUB_FINE_ARTS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_HISTORY",
+            "SUB_PSYCHOLOGY",
+            "SUB_DESIGN",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "medium",
+          "duration": "Usually 4 years",
+          "totalCost": "Varies substantially by government/private institution",
+          "examPresets": [
+            "Institution-specific BFA admission",
+            "State design entrance exams"
+          ],
+          "requiresExams": [
+            "Institution-specific BFA admission"
+          ],
+          "exam": "Institution-specific BFA admission",
+          "interestPresets": [
+            "Artist",
+            "Designer",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "art-career-0-0-0-fine-arts-shortlist",
+            "art-career-0-0-0-fine-arts-portfolio",
+            "art-career-0-0-0-fine-arts-exam",
+            "art-career-0-0-0-fine-arts-degree",
+            "art-career-0-0-0-fine-arts-entry"
+          ],
+          "nodes": [
+            {
+              "id": "art-career-0-0-0-fine-arts-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BFA colleges and admission routes",
+              "why": "Compare fine art schools, their portfolio and entrance requirements, fees and whether they offer painting, sculpture or applied art.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-fine-arts-portfolio",
+              "stage": "exam-prep",
+              "title": "Build a fine art portfolio",
+              "why": "Produce a focused body of drawings, paintings and experiments that show skill, observation and a personal style.",
+              "icon": "🖌️",
+              "time": "6 months to 1 year",
+              "cost": "Materials vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-fine-arts-exam",
+              "stage": "entrance",
+              "title": "Appear for the BFA admission and studio test",
+              "why": "Complete the institution's written test, studio test and portfolio review as required.",
+              "icon": "📝",
+              "time": "Admission season after Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution-specific BFA admission",
+              "examPresets": [
+                "Institution-specific BFA admission",
+                "State design entrance exams"
+              ]
+            },
+            {
+              "id": "art-career-0-0-0-fine-arts-degree",
+              "stage": "degree",
+              "title": "Complete BFA",
+              "why": "Study studio practice, art history and theory, and build a graduating portfolio and body of work.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-fine-arts-entry",
+              "stage": "entry",
+              "title": "Begin studio, exhibition and commissioned work",
+              "why": "Exhibit, sell work, take commissions or teach. There is no single licence to practise fine art; the professional route is portfolio-, network- and income-driven.",
+              "icon": "🖼️",
+              "time": "After BFA and a strong body of work",
+              "cost": "Studio and materials costs vary",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "At this age, try many kinds of art without picking one. Experimenting is the goal."
+        },
+        {
+          "id": "art-career-0-0-0-graphic-design",
+          "type": "degree",
+          "icon": "🖥️",
+          "fit": 5,
+          "title": "Design + tech combination → UCEED / design entrance → B.Des → portfolio & internship → Graphic Designer",
+          "summary": "The mainstream design route: study Design or Multimedia with computer skills in Class 11–12, qualify a design entrance such as UCEED or a state exam, and earn a B.Des.",
+          "fitReason": "B.Des is the standard qualification for professional graphic design, and design entrance exams are the common admission route.",
+          "degree": "Bachelor of Design (B.Des) in Communication / Graphic Design",
+          "topics": "typography, layout, branding, colour, digital illustration, UI/UX fundamentals, design thinking, portfolio and client work",
+          "subjects": "English, Design or Multimedia, plus Computer Science or Informatics Practices",
+          "subjectIds": [
+            "SUB_DESIGN",
+            "SUB_MULTIMEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_IP",
+            "SUB_WEB_APPS",
+            "SUB_AI"
+          ],
+          "difficulty": "medium",
+          "duration": "Usually 4 years",
+          "totalCost": "Varies; private design schools are often costly",
+          "examPresets": [
+            "UCEED",
+            "State design entrance exams"
+          ],
+          "requiresExams": [
+            "UCEED",
+            "State design entrance exams"
+          ],
+          "exam": "UCEED",
+          "interestPresets": [
+            "Designer",
+            "Artist",
+            "Business owner"
+          ],
+          "chain": [
+            "art-career-0-0-0-graphic-design-shortlist",
+            "art-career-0-0-0-graphic-design-portfolio",
+            "art-career-0-0-0-graphic-design-exam",
+            "art-career-0-0-0-graphic-design-degree",
+            "art-career-0-0-0-graphic-design-internship",
+            "art-career-0-0-0-graphic-design-entry"
+          ],
+          "nodes": [
+            {
+              "id": "art-career-0-0-0-graphic-design-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist B.Des programmes and entrance exams",
+              "why": "Compare design schools, which entrance each accepts (UCEED, state exams, institution tests), fees and placement record.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-graphic-design-portfolio",
+              "stage": "exam-prep",
+              "title": "Build a design portfolio and practise creative aptitude",
+              "why": "Create design projects, learn drawing and digital tools, and practise the sketching, observation and reasoning style of design entrance tests.",
+              "icon": "✏️",
+              "time": "6 months to 1 year",
+              "cost": "Software and materials vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-graphic-design-exam",
+              "stage": "entrance",
+              "title": "Appear for UCEED or the applicable design entrance",
+              "why": "Qualify the design entrance and clear the counselling or institute selection process for a B.Des seat.",
+              "icon": "📝",
+              "time": "Admission season after Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "UCEED",
+              "examPresets": [
+                "UCEED",
+                "State design entrance exams"
+              ]
+            },
+            {
+              "id": "art-career-0-0-0-graphic-design-degree",
+              "stage": "degree",
+              "title": "Complete B.Des in Graphic / Communication Design",
+              "why": "Study design theory, typography, digital tools and user experience, and complete project work.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-graphic-design-internship",
+              "stage": "experience",
+              "title": "Complete design internships and freelance projects",
+              "why": "Gain client and studio experience and build a professional portfolio that demonstrates real design outcomes.",
+              "icon": "💼",
+              "time": "6 months to 1 year",
+              "cost": "Stipend conditions vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-graphic-design-entry",
+              "stage": "entry",
+              "title": "Begin work as a graphic designer",
+              "why": "Work in a design studio, agency, in-house team or as a freelancer. A portfolio and client trust matter more than a single licence.",
+              "icon": "🖥️",
+              "time": "After degree and portfolio",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "At this age, try many kinds of art without picking one. Experimenting is the goal."
+        },
+        {
+          "id": "art-career-0-0-0-animation",
+          "type": "degree",
+          "icon": "🎬",
+          "fit": 4,
+          "title": "Multimedia + computer route → design or media entrance → B.Sc / B.Des Animation → demo reel → Animator",
+          "summary": "The route into animation, VFX and interactive media: combine Multimedia with computer skills, then take a degree or diploma and build a professional demo reel.",
+          "fitReason": "Multimedia and Computer Science give the technical and visual foundation animation studios look for.",
+          "degree": "B.Sc Multimedia / Animation or B.Des in Animation",
+          "topics": "2D and 3D animation, storyboarding, character design, motion graphics, VFX, digital modelling, editing",
+          "subjects": "English, Multimedia, plus Computer Science or Informatics Practices",
+          "subjectIds": [
+            "SUB_MULTIMEDIA",
+            "SUB_CS",
+            "SUB_IP"
+          ],
+          "subjectChoiceIds": [
+            "SUB_DESIGN",
+            "SUB_WEB_APPS",
+            "SUB_AI"
+          ],
+          "difficulty": "medium",
+          "duration": "3–4 years for a degree; diploma routes can be shorter",
+          "totalCost": "Varies; private animation schools are often costly",
+          "examPresets": [
+            "State design entrance exams",
+            "Institution-specific admission"
+          ],
+          "requiresExams": [
+            "Institution-specific admission"
+          ],
+          "exam": "Institution-specific admission",
+          "interestPresets": [
+            "Animator",
+            "Designer",
+            "Artist"
+          ],
+          "chain": [
+            "art-career-0-0-0-animation-shortlist",
+            "art-career-0-0-0-animation-portfolio",
+            "art-career-0-0-0-animation-exam",
+            "art-career-0-0-0-animation-degree",
+            "art-career-0-0-0-animation-reel",
+            "art-career-0-0-0-animation-entry"
+          ],
+          "nodes": [
+            {
+              "id": "art-career-0-0-0-animation-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist animation and multimedia programmes",
+              "why": "Compare degree and diploma options, their industry recognition, portfolio requirements and placement support.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-animation-portfolio",
+              "stage": "exam-prep",
+              "title": "Build drawing, design and animation fundamentals",
+              "why": "Practise life drawing, storyboarding and simple digital animation to build an entrance portfolio and demo reel.",
+              "icon": "🎞️",
+              "time": "6 months to 1 year",
+              "cost": "Software varies",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-animation-exam",
+              "stage": "entrance",
+              "title": "Clear the programme entrance / aptitude test",
+              "why": "Complete drawing, design aptitude and interview rounds for the chosen animation or multimedia programme.",
+              "icon": "📝",
+              "time": "Admission season after Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution-specific admission",
+              "examPresets": [
+                "State design entrance exams",
+                "Institution-specific admission"
+              ]
+            },
+            {
+              "id": "art-career-0-0-0-animation-degree",
+              "stage": "degree",
+              "title": "Complete the animation / multimedia programme",
+              "why": "Study animation pipeline, software, storytelling and motion, and complete a graduation film or project.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-animation-reel",
+              "stage": "experience",
+              "title": "Produce a professional demo reel",
+              "why": "Compile your best animation, modelling and motion work into a short reel that studios can judge quickly.",
+              "icon": "🎬",
+              "time": "Ongoing",
+              "cost": "Editing and software costs vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-animation-entry",
+              "stage": "entry",
+              "title": "Begin work in animation, VFX or game studios",
+              "why": "Join a studio as a junior animator, modeller, rigger or motion designer. The reel and portfolio drive hiring decisions.",
+              "icon": "🎮",
+              "time": "After graduation and a strong reel",
+              "cost": "Pay varies by role and studio",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "At this age, try many kinds of art without picking one. Experimenting is the goal."
+        },
+        {
+          "id": "art-career-0-0-0-fashion",
+          "type": "degree",
+          "icon": "👗",
+          "fit": 4,
+          "title": "Fashion Studies + Home Science → NIFT entrance → B.Des Fashion → internship → Fashion Designer",
+          "summary": "The route into apparel and fashion design: study Fashion Studies with Home Science in Class 11–12 and qualify NIFT or a state design entrance.",
+          "fitReason": "Fashion Studies and Home Science provide the textile and garment foundation for a fashion design career, and NIFT is the key national entrance.",
+          "degree": "Bachelor of Design (B.Des) in Fashion Design",
+          "topics": "fashion illustration, garment construction, textiles, pattern making, trend research, merchandising, portfolio and collection work",
+          "subjects": "English, Fashion Studies, Home Science, plus an optional elective",
+          "subjectIds": [
+            "SUB_FASHION_STUDIES",
+            "SUB_HOME_SCIENCE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_DESIGN",
+            "SUB_MULTIMEDIA",
+            "SUB_ENTREPRENEURSHIP"
+          ],
+          "difficulty": "medium",
+          "duration": "Usually 4 years",
+          "totalCost": "Varies; private fashion schools are often costly",
+          "examPresets": [
+            "NIFT Entrance Exam",
+            "State design entrance exams"
+          ],
+          "requiresExams": [
+            "NIFT Entrance Exam"
+          ],
+          "exam": "NIFT Entrance Exam",
+          "interestPresets": [
+            "Fashion Designer",
+            "Designer",
+            "Business owner"
+          ],
+          "chain": [
+            "art-career-0-0-0-fashion-shortlist",
+            "art-career-0-0-0-fashion-portfolio",
+            "art-career-0-0-0-fashion-exam",
+            "art-career-0-0-0-fashion-degree",
+            "art-career-0-0-0-fashion-internship",
+            "art-career-0-0-0-fashion-entry"
+          ],
+          "nodes": [
+            {
+              "id": "art-career-0-0-0-fashion-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist fashion design programmes",
+              "why": "Compare NIFT and other fashion schools, entrance routes, fees, textile focus and placement profile.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-fashion-portfolio",
+              "stage": "exam-prep",
+              "title": "Build a fashion illustration and design portfolio",
+              "why": "Practise figure drawing, garment sketches, textile exploration and trend boards for the entrance.",
+              "icon": "🧵",
+              "time": "6 months to 1 year",
+              "cost": "Materials vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-fashion-exam",
+              "stage": "entrance",
+              "title": "Appear for NIFT or the applicable entrance and situation test",
+              "why": "Qualify the written test, situation test and group discussion / interview rounds as applicable.",
+              "icon": "📝",
+              "time": "Admission season after Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NIFT Entrance Exam",
+              "examPresets": [
+                "NIFT Entrance Exam",
+                "State design entrance exams"
+              ]
+            },
+            {
+              "id": "art-career-0-0-0-fashion-degree",
+              "stage": "degree",
+              "title": "Complete B.Des in Fashion Design",
+              "why": "Study garment construction, textiles, fashion illustration and merchandising, and complete a graduation collection.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-fashion-internship",
+              "stage": "experience",
+              "title": "Complete fashion industry internships",
+              "why": "Work with designers, export houses or retail brands to learn the commercial side of fashion.",
+              "icon": "💼",
+              "time": "6 months to 1 year",
+              "cost": "Stipend conditions vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-fashion-entry",
+              "stage": "entry",
+              "title": "Begin work as a fashion designer or start a label",
+              "why": "Work as an assistant designer, stylist, merchandiser or independent designer. A portfolio and industry contacts drive entry.",
+              "icon": "👗",
+              "time": "After degree and portfolio",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "At this age, try many kinds of art without picking one. Experimenting is the goal."
+        },
+        {
+          "id": "art-career-0-0-0-illustration",
+          "type": "degree",
+          "icon": "🖊️",
+          "fit": 4,
+          "title": "Fine Arts / Design route → BFA Illustration or B.Des → portfolio & publishing work → Illustrator / Comic Artist",
+          "summary": "A route for illustrators and comic artists: study Fine Arts or Design in Class 11–12, complete a relevant degree, and build a publishing and client portfolio.",
+          "fitReason": "Illustration and comics are built on drawing skill, which Fine Arts and Design programmes develop directly.",
+          "degree": "BFA in Illustration / Applied Art, or B.Des in Visual Communication",
+          "topics": "figure drawing, character and environment design, visual storytelling, sequential art, digital illustration, publishing and licensing",
+          "subjects": "English, Fine Arts or Design, plus a creative or media elective",
+          "subjectIds": [
+            "SUB_FINE_ARTS",
+            "SUB_DESIGN"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MULTIMEDIA",
+            "SUB_MASS_MEDIA",
+            "SUB_PSYCHOLOGY"
+          ],
+          "difficulty": "medium",
+          "duration": "Usually 3–4 years",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "Institution-specific admission",
+            "State design entrance exams"
+          ],
+          "requiresExams": [
+            "Institution-specific admission"
+          ],
+          "exam": "Institution-specific admission",
+          "interestPresets": [
+            "Artist",
+            "Designer",
+            "Writer / Storyteller"
+          ],
+          "chain": [
+            "art-career-0-0-0-illustration-shortlist",
+            "art-career-0-0-0-illustration-portfolio",
+            "art-career-0-0-0-illustration-exam",
+            "art-career-0-0-0-illustration-degree",
+            "art-career-0-0-0-illustration-entry"
+          ],
+          "nodes": [
+            {
+              "id": "art-career-0-0-0-illustration-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist illustration and visual communication programmes",
+              "why": "Compare programmes that teach drawing, sequential art and digital illustration, and their portfolio requirements.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-illustration-portfolio",
+              "stage": "exam-prep",
+              "title": "Build an illustration portfolio and visual storytelling samples",
+              "why": "Produce character sheets, comic pages and finished pieces that show drawing skill and narrative sense.",
+              "icon": "✒️",
+              "time": "6 months to 1 year",
+              "cost": "Materials vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-illustration-exam",
+              "stage": "entrance",
+              "title": "Clear the programme's drawing test and portfolio review",
+              "why": "Complete the studio test and portfolio interview for the chosen illustration programme.",
+              "icon": "📝",
+              "time": "Admission season after Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution-specific admission",
+              "examPresets": [
+                "Institution-specific admission",
+                "State design entrance exams"
+              ]
+            },
+            {
+              "id": "art-career-0-0-0-illustration-degree",
+              "stage": "degree",
+              "title": "Complete the illustration / visual communication programme",
+              "why": "Study drawing, storytelling, digital tools and publishing, and complete a graduation project or graphic novel.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-illustration-entry",
+              "stage": "entry",
+              "title": "Begin illustration, comics and publishing work",
+              "why": "Take commissions, pitch to publishers, work in children's books, editorial or games. Portfolio and community presence drive entry.",
+              "icon": "📚",
+              "time": "After degree and a published or client portfolio",
+              "cost": "Pay varies by client and medium",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "At this age, try many kinds of art without picking one. Experimenting is the goal."
+        },
+        {
+          "id": "art-career-0-0-0-photography",
+          "type": "degree",
+          "icon": "📷",
+          "fit": 3,
+          "title": "Media / Fine Arts route → BFA Photography or diploma → portfolio & commercial work → Photographer",
+          "summary": "A route into professional photography: study Mass Media or Fine Arts in Class 11–12, complete a photography degree or diploma, and build a commercial portfolio.",
+          "fitReason": "Mass Media and Fine Arts develop the visual and technical foundation for photography careers.",
+          "degree": "BFA in Photography, or Diploma in Professional Photography",
+          "topics": "camera and lighting technique, composition, digital editing, studio practice, visual storytelling, commercial and editorial work",
+          "subjects": "English, Mass Media Studies or Fine Arts, plus an optional elective",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_FINE_ARTS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MULTIMEDIA",
+            "SUB_DESIGN",
+            "SUB_WEB_APPS"
+          ],
+          "difficulty": "low",
+          "duration": "1–3 years depending on diploma or degree",
+          "totalCost": "Varies; equipment costs are additional",
+          "examPresets": [
+            "Institution-specific admission",
+            "State design entrance exams"
+          ],
+          "requiresExams": [
+            "Institution-specific admission"
+          ],
+          "exam": "Institution-specific admission",
+          "interestPresets": [
+            "Photographer",
+            "Artist",
+            "Designer"
+          ],
+          "chain": [
+            "art-career-0-0-0-photography-shortlist",
+            "art-career-0-0-0-photography-portfolio",
+            "art-career-0-0-0-photography-exam",
+            "art-career-0-0-0-photography-degree",
+            "art-career-0-0-0-photography-entry"
+          ],
+          "nodes": [
+            {
+              "id": "art-career-0-0-0-photography-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist photography degrees and diplomas",
+              "why": "Compare formal programmes and practical diplomas, their equipment and studio exposure, fees and placement support.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-photography-portfolio",
+              "stage": "exam-prep",
+              "title": "Build a photography portfolio",
+              "why": "Shoot a defined set of subjects, learn composition and editing, and assemble a cohesive portfolio.",
+              "icon": "🖼️",
+              "time": "3–6 months",
+              "cost": "Camera and editing costs vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-photography-exam",
+              "stage": "entrance",
+              "title": "Clear the programme's admission and portfolio review",
+              "why": "Complete the interview and portfolio review required for the chosen photography programme.",
+              "icon": "📝",
+              "time": "Admission season after Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution-specific admission",
+              "examPresets": [
+                "Institution-specific admission",
+                "State design entrance exams"
+              ]
+            },
+            {
+              "id": "art-career-0-0-0-photography-degree",
+              "stage": "degree",
+              "title": "Complete the photography degree or diploma",
+              "why": "Study lighting, editing, studio and commercial practice, and complete a professional shooting project.",
+              "icon": "🎓",
+              "time": "1–3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-photography-entry",
+              "stage": "entry",
+              "title": "Begin commercial or editorial photography work",
+              "why": "Work as an assistant, freelance or studio photographer. Portfolio and client trust drive income and entry.",
+              "icon": "📷",
+              "time": "After a strong commercial portfolio",
+              "cost": "Equipment and studio costs vary",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "At this age, try many kinds of art without picking one. Experimenting is the goal."
+        },
+        {
+          "id": "art-career-0-0-0-architecture",
+          "type": "alternate",
+          "icon": "🏛️",
+          "fit": 3,
+          "title": "Science + Engineering Graphics → NATA / JEE Paper 2 → B.Arch → internship & registration → Architect / Spatial Designer",
+          "summary": "A spatial design route that requires a science foundation: study Physics, Chemistry, Mathematics and Engineering Graphics in Class 11–12, then qualify NATA or JEE Paper 2 for B.Arch.",
+          "fitReason": "B.Arch typically requires Mathematics and Physics, so this route is distinct from the studio-art paths and leads to a regulated profession.",
+          "degree": "Bachelor of Architecture (B.Arch)",
+          "topics": "architectural design, drawing and graphics, building materials, structures, environmental design, professional practice",
+          "subjects": "English, Mathematics, Physics, Chemistry, Engineering Graphics",
+          "subjectIds": [
+            "SUB_MATH",
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_ENG_GRAPHICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_DESIGN",
+            "SUB_FINE_ARTS"
+          ],
+          "difficulty": "high",
+          "duration": "Usually 5 years plus a compulsory internship and registration",
+          "totalCost": "Varies substantially by institution",
+          "examPresets": [
+            "NATA",
+            "JEE Paper 2"
+          ],
+          "requiresExams": [
+            "NATA",
+            "JEE Paper 2"
+          ],
+          "exam": "NATA",
+          "interestPresets": [
+            "Architect / Spatial Designer",
+            "Designer",
+            "Engineer"
+          ],
+          "chain": [
+            "art-career-0-0-0-architecture-shortlist",
+            "art-career-0-0-0-architecture-prep",
+            "art-career-0-0-0-architecture-exam",
+            "art-career-0-0-0-architecture-degree",
+            "art-career-0-0-0-architecture-internship",
+            "art-career-0-0-0-architecture-registration",
+            "art-career-0-0-0-architecture-entry"
+          ],
+          "nodes": [
+            {
+              "id": "art-career-0-0-0-architecture-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist B.Arch colleges and admission rules",
+              "why": "Check current B.Arch eligibility, recognised institutions, NATA / JEE Paper 2 acceptance, seat and counselling rules.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-architecture-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for NATA / JEE Paper 2",
+              "why": "Build Mathematics and Physics foundations, practise drawing and aptitude, and take mock tests.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Coaching or self-study costs vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-architecture-exam",
+              "stage": "entrance",
+              "title": "Appear for NATA / JEE Paper 2 and counselling",
+              "why": "Qualify the entrance and follow the counselling process for a B.Arch seat. Qualifying alone does not guarantee admission.",
+              "icon": "📝",
+              "time": "Admission season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NATA",
+              "examPresets": [
+                "NATA",
+                "JEE Paper 2"
+              ]
+            },
+            {
+              "id": "art-career-0-0-0-architecture-degree",
+              "stage": "degree",
+              "title": "Complete B.Arch",
+              "why": "Study design studios, structures, materials and professional practice in a recognised programme.",
+              "icon": "🎓",
+              "time": "5 years",
+              "cost": "Depends on institution and seat",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-architecture-internship",
+              "stage": "experience",
+              "title": "Complete the compulsory architectural internship",
+              "why": "Complete the prescribed supervised practical training required for the degree and registration.",
+              "icon": "🏗️",
+              "time": "About 1 year",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-architecture-registration",
+              "stage": "certification",
+              "title": "Meet architecture registration requirements",
+              "why": "Register with the Council of Architecture as required before practising independently.",
+              "icon": "📜",
+              "time": "After internship and required formalities",
+              "cost": "Fees vary",
+              "resources": []
+            },
+            {
+              "id": "art-career-0-0-0-architecture-entry",
+              "stage": "entry",
+              "title": "Begin work as an architect",
+              "why": "Work in an architecture firm, or pursue spatial / interior design. This is a regulated profession with registration requirements.",
+              "icon": "🏛️",
+              "time": "After qualification and registration",
+              "cost": "Pay varies by employer",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "At this age, try many kinds of art without picking one. Experimenting is the goal."
+        }
+      ],
+      "graph": {
+        "start": "art-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "art-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For visual arts, enjoy Art Education most, and also Mathematics (shape, pattern, proportion), Social Science (art, culture and history) and Languages (stories and ideas).",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-explore",
+            "stage": "exploration",
+            "title": "Explore drawing, colour, craft and making things",
+            "why": "Keep a sketchbook, try different materials (pencil, watercolour, clay, paper craft), visit a museum or local art exhibition with family, join the school art or craft club, and look at the work of illustrators, photographers, designers and animators. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-class9-10-bridge",
+            "stage": "school",
+            "title": "Build Class 9-10 foundations",
+            "why": "Class 9-10: keep up Art Education, Mathematics and Science, and keep building a folder of your best work. Confirm the options your school offers.",
+            "icon": "📗",
+            "time": "Class 9-10",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Build a foundation in English, Art Education and general subjects, then review strengths and interests before choosing Class 11 subjects.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination aligned to your artist type",
+            "icon": "🎨",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. Art careers branch into several routes. Studio artists lean on Fine Arts or Design; animation and graphic design add computer subjects; fashion adds Fashion Studies and Home Science; architecture requires a science combination.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Studio Fine Arts",
+                "subjects": [
+                  "English",
+                  "Fine Arts / Painting",
+                  "History",
+                  "Optional creative or academic elective"
+                ],
+                "essential": [
+                  "Fine Arts / Painting"
+                ],
+                "recommended": [
+                  "English",
+                  "History"
+                ],
+                "optional": [
+                  "Design",
+                  "Multimedia"
+                ],
+                "reason": "Leads toward BFA and studio, illustration and painting careers."
+              },
+              {
+                "label": "Route B — Design & Technology",
+                "subjects": [
+                  "English",
+                  "Design",
+                  "Multimedia",
+                  "Computer Science or Informatics Practices"
+                ],
+                "essential": [
+                  "Design"
+                ],
+                "recommended": [
+                  "Computer Science",
+                  "Informatics Practices"
+                ],
+                "optional": [
+                  "Web Applications",
+                  "AI"
+                ],
+                "reason": "Supports graphic design, animation and digital media careers."
+              },
+              {
+                "label": "Route C — Fashion & Textiles",
+                "subjects": [
+                  "English",
+                  "Fashion Studies",
+                  "Home Science",
+                  "Optional elective"
+                ],
+                "essential": [
+                  "Fashion Studies"
+                ],
+                "recommended": [
+                  "Home Science"
+                ],
+                "optional": [
+                  "Entrepreneurship",
+                  "Design"
+                ],
+                "reason": "Leads toward fashion design and the NIFT route."
+              },
+              {
+                "label": "Route D — Media & Visual Storytelling",
+                "subjects": [
+                  "English",
+                  "Mass Media Studies",
+                  "Fine Arts or Design",
+                  "Optional elective"
+                ],
+                "essential": [
+                  "Mass Media Studies"
+                ],
+                "recommended": [
+                  "Fine Arts",
+                  "Design"
+                ],
+                "optional": [
+                  "Multimedia"
+                ],
+                "reason": "Supports illustration, photography and editorial visual work."
+              },
+              {
+                "label": "Route E — Architecture (Science)",
+                "subjects": [
+                  "English",
+                  "Mathematics",
+                  "Physics",
+                  "Chemistry",
+                  "Engineering Graphics"
+                ],
+                "essential": [
+                  "Mathematics",
+                  "Physics"
+                ],
+                "recommended": [
+                  "Chemistry",
+                  "Engineering Graphics"
+                ],
+                "optional": [
+                  "Design"
+                ],
+                "reason": "Required combination for the B.Arch route via NATA / JEE Paper 2."
+              }
+            ]
+          },
+          {
+            "id": "art-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Study the chosen art, design or science subjects, build drawing and design skill, and begin exploring your portfolio type.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete the qualifying subjects and meet the current eligibility for your chosen entrance or portfolio route.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-fine-arts-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BFA colleges and admission routes",
+            "why": "Compare fine art schools, their portfolio and entrance requirements, fees and whether they offer painting, sculpture or applied art.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-fine-arts-portfolio",
+            "stage": "exam-prep",
+            "title": "Build a fine art portfolio",
+            "why": "Produce a focused body of drawings, paintings and experiments that show skill, observation and a personal style.",
+            "icon": "🖌️",
+            "time": "6 months to 1 year",
+            "cost": "Materials vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-fine-arts-exam",
+            "stage": "entrance",
+            "title": "Appear for the BFA admission and studio test",
+            "why": "Complete the institution's written test, studio test and portfolio review as required.",
+            "icon": "📝",
+            "time": "Admission season after Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution-specific BFA admission",
+            "examPresets": [
+              "Institution-specific BFA admission",
+              "State design entrance exams"
+            ]
+          },
+          {
+            "id": "art-career-0-0-0-fine-arts-degree",
+            "stage": "degree",
+            "title": "Complete BFA",
+            "why": "Study studio practice, art history and theory, and build a graduating portfolio and body of work.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-fine-arts-entry",
+            "stage": "entry",
+            "title": "Begin studio, exhibition and commissioned work",
+            "why": "Exhibit, sell work, take commissions or teach. There is no single licence to practise fine art; the professional route is portfolio-, network- and income-driven.",
+            "icon": "🖼️",
+            "time": "After BFA and a strong body of work",
+            "cost": "Studio and materials costs vary",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "art-career-0-0-0-graphic-design-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist B.Des programmes and entrance exams",
+            "why": "Compare design schools, which entrance each accepts (UCEED, state exams, institution tests), fees and placement record.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-graphic-design-portfolio",
+            "stage": "exam-prep",
+            "title": "Build a design portfolio and practise creative aptitude",
+            "why": "Create design projects, learn drawing and digital tools, and practise the sketching, observation and reasoning style of design entrance tests.",
+            "icon": "✏️",
+            "time": "6 months to 1 year",
+            "cost": "Software and materials vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-graphic-design-exam",
+            "stage": "entrance",
+            "title": "Appear for UCEED or the applicable design entrance",
+            "why": "Qualify the design entrance and clear the counselling or institute selection process for a B.Des seat.",
+            "icon": "📝",
+            "time": "Admission season after Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "UCEED",
+            "examPresets": [
+              "UCEED",
+              "State design entrance exams"
+            ]
+          },
+          {
+            "id": "art-career-0-0-0-graphic-design-degree",
+            "stage": "degree",
+            "title": "Complete B.Des in Graphic / Communication Design",
+            "why": "Study design theory, typography, digital tools and user experience, and complete project work.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-graphic-design-internship",
+            "stage": "experience",
+            "title": "Complete design internships and freelance projects",
+            "why": "Gain client and studio experience and build a professional portfolio that demonstrates real design outcomes.",
+            "icon": "💼",
+            "time": "6 months to 1 year",
+            "cost": "Stipend conditions vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-graphic-design-entry",
+            "stage": "entry",
+            "title": "Begin work as a graphic designer",
+            "why": "Work in a design studio, agency, in-house team or as a freelancer. A portfolio and client trust matter more than a single licence.",
+            "icon": "🖥️",
+            "time": "After degree and portfolio",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "art-career-0-0-0-animation-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist animation and multimedia programmes",
+            "why": "Compare degree and diploma options, their industry recognition, portfolio requirements and placement support.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-animation-portfolio",
+            "stage": "exam-prep",
+            "title": "Build drawing, design and animation fundamentals",
+            "why": "Practise life drawing, storyboarding and simple digital animation to build an entrance portfolio and demo reel.",
+            "icon": "🎞️",
+            "time": "6 months to 1 year",
+            "cost": "Software varies",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-animation-exam",
+            "stage": "entrance",
+            "title": "Clear the programme entrance / aptitude test",
+            "why": "Complete drawing, design aptitude and interview rounds for the chosen animation or multimedia programme.",
+            "icon": "📝",
+            "time": "Admission season after Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution-specific admission",
+            "examPresets": [
+              "State design entrance exams",
+              "Institution-specific admission"
+            ]
+          },
+          {
+            "id": "art-career-0-0-0-animation-degree",
+            "stage": "degree",
+            "title": "Complete the animation / multimedia programme",
+            "why": "Study animation pipeline, software, storytelling and motion, and complete a graduation film or project.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-animation-reel",
+            "stage": "experience",
+            "title": "Produce a professional demo reel",
+            "why": "Compile your best animation, modelling and motion work into a short reel that studios can judge quickly.",
+            "icon": "🎬",
+            "time": "Ongoing",
+            "cost": "Editing and software costs vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-animation-entry",
+            "stage": "entry",
+            "title": "Begin work in animation, VFX or game studios",
+            "why": "Join a studio as a junior animator, modeller, rigger or motion designer. The reel and portfolio drive hiring decisions.",
+            "icon": "🎮",
+            "time": "After graduation and a strong reel",
+            "cost": "Pay varies by role and studio",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "art-career-0-0-0-fashion-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist fashion design programmes",
+            "why": "Compare NIFT and other fashion schools, entrance routes, fees, textile focus and placement profile.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-fashion-portfolio",
+            "stage": "exam-prep",
+            "title": "Build a fashion illustration and design portfolio",
+            "why": "Practise figure drawing, garment sketches, textile exploration and trend boards for the entrance.",
+            "icon": "🧵",
+            "time": "6 months to 1 year",
+            "cost": "Materials vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-fashion-exam",
+            "stage": "entrance",
+            "title": "Appear for NIFT or the applicable entrance and situation test",
+            "why": "Qualify the written test, situation test and group discussion / interview rounds as applicable.",
+            "icon": "📝",
+            "time": "Admission season after Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NIFT Entrance Exam",
+            "examPresets": [
+              "NIFT Entrance Exam",
+              "State design entrance exams"
+            ]
+          },
+          {
+            "id": "art-career-0-0-0-fashion-degree",
+            "stage": "degree",
+            "title": "Complete B.Des in Fashion Design",
+            "why": "Study garment construction, textiles, fashion illustration and merchandising, and complete a graduation collection.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-fashion-internship",
+            "stage": "experience",
+            "title": "Complete fashion industry internships",
+            "why": "Work with designers, export houses or retail brands to learn the commercial side of fashion.",
+            "icon": "💼",
+            "time": "6 months to 1 year",
+            "cost": "Stipend conditions vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-fashion-entry",
+            "stage": "entry",
+            "title": "Begin work as a fashion designer or start a label",
+            "why": "Work as an assistant designer, stylist, merchandiser or independent designer. A portfolio and industry contacts drive entry.",
+            "icon": "👗",
+            "time": "After degree and portfolio",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "art-career-0-0-0-illustration-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist illustration and visual communication programmes",
+            "why": "Compare programmes that teach drawing, sequential art and digital illustration, and their portfolio requirements.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-illustration-portfolio",
+            "stage": "exam-prep",
+            "title": "Build an illustration portfolio and visual storytelling samples",
+            "why": "Produce character sheets, comic pages and finished pieces that show drawing skill and narrative sense.",
+            "icon": "✒️",
+            "time": "6 months to 1 year",
+            "cost": "Materials vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-illustration-exam",
+            "stage": "entrance",
+            "title": "Clear the programme's drawing test and portfolio review",
+            "why": "Complete the studio test and portfolio interview for the chosen illustration programme.",
+            "icon": "📝",
+            "time": "Admission season after Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution-specific admission",
+            "examPresets": [
+              "Institution-specific admission",
+              "State design entrance exams"
+            ]
+          },
+          {
+            "id": "art-career-0-0-0-illustration-degree",
+            "stage": "degree",
+            "title": "Complete the illustration / visual communication programme",
+            "why": "Study drawing, storytelling, digital tools and publishing, and complete a graduation project or graphic novel.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-illustration-entry",
+            "stage": "entry",
+            "title": "Begin illustration, comics and publishing work",
+            "why": "Take commissions, pitch to publishers, work in children's books, editorial or games. Portfolio and community presence drive entry.",
+            "icon": "📚",
+            "time": "After degree and a published or client portfolio",
+            "cost": "Pay varies by client and medium",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "art-career-0-0-0-photography-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist photography degrees and diplomas",
+            "why": "Compare formal programmes and practical diplomas, their equipment and studio exposure, fees and placement support.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-photography-portfolio",
+            "stage": "exam-prep",
+            "title": "Build a photography portfolio",
+            "why": "Shoot a defined set of subjects, learn composition and editing, and assemble a cohesive portfolio.",
+            "icon": "🖼️",
+            "time": "3–6 months",
+            "cost": "Camera and editing costs vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-photography-exam",
+            "stage": "entrance",
+            "title": "Clear the programme's admission and portfolio review",
+            "why": "Complete the interview and portfolio review required for the chosen photography programme.",
+            "icon": "📝",
+            "time": "Admission season after Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution-specific admission",
+            "examPresets": [
+              "Institution-specific admission",
+              "State design entrance exams"
+            ]
+          },
+          {
+            "id": "art-career-0-0-0-photography-degree",
+            "stage": "degree",
+            "title": "Complete the photography degree or diploma",
+            "why": "Study lighting, editing, studio and commercial practice, and complete a professional shooting project.",
+            "icon": "🎓",
+            "time": "1–3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-photography-entry",
+            "stage": "entry",
+            "title": "Begin commercial or editorial photography work",
+            "why": "Work as an assistant, freelance or studio photographer. Portfolio and client trust drive income and entry.",
+            "icon": "📷",
+            "time": "After a strong commercial portfolio",
+            "cost": "Equipment and studio costs vary",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "art-career-0-0-0-architecture-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist B.Arch colleges and admission rules",
+            "why": "Check current B.Arch eligibility, recognised institutions, NATA / JEE Paper 2 acceptance, seat and counselling rules.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-architecture-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for NATA / JEE Paper 2",
+            "why": "Build Mathematics and Physics foundations, practise drawing and aptitude, and take mock tests.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Coaching or self-study costs vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-architecture-exam",
+            "stage": "entrance",
+            "title": "Appear for NATA / JEE Paper 2 and counselling",
+            "why": "Qualify the entrance and follow the counselling process for a B.Arch seat. Qualifying alone does not guarantee admission.",
+            "icon": "📝",
+            "time": "Admission season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NATA",
+            "examPresets": [
+              "NATA",
+              "JEE Paper 2"
+            ]
+          },
+          {
+            "id": "art-career-0-0-0-architecture-degree",
+            "stage": "degree",
+            "title": "Complete B.Arch",
+            "why": "Study design studios, structures, materials and professional practice in a recognised programme.",
+            "icon": "🎓",
+            "time": "5 years",
+            "cost": "Depends on institution and seat",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-architecture-internship",
+            "stage": "experience",
+            "title": "Complete the compulsory architectural internship",
+            "why": "Complete the prescribed supervised practical training required for the degree and registration.",
+            "icon": "🏗️",
+            "time": "About 1 year",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-architecture-registration",
+            "stage": "certification",
+            "title": "Meet architecture registration requirements",
+            "why": "Register with the Council of Architecture as required before practising independently.",
+            "icon": "📜",
+            "time": "After internship and required formalities",
+            "cost": "Fees vary",
+            "resources": []
+          },
+          {
+            "id": "art-career-0-0-0-architecture-entry",
+            "stage": "entry",
+            "title": "Begin work as an architect",
+            "why": "Work in an architecture firm, or pursue spatial / interior design. This is a regulated profession with registration requirements.",
+            "icon": "🏛️",
+            "time": "After qualification and registration",
+            "cost": "Pay varies by employer",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "art-career-0-0-0-class10-boards",
+            "to": "art-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "art-career-0-0-0-subject-choice",
+            "to": "art-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "art-career-0-0-0-class11",
+            "to": "art-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "art-career-0-0-0-class12",
+            "to": "art-career-0-0-0-fine-arts-shortlist",
+            "pathway": "art-career-0-0-0-fine-arts"
+          },
+          {
+            "from": "art-career-0-0-0-fine-arts-shortlist",
+            "to": "art-career-0-0-0-fine-arts-portfolio",
+            "pathway": "art-career-0-0-0-fine-arts"
+          },
+          {
+            "from": "art-career-0-0-0-fine-arts-portfolio",
+            "to": "art-career-0-0-0-fine-arts-exam",
+            "pathway": "art-career-0-0-0-fine-arts"
+          },
+          {
+            "from": "art-career-0-0-0-fine-arts-exam",
+            "to": "art-career-0-0-0-fine-arts-degree",
+            "pathway": "art-career-0-0-0-fine-arts"
+          },
+          {
+            "from": "art-career-0-0-0-fine-arts-degree",
+            "to": "art-career-0-0-0-fine-arts-entry",
+            "pathway": "art-career-0-0-0-fine-arts"
+          },
+          {
+            "from": "art-career-0-0-0-class12",
+            "to": "art-career-0-0-0-graphic-design-shortlist",
+            "pathway": "art-career-0-0-0-graphic-design"
+          },
+          {
+            "from": "art-career-0-0-0-graphic-design-shortlist",
+            "to": "art-career-0-0-0-graphic-design-portfolio",
+            "pathway": "art-career-0-0-0-graphic-design"
+          },
+          {
+            "from": "art-career-0-0-0-graphic-design-portfolio",
+            "to": "art-career-0-0-0-graphic-design-exam",
+            "pathway": "art-career-0-0-0-graphic-design"
+          },
+          {
+            "from": "art-career-0-0-0-graphic-design-exam",
+            "to": "art-career-0-0-0-graphic-design-degree",
+            "pathway": "art-career-0-0-0-graphic-design"
+          },
+          {
+            "from": "art-career-0-0-0-graphic-design-degree",
+            "to": "art-career-0-0-0-graphic-design-internship",
+            "pathway": "art-career-0-0-0-graphic-design"
+          },
+          {
+            "from": "art-career-0-0-0-graphic-design-internship",
+            "to": "art-career-0-0-0-graphic-design-entry",
+            "pathway": "art-career-0-0-0-graphic-design"
+          },
+          {
+            "from": "art-career-0-0-0-class12",
+            "to": "art-career-0-0-0-animation-shortlist",
+            "pathway": "art-career-0-0-0-animation"
+          },
+          {
+            "from": "art-career-0-0-0-animation-shortlist",
+            "to": "art-career-0-0-0-animation-portfolio",
+            "pathway": "art-career-0-0-0-animation"
+          },
+          {
+            "from": "art-career-0-0-0-animation-portfolio",
+            "to": "art-career-0-0-0-animation-exam",
+            "pathway": "art-career-0-0-0-animation"
+          },
+          {
+            "from": "art-career-0-0-0-animation-exam",
+            "to": "art-career-0-0-0-animation-degree",
+            "pathway": "art-career-0-0-0-animation"
+          },
+          {
+            "from": "art-career-0-0-0-animation-degree",
+            "to": "art-career-0-0-0-animation-reel",
+            "pathway": "art-career-0-0-0-animation"
+          },
+          {
+            "from": "art-career-0-0-0-animation-reel",
+            "to": "art-career-0-0-0-animation-entry",
+            "pathway": "art-career-0-0-0-animation"
+          },
+          {
+            "from": "art-career-0-0-0-class12",
+            "to": "art-career-0-0-0-fashion-shortlist",
+            "pathway": "art-career-0-0-0-fashion"
+          },
+          {
+            "from": "art-career-0-0-0-fashion-shortlist",
+            "to": "art-career-0-0-0-fashion-portfolio",
+            "pathway": "art-career-0-0-0-fashion"
+          },
+          {
+            "from": "art-career-0-0-0-fashion-portfolio",
+            "to": "art-career-0-0-0-fashion-exam",
+            "pathway": "art-career-0-0-0-fashion"
+          },
+          {
+            "from": "art-career-0-0-0-fashion-exam",
+            "to": "art-career-0-0-0-fashion-degree",
+            "pathway": "art-career-0-0-0-fashion"
+          },
+          {
+            "from": "art-career-0-0-0-fashion-degree",
+            "to": "art-career-0-0-0-fashion-internship",
+            "pathway": "art-career-0-0-0-fashion"
+          },
+          {
+            "from": "art-career-0-0-0-fashion-internship",
+            "to": "art-career-0-0-0-fashion-entry",
+            "pathway": "art-career-0-0-0-fashion"
+          },
+          {
+            "from": "art-career-0-0-0-class12",
+            "to": "art-career-0-0-0-illustration-shortlist",
+            "pathway": "art-career-0-0-0-illustration"
+          },
+          {
+            "from": "art-career-0-0-0-illustration-shortlist",
+            "to": "art-career-0-0-0-illustration-portfolio",
+            "pathway": "art-career-0-0-0-illustration"
+          },
+          {
+            "from": "art-career-0-0-0-illustration-portfolio",
+            "to": "art-career-0-0-0-illustration-exam",
+            "pathway": "art-career-0-0-0-illustration"
+          },
+          {
+            "from": "art-career-0-0-0-illustration-exam",
+            "to": "art-career-0-0-0-illustration-degree",
+            "pathway": "art-career-0-0-0-illustration"
+          },
+          {
+            "from": "art-career-0-0-0-illustration-degree",
+            "to": "art-career-0-0-0-illustration-entry",
+            "pathway": "art-career-0-0-0-illustration"
+          },
+          {
+            "from": "art-career-0-0-0-class12",
+            "to": "art-career-0-0-0-photography-shortlist",
+            "pathway": "art-career-0-0-0-photography"
+          },
+          {
+            "from": "art-career-0-0-0-photography-shortlist",
+            "to": "art-career-0-0-0-photography-portfolio",
+            "pathway": "art-career-0-0-0-photography"
+          },
+          {
+            "from": "art-career-0-0-0-photography-portfolio",
+            "to": "art-career-0-0-0-photography-exam",
+            "pathway": "art-career-0-0-0-photography"
+          },
+          {
+            "from": "art-career-0-0-0-photography-exam",
+            "to": "art-career-0-0-0-photography-degree",
+            "pathway": "art-career-0-0-0-photography"
+          },
+          {
+            "from": "art-career-0-0-0-photography-degree",
+            "to": "art-career-0-0-0-photography-entry",
+            "pathway": "art-career-0-0-0-photography"
+          },
+          {
+            "from": "art-career-0-0-0-class12",
+            "to": "art-career-0-0-0-architecture-shortlist",
+            "pathway": "art-career-0-0-0-architecture"
+          },
+          {
+            "from": "art-career-0-0-0-architecture-shortlist",
+            "to": "art-career-0-0-0-architecture-prep",
+            "pathway": "art-career-0-0-0-architecture"
+          },
+          {
+            "from": "art-career-0-0-0-architecture-prep",
+            "to": "art-career-0-0-0-architecture-exam",
+            "pathway": "art-career-0-0-0-architecture"
+          },
+          {
+            "from": "art-career-0-0-0-architecture-exam",
+            "to": "art-career-0-0-0-architecture-degree",
+            "pathway": "art-career-0-0-0-architecture"
+          },
+          {
+            "from": "art-career-0-0-0-architecture-degree",
+            "to": "art-career-0-0-0-architecture-internship",
+            "pathway": "art-career-0-0-0-architecture"
+          },
+          {
+            "from": "art-career-0-0-0-architecture-internship",
+            "to": "art-career-0-0-0-architecture-registration",
+            "pathway": "art-career-0-0-0-architecture"
+          },
+          {
+            "from": "art-career-0-0-0-architecture-registration",
+            "to": "art-career-0-0-0-architecture-entry",
+            "pathway": "art-career-0-0-0-architecture"
+          },
+          {
+            "from": "art-career-0-0-0-start",
+            "to": "art-career-0-0-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "art-career-0-0-0-middle-foundation",
+            "to": "art-career-0-0-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "art-career-0-0-0-explore",
+            "to": "art-career-0-0-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "art-career-0-0-0-class8-reflect",
+            "to": "art-career-0-0-0-class9-10-bridge",
+            "pathway": "common"
+          },
+          {
+            "from": "art-career-0-0-0-class9-10-bridge",
+            "to": "art-career-0-0-0-class10-boards",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Art Education: drawing, colour, shape and composition build your eye and hand.",
+          "Mathematics: symmetry, patterns and proportion appear in every design.",
+          "Social Science: history and culture show where art styles come from.",
+          "Languages: stories, poems and ideas feed what you create."
+        ],
+        "optionalSuggestions": [
+          "Draw a little every day in a sketchbook.",
+          "Join a school art club or enter a drawing competition.",
+          "Visit a museum, gallery or craft fair."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Many art and design routes are open to several streams, but the Class 11 choice comes later, so just keep exploring. Verify the details when you reach Class 11-12."
+      }
+    },
+    "microPath": {
+      "art-career-0-0-0": {
+        "subjects": "Fine Arts, Design, Multimedia, Fashion Studies, Home Science, Mass Media Studies, English",
+        "subjectIds": [
+          "SUB_FINE_ARTS",
+          "SUB_DESIGN",
+          "SUB_MULTIMEDIA",
+          "SUB_FASHION_STUDIES",
+          "SUB_HOME_SCIENCE",
+          "SUB_MASS_MEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_CS",
+          "SUB_WEB_APPS"
+        ],
+        "id": "catalogue:art-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "art-career-0-0-0",
+        "careerTitle": "Artist (Visual & Creative Arts)",
+        "careerKey": "artist visual creative arts",
+        "goalKey": "catalogue:art-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore different kinds of artists, try a few art-making activities, and finish four weeks with a clearer idea of what you enjoy making.",
+        "shortTermGoals": [
+          {
+            "id": "art-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a small art exploration folder with sketches, a craft piece and a 'what I enjoyed' page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "art-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover the different kinds of artists",
+            "tasks": [
+              {
+                "id": "art-career-0-0-0-mp-w1-t1",
+                "title": "Pick four kinds of artist (painter, illustrator, animator, designer, photographer, sculptor) and write one line on what each makes.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "art-career-0-0-0-mp-w1-t2",
+                "title": "Ask a family member which artists or designs they like, and look at two examples together.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "art-career-0-0-0-mp-w1-t3",
+                "title": "Make a poster: 'Where we see art every day' with five examples around you.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "art-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Build skills and connect subjects",
+            "tasks": [
+              {
+                "id": "art-career-0-0-0-mp-w2-t1",
+                "title": "Draw the same object (such as a cup) three ways: outline, shading and from above.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "art-career-0-0-0-mp-w2-t2",
+                "title": "Find three examples of symmetry or patterns in nature or buildings and sketch them.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "art-career-0-0-0-mp-w2-t3",
+                "title": "Write which school subjects (Art, Maths, Social Science, Language) help most with art, and why.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "art-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try making",
+            "tasks": [
+              {
+                "id": "art-career-0-0-0-mp-w3-t1",
+                "title": "Make a small paper-craft or clay piece (with an adult's help for scissors or tools).",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "art-career-0-0-0-mp-w3-t2",
+                "title": "Draw a self-portrait from a mirror and compare it with a drawing from a week earlier.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "art-career-0-0-0-mp-w3-t3",
+                "title": "With a parent's permission, take five photos of one subject from different angles and choose your favourite.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "art-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "art-career-0-0-0-mp-w4-t1",
+                "title": "Write half a page on which art activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "art-career-0-0-0-mp-w4-t2",
+                "title": "Show your folder to an art teacher or family member and note two things to practise.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "art-career-0-0-0-mp-w4-t3",
+                "title": "List three questions about art and design careers to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  }
+}

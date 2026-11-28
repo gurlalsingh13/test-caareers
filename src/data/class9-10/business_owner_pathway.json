@@ -1,0 +1,1869 @@
+{
+  "business-owner-retail-01": {
+    "pathway": {
+      "careerId": "business-owner-retail-01",
+      "title": "Independent Retail Store Owner",
+      "family": "Business, Commerce & Entrepreneurship",
+      "specialization": "Brick-and-Mortar Retail & Small Business Management",
+      "category": "entrepreneurship",
+      "categoryLabel": "Entrepreneurship / Business Ownership",
+      "exams": [
+        "CUET-UG",
+        "CAT",
+        "MAT"
+      ],
+      "salaries": [],
+      "timeToCareer": "3 to 5 years after Class 12 via a business degree, or direct entry post-school with family business experience.",
+      "summary": "An independent retail store owner manages inventory, store operations, customer service, supply chain logistics, and retail marketing to run a profitable local business.",
+      "interests": [
+        "Business",
+        "Sales & Marketing",
+        "Operations",
+        "Finance"
+      ],
+      "degrees": [
+        "B.Com (Bachelor of Commerce)",
+        "BBA (Bachelor of Business Administration)",
+        "Diploma in Retail Management"
+      ],
+      "destination": {
+        "careerId": "business-owner-retail-01",
+        "title": "Independent Retail Store Owner",
+        "icon": "🛍️",
+        "category": "entrepreneurship",
+        "categoryLabel": "Entrepreneurship / Business Ownership",
+        "salaries": [],
+        "timeToCareer": "Variable; immediate entry upon capital arrangement or 3 years via professional business education.",
+        "detail": "Focuses on daily merchandising, cash flow management, vendor negotiations, retail technology integration, and customer relationship management."
+      },
+      "pathways": [
+        {
+          "id": "business-owner-retail-01-bcom",
+          "type": "degree",
+          "icon": "📈",
+          "fit": 5,
+          "title": "Class 11–12 Commerce (Accountancy, Business Studies, Economics, Applied Mathematics) → CUET-UG → B.Com / BBA → Retail Enterprise Setup",
+          "summary": "The standard academic and professional route combining commerce principles with business administration for retail management.",
+          "fitReason": "Provides direct knowledge of accounting, taxation, and business management vital for store operations.",
+          "degree": "B.Com / BBA",
+          "topics": "financial accounting, retail marketing, inventory control, business law, microeconomics",
+          "subjects": "English Core, Accountancy, Business Studies, Economics, Applied Mathematics",
+          "subjectIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_APP_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_APP_MATH",
+            "SUB_MARKETING"
+          ],
+          "difficulty": "medium",
+          "duration": "3 years undergraduate degree",
+          "totalCost": "Varies by institution (Central/State universities vs. private colleges)",
+          "examPresets": [
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Business",
+            "Finance"
+          ],
+          "chain": [
+            "retail-p1-shortlist",
+            "retail-p1-prep",
+            "retail-p1-exam",
+            "retail-p1-degree",
+            "retail-p1-launch"
+          ],
+          "nodes": [
+            {
+              "id": "retail-p1-shortlist",
+              "stage": "shortlist",
+              "title": "Identify Commerce Stream & Target Universities",
+              "icon": "🧭",
+              "why": "Select Commerce with Applied Mathematics to build financial literacy for inventory tracking and profit-loss calculation.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "retail-p1-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for Class 12 Boards and CUET-UG",
+              "icon": "📚",
+              "why": "Master Accountancy and Business Studies concepts required for university entrance exams.",
+              "time": "1 year",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "retail-p1-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG",
+              "icon": "📝",
+              "why": "Secure admission into premier central or state commerce colleges offering B.Com or BBA.",
+              "time": "Class 12 exam season",
+              "cost": "NTA application fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "retail-p1-degree",
+              "stage": "degree",
+              "title": "Complete Undergraduate Degree (B.Com/BBA)",
+              "icon": "🎓",
+              "why": "Gain practical understanding of corporate finance, retail supply chains, and consumer behavior.",
+              "time": "3 years",
+              "cost": "Standard university tuition",
+              "resources": []
+            },
+            {
+              "id": "retail-p1-launch",
+              "stage": "entry",
+              "title": "Launch or Take Over Independent Retail Business",
+              "icon": "🏪",
+              "why": "Apply financial and operational skills to manage stock, vendor credit, and localized marketing.",
+              "time": "Post graduation",
+              "cost": "Capital dependent",
+              "resources": []
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "retail-start",
+        "nodes": [
+          {
+            "id": "retail-start",
+            "stage": "start",
+            "title": "Class 9-10 Foundation",
+            "icon": "🚪",
+            "why": "Establish basic mathematical and economic understanding through compulsory CBSE subjects.",
+            "time": "2 years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "retail-p1-shortlist",
+            "stage": "shortlist",
+            "title": "Identify Commerce Stream & Target Universities",
+            "icon": "🧭",
+            "why": "Select Commerce with Applied Mathematics to build financial literacy for inventory tracking and profit-loss calculation.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "retail-p1-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for Class 12 Boards and CUET-UG",
+            "icon": "📚",
+            "why": "Master Accountancy and Business Studies concepts required for university entrance exams.",
+            "time": "1 year",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "retail-p1-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG",
+            "icon": "📝",
+            "why": "Secure admission into premier central or state commerce colleges offering B.Com or BBA.",
+            "time": "Class 12 exam season",
+            "cost": "NTA application fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "retail-p1-degree",
+            "stage": "degree",
+            "title": "Complete Undergraduate Degree (B.Com/BBA)",
+            "icon": "🎓",
+            "why": "Gain practical understanding of corporate finance, retail supply chains, and consumer behavior.",
+            "time": "3 years",
+            "cost": "Standard university tuition",
+            "resources": []
+          },
+          {
+            "id": "retail-p1-launch",
+            "stage": "entry",
+            "title": "Launch or Take Over Independent Retail Business",
+            "icon": "🏪",
+            "why": "Apply financial and operational skills to manage stock, vendor credit, and localized marketing.",
+            "time": "Post graduation",
+            "cost": "Capital dependent",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "retail-start",
+            "to": "retail-p1-shortlist",
+            "pathway": "business-owner-retail-01-bcom"
+          }
+        ]
+      },
+      "chain": [
+        "retail-p1-shortlist",
+        "retail-p1-prep",
+        "retail-p1-exam",
+        "retail-p1-degree",
+        "retail-p1-launch"
+      ]
+    },
+    "microPath": {
+      "business-owner-retail-01": {
+        "subjects": "Accountancy, Business Studies, Economics, Applied Mathematics",
+        "subjectIds": [
+          "SUB_ACCOUNTANCY",
+          "SUB_BUSINESS_STUDIES"
+        ],
+        "recommendedIds": [
+          "SUB_ECONOMICS",
+          "SUB_APP_MATH"
+        ],
+        "id": "catalogue:business-owner-retail-01:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "business-owner-retail-01",
+        "careerTitle": "Independent Retail Store Owner",
+        "careerKey": "independent-retail-store-owner",
+        "goalKey": "catalogue:business-owner-retail-01",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Understand local retail dynamics, supplier management, and basic financial ledger tracking over four structured weeks.",
+        "shortTermGoals": [
+          {
+            "id": "retail-mp-goal-1",
+            "title": "Complete a simulated retail store inventory and pricing spreadsheet.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "retail-mp-w1",
+            "week": 1,
+            "goal": "Discover the retail landscape and daily store operations",
+            "tasks": [
+              {
+                "id": "retail-mp-w1-t1",
+                "title": "Visit a local independent retail store and map out its product layout categories.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w1-t2",
+                "title": "Interview a small shop owner about their biggest daily operational challenges.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w1-t3",
+                "title": "List three main revenue streams and overhead costs for a typical retail shop.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "retail-mp-w2",
+            "week": 2,
+            "goal": "Explore academic foundations in commerce and business management",
+            "tasks": [
+              {
+                "id": "retail-mp-w2-t1",
+                "title": "Review CBSE Class 11 Business Studies chapters on forms of business organizations.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w2-t2",
+                "title": "Understand the difference between wholesale pricing and retail markup margins.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w2-t3",
+                "title": "Examine basic ledger entries for daily cash sales and stock purchases.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "retail-mp-w3",
+            "week": 3,
+            "goal": "Practical exploration through mock inventory tracking",
+            "tasks": [
+              {
+                "id": "retail-mp-w3-t1",
+                "title": "Create a simple spreadsheet tracking 10 hypothetical retail items, costs, and selling prices.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w3-t2",
+                "title": "Calculate gross profit margin and net profit percentages for your mock inventory.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w3-t3",
+                "title": "Draft a promotional flyer or digital marketing banner for a local store opening.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "retail-mp-w4",
+            "week": 4,
+            "goal": "Reflect on business ownership paths and plan next steps",
+            "tasks": [
+              {
+                "id": "retail-mp-w4-t1",
+                "title": "Compare B.Com vs BBA degree paths regarding curriculum and career outcomes.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w4-t2",
+                "title": "Assess personal strengths in communication, negotiation, and numerical management.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "retail-mp-w4-t3",
+                "title": "Summarize findings in a one-page retail career exploration report.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "business-owner-tech-startup-02": {
+    "pathway": {
+      "careerId": "business-owner-tech-startup-02",
+      "title": "Tech Startup Founder / SaaS Entrepreneur",
+      "family": "Business, Technology & Innovation",
+      "specialization": "Software-as-a-Service (SaaS) & Digital Product Ventures",
+      "category": "entrepreneurship",
+      "categoryLabel": "Entrepreneurship / Business Ownership",
+      "exams": [
+        "JEE Main",
+        "CUET-UG",
+        "CAT"
+      ],
+      "salaries": [],
+      "timeToCareer": "4 to 6 years via technical or management degrees, or direct venture building during undergraduate studies.",
+      "summary": "A tech startup founder builds scalable software products, identifies market gaps in digital infrastructure, secures venture or bootstrap funding, and scales user acquisition.",
+      "interests": [
+        "Technology",
+        "Software Development",
+        "Product Design",
+        "Venture Capital"
+      ],
+      "degrees": [
+        "B.Tech in Computer Science Engineering",
+        "BBA in Entrepreneurship",
+        "B.Sc Computer Science"
+      ],
+      "destination": {
+        "careerId": "business-owner-tech-startup-02",
+        "title": "Tech Startup Founder / SaaS Entrepreneur",
+        "icon": "💻",
+        "category": "entrepreneurship",
+        "categoryLabel": "Entrepreneurship / Business Ownership",
+        "salaries": [],
+        "timeToCareer": "Immediate upon product launch or concurrent with undergraduate studies.",
+        "detail": "Focuses on minimum viable product (MVP) development, software architecture, agile iteration, Go-To-Market strategies, and investor pitching."
+      },
+      "pathways": [
+        {
+          "id": "business-owner-tech-startup-02-btech",
+          "type": "degree",
+          "icon": "⚡",
+          "fit": 5,
+          "title": "Class 11–12 PCM with Computer Science → JEE Main / CUET-UG → B.Tech CSE → Tech Venture Incubation",
+          "summary": "The technical route for founders who wish to build and scale their own core software infrastructure.",
+          "fitReason": "Provides deep technical expertise necessary to architect software products and lead early engineering teams.",
+          "degree": "B.Tech Computer Science Engineering",
+          "topics": "data structures, algorithms, full-stack web development, cloud computing, software engineering",
+          "subjects": "English Core, Physics, Chemistry, Mathematics, Computer Science",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_CS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_CS",
+            "SUB_AI"
+          ],
+          "difficulty": "high",
+          "duration": "4 years undergraduate degree",
+          "totalCost": "Varies by institute (IITs, NITs, private universities)",
+          "examPresets": [
+            "JEE Main"
+          ],
+          "requiresExams": [
+            "JEE Main"
+          ],
+          "exam": "JEE Main",
+          "interestPresets": [
+            "Technology",
+            "Software Development"
+          ],
+          "chain": [
+            "tech-p1-shortlist",
+            "tech-p1-prep",
+            "tech-p1-exam",
+            "tech-p1-degree",
+            "tech-p1-launch"
+          ],
+          "nodes": [
+            {
+              "id": "tech-p1-shortlist",
+              "stage": "shortlist",
+              "title": "Select PCM with Computer Science Stream",
+              "icon": "🧭",
+              "why": "Builds analytical and computational foundations required for engineering entrance examinations.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "tech-p1-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for JEE Main and Advanced",
+              "icon": "📚",
+              "why": "Master advanced physics, chemistry, and mathematics problem-solving.",
+              "time": "2 years",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "tech-p1-exam",
+              "stage": "entrance",
+              "title": "Appear for JEE Main",
+              "icon": "📝",
+              "why": "Qualify for admission into top-tier technology institutes.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main",
+              "examPresets": [
+                "JEE Main"
+              ]
+            },
+            {
+              "id": "tech-p1-degree",
+              "stage": "degree",
+              "title": "Complete B.Tech in Computer Science",
+              "icon": "🎓",
+              "why": "Gain software engineering expertise and collaborate with peer co-founders during college hackathons.",
+              "time": "4 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "tech-p1-launch",
+              "stage": "entry",
+              "title": "Launch Tech Startup / SaaS Venture",
+              "icon": "🚀",
+              "why": "Build MVP, secure incubator backing, and scale software product to market.",
+              "time": "Post graduation or during college",
+              "cost": "Bootstrapped or funded",
+              "resources": []
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "tech-start",
+        "nodes": [
+          {
+            "id": "tech-start",
+            "stage": "start",
+            "title": "Class 9-10 Foundation",
+            "icon": "🚪",
+            "why": "Focus on core mathematics and foundational science concepts.",
+            "time": "2 years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "tech-p1-shortlist",
+            "stage": "shortlist",
+            "title": "Select PCM with Computer Science Stream",
+            "icon": "🧭",
+            "why": "Builds analytical and computational foundations required for engineering entrance examinations.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "tech-p1-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for JEE Main and Advanced",
+            "icon": "📚",
+            "why": "Master advanced physics, chemistry, and mathematics problem-solving.",
+            "time": "2 years",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "tech-p1-exam",
+            "stage": "entrance",
+            "title": "Appear for JEE Main",
+            "icon": "📝",
+            "why": "Qualify for admission into top-tier technology institutes.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main",
+            "examPresets": [
+              "JEE Main"
+            ]
+          },
+          {
+            "id": "tech-p1-degree",
+            "stage": "degree",
+            "title": "Complete B.Tech in Computer Science",
+            "icon": "🎓",
+            "why": "Gain software engineering expertise and collaborate with peer co-founders during college hackathons.",
+            "time": "4 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "tech-p1-launch",
+            "stage": "entry",
+            "title": "Launch Tech Startup / SaaS Venture",
+            "icon": "🚀",
+            "why": "Build MVP, secure incubator backing, and scale software product to market.",
+            "time": "Post graduation or during college",
+            "cost": "Bootstrapped or funded",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "tech-start",
+            "to": "tech-p1-shortlist",
+            "pathway": "business-owner-tech-startup-02-btech"
+          }
+        ]
+      },
+      "chain": [
+        "tech-p1-shortlist",
+        "tech-p1-prep",
+        "tech-p1-exam",
+        "tech-p1-degree",
+        "tech-p1-launch"
+      ]
+    },
+    "microPath": {
+      "business-owner-tech-startup-02": {
+        "subjects": "Physics, Chemistry, Mathematics, Computer Science",
+        "subjectIds": [
+          "SUB_MATH",
+          "SUB_CS"
+        ],
+        "recommendedIds": [
+          "SUB_PHYSICS",
+          "SUB_AI"
+        ],
+        "id": "catalogue:business-owner-tech-startup-02:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "business-owner-tech-startup-02",
+        "careerTitle": "Tech Startup Founder / SaaS Entrepreneur",
+        "careerKey": "tech-startup-founder",
+        "goalKey": "catalogue:business-owner-tech-startup-02",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore product-market fit, software prototyping, and startup ideation frameworks over four weeks.",
+        "shortTermGoals": [
+          {
+            "id": "tech-mp-goal-1",
+            "title": "Design a wireframe and product spec sheet for a simple software solution.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "tech-mp-w1",
+            "week": 1,
+            "goal": "Discover how software startups solve real-world problems",
+            "tasks": [
+              {
+                "id": "tech-mp-w1-t1",
+                "title": "Analyze three successful SaaS applications and identify their target user problems.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w1-t2",
+                "title": "Read a case study on early-stage startup pivoting and product validation.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w1-t3",
+                "title": "List five daily inconveniences you face that could be solved with a software tool.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "tech-mp-w2",
+            "week": 2,
+            "goal": "Explore academic foundations in computer science and engineering",
+            "tasks": [
+              {
+                "id": "tech-mp-w2-t1",
+                "title": "Examine the role of algorithms and data structures in scaling software applications.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w2-t2",
+                "title": "Review CBSE Class 11-12 Computer Science programming fundamentals.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w2-t3",
+                "title": "Understand the difference between frontend user interfaces and backend server logic.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "tech-mp-w3",
+            "week": 3,
+            "goal": "Practical exploration through mock product wireframing",
+            "tasks": [
+              {
+                "id": "tech-mp-w3-t1",
+                "title": "Sketch a low-fidelity wireframe (UI layout) for a productivity mobile app.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w3-t2",
+                "title": "Write a one-page Product Requirements Document (PRD) detailing core features.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w3-t3",
+                "title": "Build a basic landing page mockup using HTML/CSS or a beginner no-code tool.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "tech-mp-w4",
+            "week": 4,
+            "goal": "Reflect on technical paths and plan future educational milestones",
+            "tasks": [
+              {
+                "id": "tech-mp-w4-t1",
+                "title": "Compare B.Tech CSE versus BBA curriculum focus for technology entrepreneurship.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w4-t2",
+                "title": "Evaluate personal interest in coding versus business management and sales.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "tech-mp-w4-t3",
+                "title": "Summarize learnings in a structured startup founder exploration log.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "business-owner-franchise-03": {
+    "pathway": {
+      "careerId": "business-owner-franchise-03",
+      "title": "Franchise Business Owner / Multi-Unit Operator",
+      "family": "Business, Operations & Franchise Management",
+      "specialization": "Quick Service Restaurants (QSR) & Branded Retail Franchising",
+      "category": "entrepreneurship",
+      "categoryLabel": "Entrepreneurship / Business Ownership",
+      "exams": [
+        "CUET-UG",
+        "CAT"
+      ],
+      "salaries": [],
+      "timeToCareer": "3 to 4 years via business administration education combined with corporate franchise training programs.",
+      "summary": "A franchise business owner operates established brand units under license agreements, managing staff training, quality compliance, local store marketing, and unit economics.",
+      "interests": [
+        "Operations",
+        "Hospitality",
+        "Management",
+        "Brand Strategy"
+      ],
+      "degrees": [
+        "BBA in Marketing/Operations",
+        "B.Com in Business Management",
+        "Diploma in Hospitality and Franchise Operations"
+      ],
+      "destination": {
+        "careerId": "business-owner-franchise-03",
+        "title": "Franchise Business Owner / Multi-Unit Operator",
+        "icon": "🍔",
+        "category": "entrepreneurship",
+        "categoryLabel": "Entrepreneurship / Business Ownership",
+        "salaries": [],
+        "timeToCareer": "Immediate upon capital deployment and franchisor agreement approval.",
+        "detail": "Focuses on standardized Standard Operating Procedures (SOPs), staff recruitment, P&L monitoring, and local customer acquisition."
+      },
+      "pathways": [
+        {
+          "id": "business-owner-franchise-03-bba",
+          "type": "degree",
+          "icon": "🏢",
+          "fit": 5,
+          "title": "Class 11–12 Commerce or Humanities with Economics → CUET-UG → BBA → Franchise Operations & Scaling",
+          "summary": "The management-focused route emphasizing operational efficiency, marketing, and human resource management.",
+          "fitReason": "Provides direct training in corporate management, organizational behavior, and marketing strategy required for multi-unit operations.",
+          "degree": "Bachelor of Business Administration (BBA)",
+          "topics": "operations management, marketing management, financial accounting, human resources, business law",
+          "subjects": "English Core, Business Studies, Economics, Accountancy, Applied Mathematics",
+          "subjectIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_APP_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_APP_MATH",
+            "SUB_MARKETING"
+          ],
+          "difficulty": "medium",
+          "duration": "3 years undergraduate degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Operations",
+            "Management"
+          ],
+          "chain": [
+            "franchise-p1-shortlist",
+            "franchise-p1-prep",
+            "franchise-p1-exam",
+            "franchise-p1-degree",
+            "franchise-p1-launch"
+          ],
+          "nodes": [
+            {
+              "id": "franchise-p1-shortlist",
+              "stage": "shortlist",
+              "title": "Select Commerce or Business-Oriented Humanities Stream",
+              "icon": "🧭",
+              "why": "Builds foundation in economics, business communication, and commercial law.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "franchise-p1-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG General Test and Domain Subjects",
+              "icon": "📚",
+              "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+              "time": "1 year",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "franchise-p1-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG",
+              "icon": "📝",
+              "why": "Secure admission into top management institutes offering BBA.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "franchise-p1-degree",
+              "stage": "degree",
+              "title": "Complete Bachelor of Business Administration (BBA)",
+              "icon": "🎓",
+              "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+              "time": "3 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "franchise-p1-launch",
+              "stage": "entry",
+              "title": "Acquire and Operate Branded Franchise Unit",
+              "icon": "🤝",
+              "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+              "time": "Post graduation",
+              "cost": "Capital & franchise fee dependent",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "business-owner-franchise-03-hosp",
+          "type": "degree",
+          "icon": "🏢",
+          "fit": 5,
+          "title": "Class 11–12 Commerce or Humanities with Economics → CUET-UG → BBA (Hospitality/Service Operations) → Franchise Operations & Scaling",
+          "summary": "The management-focused route emphasizing operational efficiency, marketing, and human resource management.",
+          "fitReason": "Provides direct training in corporate management, organizational behavior, and marketing strategy required for multi-unit operations.",
+          "degree": "Bachelor of Business Administration (BBA)",
+          "topics": "operations management, marketing management, financial accounting, human resources, business law",
+          "subjects": "English Core, Business Studies, Economics, Accountancy, Geography",
+          "subjectIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_GEOGRAPHY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_APP_MATH",
+            "SUB_MARKETING"
+          ],
+          "difficulty": "medium",
+          "duration": "3 years undergraduate degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Operations",
+            "Management"
+          ],
+          "chain": [
+            "franchise2-hosp-0",
+            "franchise2-hosp-1",
+            "franchise2-hosp-2",
+            "franchise2-hosp-3",
+            "franchise2-hosp-4"
+          ],
+          "nodes": [
+            {
+              "id": "franchise2-hosp-0",
+              "stage": "shortlist",
+              "title": "Select Commerce or Business-Oriented Humanities Stream",
+              "icon": "🧭",
+              "why": "Builds foundation in economics, business communication, and commercial law.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "franchise2-hosp-1",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG General Test and Domain Subjects",
+              "icon": "📚",
+              "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+              "time": "1 year",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "franchise2-hosp-2",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG",
+              "icon": "📝",
+              "why": "Secure admission into top management institutes offering BBA.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "franchise2-hosp-3",
+              "stage": "degree",
+              "title": "Complete Bachelor of Business Administration (BBA)",
+              "icon": "🎓",
+              "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+              "time": "3 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "franchise2-hosp-4",
+              "stage": "entry",
+              "title": "Acquire and Operate Branded Franchise Unit",
+              "icon": "🤝",
+              "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+              "time": "Post graduation",
+              "cost": "Capital & franchise fee dependent",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "business-owner-franchise-03-tech",
+          "type": "degree",
+          "icon": "🏢",
+          "fit": 5,
+          "title": "Class 11–12 PCM with Computer Science → JEE Main/CUET-UG → B.Tech/BBA (Tech Retail) → Tech Franchise Operations & Scaling",
+          "summary": "The management-focused route emphasizing operational efficiency, marketing, and human resource management.",
+          "fitReason": "Provides direct training in corporate management, organizational behavior, and marketing strategy required for multi-unit operations.",
+          "degree": "Bachelor of Business Administration (BBA)",
+          "topics": "operations management, marketing management, financial accounting, human resources, business law",
+          "subjects": "English Core, Physics, Chemistry, Mathematics, Computer Science",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_CS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ACCOUNTANCY",
+            "SUB_APP_MATH",
+            "SUB_MARKETING"
+          ],
+          "difficulty": "medium",
+          "duration": "3 years undergraduate degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Operations",
+            "Management"
+          ],
+          "chain": [
+            "franchise2-tech-0",
+            "franchise2-tech-1",
+            "franchise2-tech-2",
+            "franchise2-tech-3",
+            "franchise2-tech-4"
+          ],
+          "nodes": [
+            {
+              "id": "franchise2-tech-0",
+              "stage": "shortlist",
+              "title": "Select Commerce or Business-Oriented Humanities Stream",
+              "icon": "🧭",
+              "why": "Builds foundation in economics, business communication, and commercial law.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "franchise2-tech-1",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG General Test and Domain Subjects",
+              "icon": "📚",
+              "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+              "time": "1 year",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "franchise2-tech-2",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG",
+              "icon": "📝",
+              "why": "Secure admission into top management institutes offering BBA.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG"
+              ]
+            },
+            {
+              "id": "franchise2-tech-3",
+              "stage": "degree",
+              "title": "Complete Bachelor of Business Administration (BBA)",
+              "icon": "🎓",
+              "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+              "time": "3 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "franchise2-tech-4",
+              "stage": "entry",
+              "title": "Acquire and Operate Branded Franchise Unit",
+              "icon": "🤝",
+              "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+              "time": "Post graduation",
+              "cost": "Capital & franchise fee dependent",
+              "resources": []
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "franchise-start",
+        "nodes": [
+          {
+            "id": "franchise-start",
+            "stage": "start",
+            "title": "Class 9-10 Foundation",
+            "icon": "🚪",
+            "why": "Build communication and basic quantitative skills.",
+            "time": "2 years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "franchise-p1-shortlist",
+            "stage": "shortlist",
+            "title": "Select Commerce or Business-Oriented Humanities Stream",
+            "icon": "🧭",
+            "why": "Builds foundation in economics, business communication, and commercial law.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "franchise-p1-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG General Test and Domain Subjects",
+            "icon": "📚",
+            "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+            "time": "1 year",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "franchise-p1-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG",
+            "icon": "📝",
+            "why": "Secure admission into top management institutes offering BBA.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "franchise-p1-degree",
+            "stage": "degree",
+            "title": "Complete Bachelor of Business Administration (BBA)",
+            "icon": "🎓",
+            "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+            "time": "3 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise-p1-launch",
+            "stage": "entry",
+            "title": "Acquire and Operate Branded Franchise Unit",
+            "icon": "🤝",
+            "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+            "time": "Post graduation",
+            "cost": "Capital & franchise fee dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise2-hosp-0",
+            "stage": "shortlist",
+            "title": "Select Commerce or Business-Oriented Humanities Stream",
+            "icon": "🧭",
+            "why": "Builds foundation in economics, business communication, and commercial law.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "franchise2-hosp-1",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG General Test and Domain Subjects",
+            "icon": "📚",
+            "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+            "time": "1 year",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "franchise2-hosp-2",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG",
+            "icon": "📝",
+            "why": "Secure admission into top management institutes offering BBA.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "franchise2-hosp-3",
+            "stage": "degree",
+            "title": "Complete Bachelor of Business Administration (BBA)",
+            "icon": "🎓",
+            "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+            "time": "3 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise2-hosp-4",
+            "stage": "entry",
+            "title": "Acquire and Operate Branded Franchise Unit",
+            "icon": "🤝",
+            "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+            "time": "Post graduation",
+            "cost": "Capital & franchise fee dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise2-tech-0",
+            "stage": "shortlist",
+            "title": "Select Commerce or Business-Oriented Humanities Stream",
+            "icon": "🧭",
+            "why": "Builds foundation in economics, business communication, and commercial law.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "franchise2-tech-1",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG General Test and Domain Subjects",
+            "icon": "📚",
+            "why": "Master quantitative aptitude, logical reasoning, and business studies fundamentals.",
+            "time": "1 year",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "franchise2-tech-2",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG",
+            "icon": "📝",
+            "why": "Secure admission into top management institutes offering BBA.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG"
+            ]
+          },
+          {
+            "id": "franchise2-tech-3",
+            "stage": "degree",
+            "title": "Complete Bachelor of Business Administration (BBA)",
+            "icon": "🎓",
+            "why": "Master corporate strategy, supply chain logistics, and franchise legal frameworks.",
+            "time": "3 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "franchise2-tech-4",
+            "stage": "entry",
+            "title": "Acquire and Operate Branded Franchise Unit",
+            "icon": "🤝",
+            "why": "Partner with franchisors, manage local store operations, and scale across multiple locations.",
+            "time": "Post graduation",
+            "cost": "Capital & franchise fee dependent",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "franchise-start",
+            "to": "franchise-p1-shortlist",
+            "pathway": "business-owner-franchise-03-bba"
+          },
+          {
+            "from": "franchise-start",
+            "to": "franchise2-hosp-0",
+            "pathway": "business-owner-franchise-03-hosp"
+          },
+          {
+            "from": "franchise-start",
+            "to": "franchise2-tech-0",
+            "pathway": "business-owner-franchise-03-tech"
+          }
+        ]
+      },
+      "chain": [
+        "franchise-p1-shortlist",
+        "franchise-p1-prep",
+        "franchise-p1-exam",
+        "franchise-p1-degree",
+        "franchise-p1-launch"
+      ]
+    },
+    "microPath": {
+      "business-owner-franchise-03": {
+        "subjects": "Business Studies, Economics, Accountancy, Applied Mathematics",
+        "subjectIds": [
+          "SUB_BUSINESS_STUDIES",
+          "SUB_ECONOMICS"
+        ],
+        "recommendedIds": [
+          "SUB_ACCOUNTANCY",
+          "SUB_MARKETING"
+        ],
+        "id": "catalogue:business-owner-franchise-03:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "business-owner-franchise-03",
+        "careerTitle": "Franchise Business Owner / Multi-Unit Operator",
+        "careerKey": "franchise-business-owner",
+        "goalKey": "catalogue:business-owner-franchise-03",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore franchise business models, Standard Operating Procedures (SOPs), and unit economics over four weeks.",
+        "shortTermGoals": [
+          {
+            "id": "franchise-mp-goal-1",
+            "title": "Evaluate a popular franchise disclosure document and calculate setup payback periods.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "franchise-mp-w1",
+            "week": 1,
+            "goal": "Discover how franchise networks operate across local markets",
+            "tasks": [
+              {
+                "id": "franchise-mp-w1-t1",
+                "title": "Identify three prominent franchise brands in food, education, or fitness sectors.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w1-t2",
+                "title": "Research the difference between independent business ownership and franchising.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w1-t3",
+                "title": "List the benefits of established brand recognition versus starting from scratch.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "franchise-mp-w2",
+            "week": 2,
+            "goal": "Explore academic foundations in business administration and operations",
+            "tasks": [
+              {
+                "id": "franchise-mp-w2-t1",
+                "title": "Review CBSE Business Studies concepts on internal trade and commercial partnerships.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w2-t2",
+                "title": "Understand royalty fees, initial franchise fees, and profit-sharing agreements.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w2-t3",
+                "title": "Examine the importance of rigid Standard Operating Procedures (SOPs) in service quality.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "franchise-mp-w3",
+            "week": 3,
+            "goal": "Practical exploration through unit economics calculation",
+            "tasks": [
+              {
+                "id": "franchise-mp-w3-t1",
+                "title": "Draft a mock P&L statement for a quick-service restaurant franchise unit.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w3-t2",
+                "title": "Calculate break-even point in monthly customer transactions for a given capital investment.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w3-t3",
+                "title": "Map out staff roles (store manager, cashier, service crew) needed for daily operations.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "franchise-mp-w4",
+            "week": 4,
+            "goal": "Reflect on management educational routes and plan future steps",
+            "tasks": [
+              {
+                "id": "franchise-mp-w4-t1",
+                "title": "Compare BBA programs focusing on retail and franchise management.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w4-t2",
+                "title": "Evaluate leadership and operational management skills needed for multi-unit ownership.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "franchise-mp-w4-t3",
+                "title": "Synthesize findings into a franchise business exploration summary report.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "business-owner-manufacturing-04": {
+    "pathway": {
+      "careerId": "business-owner-manufacturing-04",
+      "title": "Manufacturing SME Owner / Industrial Producer",
+      "family": "Business, Industrial Production & Supply Chain",
+      "specialization": "Small & Medium Enterprise (SME) Manufacturing & Heavy Fabrication",
+      "category": "entrepreneurship",
+      "categoryLabel": "Entrepreneurship / Business Ownership",
+      "exams": [
+        "JEE Main",
+        "CUET-UG"
+      ],
+      "salaries": [],
+      "timeToCareer": "4 to 5 years via engineering education or direct industrial apprenticeship under family enterprise.",
+      "summary": "A manufacturing SME owner manages raw material procurement, factory floor operations, industrial machinery maintenance, quality assurance, and B2B supply chains.",
+      "interests": [
+        "Manufacturing",
+        "Engineering",
+        "Supply Chain",
+        "Operations"
+      ],
+      "degrees": [
+        "B.E. / B.Tech in Mechanical or Industrial Engineering",
+        "B.Com / BBA in Operations Management"
+      ],
+      "destination": {
+        "careerId": "business-owner-manufacturing-04",
+        "title": "Manufacturing SME Owner / Industrial Producer",
+        "icon": "🏭",
+        "category": "entrepreneurship",
+        "categoryLabel": "Entrepreneurship / Business Ownership",
+        "salaries": [],
+        "timeToCareer": "Immediate upon plant setup or graduation.",
+        "detail": "Focuses on plant safety compliance, production efficiency, machine capacity utilization, industrial labor management, and B2B client contracting."
+      },
+      "pathways": [
+        {
+          "id": "business-owner-manufacturing-04-mech",
+          "type": "degree",
+          "icon": "⚙️",
+          "fit": 5,
+          "title": "Class 11–12 PCM with Engineering Graphics → JEE Main → B.Tech Mechanical Engineering → Industrial SME Ownership",
+          "summary": "The technical manufacturing route providing deep understanding of mechanical systems, materials science, and production lines.",
+          "fitReason": "Equips founders with technical know-how to evaluate industrial machinery, optimize shop floor output, and ensure product quality.",
+          "degree": "B.Tech Mechanical Engineering",
+          "topics": "machine design, thermodynamics, manufacturing processes, industrial engineering, supply chain",
+          "subjects": "English Core, Physics, Chemistry, Mathematics, Engineering Graphics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_ENG_GRAPHICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_ENG_GRAPHICS",
+            "SUB_ELECTRICAL_TECH"
+          ],
+          "difficulty": "high",
+          "duration": "4 years undergraduate degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "JEE Main"
+          ],
+          "requiresExams": [
+            "JEE Main"
+          ],
+          "exam": "JEE Main",
+          "interestPresets": [
+            "Manufacturing",
+            "Engineering"
+          ],
+          "chain": [
+            "mfg-p1-shortlist",
+            "mfg-p1-prep",
+            "mfg-p1-exam",
+            "mfg-p1-degree",
+            "mfg-p1-launch"
+          ],
+          "nodes": [
+            {
+              "id": "mfg-p1-shortlist",
+              "stage": "shortlist",
+              "title": "Select PCM with Engineering Graphics Stream",
+              "icon": "🧭",
+              "why": "Builds spatial reasoning and technical drawing skills required for mechanical manufacturing.",
+              "time": "2 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mfg-p1-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for JEE Main and Engineering Entrances",
+              "icon": "📚",
+              "why": "Master core physics and mathematics for engineering college admissions.",
+              "time": "2 years",
+              "cost": "Variable",
+              "resources": []
+            },
+            {
+              "id": "mfg-p1-exam",
+              "stage": "entrance",
+              "title": "Appear for JEE Main",
+              "icon": "📝",
+              "why": "Qualify for admission into mechanical and industrial engineering programs.",
+              "time": "Class 12 exam season",
+              "cost": "NTA fee",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main",
+              "examPresets": [
+                "JEE Main"
+              ]
+            },
+            {
+              "id": "mfg-p1-degree",
+              "stage": "degree",
+              "title": "Complete B.Tech in Mechanical Engineering",
+              "icon": "🎓",
+              "why": "Gain comprehensive knowledge of factory automation, material testing, and thermal systems.",
+              "time": "4 years",
+              "cost": "Tuition dependent",
+              "resources": []
+            },
+            {
+              "id": "mfg-p1-launch",
+              "stage": "entry",
+              "title": "Establish or Take Over Manufacturing SME Plant",
+              "icon": "🛠️",
+              "why": "Deploy industrial machinery, manage shop floor labor, and fulfill B2B supply contracts.",
+              "time": "Post graduation",
+              "cost": "Capital intensive",
+              "resources": []
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "mfg-start",
+        "nodes": [
+          {
+            "id": "mfg-start",
+            "stage": "start",
+            "title": "Class 9-10 Foundation",
+            "icon": "🚪",
+            "why": "Establish scientific and mathematical foundations.",
+            "time": "2 years",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mfg-p1-shortlist",
+            "stage": "shortlist",
+            "title": "Select PCM with Engineering Graphics Stream",
+            "icon": "🧭",
+            "why": "Builds spatial reasoning and technical drawing skills required for mechanical manufacturing.",
+            "time": "2 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mfg-p1-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for JEE Main and Engineering Entrances",
+            "icon": "📚",
+            "why": "Master core physics and mathematics for engineering college admissions.",
+            "time": "2 years",
+            "cost": "Variable",
+            "resources": []
+          },
+          {
+            "id": "mfg-p1-exam",
+            "stage": "entrance",
+            "title": "Appear for JEE Main",
+            "icon": "📝",
+            "why": "Qualify for admission into mechanical and industrial engineering programs.",
+            "time": "Class 12 exam season",
+            "cost": "NTA fee",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main",
+            "examPresets": [
+              "JEE Main"
+            ]
+          },
+          {
+            "id": "mfg-p1-degree",
+            "stage": "degree",
+            "title": "Complete B.Tech in Mechanical Engineering",
+            "icon": "🎓",
+            "why": "Gain comprehensive knowledge of factory automation, material testing, and thermal systems.",
+            "time": "4 years",
+            "cost": "Tuition dependent",
+            "resources": []
+          },
+          {
+            "id": "mfg-p1-launch",
+            "stage": "entry",
+            "title": "Establish or Take Over Manufacturing SME Plant",
+            "icon": "🛠️",
+            "why": "Deploy industrial machinery, manage shop floor labor, and fulfill B2B supply contracts.",
+            "time": "Post graduation",
+            "cost": "Capital intensive",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "mfg-start",
+            "to": "mfg-p1-shortlist",
+            "pathway": "business-owner-manufacturing-04-mech"
+          }
+        ]
+      },
+      "chain": [
+        "mfg-p1-shortlist",
+        "mfg-p1-prep",
+        "mfg-p1-exam",
+        "mfg-p1-degree",
+        "mfg-p1-launch"
+      ]
+    },
+    "microPath": {
+      "business-owner-manufacturing-04": {
+        "subjects": "Physics, Chemistry, Mathematics, Engineering Graphics",
+        "subjectIds": [
+          "SUB_PHYSICS",
+          "SUB_MATH"
+        ],
+        "recommendedIds": [
+          "SUB_ENG_GRAPHICS",
+          "SUB_CHEMISTRY"
+        ],
+        "id": "catalogue:business-owner-manufacturing-04:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "business-owner-manufacturing-04",
+        "careerTitle": "Manufacturing SME Owner / Industrial Producer",
+        "careerKey": "manufacturing-sme-owner",
+        "goalKey": "catalogue:business-owner-manufacturing-04",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore industrial production processes, supply chain logistics, and plant operations over four weeks.",
+        "shortTermGoals": [
+          {
+            "id": "mfg-mp-goal-1",
+            "title": "Draft a factory floor layout and production workflow for a consumer good.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "mfg-mp-w1",
+            "week": 1,
+            "goal": "Discover how manufacturing plants convert raw materials into finished goods",
+            "tasks": [
+              {
+                "id": "mfg-mp-w1-t1",
+                "title": "Research the production lifecycle of a common manufactured item (e.g., bicycle or steel chair).",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w1-t2",
+                "title": "Identify the difference between discrete manufacturing and continuous process manufacturing.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w1-t3",
+                "title": "List three key challenges in raw material sourcing and supply chain logistics.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mfg-mp-w2",
+            "week": 2,
+            "goal": "Explore academic foundations in physics, mechanics, and engineering graphics",
+            "tasks": [
+              {
+                "id": "mfg-mp-w2-t1",
+                "title": "Review CBSE Physics concepts related to forces, friction, and machine efficiency.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w2-t2",
+                "title": "Understand the role of technical drawings and schematics in industrial production.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w2-t3",
+                "title": "Examine safety protocols and quality control standards in factory environments.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mfg-mp-w3",
+            "week": 3,
+            "goal": "Practical exploration through mock production workflow planning",
+            "tasks": [
+              {
+                "id": "mfg-mp-w3-t1",
+                "title": "Sketch a step-by-step assembly line layout for a small metal fabrication workshop.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w3-t2",
+                "title": "Calculate production output per hour based on hypothetical machine cycle times.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w3-t3",
+                "title": "Estimate equipment depreciation and maintenance costs in a basic operational budget.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mfg-mp-w4",
+            "week": 4,
+            "goal": "Reflect on engineering educational routes and future industrial planning",
+            "tasks": [
+              {
+                "id": "mfg-mp-w4-t1",
+                "title": "Compare B.Tech Mechanical versus Industrial Engineering curriculum focus.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w4-t2",
+                "title": "Evaluate personal interest in technical plant design versus commercial operations.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mfg-mp-w4-t3",
+                "title": "Summarize findings in an industrial manufacturing career exploration report.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

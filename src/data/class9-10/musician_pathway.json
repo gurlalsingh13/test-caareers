@@ -1,0 +1,3300 @@
+{
+  "mus-career-0-0-0": {
+    "pathway": {
+      "careerId": "mus-career-0-0-0",
+      "title": "Indian Classical Musician",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Hindustani & Carnatic Vocal / Instrumental Performance",
+      "category": "merit",
+      "categoryLabel": "Audition / Guru-Shishya / Merit Based",
+      "exams": [
+        "School/board Music practicals",
+        "University BA/B.Mus entrance tests",
+        "Prayag Sangeet Samiti / Pracheen Kala Kendra examinations",
+        "Gharana / guru-shishya audition"
+      ],
+      "salaries": [],
+      "timeToCareer": "Skill is lifelong; formal BA (Music) takes about 3 years after Class 12, MA about 2 more; professional recognition comes from sustained practice (riyaz), stage performance and gharana lineage/training",
+      "summary": "An Indian classical musician performs raga-based Hindustani or raga/tala-based Carnatic music, trained through the gharana/guru-shishya tradition plus formal degrees. Multiple routes lead here: lifelong gharana training, BA/MA Music, or B.Mus through institutions such as Prayag Sangeet Samiti and universities.",
+      "interests": [
+        "Artist / Creator",
+        "Performer",
+        "Teacher"
+      ],
+      "degrees": [
+        "BA Music (Hindustani / Carnatic)",
+        "MA Music",
+        "B.Mus / Sangeet Visharad",
+        "Diplomas (Prayag Sangeet Samiti, Pracheen Kala Kendra)",
+        "PhD (Musicology)"
+      ],
+      "destination": {
+        "careerId": "mus-career-0-0-0",
+        "title": "Indian Classical Musician",
+        "icon": "🎻",
+        "category": "merit",
+        "categoryLabel": "Audition / Guru-Shishya / Merit Based",
+        "salaries": [],
+        "timeToCareer": "Lifelong skill; formal degree about 3 years after Class 12",
+        "detail": "A classical musician performs and teaches raga-based music. Specialisations include Hindustani vocal, Carnatic vocal, and instrumental (sitar, tabla, violin)."
+      },
+      "pathways": [
+        {
+          "id": "mus-career-0-0-0-gharana",
+          "type": "degree",
+          "icon": "🎼",
+          "fit": 5,
+          "title": "Class 11–12 Music + lifelong gharana/guru-shishya training → sustained riyaz → stage performance & teaching → Indian Classical Musician",
+          "summary": "The traditional route: continuous one-on-one training under a guru within a gharana lineage, alongside Class 11–12 Music. Recognition comes from performance practice and lineage rather than a degree.",
+          "fitReason": "The classical tradition is practice- and lineage-driven; a formal degree is not required to perform or teach, though it adds credibility.",
+          "degree": "No degree required; gharana/guru-shishya training",
+          "topics": "raga, tala, swar, laya, composition, improvisation (aalaap, taan, bol), repertoire, stage performance",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_HISTORY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_FINE_ARTS"
+          ],
+          "difficulty": "high",
+          "duration": "Lifelong; continuous practice",
+          "totalCost": "Varies by guru and gharana",
+          "examPresets": [
+            "Gharana / guru-shishya audition"
+          ],
+          "requiresExams": [],
+          "exam": "Gharana / guru-shishya audition",
+          "interestPresets": [
+            "Artist / Creator",
+            "Performer",
+            "Teacher"
+          ],
+          "chain": [
+            "mus-career-0-0-0-gharana-shortlist",
+            "mus-career-0-0-0-gharana-training",
+            "mus-career-0-0-0-gharana-practice",
+            "mus-career-0-0-0-gharana-performance",
+            "mus-career-0-0-0-gharana-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-0-gharana-shortlist",
+              "stage": "shortlist",
+              "title": "Identify a gharana/tradition and a guru",
+              "why": "Choose Hindustani or Carnatic tradition and a recognised gharana or teacher; lineage and teaching style shape the repertoire and technique.",
+              "icon": "🧭",
+              "time": "Ongoing",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-gharana-training",
+              "stage": "degree",
+              "title": "Receive sustained gharana/guru-shishya training",
+              "why": "Learn ragas, talas, swar and repertoire through continuous one-on-one training, ideally alongside Class 11–12 Music.",
+              "icon": "🎼",
+              "time": "Years, lifelong",
+              "cost": "Varies by guru",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-gharana-practice",
+              "stage": "project",
+              "title": "Practise daily riyaz and build a repertoire",
+              "why": "Daily practice of swar, vocal/instrumental technique, and learning a growing body of compositions and improvisations.",
+              "icon": "🛠️",
+              "time": "Daily, lifelong",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-gharana-performance",
+              "stage": "experience",
+              "title": "Perform in concerts, sabhas and stage recitals",
+              "why": "Public performance builds recognition and stage craft; many classical musicians also teach students.",
+              "icon": "🎤",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-gharana-entry",
+              "stage": "entry",
+              "title": "Work as a performing and teaching classical musician",
+              "why": "Perform at sabhas, festivals and recitals, and teach within the tradition; recognition grows with reputation and lineage.",
+              "icon": "🎻",
+              "time": "After sustained practice",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "mus-career-0-0-0-ba",
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 4,
+          "title": "Class 11–12 Music → BA Music (Hindustani/Carnatic) → MA Music → Indian Classical Musician / Musicologist",
+          "summary": "A formal academic route through a university BA and MA in Music, combining theory, history, composition and performance.",
+          "fitReason": "The degree adds formal theory, musicology and teaching credentials; entry requires the institution's own admission process.",
+          "degree": "BA Music → MA Music",
+          "topics": "raga theory, tala, music history and aesthetics, composition, performance, musicology",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_HISTORY",
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FINE_ARTS",
+            "SUB_SOCIOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "About 3 years after Class 12 (BA), plus 2 years (MA)",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "University BA/B.Mus entrance tests"
+          ],
+          "requiresExams": [
+            "University BA/B.Mus entrance tests"
+          ],
+          "exam": "University BA/B.Mus entrance tests",
+          "interestPresets": [
+            "Artist / Creator",
+            "Performer",
+            "Teacher"
+          ],
+          "chain": [
+            "mus-career-0-0-0-ba-shortlist",
+            "mus-career-0-0-0-ba-prep",
+            "mus-career-0-0-0-ba-exam",
+            "mus-career-0-0-0-ba-degree",
+            "mus-career-0-0-0-ba-postgrad",
+            "mus-career-0-0-0-ba-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-0-ba-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist universities and institutions offering BA Music",
+              "why": "Compare universities, Prayag Sangeet Samiti, Pracheen Kala Kendra and music departments; each has its own admission test and syllabus.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-ba-prep",
+              "stage": "exam-prep",
+              "title": "Prepare theory and performance for the BA Music entrance",
+              "why": "Brush up raga/tala theory, music history and a prepared performance piece required by the institution.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-ba-exam",
+              "stage": "entrance",
+              "title": "Appear for the university's BA Music entrance",
+              "why": "Admission combines written theory and a practical performance audition; processes vary by institution.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "University BA/B.Mus entrance tests",
+              "examPresets": [
+                "University BA/B.Mus entrance tests"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-0-ba-degree",
+              "stage": "degree",
+              "title": "Complete BA Music (Hindustani/Carnatic)",
+              "why": "Study raga theory, tala, music history and aesthetics, composition and performance under faculty.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-ba-postgrad",
+              "stage": "degree",
+              "title": "Complete MA Music or a musicology specialisation (optional)",
+              "why": "Deepens theory, research and teaching credentials and supports musicology or academic paths.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-ba-entry",
+              "stage": "entry",
+              "title": "Work as a classical musician, teacher or musicologist",
+              "why": "Perform, teach in institutions or gurukuls, or pursue musicology and research.",
+              "icon": "🎻",
+              "time": "After degree",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "mus-career-0-0-0-bmus",
+          "type": "alternate",
+          "icon": "🏛️",
+          "fit": 3,
+          "title": "Class 11–12 Music → B.Mus / Sangeet Visharad (Prayag Sangeet Samiti etc.) → Indian Classical Musician",
+          "summary": "An alternative route through dedicated music institutions awarding B.Mus or Sangeet Visharad diplomas, often combined with public examinations.",
+          "fitReason": "A recognised diploma route that focuses heavily on performance and practical repertoire; admission is institution-specific.",
+          "degree": "B.Mus / Sangeet Visharad",
+          "topics": "practical performance, raga and tala, theory, graded examination syllabus",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_HISTORY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_FINE_ARTS"
+          ],
+          "difficulty": "moderate",
+          "duration": "Typically 2–3 years for the diploma (verify)",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "Prayag Sangeet Samiti examinations"
+          ],
+          "requiresExams": [
+            "Prayag Sangeet Samiti examinations"
+          ],
+          "exam": "Prayag Sangeet Samiti / Pracheen Kala Kendra examinations",
+          "interestPresets": [
+            "Artist / Creator",
+            "Performer",
+            "Teacher"
+          ],
+          "chain": [
+            "mus-career-0-0-0-bmus-shortlist",
+            "mus-career-0-0-0-bmus-exam",
+            "mus-career-0-0-0-bmus-training",
+            "mus-career-0-0-0-bmus-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-0-bmus-shortlist",
+              "stage": "shortlist",
+              "title": "Compare music institutions awarding B.Mus / Sangeet Visharad",
+              "why": "Each institution has its own syllabus, examination levels and admission process; verify recognition and teaching quality.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-bmus-exam",
+              "stage": "entrance",
+              "title": "Pass the institution's entrance / graded examination",
+              "why": "Admission and progression are based on graded practical and theory examinations.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Prayag Sangeet Samiti / Pracheen Kala Kendra examinations",
+              "examPresets": [
+                "Prayag Sangeet Samiti examinations"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-0-bmus-training",
+              "stage": "degree",
+              "title": "Complete B.Mus / Sangeet Visharad training",
+              "why": "Undertake structured practical and theory training in ragas, talas and repertoire.",
+              "icon": "🎓",
+              "time": "Typically 2–3 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-0-bmus-entry",
+              "stage": "entry",
+              "title": "Work as a classical musician or teacher",
+              "why": "Perform and teach on the strength of the diploma and practical repertoire.",
+              "icon": "🎻",
+              "time": "After diploma",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "mus-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "mus-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Mathematics supports tala/rhythm counting. Music, where offered as a Class X skill subject, is the key foundation. Confirm the school's permitted skill list.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed. Review musical interest before Class XI choice.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination including Music",
+            "why": "Music (Hindustani 031 / Carnatic 032) is a real CBSE subject but is outside the 47-subject inventory; verify the school offers it. History, Fine Arts and Psychology support theory and teaching. English Core is the fixed first language.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build Music practical and theory alongside supporting electives.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; board marks alone do not replace entrance auditions where these are required.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-gharana-shortlist",
+            "stage": "shortlist",
+            "title": "Identify a gharana/tradition and a guru",
+            "why": "Choose Hindustani or Carnatic tradition and a recognised gharana or teacher; lineage and teaching style shape the repertoire and technique.",
+            "icon": "🧭",
+            "time": "Ongoing",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-gharana-training",
+            "stage": "degree",
+            "title": "Receive sustained gharana/guru-shishya training",
+            "why": "Learn ragas, talas, swar and repertoire through continuous one-on-one training, ideally alongside Class 11–12 Music.",
+            "icon": "🎼",
+            "time": "Years, lifelong",
+            "cost": "Varies by guru",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-gharana-practice",
+            "stage": "project",
+            "title": "Practise daily riyaz and build a repertoire",
+            "why": "Daily practice of swar, vocal/instrumental technique, and learning a growing body of compositions and improvisations.",
+            "icon": "🛠️",
+            "time": "Daily, lifelong",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-gharana-performance",
+            "stage": "experience",
+            "title": "Perform in concerts, sabhas and stage recitals",
+            "why": "Public performance builds recognition and stage craft; many classical musicians also teach students.",
+            "icon": "🎤",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-gharana-entry",
+            "stage": "entry",
+            "title": "Work as a performing and teaching classical musician",
+            "why": "Perform at sabhas, festivals and recitals, and teach within the tradition; recognition grows with reputation and lineage.",
+            "icon": "🎻",
+            "time": "After sustained practice",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "mus-career-0-0-0-ba-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist universities and institutions offering BA Music",
+            "why": "Compare universities, Prayag Sangeet Samiti, Pracheen Kala Kendra and music departments; each has its own admission test and syllabus.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-ba-prep",
+            "stage": "exam-prep",
+            "title": "Prepare theory and performance for the BA Music entrance",
+            "why": "Brush up raga/tala theory, music history and a prepared performance piece required by the institution.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-ba-exam",
+            "stage": "entrance",
+            "title": "Appear for the university's BA Music entrance",
+            "why": "Admission combines written theory and a practical performance audition; processes vary by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "University BA/B.Mus entrance tests",
+            "examPresets": [
+              "University BA/B.Mus entrance tests"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-0-ba-degree",
+            "stage": "degree",
+            "title": "Complete BA Music (Hindustani/Carnatic)",
+            "why": "Study raga theory, tala, music history and aesthetics, composition and performance under faculty.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-ba-postgrad",
+            "stage": "degree",
+            "title": "Complete MA Music or a musicology specialisation (optional)",
+            "why": "Deepens theory, research and teaching credentials and supports musicology or academic paths.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-ba-entry",
+            "stage": "entry",
+            "title": "Work as a classical musician, teacher or musicologist",
+            "why": "Perform, teach in institutions or gurukuls, or pursue musicology and research.",
+            "icon": "🎻",
+            "time": "After degree",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "mus-career-0-0-0-bmus-shortlist",
+            "stage": "shortlist",
+            "title": "Compare music institutions awarding B.Mus / Sangeet Visharad",
+            "why": "Each institution has its own syllabus, examination levels and admission process; verify recognition and teaching quality.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-bmus-exam",
+            "stage": "entrance",
+            "title": "Pass the institution's entrance / graded examination",
+            "why": "Admission and progression are based on graded practical and theory examinations.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Prayag Sangeet Samiti / Pracheen Kala Kendra examinations",
+            "examPresets": [
+              "Prayag Sangeet Samiti examinations"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-0-bmus-training",
+            "stage": "degree",
+            "title": "Complete B.Mus / Sangeet Visharad training",
+            "why": "Undertake structured practical and theory training in ragas, talas and repertoire.",
+            "icon": "🎓",
+            "time": "Typically 2–3 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-0-bmus-entry",
+            "stage": "entry",
+            "title": "Work as a classical musician or teacher",
+            "why": "Perform and teach on the strength of the diploma and practical repertoire.",
+            "icon": "🎻",
+            "time": "After diploma",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "mus-career-0-0-0-start",
+            "to": "mus-career-0-0-0-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-0-class9-foundation",
+            "to": "mus-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-0-class10-boards",
+            "to": "mus-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-0-subject-choice",
+            "to": "mus-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-0-class11",
+            "to": "mus-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-0-class12",
+            "to": "mus-career-0-0-0-gharana-shortlist",
+            "pathway": "mus-career-0-0-0-gharana"
+          },
+          {
+            "from": "mus-career-0-0-0-gharana-shortlist",
+            "to": "mus-career-0-0-0-gharana-training",
+            "pathway": "mus-career-0-0-0-gharana"
+          },
+          {
+            "from": "mus-career-0-0-0-gharana-training",
+            "to": "mus-career-0-0-0-gharana-practice",
+            "pathway": "mus-career-0-0-0-gharana"
+          },
+          {
+            "from": "mus-career-0-0-0-gharana-practice",
+            "to": "mus-career-0-0-0-gharana-performance",
+            "pathway": "mus-career-0-0-0-gharana"
+          },
+          {
+            "from": "mus-career-0-0-0-gharana-performance",
+            "to": "mus-career-0-0-0-gharana-entry",
+            "pathway": "mus-career-0-0-0-gharana"
+          },
+          {
+            "from": "mus-career-0-0-0-class12",
+            "to": "mus-career-0-0-0-ba-shortlist",
+            "pathway": "mus-career-0-0-0-ba"
+          },
+          {
+            "from": "mus-career-0-0-0-ba-shortlist",
+            "to": "mus-career-0-0-0-ba-prep",
+            "pathway": "mus-career-0-0-0-ba"
+          },
+          {
+            "from": "mus-career-0-0-0-ba-prep",
+            "to": "mus-career-0-0-0-ba-exam",
+            "pathway": "mus-career-0-0-0-ba"
+          },
+          {
+            "from": "mus-career-0-0-0-ba-exam",
+            "to": "mus-career-0-0-0-ba-degree",
+            "pathway": "mus-career-0-0-0-ba"
+          },
+          {
+            "from": "mus-career-0-0-0-ba-degree",
+            "to": "mus-career-0-0-0-ba-postgrad",
+            "pathway": "mus-career-0-0-0-ba"
+          },
+          {
+            "from": "mus-career-0-0-0-ba-postgrad",
+            "to": "mus-career-0-0-0-ba-entry",
+            "pathway": "mus-career-0-0-0-ba"
+          },
+          {
+            "from": "mus-career-0-0-0-class12",
+            "to": "mus-career-0-0-0-bmus-shortlist",
+            "pathway": "mus-career-0-0-0-bmus"
+          },
+          {
+            "from": "mus-career-0-0-0-bmus-shortlist",
+            "to": "mus-career-0-0-0-bmus-exam",
+            "pathway": "mus-career-0-0-0-bmus"
+          },
+          {
+            "from": "mus-career-0-0-0-bmus-exam",
+            "to": "mus-career-0-0-0-bmus-training",
+            "pathway": "mus-career-0-0-0-bmus"
+          },
+          {
+            "from": "mus-career-0-0-0-bmus-training",
+            "to": "mus-career-0-0-0-bmus-entry",
+            "pathway": "mus-career-0-0-0-bmus"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "mus-career-0-0-0": {
+        "subjects": "Music (external subject), English, History, Fine Arts, Psychology",
+        "subjectIds": [
+          "SUB_HISTORY",
+          "SUB_PSYCHOLOGY"
+        ],
+        "recommendedIds": [
+          "SUB_FINE_ARTS",
+          "SUB_SOCIOLOGY"
+        ],
+        "id": "catalogue:mus-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "mus-career-0-0-0",
+        "careerTitle": "Indian Classical Musician",
+        "careerKey": "indian-classical-musician",
+        "goalKey": "catalogue:mus-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore raga-based classical music, listen to and compare Hindustani and Carnatic traditions, practise basic swar daily, and finish the four weeks with a clearer view of the gharana and degree routes to classical music.",
+        "shortTermGoals": [
+          {
+            "id": "mus-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a classical-music exploration portfolio with a raga listening log, a daily practice record and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "mus-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what classical musicians do",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-0-mp-w1-t1",
+                "title": "Listen to three ragas (for example Yaman, Bhairavi, Malkauns) and note the mood and time of day associated with each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-0-mp-w1-t2",
+                "title": "Read a beginner guide to the differences between Hindustani and Carnatic music and write one sentence on each.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-0-mp-w1-t3",
+                "title": "Watch a gharana-style masterclass video and note three techniques the musician demonstrates.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-0-mp-w2-t1",
+                "title": "Map Class 9–10 Music and Mathematics (tala and rhythm counting) to classical practice with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-0-mp-w2-t2",
+                "title": "Compare Music, History, Fine Arts and Psychology for Class 11–12 in a short table, noting which supports theory and teaching.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-0-mp-w2-t3",
+                "title": "Practise 15 minutes of swar or solfege daily for a week and record each session.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try practical musical activities",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-0-mp-w3-t1",
+                "title": "Learn one small aalaap or a simple composition and practise it until memorised.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-0-mp-w3-t2",
+                "title": "Record yourself singing or playing and note one strength and one flaw, then re-record to improve.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-0-mp-w3-t3",
+                "title": "Attend (in person or online) one classical concert or recital and write a short review of the performance.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-0-mp-w4-t1",
+                "title": "Make a table comparing the gharana/guru-shishya route, BA Music and B.Mus/Sangeet Visharad routes, noting duration and admission.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-0-mp-w4-t2",
+                "title": "Research one institution (for example Prayag Sangeet Samiti) and write down its current admission process.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-0-mp-w4-t3",
+                "title": "Discuss your interest and Class 11 options with a music teacher or guru and list questions to verify with your school.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "mus-career-0-0-1": {
+    "pathway": {
+      "careerId": "mus-career-0-0-1",
+      "title": "Playback Singer / Performing Vocalist",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Film Playback & Live Performance Vocals",
+      "category": "merit",
+      "categoryLabel": "Audition / Demo-Reel Based",
+      "exams": [
+        "Studio audition",
+        "Demo-reel submission",
+        "Reality-show auditions",
+        "Optional BA Music or music-production diploma admissions"
+      ],
+      "salaries": [],
+      "timeToCareer": "No fixed degree route; entry is audition-driven. A BA Music or diploma in music production adds credibility (about 1–3 years). Industry break depends on demo quality, networking and luck.",
+      "summary": "A playback singer records vocals for films, TV, albums and ads, and performs live. The route is portfolio/audition-driven, not degree-gated; formal music training (BA Music, vocal coaching) and production skills strengthen the profile.",
+      "interests": [
+        "Performer",
+        "Artist / Creator",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA Music",
+        "Diploma in Vocal Performance / Music Production",
+        "Vocal-coaching certificates",
+        "Optional B.Mus"
+      ],
+      "destination": {
+        "careerId": "mus-career-0-0-1",
+        "title": "Playback Singer / Performing Vocalist",
+        "icon": "🎤",
+        "category": "merit",
+        "categoryLabel": "Audition / Demo-Reel Based",
+        "salaries": [],
+        "timeToCareer": "Audition-driven; no fixed route",
+        "detail": "A playback singer records vocals for film, TV and ads and performs live. Entry is via studio auditions and demo reels; formal music training and production skills strengthen the profile."
+      },
+      "pathways": [
+        {
+          "id": "mus-career-0-0-1-audition",
+          "type": "degree",
+          "icon": "🎤",
+          "fit": 5,
+          "title": "Class 11–12 Music + vocal coaching → demo reel → studio auditions → Playback Singer / Performing Vocalist",
+          "summary": "The primary route: build vocal skill through Music and coaching, produce a demo reel, audition for studios and music directors, and break into playback and live work.",
+          "fitReason": "Playback entry is driven by voice, demo quality, networking and auditions; a formal degree is not required.",
+          "degree": "No degree required; vocal training and demo reel",
+          "topics": "vocal technique, breath control, pitch, diction, genre versatility, studio recording, stage performance",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "high",
+          "duration": "Skills built over years; entry is audition-driven",
+          "totalCost": "Varies by coaching and studio time",
+          "examPresets": [
+            "Studio audition"
+          ],
+          "requiresExams": [],
+          "exam": "Studio audition",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-1-audition-shortlist",
+            "mus-career-0-0-1-audition-training",
+            "mus-career-0-0-1-audition-reel",
+            "mus-career-0-0-1-audition-audition",
+            "mus-career-0-0-1-audition-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-1-audition-shortlist",
+              "stage": "shortlist",
+              "title": "Identify your vocal genre and target market",
+              "why": "Choose the genres and settings (film playback, albums, ads, live) you will pursue, which shapes training and demo content.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-audition-training",
+              "stage": "degree",
+              "title": "Receive vocal coaching and practice consistently",
+              "why": "Develop technique, pitch, breath control and versatile genre ability through coaching alongside Class 11–12 Music.",
+              "icon": "🎼",
+              "time": "Years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-audition-reel",
+              "stage": "project",
+              "title": "Produce a professional demo reel",
+              "why": "Record 2–4 songs showing range and style in a studio or with a DAW; the reel is your primary calling card.",
+              "icon": "🛠️",
+              "time": "Weeks to months",
+              "cost": "Studio time varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-audition-audition",
+              "stage": "entrance",
+              "title": "Audition for music directors, studios and reality shows",
+              "why": "Submit the demo reel and audition where possible; networking with composers, lyricists and directors drives opportunities.",
+              "icon": "📝",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Studio audition",
+              "examPresets": [
+                "Studio audition"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-1-audition-entry",
+              "stage": "entry",
+              "title": "Begin work as a playback and live singer",
+              "why": "Record for films, TV, albums and ads and perform live; the industry break depends on demo quality, networking and luck.",
+              "icon": "🎤",
+              "time": "After break",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "mus-career-0-0-1-ba",
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 4,
+          "title": "Class 11–12 Music → BA Music → vocal coaching → demo reel & auditions → Playback Singer",
+          "summary": "A route combining a formal BA Music degree with the audition-driven demo-reel path, adding musical theory and credibility.",
+          "fitReason": "The degree strengthens theory, sight-reading and credibility but does not replace auditioning.",
+          "degree": "BA Music",
+          "topics": "vocal technique, music theory, harmony, repertoire, performance, music history",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_HISTORY",
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "moderate",
+          "duration": "About 3 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "University BA/B.Mus entrance tests"
+          ],
+          "requiresExams": [
+            "University BA/B.Mus entrance tests"
+          ],
+          "exam": "University BA/B.Mus entrance tests",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-1-ba-shortlist",
+            "mus-career-0-0-1-ba-exam",
+            "mus-career-0-0-1-ba-degree",
+            "mus-career-0-0-1-ba-reel",
+            "mus-career-0-0-1-ba-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-1-ba-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BA Music programmes",
+              "why": "Compare universities offering BA Music with performance focus; each has its own admission test.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-ba-exam",
+              "stage": "entrance",
+              "title": "Appear for the BA Music entrance",
+              "why": "Admission combines theory and a practical audition; processes vary by institution.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "University BA/B.Mus entrance tests",
+              "examPresets": [
+                "University BA/B.Mus entrance tests"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-1-ba-degree",
+              "stage": "degree",
+              "title": "Complete BA Music with a performance focus",
+              "why": "Study vocal technique, theory, harmony and repertoire while continuing vocal coaching and practice.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-ba-reel",
+              "stage": "project",
+              "title": "Produce a demo reel and audition",
+              "why": "Build and submit a professional demo reel to studios and music directors to land playback and live work.",
+              "icon": "🛠️",
+              "time": "Weeks to months",
+              "cost": "Studio time varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-ba-entry",
+              "stage": "entry",
+              "title": "Begin work as a playback and live singer",
+              "why": "Enter playback and live performance work on the strength of the degree, reel and auditions.",
+              "icon": "🎤",
+              "time": "After degree and break",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "mus-career-0-0-1-diploma",
+          "type": "alternate",
+          "icon": "🏫",
+          "fit": 3,
+          "title": "Class 11–12 Music + Diploma in Vocal Performance / Music Production → demo reel & auditions → Playback Singer",
+          "summary": "A shorter vocational route through a diploma in vocal performance or music production, then the audition path.",
+          "fitReason": "A diploma adds practical recording and performance skills faster than a degree; admission is institution-specific.",
+          "degree": "Diploma in Vocal Performance / Music Production",
+          "topics": "vocal technique, stage performance, recording, DAW basics, audition skills",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_MULTIMEDIA",
+            "SUB_MASS_MEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "About 1–2 years (verify)",
+          "totalCost": "Varies widely",
+          "examPresets": [
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "Institution-specific entrance exams"
+          ],
+          "exam": "Institution-specific entrance exams",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-1-diploma-shortlist",
+            "mus-career-0-0-1-diploma-exam",
+            "mus-career-0-0-1-diploma-training",
+            "mus-career-0-0-1-diploma-reel",
+            "mus-career-0-0-1-diploma-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-1-diploma-shortlist",
+              "stage": "shortlist",
+              "title": "Compare vocal-performance and music-production diplomas",
+              "why": "Each institution has its own syllabus and admission; verify teaching quality and industry links.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-diploma-exam",
+              "stage": "entrance",
+              "title": "Pass the institution's admission test",
+              "why": "Admission may include a vocal audition and/or written test depending on the institution.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution-specific entrance exams",
+              "examPresets": [
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-1-diploma-training",
+              "stage": "degree",
+              "title": "Complete the vocal-performance / music-production diploma",
+              "why": "Learn practical vocal and recording skills that feed directly into demo production.",
+              "icon": "🎓",
+              "time": "1–2 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-diploma-reel",
+              "stage": "project",
+              "title": "Produce a demo reel and audition",
+              "why": "Use the production skills to build a strong demo reel and audition for studios and directors.",
+              "icon": "🛠️",
+              "time": "Weeks to months",
+              "cost": "Studio time varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-1-diploma-entry",
+              "stage": "entry",
+              "title": "Begin work as a playback and live singer",
+              "why": "Enter the industry on the strength of the diploma, reel and auditions.",
+              "icon": "🎤",
+              "time": "After diploma and break",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "mus-career-0-0-1-start",
+        "nodes": [
+          {
+            "id": "mus-career-0-0-1-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Music (where offered as a Class X skill subject) is the key foundation; English supports lyric diction. Confirm the school's permitted skill list.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination including Music",
+            "why": "Music (external to the 47-inventory) plus English and optional Mass Media/Multimedia support the demo and stage path. Verify school offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build vocal skill through Music and begin demo-reel production.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; auditions are the real gate.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-audition-shortlist",
+            "stage": "shortlist",
+            "title": "Identify your vocal genre and target market",
+            "why": "Choose the genres and settings (film playback, albums, ads, live) you will pursue, which shapes training and demo content.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-audition-training",
+            "stage": "degree",
+            "title": "Receive vocal coaching and practice consistently",
+            "why": "Develop technique, pitch, breath control and versatile genre ability through coaching alongside Class 11–12 Music.",
+            "icon": "🎼",
+            "time": "Years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-audition-reel",
+            "stage": "project",
+            "title": "Produce a professional demo reel",
+            "why": "Record 2–4 songs showing range and style in a studio or with a DAW; the reel is your primary calling card.",
+            "icon": "🛠️",
+            "time": "Weeks to months",
+            "cost": "Studio time varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-audition-audition",
+            "stage": "entrance",
+            "title": "Audition for music directors, studios and reality shows",
+            "why": "Submit the demo reel and audition where possible; networking with composers, lyricists and directors drives opportunities.",
+            "icon": "📝",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Studio audition",
+            "examPresets": [
+              "Studio audition"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-1-audition-entry",
+            "stage": "entry",
+            "title": "Begin work as a playback and live singer",
+            "why": "Record for films, TV, albums and ads and perform live; the industry break depends on demo quality, networking and luck.",
+            "icon": "🎤",
+            "time": "After break",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "mus-career-0-0-1-ba-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BA Music programmes",
+            "why": "Compare universities offering BA Music with performance focus; each has its own admission test.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-ba-exam",
+            "stage": "entrance",
+            "title": "Appear for the BA Music entrance",
+            "why": "Admission combines theory and a practical audition; processes vary by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "University BA/B.Mus entrance tests",
+            "examPresets": [
+              "University BA/B.Mus entrance tests"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-1-ba-degree",
+            "stage": "degree",
+            "title": "Complete BA Music with a performance focus",
+            "why": "Study vocal technique, theory, harmony and repertoire while continuing vocal coaching and practice.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-ba-reel",
+            "stage": "project",
+            "title": "Produce a demo reel and audition",
+            "why": "Build and submit a professional demo reel to studios and music directors to land playback and live work.",
+            "icon": "🛠️",
+            "time": "Weeks to months",
+            "cost": "Studio time varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-ba-entry",
+            "stage": "entry",
+            "title": "Begin work as a playback and live singer",
+            "why": "Enter playback and live performance work on the strength of the degree, reel and auditions.",
+            "icon": "🎤",
+            "time": "After degree and break",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "mus-career-0-0-1-diploma-shortlist",
+            "stage": "shortlist",
+            "title": "Compare vocal-performance and music-production diplomas",
+            "why": "Each institution has its own syllabus and admission; verify teaching quality and industry links.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-diploma-exam",
+            "stage": "entrance",
+            "title": "Pass the institution's admission test",
+            "why": "Admission may include a vocal audition and/or written test depending on the institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution-specific entrance exams",
+            "examPresets": [
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-1-diploma-training",
+            "stage": "degree",
+            "title": "Complete the vocal-performance / music-production diploma",
+            "why": "Learn practical vocal and recording skills that feed directly into demo production.",
+            "icon": "🎓",
+            "time": "1–2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-diploma-reel",
+            "stage": "project",
+            "title": "Produce a demo reel and audition",
+            "why": "Use the production skills to build a strong demo reel and audition for studios and directors.",
+            "icon": "🛠️",
+            "time": "Weeks to months",
+            "cost": "Studio time varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-1-diploma-entry",
+            "stage": "entry",
+            "title": "Begin work as a playback and live singer",
+            "why": "Enter the industry on the strength of the diploma, reel and auditions.",
+            "icon": "🎤",
+            "time": "After diploma and break",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "mus-career-0-0-1-start",
+            "to": "mus-career-0-0-1-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-1-class9-foundation",
+            "to": "mus-career-0-0-1-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-1-class10-boards",
+            "to": "mus-career-0-0-1-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-1-subject-choice",
+            "to": "mus-career-0-0-1-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-1-class11",
+            "to": "mus-career-0-0-1-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-1-class12",
+            "to": "mus-career-0-0-1-audition-shortlist",
+            "pathway": "mus-career-0-0-1-audition"
+          },
+          {
+            "from": "mus-career-0-0-1-audition-shortlist",
+            "to": "mus-career-0-0-1-audition-training",
+            "pathway": "mus-career-0-0-1-audition"
+          },
+          {
+            "from": "mus-career-0-0-1-audition-training",
+            "to": "mus-career-0-0-1-audition-reel",
+            "pathway": "mus-career-0-0-1-audition"
+          },
+          {
+            "from": "mus-career-0-0-1-audition-reel",
+            "to": "mus-career-0-0-1-audition-audition",
+            "pathway": "mus-career-0-0-1-audition"
+          },
+          {
+            "from": "mus-career-0-0-1-audition-audition",
+            "to": "mus-career-0-0-1-audition-entry",
+            "pathway": "mus-career-0-0-1-audition"
+          },
+          {
+            "from": "mus-career-0-0-1-class12",
+            "to": "mus-career-0-0-1-ba-shortlist",
+            "pathway": "mus-career-0-0-1-ba"
+          },
+          {
+            "from": "mus-career-0-0-1-ba-shortlist",
+            "to": "mus-career-0-0-1-ba-exam",
+            "pathway": "mus-career-0-0-1-ba"
+          },
+          {
+            "from": "mus-career-0-0-1-ba-exam",
+            "to": "mus-career-0-0-1-ba-degree",
+            "pathway": "mus-career-0-0-1-ba"
+          },
+          {
+            "from": "mus-career-0-0-1-ba-degree",
+            "to": "mus-career-0-0-1-ba-reel",
+            "pathway": "mus-career-0-0-1-ba"
+          },
+          {
+            "from": "mus-career-0-0-1-ba-reel",
+            "to": "mus-career-0-0-1-ba-entry",
+            "pathway": "mus-career-0-0-1-ba"
+          },
+          {
+            "from": "mus-career-0-0-1-class12",
+            "to": "mus-career-0-0-1-diploma-shortlist",
+            "pathway": "mus-career-0-0-1-diploma"
+          },
+          {
+            "from": "mus-career-0-0-1-diploma-shortlist",
+            "to": "mus-career-0-0-1-diploma-exam",
+            "pathway": "mus-career-0-0-1-diploma"
+          },
+          {
+            "from": "mus-career-0-0-1-diploma-exam",
+            "to": "mus-career-0-0-1-diploma-training",
+            "pathway": "mus-career-0-0-1-diploma"
+          },
+          {
+            "from": "mus-career-0-0-1-diploma-training",
+            "to": "mus-career-0-0-1-diploma-reel",
+            "pathway": "mus-career-0-0-1-diploma"
+          },
+          {
+            "from": "mus-career-0-0-1-diploma-reel",
+            "to": "mus-career-0-0-1-diploma-entry",
+            "pathway": "mus-career-0-0-1-diploma"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "mus-career-0-0-1": {
+        "subjects": "Music (external subject), English, Mass Media, Multimedia",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_MULTIMEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:mus-career-0-0-1:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "mus-career-0-0-1",
+        "careerTitle": "Playback Singer / Performing Vocalist",
+        "careerKey": "playback-singer",
+        "goalKey": "catalogue:mus-career-0-0-1",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how playback singers break into the industry, practise daily vocal warm-ups, record a cover, and finish the four weeks with a demo-reel plan and a clearer view of the routes to singing.",
+        "shortTermGoals": [
+          {
+            "id": "mus-career-0-0-1-mp-goal-1",
+            "title": "Complete all four weeks and create a singing-exploration portfolio with a vocal practice record, one recorded cover and a demo-reel plan.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "mus-career-0-0-1-mp-w1",
+            "week": 1,
+            "goal": "Discover what playback singers do",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-1-mp-w1-t1",
+                "title": "List three playback singers and describe each one's vocal style and the kinds of songs they sing.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-1-mp-w1-t2",
+                "title": "Note what a playback session involves: read the lyric, record takes, retake for emotion and pitch.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-1-mp-w1-t3",
+                "title": "Watch a studio-session video of a singer recording and list three challenges the singer faces.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-1-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-1-mp-w2-t1",
+                "title": "Map Class 9–10 Music and Mathematics (timing) and English (lyric diction) to singing with one example each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-1-mp-w2-t2",
+                "title": "Compare Music, Mass Media, Multimedia and Psychology for Class 11–12 in a short table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-1-mp-w2-t3",
+                "title": "Practise vocal warm-ups daily for a week and record your routine and any improvement.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-1-mp-w3",
+            "week": 3,
+            "goal": "Try practical singing activities",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-1-mp-w3-t1",
+                "title": "Record one cover song on a phone or DAW and listen back critically.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-1-mp-w3-t2",
+                "title": "Identify two vocal flaws from your recording and re-record to improve them.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-1-mp-w3-t3",
+                "title": "Write one short original lyric with a clear rhyme and mood.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-1-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-1-mp-w4-t1",
+                "title": "Research reality-show and label audition processes and write down how each works.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-1-mp-w4-t2",
+                "title": "Build a 2–3 song demo-reel plan listing the songs and the skills each shows.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-1-mp-w4-t3",
+                "title": "Discuss your singing goals with a vocal coach or teacher and list your next steps.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "mus-career-0-0-2": {
+    "pathway": {
+      "careerId": "mus-career-0-0-2",
+      "title": "Music Producer / Sound Engineer",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Recording, Mixing, Mastering & Music Technology",
+      "category": "mixed",
+      "categoryLabel": "Academic + Portfolio Based",
+      "exams": [
+        "University/college entrance for BA/B.Tech Audio Engineering & Music Production",
+        "Diploma admissions",
+        "Optional certification exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 3 years after Class 12 for a BA/B.Sc in Music Production/Audio Engineering; about 2 years for a diploma; portfolio/DAW proficiency matters as much as the degree",
+      "summary": "A music producer/sound engineer records, edits, mixes and masters audio. This is a STEM+art career: strong Mathematics and Computer Science in Class 11–12, then a BA/B.Sc/B.Tech in audio engineering or music production, plus DAW (Pro Tools, Ableton) proficiency.",
+      "interests": [
+        "Engineer / Technologist",
+        "Creator",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA/B.Sc Music Production",
+        "B.Tech/B.E. Audio Engineering",
+        "Diploma in Sound Engineering",
+        "B.Sc Physics-based audio routes"
+      ],
+      "destination": {
+        "careerId": "mus-career-0-0-2",
+        "title": "Music Producer / Sound Engineer",
+        "icon": "🎚️",
+        "category": "mixed",
+        "categoryLabel": "Academic + Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "About 3 years after Class 12 for a degree; 2 for a diploma",
+        "detail": "A music producer/sound engineer records, edits, mixes and masters audio. It blends STEM and art; Mathematics, Computer Science and DAW proficiency are central."
+      },
+      "pathways": [
+        {
+          "id": "mus-career-0-0-2-degree",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 PCM + CS → BA/B.Sc Music Production or B.Tech Audio Engineering → DAW proficiency → Music Producer / Sound Engineer",
+          "summary": "The primary route: Mathematics, Physics and Computer Science in Class 11–12, then a degree in music production or audio engineering, plus strong DAW portfolio work.",
+          "fitReason": "Audio-engineering degrees value Mathematics and Physics; Computer Science supports digital audio and software tools.",
+          "degree": "BA/B.Sc Music Production / B.Tech Audio Engineering",
+          "topics": "acoustics, signal flow, recording, mixing, mastering, DAWs, digital audio, electronics",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_MULTIMEDIA",
+            "SUB_ELECTRONICS_TECH"
+          ],
+          "difficulty": "high",
+          "duration": "About 3 years after Class 12 (degree)",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "University/college entrance for Audio Engineering"
+          ],
+          "requiresExams": [
+            "University/college entrance for Audio Engineering"
+          ],
+          "exam": "University/college entrance for Audio Engineering & Music Production",
+          "interestPresets": [
+            "Engineer / Technologist",
+            "Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-2-degree-shortlist",
+            "mus-career-0-0-2-degree-prep",
+            "mus-career-0-0-2-degree-exam",
+            "mus-career-0-0-2-degree-degree",
+            "mus-career-0-0-2-degree-portfolio",
+            "mus-career-0-0-2-degree-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-2-degree-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist audio-engineering and music-production degrees",
+              "why": "Compare BA/B.Sc Music Production and B.Tech Audio Engineering programmes; each has its own entrance and subject requirements (often Mathematics/Physics).",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-degree-prep",
+              "stage": "exam-prep",
+              "title": "Prepare Mathematics, Physics and CS for the entrance",
+              "why": "Audio-engineering entrances weigh Mathematics and Physics; keep Class 12 marks high where merit counts.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-degree-exam",
+              "stage": "entrance",
+              "title": "Appear for the programme's entrance",
+              "why": "Admission may be via an institution test, merit or a combination; verify each college's process.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "University/college entrance for Audio Engineering & Music Production",
+              "examPresets": [
+                "University/college entrance for Audio Engineering"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-2-degree-degree",
+              "stage": "degree",
+              "title": "Complete the music-production / audio-engineering degree",
+              "why": "Study acoustics, signal flow, recording, mixing, mastering, digital audio and electronics.",
+              "icon": "🎓",
+              "time": "About 3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-degree-portfolio",
+              "stage": "project",
+              "title": "Build a DAW portfolio and production projects",
+              "why": "Master a DAW (Pro Tools, Ableton), record and mix multiple projects, and build a portfolio that employers and clients weigh heavily.",
+              "icon": "🛠️",
+              "time": "Through the degree",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-degree-entry",
+              "stage": "entry",
+              "title": "Begin work as a music producer / sound engineer",
+              "why": "Work in recording studios, broadcast, film, games or as a freelance producer; portfolio matters as much as the degree.",
+              "icon": "🎚️",
+              "time": "After degree",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "mus-career-0-0-2-diploma",
+          "type": "alternate",
+          "icon": "🏫",
+          "fit": 4,
+          "title": "Class 11–12 PCM or CS → Diploma in Sound Engineering → DAW portfolio → Music Producer / Sound Engineer",
+          "summary": "A faster vocational route through a sound-engineering diploma, followed by portfolio building and industry entry.",
+          "fitReason": "A diploma gives practical studio and DAW skills quickly; admission and quality vary by institution.",
+          "degree": "Diploma in Sound Engineering / Music Production",
+          "topics": "recording, mixing, mastering, DAWs, acoustics, live sound",
+          "subjects": "English, Physics, Mathematics (or CS)",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_MULTIMEDIA",
+            "SUB_ELECTRONICS_TECH"
+          ],
+          "difficulty": "moderate",
+          "duration": "About 2 years (verify)",
+          "totalCost": "Varies widely",
+          "examPresets": [
+            "Diploma admissions"
+          ],
+          "requiresExams": [
+            "Diploma admissions"
+          ],
+          "exam": "Diploma admissions",
+          "interestPresets": [
+            "Engineer / Technologist",
+            "Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-2-diploma-shortlist",
+            "mus-career-0-0-2-diploma-exam",
+            "mus-career-0-0-2-diploma-diploma",
+            "mus-career-0-0-2-diploma-portfolio",
+            "mus-career-0-0-2-diploma-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-2-diploma-shortlist",
+              "stage": "shortlist",
+              "title": "Compare sound-engineering diplomas",
+              "why": "Each institution has its own syllabus, studio access and admission; verify industry links and recognition.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-diploma-exam",
+              "stage": "entrance",
+              "title": "Pass the diploma admission",
+              "why": "Admission varies by institution; some use merit, others a test or interview.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Diploma admissions",
+              "examPresets": [
+                "Diploma admissions"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-2-diploma-diploma",
+              "stage": "degree",
+              "title": "Complete the sound-engineering diploma",
+              "why": "Learn recording, mixing, mastering and DAW workflow in a studio setting.",
+              "icon": "🎓",
+              "time": "About 2 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-diploma-portfolio",
+              "stage": "project",
+              "title": "Build a production portfolio",
+              "why": "Record and mix real projects to demonstrate skill; the portfolio drives freelance and studio work.",
+              "icon": "🛠️",
+              "time": "Through and after the diploma",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-diploma-entry",
+              "stage": "entry",
+              "title": "Begin work as a music producer / sound engineer",
+              "why": "Enter studio, broadcast, film or freelance production work on the strength of the diploma and portfolio.",
+              "icon": "🎚️",
+              "time": "After diploma",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "mus-career-0-0-2-selftaught",
+          "type": "alternate",
+          "icon": "💻",
+          "fit": 3,
+          "title": "Class 11–12 PCM or CS → self-taught DAW mastery → production portfolio → Music Producer / Sound Engineer",
+          "summary": "A portfolio-driven route built on self-taught DAW and production skills, common in producer careers.",
+          "fitReason": "Many producers are self-taught; the portfolio and credits matter more than a degree, though formal training accelerates the path.",
+          "degree": "No degree required; DAW proficiency and portfolio",
+          "topics": "DAWs, mixing, mastering, arrangement, synthesis, recording",
+          "subjects": "English, Physics, Mathematics (or CS)",
+          "subjectIds": [
+            "SUB_CS",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PHYSICS",
+            "SUB_MULTIMEDIA",
+            "SUB_ELECTRONICS_TECH"
+          ],
+          "difficulty": "high",
+          "duration": "Self-paced; years",
+          "totalCost": "Mostly low (DAW and gear)",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Portfolio / demo assessment",
+          "interestPresets": [
+            "Engineer / Technologist",
+            "Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-2-selftaught-tools",
+            "mus-career-0-0-2-selftaught-practice",
+            "mus-career-0-0-2-selftaught-portfolio",
+            "mus-career-0-0-2-selftaught-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-2-selftaught-tools",
+              "stage": "shortlist",
+              "title": "Choose and master a DAW",
+              "why": "Pick a DAW (Ableton, Pro Tools, FL Studio, Reaper) and learn its workflow through free tutorials.",
+              "icon": "🧭",
+              "time": "Weeks to months",
+              "cost": "Free to paid",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-selftaught-practice",
+              "stage": "project",
+              "title": "Produce and mix steadily",
+              "why": "Create and finish tracks regularly, learning mixing, mastering and arrangement through practice.",
+              "icon": "🛠️",
+              "time": "Years, ongoing",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-selftaught-portfolio",
+              "stage": "experience",
+              "title": "Build a public portfolio and credits",
+              "why": "Publish work, collaborate with artists and accumulate production credits that open paid work.",
+              "icon": "🎤",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-2-selftaught-entry",
+              "stage": "entry",
+              "title": "Begin work as a music producer / sound engineer",
+              "why": "Enter freelance, studio or online production work on the strength of the portfolio and credits.",
+              "icon": "🎚️",
+              "time": "After portfolio",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "mus-career-0-0-2-start",
+        "nodes": [
+          {
+            "id": "mus-career-0-0-2-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Mathematics and Science (Physics) are the key STEM foundations for audio engineering; Computer Science familiarity helps.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination with PCM or CS",
+            "why": "Physics and Mathematics are the recommended core for audio-engineering degrees; Computer Science supports digital audio. Verify each college's requirement.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build Physics, Mathematics and Computer Science foundations and begin DAW basics.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; entrance tests and portfolios decide admission.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-degree-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist audio-engineering and music-production degrees",
+            "why": "Compare BA/B.Sc Music Production and B.Tech Audio Engineering programmes; each has its own entrance and subject requirements (often Mathematics/Physics).",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-degree-prep",
+            "stage": "exam-prep",
+            "title": "Prepare Mathematics, Physics and CS for the entrance",
+            "why": "Audio-engineering entrances weigh Mathematics and Physics; keep Class 12 marks high where merit counts.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-degree-exam",
+            "stage": "entrance",
+            "title": "Appear for the programme's entrance",
+            "why": "Admission may be via an institution test, merit or a combination; verify each college's process.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "University/college entrance for Audio Engineering & Music Production",
+            "examPresets": [
+              "University/college entrance for Audio Engineering"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-2-degree-degree",
+            "stage": "degree",
+            "title": "Complete the music-production / audio-engineering degree",
+            "why": "Study acoustics, signal flow, recording, mixing, mastering, digital audio and electronics.",
+            "icon": "🎓",
+            "time": "About 3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-degree-portfolio",
+            "stage": "project",
+            "title": "Build a DAW portfolio and production projects",
+            "why": "Master a DAW (Pro Tools, Ableton), record and mix multiple projects, and build a portfolio that employers and clients weigh heavily.",
+            "icon": "🛠️",
+            "time": "Through the degree",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-degree-entry",
+            "stage": "entry",
+            "title": "Begin work as a music producer / sound engineer",
+            "why": "Work in recording studios, broadcast, film, games or as a freelance producer; portfolio matters as much as the degree.",
+            "icon": "🎚️",
+            "time": "After degree",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "mus-career-0-0-2-diploma-shortlist",
+            "stage": "shortlist",
+            "title": "Compare sound-engineering diplomas",
+            "why": "Each institution has its own syllabus, studio access and admission; verify industry links and recognition.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-diploma-exam",
+            "stage": "entrance",
+            "title": "Pass the diploma admission",
+            "why": "Admission varies by institution; some use merit, others a test or interview.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Diploma admissions",
+            "examPresets": [
+              "Diploma admissions"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-2-diploma-diploma",
+            "stage": "degree",
+            "title": "Complete the sound-engineering diploma",
+            "why": "Learn recording, mixing, mastering and DAW workflow in a studio setting.",
+            "icon": "🎓",
+            "time": "About 2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-diploma-portfolio",
+            "stage": "project",
+            "title": "Build a production portfolio",
+            "why": "Record and mix real projects to demonstrate skill; the portfolio drives freelance and studio work.",
+            "icon": "🛠️",
+            "time": "Through and after the diploma",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-diploma-entry",
+            "stage": "entry",
+            "title": "Begin work as a music producer / sound engineer",
+            "why": "Enter studio, broadcast, film or freelance production work on the strength of the diploma and portfolio.",
+            "icon": "🎚️",
+            "time": "After diploma",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "mus-career-0-0-2-selftaught-tools",
+            "stage": "shortlist",
+            "title": "Choose and master a DAW",
+            "why": "Pick a DAW (Ableton, Pro Tools, FL Studio, Reaper) and learn its workflow through free tutorials.",
+            "icon": "🧭",
+            "time": "Weeks to months",
+            "cost": "Free to paid",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-selftaught-practice",
+            "stage": "project",
+            "title": "Produce and mix steadily",
+            "why": "Create and finish tracks regularly, learning mixing, mastering and arrangement through practice.",
+            "icon": "🛠️",
+            "time": "Years, ongoing",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-selftaught-portfolio",
+            "stage": "experience",
+            "title": "Build a public portfolio and credits",
+            "why": "Publish work, collaborate with artists and accumulate production credits that open paid work.",
+            "icon": "🎤",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-2-selftaught-entry",
+            "stage": "entry",
+            "title": "Begin work as a music producer / sound engineer",
+            "why": "Enter freelance, studio or online production work on the strength of the portfolio and credits.",
+            "icon": "🎚️",
+            "time": "After portfolio",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "mus-career-0-0-2-start",
+            "to": "mus-career-0-0-2-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-2-class9-foundation",
+            "to": "mus-career-0-0-2-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-2-class10-boards",
+            "to": "mus-career-0-0-2-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-2-subject-choice",
+            "to": "mus-career-0-0-2-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-2-class11",
+            "to": "mus-career-0-0-2-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-2-class12",
+            "to": "mus-career-0-0-2-degree-shortlist",
+            "pathway": "mus-career-0-0-2-degree"
+          },
+          {
+            "from": "mus-career-0-0-2-degree-shortlist",
+            "to": "mus-career-0-0-2-degree-prep",
+            "pathway": "mus-career-0-0-2-degree"
+          },
+          {
+            "from": "mus-career-0-0-2-degree-prep",
+            "to": "mus-career-0-0-2-degree-exam",
+            "pathway": "mus-career-0-0-2-degree"
+          },
+          {
+            "from": "mus-career-0-0-2-degree-exam",
+            "to": "mus-career-0-0-2-degree-degree",
+            "pathway": "mus-career-0-0-2-degree"
+          },
+          {
+            "from": "mus-career-0-0-2-degree-degree",
+            "to": "mus-career-0-0-2-degree-portfolio",
+            "pathway": "mus-career-0-0-2-degree"
+          },
+          {
+            "from": "mus-career-0-0-2-degree-portfolio",
+            "to": "mus-career-0-0-2-degree-entry",
+            "pathway": "mus-career-0-0-2-degree"
+          },
+          {
+            "from": "mus-career-0-0-2-class12",
+            "to": "mus-career-0-0-2-diploma-shortlist",
+            "pathway": "mus-career-0-0-2-diploma"
+          },
+          {
+            "from": "mus-career-0-0-2-diploma-shortlist",
+            "to": "mus-career-0-0-2-diploma-exam",
+            "pathway": "mus-career-0-0-2-diploma"
+          },
+          {
+            "from": "mus-career-0-0-2-diploma-exam",
+            "to": "mus-career-0-0-2-diploma-diploma",
+            "pathway": "mus-career-0-0-2-diploma"
+          },
+          {
+            "from": "mus-career-0-0-2-diploma-diploma",
+            "to": "mus-career-0-0-2-diploma-portfolio",
+            "pathway": "mus-career-0-0-2-diploma"
+          },
+          {
+            "from": "mus-career-0-0-2-diploma-portfolio",
+            "to": "mus-career-0-0-2-diploma-entry",
+            "pathway": "mus-career-0-0-2-diploma"
+          },
+          {
+            "from": "mus-career-0-0-2-class12",
+            "to": "mus-career-0-0-2-selftaught-tools",
+            "pathway": "mus-career-0-0-2-selftaught"
+          },
+          {
+            "from": "mus-career-0-0-2-selftaught-tools",
+            "to": "mus-career-0-0-2-selftaught-practice",
+            "pathway": "mus-career-0-0-2-selftaught"
+          },
+          {
+            "from": "mus-career-0-0-2-selftaught-practice",
+            "to": "mus-career-0-0-2-selftaught-portfolio",
+            "pathway": "mus-career-0-0-2-selftaught"
+          },
+          {
+            "from": "mus-career-0-0-2-selftaught-portfolio",
+            "to": "mus-career-0-0-2-selftaught-entry",
+            "pathway": "mus-career-0-0-2-selftaught"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "mus-career-0-0-2": {
+        "subjects": "Physics, Chemistry, Mathematics, Computer Science, English",
+        "subjectIds": [
+          "SUB_PHYSICS",
+          "SUB_CHEMISTRY",
+          "SUB_MATH",
+          "SUB_CS"
+        ],
+        "recommendedIds": [
+          "SUB_MULTIMEDIA",
+          "SUB_ELECTRONICS_TECH"
+        ],
+        "id": "catalogue:mus-career-0-0-2:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "mus-career-0-0-2",
+        "careerTitle": "Music Producer / Sound Engineer",
+        "careerKey": "music-producer-sound-engineer",
+        "goalKey": "catalogue:mus-career-0-0-2",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore the recording chain, learn the meaning of Hz, dB and sample rate, record and edit an audio clip in a free DAW, and finish the four weeks with a clearer view of the degree, diploma and self-taught routes to production.",
+        "shortTermGoals": [
+          {
+            "id": "mus-career-0-0-2-mp-goal-1",
+            "title": "Complete all four weeks and create a production-exploration portfolio with a recording-chain diagram, one edited audio clip and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "mus-career-0-0-2-mp-w1",
+            "week": 1,
+            "goal": "Discover what music producers and sound engineers do",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-2-mp-w1-t1",
+                "title": "Read how a recording studio chain works (microphone to interface to DAW to monitor) and draw a labelled diagram.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-2-mp-w1-t2",
+                "title": "List five producer tasks (tracking, editing, mixing, mastering, arranging) with a one-line description of each.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-2-mp-w1-t3",
+                "title": "Watch a beginner DAW tour video and note the layout and main sections of the software.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-2-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-2-mp-w2-t1",
+                "title": "Map Class 10 Physics (sound, frequency, amplitude) to audio work with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-2-mp-w2-t2",
+                "title": "Compare Computer Science, Multimedia and Electronics Technology for Class 11–12 in a table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-2-mp-w2-t3",
+                "title": "Learn what Hz, dB and sample rate mean and write a one-line example of each.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-2-mp-w3",
+            "week": 3,
+            "goal": "Try practical audio activities",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-2-mp-w3-t1",
+                "title": "Install a free DAW (Audacity or a Reaper trial) and record a 30-second voice clip.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-2-mp-w3-t2",
+                "title": "Add an effect (reverb or EQ) and compare the before and after audio.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-2-mp-w3-t3",
+                "title": "Edit a short clip by cutting silence and normalising the level, and describe what changed.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-2-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-2-mp-w4-t1",
+                "title": "Research three audio-engineering or music-production colleges and note each one's entrance process.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-2-mp-w4-t2",
+                "title": "Make a table comparing the degree, diploma and self-taught routes, noting duration, cost and outcome.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-2-mp-w4-t3",
+                "title": "Discuss your interest with a teacher or mentor and list questions to verify Class 11 subject availability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "mus-career-0-0-3": {
+    "pathway": {
+      "careerId": "mus-career-0-0-3",
+      "title": "Music Composer / Music Director",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Film, TV & Commercial Scoring / Orchestration",
+      "category": "merit",
+      "categoryLabel": "Portfolio / Commission Based",
+      "exams": [
+        "Institution entrance for BA Music / Film Scoring",
+        "Demo-reel and commissioned-work assessment",
+        "No single national exam"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 3–4 years (BA/MA Music or Film Scoring); portfolio and commissioned work drive the break into film/TV scoring",
+      "summary": "A composer writes and arranges music for film, TV, games, advertising and orchestras. Combines Music theory, arrangement, and often Computer Science (MIDI, DAWs, notation software). Routes: BA/MA in Music Composition, Film Scoring diplomas, or a self-built portfolio route.",
+      "interests": [
+        "Creator",
+        "Artist",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA/MA Music (Composition)",
+        "Diploma in Film Scoring",
+        "B.Mus Composition",
+        "Music Technology degrees"
+      ],
+      "destination": {
+        "careerId": "mus-career-0-0-3",
+        "title": "Music Composer / Music Director",
+        "icon": "🎹",
+        "category": "merit",
+        "categoryLabel": "Portfolio / Commission Based",
+        "salaries": [],
+        "timeToCareer": "About 3–4 years for a degree; portfolio-driven break",
+        "detail": "A composer writes and arranges music for film, TV, games and commercials. Specialisations include film scoring, orchestration and music technology."
+      },
+      "pathways": [
+        {
+          "id": "mus-career-0-0-3-ba",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Music + CS → BA/MA Music (Composition) → scoring portfolio → Music Composer / Music Director",
+          "summary": "The primary route: study Music and Computer Science (MIDI, notation, DAW) in Class 11–12, complete a composition degree, and build a scoring portfolio for film, TV and games.",
+          "fitReason": "A composition degree gives theory, orchestration and credibility; Computer Science supports the technology side of scoring.",
+          "degree": "BA Music (Composition) → MA Music",
+          "topics": "composition, harmony, orchestration, counterpoint, film scoring, MIDI, notation software, DAWs",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_CS",
+            "SUB_HISTORY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MULTIMEDIA",
+            "SUB_PSYCHOLOGY"
+          ],
+          "difficulty": "high",
+          "duration": "About 3 years (BA), plus 2 years (MA)",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "Institution entrance for BA Music / Film Scoring"
+          ],
+          "requiresExams": [
+            "Institution entrance for BA Music / Film Scoring"
+          ],
+          "exam": "Institution entrance for BA Music / Film Scoring",
+          "interestPresets": [
+            "Creator",
+            "Artist",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-3-ba-shortlist",
+            "mus-career-0-0-3-ba-exam",
+            "mus-career-0-0-3-ba-degree",
+            "mus-career-0-0-3-ba-postgrad",
+            "mus-career-0-0-3-ba-portfolio",
+            "mus-career-0-0-3-ba-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-3-ba-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BA Music (Composition) and Film Scoring programmes",
+              "why": "Compare music departments and conservatories; each has its own entrance combining theory and a composition/performance audition.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-ba-exam",
+              "stage": "entrance",
+              "title": "Appear for the composition entrance",
+              "why": "Admission typically combines a written theory test, a composition task and/or a portfolio review.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution entrance for BA Music / Film Scoring",
+              "examPresets": [
+                "Institution entrance for BA Music / Film Scoring"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-3-ba-degree",
+              "stage": "degree",
+              "title": "Complete BA Music (Composition)",
+              "why": "Study composition, harmony, orchestration, counterpoint and scoring, using notation and DAW software.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-ba-postgrad",
+              "stage": "degree",
+              "title": "Complete MA Music / Film Scoring (optional)",
+              "why": "Deepens orchestration and film-scoring skill and strengthens the portfolio and credentials.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-ba-portfolio",
+              "stage": "project",
+              "title": "Build a scoring portfolio",
+              "why": "Compose for short films, student projects and games, and assemble a demo reel showing style and range.",
+              "icon": "🛠️",
+              "time": "Through the degree",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-ba-entry",
+              "stage": "entry",
+              "title": "Begin work as a composer / music director",
+              "why": "Score films, TV, games and commercials on the strength of the degree and portfolio; commissioned work drives the break.",
+              "icon": "🎹",
+              "time": "After degree and portfolio",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "mus-career-0-0-3-diploma",
+          "type": "alternate",
+          "icon": "🏫",
+          "fit": 4,
+          "title": "Class 11–12 Music + CS → Diploma in Film Scoring / Music Production → scoring portfolio → Music Composer / Music Director",
+          "summary": "A faster vocational route through a film-scoring or music-production diploma, then portfolio building and industry entry.",
+          "fitReason": "A diploma gives practical scoring and production skills quickly; quality and recognition vary by institution.",
+          "degree": "Diploma in Film Scoring / Music Production",
+          "topics": "film scoring, sync, orchestration, MIDI, DAWs, arrangement",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_CS",
+            "SUB_MULTIMEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_HISTORY"
+          ],
+          "difficulty": "moderate",
+          "duration": "About 1–2 years (verify)",
+          "totalCost": "Varies widely",
+          "examPresets": [
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "Institution-specific entrance exams"
+          ],
+          "exam": "Institution-specific entrance exams",
+          "interestPresets": [
+            "Creator",
+            "Artist",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-3-diploma-shortlist",
+            "mus-career-0-0-3-diploma-exam",
+            "mus-career-0-0-3-diploma-diploma",
+            "mus-career-0-0-3-diploma-portfolio",
+            "mus-career-0-0-3-diploma-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-3-diploma-shortlist",
+              "stage": "shortlist",
+              "title": "Compare film-scoring and music-production diplomas",
+              "why": "Each institution has its own syllabus, software access and admission; verify industry links.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-diploma-exam",
+              "stage": "entrance",
+              "title": "Pass the diploma admission",
+              "why": "Admission varies by institution, often combining a music test and portfolio.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Institution-specific entrance exams",
+              "examPresets": [
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "mus-career-0-0-3-diploma-diploma",
+              "stage": "degree",
+              "title": "Complete the film-scoring / music-production diploma",
+              "why": "Learn scoring, sync, orchestration, MIDI and DAW workflow in a production setting.",
+              "icon": "🎓",
+              "time": "1–2 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-diploma-portfolio",
+              "stage": "project",
+              "title": "Build a scoring portfolio",
+              "why": "Compose for short projects and build a demo reel; the portfolio drives commissions.",
+              "icon": "🛠️",
+              "time": "Through and after the diploma",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-diploma-entry",
+              "stage": "entry",
+              "title": "Begin work as a composer / music director",
+              "why": "Enter film, TV, game or commercial scoring on the strength of the diploma and portfolio.",
+              "icon": "🎹",
+              "time": "After diploma",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "mus-career-0-0-3-portfolio",
+          "type": "alternate",
+          "icon": "💻",
+          "fit": 3,
+          "title": "Class 11–12 Music + CS → self-taught scoring & DAW mastery → scoring portfolio & commissions → Music Composer / Music Director",
+          "summary": "A portfolio-driven route built on self-taught composition and DAW skills, common in composer careers.",
+          "fitReason": "Many composers build the career on commissions and a strong portfolio rather than a degree; formal training accelerates the path.",
+          "degree": "No degree required; scoring portfolio and DAW proficiency",
+          "topics": "composition, arrangement, orchestration, MIDI, DAWs, film sync",
+          "subjects": "English, Music (external subject)",
+          "subjectIds": [
+            "SUB_CS",
+            "SUB_MULTIMEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_HISTORY"
+          ],
+          "difficulty": "high",
+          "duration": "Self-paced; years",
+          "totalCost": "Mostly low (DAW and gear)",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Portfolio / commission assessment",
+          "interestPresets": [
+            "Creator",
+            "Artist",
+            "Business owner"
+          ],
+          "chain": [
+            "mus-career-0-0-3-portfolio-tools",
+            "mus-career-0-0-3-portfolio-practice",
+            "mus-career-0-0-3-portfolio-reel",
+            "mus-career-0-0-3-portfolio-entry"
+          ],
+          "nodes": [
+            {
+              "id": "mus-career-0-0-3-portfolio-tools",
+              "stage": "shortlist",
+              "title": "Master a notation tool and a DAW",
+              "why": "Learn a notation tool (MuseScore) and a DAW (Ableton, Logic, FL Studio) for composing and scoring.",
+              "icon": "🧭",
+              "time": "Weeks to months",
+              "cost": "Free to paid",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-portfolio-practice",
+              "stage": "project",
+              "title": "Compose and arrange steadily",
+              "why": "Write and finish pieces regularly, learning orchestration, harmony and arrangement through practice.",
+              "icon": "🛠️",
+              "time": "Years, ongoing",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-portfolio-reel",
+              "stage": "experience",
+              "title": "Build a scoring reel and seek commissions",
+              "why": "Score short films and student projects, publish work and accumulate credits that open paid commissions.",
+              "icon": "🎤",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "mus-career-0-0-3-portfolio-entry",
+              "stage": "entry",
+              "title": "Begin work as a composer / music director",
+              "why": "Enter film, TV, game or commercial scoring on the strength of the reel and commissions.",
+              "icon": "🎹",
+              "time": "After portfolio",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "mus-career-0-0-3-start",
+        "nodes": [
+          {
+            "id": "mus-career-0-0-3-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Music (where offered as a Class X skill subject) is the key foundation; Mathematics supports rhythm/ratio and Computer Science supports notation and DAW tools.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination including Music and CS",
+            "why": "Music (external to the 47-inventory) plus Computer Science (MIDI, notation, DAW) and optional Multimedia support scoring. Verify school offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build Music theory and Computer Science foundations and begin composing.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; entrance auditions and portfolios decide admission.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-ba-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BA Music (Composition) and Film Scoring programmes",
+            "why": "Compare music departments and conservatories; each has its own entrance combining theory and a composition/performance audition.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-ba-exam",
+            "stage": "entrance",
+            "title": "Appear for the composition entrance",
+            "why": "Admission typically combines a written theory test, a composition task and/or a portfolio review.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution entrance for BA Music / Film Scoring",
+            "examPresets": [
+              "Institution entrance for BA Music / Film Scoring"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-3-ba-degree",
+            "stage": "degree",
+            "title": "Complete BA Music (Composition)",
+            "why": "Study composition, harmony, orchestration, counterpoint and scoring, using notation and DAW software.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-ba-postgrad",
+            "stage": "degree",
+            "title": "Complete MA Music / Film Scoring (optional)",
+            "why": "Deepens orchestration and film-scoring skill and strengthens the portfolio and credentials.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-ba-portfolio",
+            "stage": "project",
+            "title": "Build a scoring portfolio",
+            "why": "Compose for short films, student projects and games, and assemble a demo reel showing style and range.",
+            "icon": "🛠️",
+            "time": "Through the degree",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-ba-entry",
+            "stage": "entry",
+            "title": "Begin work as a composer / music director",
+            "why": "Score films, TV, games and commercials on the strength of the degree and portfolio; commissioned work drives the break.",
+            "icon": "🎹",
+            "time": "After degree and portfolio",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "mus-career-0-0-3-diploma-shortlist",
+            "stage": "shortlist",
+            "title": "Compare film-scoring and music-production diplomas",
+            "why": "Each institution has its own syllabus, software access and admission; verify industry links.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-diploma-exam",
+            "stage": "entrance",
+            "title": "Pass the diploma admission",
+            "why": "Admission varies by institution, often combining a music test and portfolio.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Institution-specific entrance exams",
+            "examPresets": [
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "mus-career-0-0-3-diploma-diploma",
+            "stage": "degree",
+            "title": "Complete the film-scoring / music-production diploma",
+            "why": "Learn scoring, sync, orchestration, MIDI and DAW workflow in a production setting.",
+            "icon": "🎓",
+            "time": "1–2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-diploma-portfolio",
+            "stage": "project",
+            "title": "Build a scoring portfolio",
+            "why": "Compose for short projects and build a demo reel; the portfolio drives commissions.",
+            "icon": "🛠️",
+            "time": "Through and after the diploma",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-diploma-entry",
+            "stage": "entry",
+            "title": "Begin work as a composer / music director",
+            "why": "Enter film, TV, game or commercial scoring on the strength of the diploma and portfolio.",
+            "icon": "🎹",
+            "time": "After diploma",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "mus-career-0-0-3-portfolio-tools",
+            "stage": "shortlist",
+            "title": "Master a notation tool and a DAW",
+            "why": "Learn a notation tool (MuseScore) and a DAW (Ableton, Logic, FL Studio) for composing and scoring.",
+            "icon": "🧭",
+            "time": "Weeks to months",
+            "cost": "Free to paid",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-portfolio-practice",
+            "stage": "project",
+            "title": "Compose and arrange steadily",
+            "why": "Write and finish pieces regularly, learning orchestration, harmony and arrangement through practice.",
+            "icon": "🛠️",
+            "time": "Years, ongoing",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-portfolio-reel",
+            "stage": "experience",
+            "title": "Build a scoring reel and seek commissions",
+            "why": "Score short films and student projects, publish work and accumulate credits that open paid commissions.",
+            "icon": "🎤",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "mus-career-0-0-3-portfolio-entry",
+            "stage": "entry",
+            "title": "Begin work as a composer / music director",
+            "why": "Enter film, TV, game or commercial scoring on the strength of the reel and commissions.",
+            "icon": "🎹",
+            "time": "After portfolio",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "mus-career-0-0-3-start",
+            "to": "mus-career-0-0-3-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-3-class9-foundation",
+            "to": "mus-career-0-0-3-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-3-class10-boards",
+            "to": "mus-career-0-0-3-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-3-subject-choice",
+            "to": "mus-career-0-0-3-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-3-class11",
+            "to": "mus-career-0-0-3-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "mus-career-0-0-3-class12",
+            "to": "mus-career-0-0-3-ba-shortlist",
+            "pathway": "mus-career-0-0-3-ba"
+          },
+          {
+            "from": "mus-career-0-0-3-ba-shortlist",
+            "to": "mus-career-0-0-3-ba-exam",
+            "pathway": "mus-career-0-0-3-ba"
+          },
+          {
+            "from": "mus-career-0-0-3-ba-exam",
+            "to": "mus-career-0-0-3-ba-degree",
+            "pathway": "mus-career-0-0-3-ba"
+          },
+          {
+            "from": "mus-career-0-0-3-ba-degree",
+            "to": "mus-career-0-0-3-ba-postgrad",
+            "pathway": "mus-career-0-0-3-ba"
+          },
+          {
+            "from": "mus-career-0-0-3-ba-postgrad",
+            "to": "mus-career-0-0-3-ba-portfolio",
+            "pathway": "mus-career-0-0-3-ba"
+          },
+          {
+            "from": "mus-career-0-0-3-ba-portfolio",
+            "to": "mus-career-0-0-3-ba-entry",
+            "pathway": "mus-career-0-0-3-ba"
+          },
+          {
+            "from": "mus-career-0-0-3-class12",
+            "to": "mus-career-0-0-3-diploma-shortlist",
+            "pathway": "mus-career-0-0-3-diploma"
+          },
+          {
+            "from": "mus-career-0-0-3-diploma-shortlist",
+            "to": "mus-career-0-0-3-diploma-exam",
+            "pathway": "mus-career-0-0-3-diploma"
+          },
+          {
+            "from": "mus-career-0-0-3-diploma-exam",
+            "to": "mus-career-0-0-3-diploma-diploma",
+            "pathway": "mus-career-0-0-3-diploma"
+          },
+          {
+            "from": "mus-career-0-0-3-diploma-diploma",
+            "to": "mus-career-0-0-3-diploma-portfolio",
+            "pathway": "mus-career-0-0-3-diploma"
+          },
+          {
+            "from": "mus-career-0-0-3-diploma-portfolio",
+            "to": "mus-career-0-0-3-diploma-entry",
+            "pathway": "mus-career-0-0-3-diploma"
+          },
+          {
+            "from": "mus-career-0-0-3-class12",
+            "to": "mus-career-0-0-3-portfolio-tools",
+            "pathway": "mus-career-0-0-3-portfolio"
+          },
+          {
+            "from": "mus-career-0-0-3-portfolio-tools",
+            "to": "mus-career-0-0-3-portfolio-practice",
+            "pathway": "mus-career-0-0-3-portfolio"
+          },
+          {
+            "from": "mus-career-0-0-3-portfolio-practice",
+            "to": "mus-career-0-0-3-portfolio-reel",
+            "pathway": "mus-career-0-0-3-portfolio"
+          },
+          {
+            "from": "mus-career-0-0-3-portfolio-reel",
+            "to": "mus-career-0-0-3-portfolio-entry",
+            "pathway": "mus-career-0-0-3-portfolio"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "mus-career-0-0-3": {
+        "subjects": "Music (external subject), English, Computer Science, Multimedia",
+        "subjectIds": [
+          "SUB_CS",
+          "SUB_MULTIMEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY",
+          "SUB_HISTORY"
+        ],
+        "id": "catalogue:mus-career-0-0-3:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "mus-career-0-0-3",
+        "careerTitle": "Music Composer / Music Director",
+        "careerKey": "music-composer-music-director",
+        "goalKey": "catalogue:mus-career-0-0-3",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how composers score for film and TV, learn basic music theory, compose a short melody in a free notation tool, and finish the four weeks with a clearer view of the degree, diploma and portfolio routes to composition.",
+        "shortTermGoals": [
+          {
+            "id": "mus-career-0-0-3-mp-goal-1",
+            "title": "Complete all four weeks and create a composition-exploration portfolio with a score-analysis log, one composed melody and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "mus-career-0-0-3-mp-w1",
+            "week": 1,
+            "goal": "Discover what composers and music directors do",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-3-mp-w1-t1",
+                "title": "Listen to three film scores and note how the music matches the mood or action of each scene.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-3-mp-w1-t2",
+                "title": "Read what a music director does (theme, temp, orchestration, sync) and write one sentence on each.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-3-mp-w1-t3",
+                "title": "Watch a scoring breakdown video and note three techniques the composer uses.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-3-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-3-mp-w2-t1",
+                "title": "Map Class 9–10 Music and Mathematics (rhythm and ratio) to composition with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-3-mp-w2-t2",
+                "title": "Compare Music, Computer Science and Multimedia for Class 11–12 in a short table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-3-mp-w2-t3",
+                "title": "Learn three basic music-theory terms (key, chord, motif) and write a one-line definition of each.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-3-mp-w3",
+            "week": 3,
+            "goal": "Try practical composition activities",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-3-mp-w3-t1",
+                "title": "Compose a 16-bar melody using a free notation tool such as MuseScore.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-3-mp-w3-t2",
+                "title": "Add a simple chord or rhythm accompaniment to your melody.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-3-mp-w3-t3",
+                "title": "Set a short melody to a 30-second scene or idea and write a sentence describing the mood you aimed for.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "mus-career-0-0-3-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "mus-career-0-0-3-mp-w4-t1",
+                "title": "Research BA Music (Composition) versus film-scoring diploma routes and note the admission process of each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-3-mp-w4-t2",
+                "title": "Make a table comparing the degree, diploma and portfolio routes, noting duration, cost and outcome.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "mus-career-0-0-3-mp-w4-t3",
+                "title": "Discuss your interest with a music teacher and list questions to verify Class 11 subject availability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

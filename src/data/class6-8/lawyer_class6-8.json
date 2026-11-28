@@ -1,0 +1,1550 @@
+{
+  "law-career-0-0-0": {
+    "pathway": {
+      "careerId": "law-career-0-0-0",
+      "title": "Lawyer (Advocate / Legal Practitioner)",
+      "family": "Legal Practice and Advocacy",
+      "specialization": "Legal Practice",
+      "category": "accessible",
+      "categoryLabel": "Accessible / High Volume",
+      "exams": [
+        "CLAT / law exams",
+        "AILET",
+        "SLAT",
+        "MAH-LL.B 5-Year CET",
+        "CUET",
+        "CUET-PG (LL.B)",
+        "All India Bar Examination (AIBE)",
+        "State Judicial Service (PCS-J)",
+        "State entrance exams",
+        "Board marks only"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 5–6 years after Class 12 on the integrated route (a five-year BA LL.B / BBA LL.B / B.Com LL.B, then enrolment and the All India Bar Examination); 6–7 years on the three-year LL.B route, which adds a bachelor’s degree first. The judicial service adds a recruitment examination and academy training after the LL.B. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "A lawyer reads a problem, finds the law that governs it, builds the evidence and argues a position — in a courtroom, across a negotiation table, or inside a company that has to stay on the right side of a regulation. In India the qualifying degree is an LL.B recognised by the Bar Council of India, taken either as a five-year integrated programme straight after Class 12 or as a three-year LL.B after any bachelor’s degree. Enrolment with a State Bar Council and a pass in the All India Bar Examination are what turn the degree into permission to practise. No Class 11–12 stream is required: CLAT and LL.B admissions accept science, commerce and humanities alike.",
+      "interests": [
+        "Lawyer / Judge"
+      ],
+      "degrees": [
+        "BA LL.B (Hons) — five-year integrated, through CLAT UG at the NLUs",
+        "BBA LL.B / B.Com LL.B (Hons) — five-year integrated, through CLAT, AILET, SLAT, state CETs and university tests",
+        "Three-year LL.B — after a bachelor’s degree in any discipline, through CUET-PG (LL.B) or a university entrance",
+        "LL.M — through CLAT PG or a university test, for specialisation, research and teaching",
+        "Enrolment with a State Bar Council + All India Bar Examination (AIBE) — the licence to practise"
+      ],
+      "destination": {
+        "careerId": "law-career-0-0-0",
+        "title": "Lawyer (Advocate / Legal Practitioner)",
+        "icon": "⚖️",
+        "category": "accessible",
+        "categoryLabel": "Accessible / High Volume",
+        "salaries": [],
+        "timeToCareer": "About 5–6 years after Class 12 on the integrated route (a five-year BA LL.B / BBA LL.B / B.Com LL.B, then enrolment and the All India Bar Examination); 6–7 years on the three-year LL.B route, which adds a bachelor’s degree first. The judicial service adds a recruitment examination and academy training after the LL.B.",
+        "detail": "An advocate files and argues cases, advises clients, drafts contracts and opinions, and represents a client before a court, tribunal or authority. The qualifying degree is an LL.B from a Bar Council of India-recognised university or approved college; enrolment with a State Bar Council and a pass in the All India Bar Examination are what permit practice. Corporate counsel, prosecutors and judges are separate entry points reached from the same degree — a judge is recruited through a State Judicial Service examination, not promoted from enrolment as an advocate."
+      },
+      "pathways": [
+        {
+          "id": "law-career-0-0-0-clat-litigation",
+          "type": "degree",
+          "icon": "⚖️",
+          "fit": 5,
+          "title": "Class 11–12 any stream + CLAT UG → five-year BA LL.B (Hons) → enrolment and AIBE → Litigating Advocate",
+          "summary": "The standard route: a five-year integrated BA LL.B (Hons) at a National Law University, entered through CLAT UG, with court and chamber internships through the degree, then enrolment with a State Bar Council and a pass in the All India Bar Examination.",
+          "fitReason": "The shortest and most direct road from Class 12 to courtroom practice: one entrance, one five-year degree, and a licence recognised across India. It is also the most competitive — the NLUs admit on CLAT rank alone.",
+          "degree": "BA LL.B (Hons), five-year integrated → enrolment + AIBE",
+          "topics": "legal methods, constitutional law, contract, tort and consumer protection, criminal law and procedure, civil procedure, property and family law, labour and administrative law, evidence, professional ethics, moot court and the prescribed internships",
+          "subjects": "English, Political Science, History, Legal Studies",
+          "subjectIds": [
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_LEGAL_STUDIES",
+            "SUB_SOCIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_ECONOMICS",
+            "SUB_PSYCHOLOGY",
+            "SUB_MASS_MEDIA"
+          ],
+          "difficulty": "high",
+          "duration": "5 years integrated LL.B, then enrolment and the AIBE — the Bar Council of India requires the bar examination to be cleared within two years of enrolment",
+          "totalCost": "NLU fees are substantial and vary by university; government and aided law colleges cost far less. Scholarships and state fee waivers exist — verify the current scheme. Hostel and living costs apply.",
+          "examPresets": [
+            "CLAT / law exams",
+            "AILET",
+            "CUET",
+            "State entrance exams"
+          ],
+          "requiresExams": [
+            "CLAT (UG)",
+            "All India Bar Examination (AIBE)"
+          ],
+          "exam": "CLAT (UG)",
+          "interestPresets": [
+            "Lawyer / Judge"
+          ],
+          "chain": [
+            "law-career-0-0-0-clat-litigation-shortlist",
+            "law-career-0-0-0-clat-litigation-prep",
+            "law-career-0-0-0-clat-litigation-exam",
+            "law-career-0-0-0-clat-litigation-degree",
+            "law-career-0-0-0-clat-litigation-experience",
+            "law-career-0-0-0-clat-litigation-certification",
+            "law-career-0-0-0-clat-litigation-entry"
+          ],
+          "nodes": [
+            {
+              "id": "law-career-0-0-0-clat-litigation-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist the NLUs and their five-year BA LL.B programmes",
+              "why": "Compare the Consortium of NLUs seat matrix, the BA LL.B versus BBA/B.Com LL.B tracks, fees, hostel costs and location, then read the current CLAT UG bulletin for the minimum aggregate, age rules and counselling process. NLU Delhi admits through AILET rather than CLAT, so it needs its own application.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-clat-litigation-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CLAT UG",
+              "why": "The current paper is 120 multiple-choice questions in two hours with a quarter-mark penalty for a wrong answer, drawn from English language, current affairs and general knowledge, legal reasoning, logical reasoning and quantitative techniques. It tests comprehension and reasoning at speed rather than memorised law. Read one newspaper daily, work through past papers under time, and confirm the pattern in the bulletin for your cycle.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-clat-litigation-exam",
+              "stage": "entrance",
+              "title": "Sit CLAT UG and join the counselling",
+              "why": "A qualifying score does not guarantee a seat: rank, category, the seat matrix and the counselling rounds decide admission, and preferences must be filled in order. AILET, SLAT, the state CETs and CUET-UG run in parallel for programmes outside the CLAT pool, so apply to more than one.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CLAT (UG)",
+              "examPresets": [
+                "CLAT / law exams",
+                "AILET",
+                "CUET",
+                "State entrance exams"
+              ]
+            },
+            {
+              "id": "law-career-0-0-0-clat-litigation-degree",
+              "stage": "degree",
+              "title": "Complete the five-year integrated BA LL.B (Hons)",
+              "why": "Finish the compulsory curriculum and the Bar Council of India’s prescribed internship hours, attend moot courts, and build a record of research papers and internships. The degree must come from a BCI-recognised university or approved college — check the recognition before accepting a seat, because an unrecognised degree does not lead to enrolment.",
+              "icon": "🎓",
+              "time": "5 years",
+              "cost": "University fees; scholarship support varies",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-clat-litigation-experience",
+              "stage": "experience",
+              "title": "Intern with a litigating advocate and enrol with a State Bar Council",
+              "why": "Use the internships to sit in a district court or High Court, read one case file from first filing to final order, and draft a vakalatnama, a plaint and a written statement under supervision. After the degree, apply to the State Bar Council where you intend to practise; enrolment is provisional until the bar examination is cleared.",
+              "icon": "🏛️",
+              "time": "Final years of the degree, then enrolment",
+              "cost": "Enrolment fees are set by the State Bar Council",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-clat-litigation-certification",
+              "stage": "certification",
+              "title": "Clear the All India Bar Examination (AIBE)",
+              "why": "The AIBE is conducted by the Bar Council of India and tests the practical knowledge of a newly enrolled advocate across the core procedural and substantive subjects. A pass certificate converts provisional enrolment into permission to practise, and it must be obtained within the window the BCI sets after enrolment — currently two years. Format, fees and attempt rules change between cycles, so read the notification.",
+              "icon": "📜",
+              "time": "After enrolment; the BCI sets the window",
+              "cost": "AIBE application fee varies by cycle",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-clat-litigation-entry",
+              "stage": "entry",
+              "title": "Join a litigating chamber or begin independent practice",
+              "why": "Start as a junior with an established advocate or a litigation firm, or file your own vakalatnama and take briefs directly. Earnings in the first years depend on the chamber, the court and the briefs you build rather than on a fixed scale. Specialisation — criminal, civil, constitutional, family or tribunal work — comes from the cases you take.",
+              "icon": "⚖️",
+              "time": "After the AIBE pass certificate",
+              "cost": "Pay varies by chamber, court and brief",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Practise listening to both sides and giving reasons for your view."
+        },
+        {
+          "id": "law-career-0-0-0-corporate-integrated",
+          "type": "degree",
+          "icon": "🏢",
+          "fit": 4,
+          "title": "Class 11–12 any stream + CLAT / AILET / SLAT → BBA LL.B or B.Com LL.B → enrolment and AIBE → Corporate and In-House Counsel",
+          "summary": "The commercial route: a five-year BBA LL.B or B.Com LL.B (Hons) entered through CLAT, AILET, SLAT, a state CET or a university test, with law-firm and in-house internships, then the same enrolment and bar-examination licence — used for contracts, transactions and compliance rather than courtroom argument.",
+          "fitReason": "The management or commerce half of the degree is genuine preparation for corporate work: you read a balance sheet and a contract in the same programme. The licence to practise is identical to the litigation route, so the choice is about the work you want, not about a different qualification.",
+          "degree": "BBA LL.B / B.Com LL.B (Hons), five-year integrated → enrolment + AIBE",
+          "topics": "business organisation and company law, contract drafting, securities and banking regulation, taxation, competition law, insolvency, mergers and acquisitions, labour and employment compliance, intellectual property, and the full core LL.B curriculum",
+          "subjects": "English, Accountancy, Business Studies, Economics",
+          "subjectIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_LEGAL_STUDIES",
+            "SUB_ENTREPRENEURSHIP",
+            "SUB_TAXATION"
+          ],
+          "difficulty": "high",
+          "duration": "5 years integrated LL.B, then enrolment and the AIBE",
+          "totalCost": "Private university fees for BBA/B.Com LL.B are often higher than NLU fees. Verify the full five-year cost including hostel before accepting a seat; scholarships are institution-specific.",
+          "examPresets": [
+            "CLAT / law exams",
+            "AILET",
+            "SLAT",
+            "MAH-LL.B 5-Year CET",
+            "State entrance exams",
+            "CUET"
+          ],
+          "requiresExams": [
+            "CLAT (UG)",
+            "AILET",
+            "SLAT",
+            "All India Bar Examination (AIBE)"
+          ],
+          "exam": "CLAT (UG)",
+          "interestPresets": [
+            "Lawyer / Judge"
+          ],
+          "chain": [
+            "law-career-0-0-0-corporate-integrated-shortlist",
+            "law-career-0-0-0-corporate-integrated-prep",
+            "law-career-0-0-0-corporate-integrated-exam",
+            "law-career-0-0-0-corporate-integrated-degree",
+            "law-career-0-0-0-corporate-integrated-experience",
+            "law-career-0-0-0-corporate-integrated-certification",
+            "law-career-0-0-0-corporate-integrated-entry"
+          ],
+          "nodes": [
+            {
+              "id": "law-career-0-0-0-corporate-integrated-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BBA LL.B and B.Com LL.B programmes",
+              "why": "These tracks run at NLUs, at NLU Delhi through AILET, at Symbiosis through SLAT, in Maharashtra through the MAH-LL.B CET, and at many private and state universities. Compare the commerce half of the curriculum, the internship record, fees and BCI recognition. Admission routes differ by institution — there is no single test for this track.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-corporate-integrated-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the law entrance tests you will actually sit",
+              "why": "CLAT, AILET, SLAT and the state CETs share a comprehension-and-reasoning core but differ in pattern, section weight and marking. Prepare the shared core first, then add each test’s own format from its current bulletin. Commerce subjects help with the quantitative and business-awareness material, but the papers do not test the school syllabus as such.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-corporate-integrated-exam",
+              "stage": "entrance",
+              "title": "Sit the entrance tests and accept a seat",
+              "why": "Apply to several: CLAT for the NLU pool, AILET for NLU Delhi, SLAT for Symbiosis, the state CET for Maharashtra, and CUET-UG or the university’s own process elsewhere. Each has its own counselling, fee and document rules, and a seat is confirmed only after the institution’s verification.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CLAT (UG)",
+              "examPresets": [
+                "CLAT / law exams",
+                "AILET",
+                "SLAT",
+                "MAH-LL.B 5-Year CET",
+                "State entrance exams",
+                "CUET"
+              ]
+            },
+            {
+              "id": "law-career-0-0-0-corporate-integrated-degree",
+              "stage": "degree",
+              "title": "Complete the five-year BBA LL.B / B.Com LL.B (Hons)",
+              "why": "Carry both halves: the management or commerce papers and the full BCI-prescribed law curriculum with its internship hours. Corporate internships during vacations matter more here than in the litigation route — they are how a firm or a legal department sees your work before hiring.",
+              "icon": "🎓",
+              "time": "5 years",
+              "cost": "University fees; scholarship support varies",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-corporate-integrated-experience",
+              "stage": "experience",
+              "title": "Intern with a law firm or an in-house legal team, then enrol",
+              "why": "Work on contract review, due diligence, a compliance filing or a transaction closing under supervision, and learn how a legal department answers a business question in writing. After the degree, enrol with a State Bar Council if the role you want requires practice rights.",
+              "icon": "🏢",
+              "time": "Final years of the degree, then enrolment",
+              "cost": "Enrolment fees are set by the State Bar Council",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-corporate-integrated-certification",
+              "stage": "certification",
+              "title": "Clear the AIBE and confirm what your role actually requires",
+              "why": "The AIBE pass certificate is the licence to practise before courts and tribunals. An in-house or advisory role that never appears in court may sit outside that requirement, and some employers ask for enrolment regardless. This is not settled by the degree alone — read the Bar Council of India’s current rules and the employer’s requirement rather than assuming either answer.",
+              "icon": "📜",
+              "time": "After the LL.B; the BCI sets the window",
+              "cost": "AIBE application fee varies by cycle",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-corporate-integrated-entry",
+              "stage": "entry",
+              "title": "Join a law firm, a company’s legal team or a compliance function",
+              "why": "Enter as an associate in a firm’s corporate, disputes, tax or regulatory group, or as a legal executive in an in-house team, moving toward counsel and general counsel. Pay and progression vary widely by firm, city and practice group; there is no single published scale for this destination.",
+              "icon": "🏢",
+              "time": "After the LL.B and any required enrolment",
+              "cost": "Pay varies by firm, city and practice group",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Practise listening to both sides and giving reasons for your view."
+        },
+        {
+          "id": "law-career-0-0-0-graduate-llb",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 4,
+          "title": "Class 11–12 any stream + CUET-UG → a bachelor’s degree + CUET-PG (LL.B) → three-year LL.B → enrolment and AIBE → Advocate via the Three-Year LL.B",
+          "summary": "The route that does not need CLAT at eighteen: take a bachelor’s degree in any subject through CUET-UG or board marks, then enter a three-year LL.B through CUET-PG (LL.B) or a university entrance, and finish with the same enrolment and AIBE licence.",
+          "fitReason": "The widest and often the most affordable road, and the honest answer for a student who is not ready to commit to law at eighteen or who does not get a CLAT rank. It costs one extra degree — six to seven years after Class 12 instead of five — and the law seat is decided by a second entrance, not by the first degree’s marks alone.",
+          "degree": "Any bachelor’s degree (3–4 years) → three-year LL.B → enrolment + AIBE",
+          "topics": "the full LL.B curriculum — jurisprudence, constitutional, contract, criminal, property, family, labour and administrative law, civil and criminal procedure, evidence, professional ethics — plus the compulsory internships and moot court",
+          "subjects": "English, and any Class 11–12 combination",
+          "subjectIds": [
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_ECONOMICS",
+            "SUB_LEGAL_STUDIES"
+          ],
+          "subjectChoiceIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_MATH",
+            "SUB_CS",
+            "SUB_PE"
+          ],
+          "difficulty": "medium",
+          "duration": "3–4 years bachelor’s degree + 3 years LL.B + enrolment and the AIBE",
+          "totalCost": "Government and aided colleges for both degrees keep this the lowest-cost route; private university fees vary widely. Two degrees mean two sets of fees and living costs.",
+          "examPresets": [
+            "CUET",
+            "CUET-PG (LL.B)",
+            "State entrance exams",
+            "Board marks only",
+            "CLAT / law exams"
+          ],
+          "requiresExams": [
+            "CUET-UG",
+            "CUET-PG (LL.B)",
+            "All India Bar Examination (AIBE)"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Lawyer / Judge"
+          ],
+          "chain": [
+            "law-career-0-0-0-graduate-llb-shortlist",
+            "law-career-0-0-0-graduate-llb-prep",
+            "law-career-0-0-0-graduate-llb-exam",
+            "law-career-0-0-0-graduate-llb-degree",
+            "law-career-0-0-0-graduate-llb-llb-prep",
+            "law-career-0-0-0-graduate-llb-llb-exam",
+            "law-career-0-0-0-graduate-llb-llb-degree",
+            "law-career-0-0-0-graduate-llb-licence",
+            "law-career-0-0-0-graduate-llb-entry"
+          ],
+          "nodes": [
+            {
+              "id": "law-career-0-0-0-graduate-llb-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist a graduation college and the three-year LL.B colleges behind it",
+              "why": "Choose the bachelor’s subject on what you can complete well, not on what sounds legal: any discipline qualifies for a three-year LL.B. At the same time, list the BCI-recognised law colleges you will apply to afterwards and read how each admits — Delhi University’s three-year LL.B now uses CUET-PG, while many state universities run their own entrance or admit on merit.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-graduate-llb-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG in the subjects your target colleges ask for",
+              "why": "CUET-UG is subject-specific: the combination a college requires decides which papers you sit, and the Class 11–12 syllabus of those subjects is the preparation. Confirm the current subject list and each college’s mapping before choosing papers.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-graduate-llb-exam",
+              "stage": "entrance",
+              "title": "Sit CUET-UG and take a bachelor’s seat",
+              "why": "Admission is by the CUET-UG score against the college’s published subject mapping and seat matrix, with counselling run by each participating university. Some colleges admit on board marks alone. A seat here is a first degree, not a law seat.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET",
+                "CUET-PG (LL.B)",
+                "State entrance exams",
+                "Board marks only",
+                "CLAT / law exams"
+              ]
+            },
+            {
+              "id": "law-career-0-0-0-graduate-llb-degree",
+              "stage": "degree",
+              "title": "Complete a bachelor’s degree in any discipline",
+              "why": "Finish the three- or four-year degree with a clean academic record. LL.B bulletins set a minimum graduation aggregate that varies by university and category, so keep the marks above the floor your target law college publishes. Use the vacations for court visits, legal-awareness camps or an internship — not required, but they make the LL.B application and first year easier.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "College fees vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-graduate-llb-llb-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the three-year LL.B entrance",
+              "why": "CUET-PG (LL.B) and the university law entrances test English comprehension, legal and logical reasoning, general knowledge and basic quantitative ability at graduation level. The pattern differs by authority — read the current bulletin for the one you are sitting and work through its past papers.",
+              "icon": "📚",
+              "time": "Final year of graduation",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-graduate-llb-llb-exam",
+              "stage": "entrance",
+              "title": "Sit the LL.B entrance and take a three-year LL.B seat",
+              "why": "Apply through CUET-PG for the universities that use it, and directly for those that run their own test or admit on merit. Eligibility is a bachelor’s degree in any discipline with the minimum aggregate the university publishes; final-year students may usually apply provisionally. Confirm BCI recognition of the specific college before paying.",
+              "icon": "📝",
+              "time": "After graduation, or in the final year",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-PG (LL.B)",
+              "examPresets": [
+                "CUET-PG (LL.B)",
+                "State entrance exams",
+                "Board marks only"
+              ]
+            },
+            {
+              "id": "law-career-0-0-0-graduate-llb-llb-degree",
+              "stage": "degree",
+              "title": "Complete the three-year LL.B",
+              "why": "The three-year LL.B covers the same BCI-prescribed curriculum and internship hours as the five-year integrated degree, compressed into three years because the general education is already done. Moot court, legal-aid clinics and internships are where the practical skill is built.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "College fees vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-graduate-llb-licence",
+              "stage": "certification",
+              "title": "Enrol with a State Bar Council and clear the AIBE",
+              "why": "Enrolment is provisional until the All India Bar Examination is cleared within the window the Bar Council of India sets. The pass certificate, not the degree alone, is what permits practice before a court or tribunal.",
+              "icon": "📜",
+              "time": "After the LL.B; the BCI sets the window",
+              "cost": "Enrolment and AIBE fees vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-graduate-llb-entry",
+              "stage": "entry",
+              "title": "Begin practice as an advocate",
+              "why": "Join a chamber, a legal-aid panel or a firm, or take briefs directly. The three-year LL.B carries the same professional standing as the five-year integrated degree — the enrolment and the licence are identical.",
+              "icon": "⚖️",
+              "time": "After the AIBE pass certificate",
+              "cost": "Pay varies by chamber, court and brief",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Practise listening to both sides and giving reasons for your view."
+        },
+        {
+          "id": "law-career-0-0-0-judicial-service",
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 3,
+          "title": "Class 11–12 any stream + CLAT UG → LL.B → enrolment and practice + State Judicial Service (PCS-J) → Civil Judge (Junior Division)",
+          "summary": "The bench rather than the bar: take the LL.B through CLAT, enrol and practise to build the courtroom record some states ask for, then sit the State Judicial Service examination — preliminary, mains and interview — and train at the state judicial academy before appointment as a Civil Judge (Junior Division).",
+          "fitReason": "Judicial recruitment is a separate competitive examination after the law degree, not a promotion from practice. It is the route for a student who wants to decide cases rather than argue them, and it is age-bound: most states set a window around 21–35 with category relaxation, so the LL.B has to be finished in time.",
+          "degree": "LL.B (five-year integrated or three-year) → State Judicial Service recruitment",
+          "topics": "the LL.B curriculum plus the judicial-service syllabus: civil and criminal procedure, evidence, constitutional and local laws, language and essay writing, judgment writing, and the interview’s assessment of temperament and reasoning",
+          "subjects": "English, Political Science, History, Legal Studies",
+          "subjectIds": [
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_LEGAL_STUDIES",
+            "SUB_SOCIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_ECONOMICS",
+            "SUB_PSYCHOLOGY",
+            "SUB_GEOGRAPHY"
+          ],
+          "difficulty": "high",
+          "duration": "5 years LL.B + enrolment and any practice the state requires + the judicial-service cycle and academy training",
+          "totalCost": "Law-school fees as for the litigation route; judicial-service preparation and application costs are separate. Academy training is paid employment from appointment.",
+          "examPresets": [
+            "CLAT / law exams",
+            "State Judicial Service (PCS-J)",
+            "All India Bar Examination (AIBE)",
+            "State entrance exams"
+          ],
+          "requiresExams": [
+            "CLAT (UG)",
+            "State Judicial Service (PCS-J)"
+          ],
+          "exam": "CLAT (UG)",
+          "interestPresets": [
+            "Lawyer / Judge"
+          ],
+          "chain": [
+            "law-career-0-0-0-judicial-service-shortlist",
+            "law-career-0-0-0-judicial-service-prep",
+            "law-career-0-0-0-judicial-service-exam",
+            "law-career-0-0-0-judicial-service-degree",
+            "law-career-0-0-0-judicial-service-experience",
+            "law-career-0-0-0-judicial-service-judicial-exam",
+            "law-career-0-0-0-judicial-service-training",
+            "law-career-0-0-0-judicial-service-entry"
+          ],
+          "nodes": [
+            {
+              "id": "law-career-0-0-0-judicial-service-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist law schools and the states whose judicial service you would target",
+              "why": "Read the LL.B programmes first, then the High Court’s judicial-service notification for the states you would serve in: each sets its own age window, minimum aggregate, enrolment or practice requirement, number of attempts and syllabus. The differences are large enough to change where you apply.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-judicial-service-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CLAT UG",
+              "why": "The same comprehension-and-reasoning paper as the litigation route: English, current affairs, legal reasoning, logical reasoning and quantitative techniques under a two-hour clock. For the bench, the habit of reading a judgment slowly and noting how the reasoning is built matters as much as the entrance score.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-judicial-service-exam",
+              "stage": "entrance",
+              "title": "Sit CLAT UG and take an LL.B seat",
+              "why": "Admission is by CLAT rank through the Consortium’s counselling. The three-year LL.B after graduation reaches the same judicial-service eligibility, so a student who misses CLAT is not shut out of this route — only later.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CLAT (UG)",
+              "examPresets": [
+                "CLAT / law exams",
+                "State Judicial Service (PCS-J)",
+                "All India Bar Examination (AIBE)",
+                "State entrance exams"
+              ]
+            },
+            {
+              "id": "law-career-0-0-0-judicial-service-degree",
+              "stage": "degree",
+              "title": "Complete the LL.B",
+              "why": "Finish the BCI-prescribed curriculum and internships. For the judicial service, procedure and evidence are the papers that matter most, and judgment-writing practice starts here rather than after the degree.",
+              "icon": "🎓",
+              "time": "5 years (or 3 after graduation)",
+              "cost": "University fees; scholarship support varies",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-judicial-service-experience",
+              "stage": "experience",
+              "title": "Enrol, clear the AIBE and build the courtroom record the state asks for",
+              "why": "Some states require enrolment as an advocate or a period of practice for junior-division recruitment and others do not. Enrol with the State Bar Council, clear the AIBE, and appear in matters so the record exists if the notification asks for it. Verify the current requirement for your target state rather than assuming either way.",
+              "icon": "🏛️",
+              "time": "After the LL.B",
+              "cost": "Enrolment and AIBE fees vary",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-judicial-service-judicial-exam",
+              "stage": "entrance",
+              "title": "Sit the State Judicial Service examination",
+              "why": "Recruitment to Civil Judge (Junior Division) is run by the state Public Service Commission or the High Court, usually in three stages: an objective preliminary, a descriptive mains with judgment writing and language papers, and an interview. Age limits, attempts and relaxation are set by each state’s rules and change between notifications.",
+              "icon": "📝",
+              "time": "Recruitment cycle after the LL.B",
+              "cost": "Application fees are set by the recruiting authority",
+              "resources": [],
+              "examSlot": true,
+              "exam": "State Judicial Service (PCS-J)",
+              "examPresets": [
+                "State Judicial Service (PCS-J)",
+                "State entrance exams"
+              ]
+            },
+            {
+              "id": "law-career-0-0-0-judicial-service-training",
+              "stage": "certification",
+              "title": "Complete induction training at the state judicial academy",
+              "why": "Selected candidates train at the state judicial academy or institute before taking charge: court procedure, judgment writing, framing of issues, and supervised attachment with a sitting judge. The training period and its content are set by the High Court and the academy.",
+              "icon": "📜",
+              "time": "Training period set by the academy",
+              "cost": "Paid training from appointment",
+              "resources": []
+            },
+            {
+              "id": "law-career-0-0-0-judicial-service-entry",
+              "stage": "entry",
+              "title": "Take charge as Civil Judge (Junior Division) / Judicial Magistrate",
+              "why": "Appointment is to the state’s judicial service, with pay and progression governed by the state rules and the judicial pay recommendations in force. Promotion to the higher judicial service and later elevation to the High Court follow separate recruitment and selection processes, not seniority alone.",
+              "icon": "🏛️",
+              "time": "After selection and academy training",
+              "cost": "Pay is set by the state judicial service rules",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Practise listening to both sides and giving reasons for your view."
+        }
+      ],
+      "graph": {
+        "start": "law-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "law-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For law, English and Languages (reading and arguing clearly), Social Science (civics, history) and Mathematics (logical reasoning) matter most.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-explore",
+            "stage": "exploration",
+            "title": "Explore rules, fairness and clear arguments",
+            "why": "Learn why rules exist, read about how courts work in kid-friendly sources, practise listening to both sides, and join a school debate. Do activities in class or with family only. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-class9-10-bridge",
+            "stage": "school",
+            "title": "Build Class 9-10 foundations",
+            "why": "Class 9-10: build strong English and Social Science and keep exploring. Confirm the options your school offers.",
+            "icon": "📗",
+            "time": "Class 9-10",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Sit the Class 10 board examinations and keep the aggregate above the minimum the law bulletins set for the year you apply. The current CLAT UG cycle asks for 45% for most categories and 40% for SC/ST, and that figure has changed before, so read the bulletin rather than this card. Board marks are an eligibility floor, not a selection score: the entrance rank decides the seat.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination you can read and argue well in",
+            "icon": "⚖️",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. No Class 11–12 elective is an eligibility requirement for a law degree. English Core (301) is the application’s fixed first language and the only subject every combination here carries. The four combinations differ in what they prepare you for and what they keep open as a fallback, not in whether you may sit CLAT. Legal Studies (074) is the closest school subject to the work, but relatively few schools offer it. Confirm what your school actually runs together before filling the form.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Humanities with Legal Studies",
+                "subjects": [
+                  "English",
+                  "Political Science",
+                  "History",
+                  "Legal Studies",
+                  "Sociology"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Political Science",
+                  "History",
+                  "Legal Studies"
+                ],
+                "optional": [
+                  "Sociology"
+                ],
+                "reason": "The closest school preparation for CLAT’s Legal Reasoning and Current Affairs sections, and for the constitutional, criminal and contract law read in the first year. No subject here is an admission requirement — CLAT accepts any stream — and English is the application’s fixed Slot-1 language (CBSE 301). Legal Studies (074) is offered by relatively few schools; where yours does not run it, Political Science and History carry the same preparation. Confirm the combination is available."
+              },
+              {
+                "label": "Route B — Commerce for corporate and tax law",
+                "subjects": [
+                  "English",
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Mathematics"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics"
+                ],
+                "optional": [
+                  "Mathematics"
+                ],
+                "reason": "Prepares the B.Com LL.B and BBA LL.B programmes and the corporate, tax and banking side of practice, and keeps B.Com, CA and CS open as a fallback. Mathematics is not required for law; it is here because many B.Com (Hons) programmes and CUET subject combinations expect it, and because CLAT’s Quantitative Techniques section rewards it. Business Studies (054) and Business Administration (833) must not be taken together where the scheme prohibits it — this combination uses 054 only. Confirm the school’s slot rules."
+              },
+              {
+                "label": "Route C — Science kept open (PCM with Computer Science)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "optional": [
+                  "Physics",
+                  "Chemistry"
+                ],
+                "reason": "A science student sits CLAT exactly as a humanities student does — no law programme asks for Physics or Chemistry. This combination keeps JEE and the science degrees open as a fallback while preparing the analytical and data work that technology, patent, environmental and health law increasingly involve. Registering as a Patent Agent under the Patents Act requires a degree in science, engineering or technology, so this is the combination that keeps that separate door open. Computer Science (083) and Informatics Practices (065) are one family — do not assume both can be taken. Confirm availability."
+              },
+              {
+                "label": "Route D — Humanities with a skill elective (Mass Media Studies)",
+                "subjects": [
+                  "English",
+                  "Political Science",
+                  "History",
+                  "Legal Studies",
+                  "Mass Media Studies"
+                ],
+                "essential": [
+                  "English"
+                ],
+                "recommended": [
+                  "Political Science",
+                  "History",
+                  "Legal Studies"
+                ],
+                "optional": [
+                  "Mass Media Studies"
+                ],
+                "reason": "Mass Media Studies (CBSE 835) is a skill subject that trains the reading, summarising and media awareness the entrance tests and media/entertainment law both use. It is school-specific, is not an admission requirement, and never replaces an academic elective where a programme asks for one. English plus three academic electives and one skill elective meets the five-subject minimum; confirm your school permits this exact set and how it counts Slot 6."
+              }
+            ]
+          },
+          {
+            "id": "law-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Build the reading and writing habit the entrance tests measure: one newspaper a day with an editorial’s argument outlined in your own words, a vocabulary notebook, and one timed comprehension passage a week. If your school offers Legal Studies, take it; if not, Political Science and History train the same reasoning. Join a debate or moot-court club if one exists, and watch a district court sitting once.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete Class 12 and the board examinations, then apply through the route you chose: CLAT UG for the NLUs, AILET for NLU Delhi, SLAT and the state CETs for other five-year programmes, or CUET-UG for a bachelor’s degree if you are taking the three-year LL.B afterwards. Each bulletin sets its own dates, minimum aggregate and counselling rules — read the current one.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-clat-litigation-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist the NLUs and their five-year BA LL.B programmes",
+            "why": "Compare the Consortium of NLUs seat matrix, the BA LL.B versus BBA/B.Com LL.B tracks, fees, hostel costs and location, then read the current CLAT UG bulletin for the minimum aggregate, age rules and counselling process. NLU Delhi admits through AILET rather than CLAT, so it needs its own application.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-clat-litigation-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CLAT UG",
+            "why": "The current paper is 120 multiple-choice questions in two hours with a quarter-mark penalty for a wrong answer, drawn from English language, current affairs and general knowledge, legal reasoning, logical reasoning and quantitative techniques. It tests comprehension and reasoning at speed rather than memorised law. Read one newspaper daily, work through past papers under time, and confirm the pattern in the bulletin for your cycle.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-clat-litigation-exam",
+            "stage": "entrance",
+            "title": "Sit CLAT UG and join the counselling",
+            "why": "A qualifying score does not guarantee a seat: rank, category, the seat matrix and the counselling rounds decide admission, and preferences must be filled in order. AILET, SLAT, the state CETs and CUET-UG run in parallel for programmes outside the CLAT pool, so apply to more than one.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CLAT (UG)",
+            "examPresets": [
+              "CLAT / law exams",
+              "AILET",
+              "CUET",
+              "State entrance exams"
+            ]
+          },
+          {
+            "id": "law-career-0-0-0-clat-litigation-degree",
+            "stage": "degree",
+            "title": "Complete the five-year integrated BA LL.B (Hons)",
+            "why": "Finish the compulsory curriculum and the Bar Council of India’s prescribed internship hours, attend moot courts, and build a record of research papers and internships. The degree must come from a BCI-recognised university or approved college — check the recognition before accepting a seat, because an unrecognised degree does not lead to enrolment.",
+            "icon": "🎓",
+            "time": "5 years",
+            "cost": "University fees; scholarship support varies",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-clat-litigation-experience",
+            "stage": "experience",
+            "title": "Intern with a litigating advocate and enrol with a State Bar Council",
+            "why": "Use the internships to sit in a district court or High Court, read one case file from first filing to final order, and draft a vakalatnama, a plaint and a written statement under supervision. After the degree, apply to the State Bar Council where you intend to practise; enrolment is provisional until the bar examination is cleared.",
+            "icon": "🏛️",
+            "time": "Final years of the degree, then enrolment",
+            "cost": "Enrolment fees are set by the State Bar Council",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-clat-litigation-certification",
+            "stage": "certification",
+            "title": "Clear the All India Bar Examination (AIBE)",
+            "why": "The AIBE is conducted by the Bar Council of India and tests the practical knowledge of a newly enrolled advocate across the core procedural and substantive subjects. A pass certificate converts provisional enrolment into permission to practise, and it must be obtained within the window the BCI sets after enrolment — currently two years. Format, fees and attempt rules change between cycles, so read the notification.",
+            "icon": "📜",
+            "time": "After enrolment; the BCI sets the window",
+            "cost": "AIBE application fee varies by cycle",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-clat-litigation-entry",
+            "stage": "entry",
+            "title": "Join a litigating chamber or begin independent practice",
+            "why": "Start as a junior with an established advocate or a litigation firm, or file your own vakalatnama and take briefs directly. Earnings in the first years depend on the chamber, the court and the briefs you build rather than on a fixed scale. Specialisation — criminal, civil, constitutional, family or tribunal work — comes from the cases you take.",
+            "icon": "⚖️",
+            "time": "After the AIBE pass certificate",
+            "cost": "Pay varies by chamber, court and brief",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "law-career-0-0-0-corporate-integrated-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BBA LL.B and B.Com LL.B programmes",
+            "why": "These tracks run at NLUs, at NLU Delhi through AILET, at Symbiosis through SLAT, in Maharashtra through the MAH-LL.B CET, and at many private and state universities. Compare the commerce half of the curriculum, the internship record, fees and BCI recognition. Admission routes differ by institution — there is no single test for this track.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-corporate-integrated-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the law entrance tests you will actually sit",
+            "why": "CLAT, AILET, SLAT and the state CETs share a comprehension-and-reasoning core but differ in pattern, section weight and marking. Prepare the shared core first, then add each test’s own format from its current bulletin. Commerce subjects help with the quantitative and business-awareness material, but the papers do not test the school syllabus as such.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-corporate-integrated-exam",
+            "stage": "entrance",
+            "title": "Sit the entrance tests and accept a seat",
+            "why": "Apply to several: CLAT for the NLU pool, AILET for NLU Delhi, SLAT for Symbiosis, the state CET for Maharashtra, and CUET-UG or the university’s own process elsewhere. Each has its own counselling, fee and document rules, and a seat is confirmed only after the institution’s verification.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CLAT (UG)",
+            "examPresets": [
+              "CLAT / law exams",
+              "AILET",
+              "SLAT",
+              "MAH-LL.B 5-Year CET",
+              "State entrance exams",
+              "CUET"
+            ]
+          },
+          {
+            "id": "law-career-0-0-0-corporate-integrated-degree",
+            "stage": "degree",
+            "title": "Complete the five-year BBA LL.B / B.Com LL.B (Hons)",
+            "why": "Carry both halves: the management or commerce papers and the full BCI-prescribed law curriculum with its internship hours. Corporate internships during vacations matter more here than in the litigation route — they are how a firm or a legal department sees your work before hiring.",
+            "icon": "🎓",
+            "time": "5 years",
+            "cost": "University fees; scholarship support varies",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-corporate-integrated-experience",
+            "stage": "experience",
+            "title": "Intern with a law firm or an in-house legal team, then enrol",
+            "why": "Work on contract review, due diligence, a compliance filing or a transaction closing under supervision, and learn how a legal department answers a business question in writing. After the degree, enrol with a State Bar Council if the role you want requires practice rights.",
+            "icon": "🏢",
+            "time": "Final years of the degree, then enrolment",
+            "cost": "Enrolment fees are set by the State Bar Council",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-corporate-integrated-certification",
+            "stage": "certification",
+            "title": "Clear the AIBE and confirm what your role actually requires",
+            "why": "The AIBE pass certificate is the licence to practise before courts and tribunals. An in-house or advisory role that never appears in court may sit outside that requirement, and some employers ask for enrolment regardless. This is not settled by the degree alone — read the Bar Council of India’s current rules and the employer’s requirement rather than assuming either answer.",
+            "icon": "📜",
+            "time": "After the LL.B; the BCI sets the window",
+            "cost": "AIBE application fee varies by cycle",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-corporate-integrated-entry",
+            "stage": "entry",
+            "title": "Join a law firm, a company’s legal team or a compliance function",
+            "why": "Enter as an associate in a firm’s corporate, disputes, tax or regulatory group, or as a legal executive in an in-house team, moving toward counsel and general counsel. Pay and progression vary widely by firm, city and practice group; there is no single published scale for this destination.",
+            "icon": "🏢",
+            "time": "After the LL.B and any required enrolment",
+            "cost": "Pay varies by firm, city and practice group",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist a graduation college and the three-year LL.B colleges behind it",
+            "why": "Choose the bachelor’s subject on what you can complete well, not on what sounds legal: any discipline qualifies for a three-year LL.B. At the same time, list the BCI-recognised law colleges you will apply to afterwards and read how each admits — Delhi University’s three-year LL.B now uses CUET-PG, while many state universities run their own entrance or admit on merit.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG in the subjects your target colleges ask for",
+            "why": "CUET-UG is subject-specific: the combination a college requires decides which papers you sit, and the Class 11–12 syllabus of those subjects is the preparation. Confirm the current subject list and each college’s mapping before choosing papers.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-exam",
+            "stage": "entrance",
+            "title": "Sit CUET-UG and take a bachelor’s seat",
+            "why": "Admission is by the CUET-UG score against the college’s published subject mapping and seat matrix, with counselling run by each participating university. Some colleges admit on board marks alone. A seat here is a first degree, not a law seat.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET",
+              "CUET-PG (LL.B)",
+              "State entrance exams",
+              "Board marks only",
+              "CLAT / law exams"
+            ]
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-degree",
+            "stage": "degree",
+            "title": "Complete a bachelor’s degree in any discipline",
+            "why": "Finish the three- or four-year degree with a clean academic record. LL.B bulletins set a minimum graduation aggregate that varies by university and category, so keep the marks above the floor your target law college publishes. Use the vacations for court visits, legal-awareness camps or an internship — not required, but they make the LL.B application and first year easier.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "College fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-llb-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the three-year LL.B entrance",
+            "why": "CUET-PG (LL.B) and the university law entrances test English comprehension, legal and logical reasoning, general knowledge and basic quantitative ability at graduation level. The pattern differs by authority — read the current bulletin for the one you are sitting and work through its past papers.",
+            "icon": "📚",
+            "time": "Final year of graduation",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-llb-exam",
+            "stage": "entrance",
+            "title": "Sit the LL.B entrance and take a three-year LL.B seat",
+            "why": "Apply through CUET-PG for the universities that use it, and directly for those that run their own test or admit on merit. Eligibility is a bachelor’s degree in any discipline with the minimum aggregate the university publishes; final-year students may usually apply provisionally. Confirm BCI recognition of the specific college before paying.",
+            "icon": "📝",
+            "time": "After graduation, or in the final year",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-PG (LL.B)",
+            "examPresets": [
+              "CUET-PG (LL.B)",
+              "State entrance exams",
+              "Board marks only"
+            ]
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-llb-degree",
+            "stage": "degree",
+            "title": "Complete the three-year LL.B",
+            "why": "The three-year LL.B covers the same BCI-prescribed curriculum and internship hours as the five-year integrated degree, compressed into three years because the general education is already done. Moot court, legal-aid clinics and internships are where the practical skill is built.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "College fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-licence",
+            "stage": "certification",
+            "title": "Enrol with a State Bar Council and clear the AIBE",
+            "why": "Enrolment is provisional until the All India Bar Examination is cleared within the window the Bar Council of India sets. The pass certificate, not the degree alone, is what permits practice before a court or tribunal.",
+            "icon": "📜",
+            "time": "After the LL.B; the BCI sets the window",
+            "cost": "Enrolment and AIBE fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-graduate-llb-entry",
+            "stage": "entry",
+            "title": "Begin practice as an advocate",
+            "why": "Join a chamber, a legal-aid panel or a firm, or take briefs directly. The three-year LL.B carries the same professional standing as the five-year integrated degree — the enrolment and the licence are identical.",
+            "icon": "⚖️",
+            "time": "After the AIBE pass certificate",
+            "cost": "Pay varies by chamber, court and brief",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "law-career-0-0-0-judicial-service-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist law schools and the states whose judicial service you would target",
+            "why": "Read the LL.B programmes first, then the High Court’s judicial-service notification for the states you would serve in: each sets its own age window, minimum aggregate, enrolment or practice requirement, number of attempts and syllabus. The differences are large enough to change where you apply.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-judicial-service-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CLAT UG",
+            "why": "The same comprehension-and-reasoning paper as the litigation route: English, current affairs, legal reasoning, logical reasoning and quantitative techniques under a two-hour clock. For the bench, the habit of reading a judgment slowly and noting how the reasoning is built matters as much as the entrance score.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-judicial-service-exam",
+            "stage": "entrance",
+            "title": "Sit CLAT UG and take an LL.B seat",
+            "why": "Admission is by CLAT rank through the Consortium’s counselling. The three-year LL.B after graduation reaches the same judicial-service eligibility, so a student who misses CLAT is not shut out of this route — only later.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CLAT (UG)",
+            "examPresets": [
+              "CLAT / law exams",
+              "State Judicial Service (PCS-J)",
+              "All India Bar Examination (AIBE)",
+              "State entrance exams"
+            ]
+          },
+          {
+            "id": "law-career-0-0-0-judicial-service-degree",
+            "stage": "degree",
+            "title": "Complete the LL.B",
+            "why": "Finish the BCI-prescribed curriculum and internships. For the judicial service, procedure and evidence are the papers that matter most, and judgment-writing practice starts here rather than after the degree.",
+            "icon": "🎓",
+            "time": "5 years (or 3 after graduation)",
+            "cost": "University fees; scholarship support varies",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-judicial-service-experience",
+            "stage": "experience",
+            "title": "Enrol, clear the AIBE and build the courtroom record the state asks for",
+            "why": "Some states require enrolment as an advocate or a period of practice for junior-division recruitment and others do not. Enrol with the State Bar Council, clear the AIBE, and appear in matters so the record exists if the notification asks for it. Verify the current requirement for your target state rather than assuming either way.",
+            "icon": "🏛️",
+            "time": "After the LL.B",
+            "cost": "Enrolment and AIBE fees vary",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-judicial-service-judicial-exam",
+            "stage": "entrance",
+            "title": "Sit the State Judicial Service examination",
+            "why": "Recruitment to Civil Judge (Junior Division) is run by the state Public Service Commission or the High Court, usually in three stages: an objective preliminary, a descriptive mains with judgment writing and language papers, and an interview. Age limits, attempts and relaxation are set by each state’s rules and change between notifications.",
+            "icon": "📝",
+            "time": "Recruitment cycle after the LL.B",
+            "cost": "Application fees are set by the recruiting authority",
+            "resources": [],
+            "examSlot": true,
+            "exam": "State Judicial Service (PCS-J)",
+            "examPresets": [
+              "State Judicial Service (PCS-J)",
+              "State entrance exams"
+            ]
+          },
+          {
+            "id": "law-career-0-0-0-judicial-service-training",
+            "stage": "certification",
+            "title": "Complete induction training at the state judicial academy",
+            "why": "Selected candidates train at the state judicial academy or institute before taking charge: court procedure, judgment writing, framing of issues, and supervised attachment with a sitting judge. The training period and its content are set by the High Court and the academy.",
+            "icon": "📜",
+            "time": "Training period set by the academy",
+            "cost": "Paid training from appointment",
+            "resources": []
+          },
+          {
+            "id": "law-career-0-0-0-judicial-service-entry",
+            "stage": "entry",
+            "title": "Take charge as Civil Judge (Junior Division) / Judicial Magistrate",
+            "why": "Appointment is to the state’s judicial service, with pay and progression governed by the state rules and the judicial pay recommendations in force. Promotion to the higher judicial service and later elevation to the High Court follow separate recruitment and selection processes, not seniority alone.",
+            "icon": "🏛️",
+            "time": "After selection and academy training",
+            "cost": "Pay is set by the state judicial service rules",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "law-career-0-0-0-class10-boards",
+            "to": "law-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "law-career-0-0-0-subject-choice",
+            "to": "law-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "law-career-0-0-0-class11",
+            "to": "law-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "law-career-0-0-0-class12",
+            "to": "law-career-0-0-0-clat-litigation-shortlist",
+            "pathway": "law-career-0-0-0-clat-litigation"
+          },
+          {
+            "from": "law-career-0-0-0-clat-litigation-shortlist",
+            "to": "law-career-0-0-0-clat-litigation-prep",
+            "pathway": "law-career-0-0-0-clat-litigation"
+          },
+          {
+            "from": "law-career-0-0-0-clat-litigation-prep",
+            "to": "law-career-0-0-0-clat-litigation-exam",
+            "pathway": "law-career-0-0-0-clat-litigation"
+          },
+          {
+            "from": "law-career-0-0-0-clat-litigation-exam",
+            "to": "law-career-0-0-0-clat-litigation-degree",
+            "pathway": "law-career-0-0-0-clat-litigation"
+          },
+          {
+            "from": "law-career-0-0-0-clat-litigation-degree",
+            "to": "law-career-0-0-0-clat-litigation-experience",
+            "pathway": "law-career-0-0-0-clat-litigation"
+          },
+          {
+            "from": "law-career-0-0-0-clat-litigation-experience",
+            "to": "law-career-0-0-0-clat-litigation-certification",
+            "pathway": "law-career-0-0-0-clat-litigation"
+          },
+          {
+            "from": "law-career-0-0-0-clat-litigation-certification",
+            "to": "law-career-0-0-0-clat-litigation-entry",
+            "pathway": "law-career-0-0-0-clat-litigation"
+          },
+          {
+            "from": "law-career-0-0-0-class12",
+            "to": "law-career-0-0-0-corporate-integrated-shortlist",
+            "pathway": "law-career-0-0-0-corporate-integrated"
+          },
+          {
+            "from": "law-career-0-0-0-corporate-integrated-shortlist",
+            "to": "law-career-0-0-0-corporate-integrated-prep",
+            "pathway": "law-career-0-0-0-corporate-integrated"
+          },
+          {
+            "from": "law-career-0-0-0-corporate-integrated-prep",
+            "to": "law-career-0-0-0-corporate-integrated-exam",
+            "pathway": "law-career-0-0-0-corporate-integrated"
+          },
+          {
+            "from": "law-career-0-0-0-corporate-integrated-exam",
+            "to": "law-career-0-0-0-corporate-integrated-degree",
+            "pathway": "law-career-0-0-0-corporate-integrated"
+          },
+          {
+            "from": "law-career-0-0-0-corporate-integrated-degree",
+            "to": "law-career-0-0-0-corporate-integrated-experience",
+            "pathway": "law-career-0-0-0-corporate-integrated"
+          },
+          {
+            "from": "law-career-0-0-0-corporate-integrated-experience",
+            "to": "law-career-0-0-0-corporate-integrated-certification",
+            "pathway": "law-career-0-0-0-corporate-integrated"
+          },
+          {
+            "from": "law-career-0-0-0-corporate-integrated-certification",
+            "to": "law-career-0-0-0-corporate-integrated-entry",
+            "pathway": "law-career-0-0-0-corporate-integrated"
+          },
+          {
+            "from": "law-career-0-0-0-class12",
+            "to": "law-career-0-0-0-graduate-llb-shortlist",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-graduate-llb-shortlist",
+            "to": "law-career-0-0-0-graduate-llb-prep",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-graduate-llb-prep",
+            "to": "law-career-0-0-0-graduate-llb-exam",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-graduate-llb-exam",
+            "to": "law-career-0-0-0-graduate-llb-degree",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-graduate-llb-degree",
+            "to": "law-career-0-0-0-graduate-llb-llb-prep",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-graduate-llb-llb-prep",
+            "to": "law-career-0-0-0-graduate-llb-llb-exam",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-graduate-llb-llb-exam",
+            "to": "law-career-0-0-0-graduate-llb-llb-degree",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-graduate-llb-llb-degree",
+            "to": "law-career-0-0-0-graduate-llb-licence",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-graduate-llb-licence",
+            "to": "law-career-0-0-0-graduate-llb-entry",
+            "pathway": "law-career-0-0-0-graduate-llb"
+          },
+          {
+            "from": "law-career-0-0-0-class12",
+            "to": "law-career-0-0-0-judicial-service-shortlist",
+            "pathway": "law-career-0-0-0-judicial-service"
+          },
+          {
+            "from": "law-career-0-0-0-judicial-service-shortlist",
+            "to": "law-career-0-0-0-judicial-service-prep",
+            "pathway": "law-career-0-0-0-judicial-service"
+          },
+          {
+            "from": "law-career-0-0-0-judicial-service-prep",
+            "to": "law-career-0-0-0-judicial-service-exam",
+            "pathway": "law-career-0-0-0-judicial-service"
+          },
+          {
+            "from": "law-career-0-0-0-judicial-service-exam",
+            "to": "law-career-0-0-0-judicial-service-degree",
+            "pathway": "law-career-0-0-0-judicial-service"
+          },
+          {
+            "from": "law-career-0-0-0-judicial-service-degree",
+            "to": "law-career-0-0-0-judicial-service-experience",
+            "pathway": "law-career-0-0-0-judicial-service"
+          },
+          {
+            "from": "law-career-0-0-0-judicial-service-experience",
+            "to": "law-career-0-0-0-judicial-service-judicial-exam",
+            "pathway": "law-career-0-0-0-judicial-service"
+          },
+          {
+            "from": "law-career-0-0-0-judicial-service-judicial-exam",
+            "to": "law-career-0-0-0-judicial-service-training",
+            "pathway": "law-career-0-0-0-judicial-service"
+          },
+          {
+            "from": "law-career-0-0-0-judicial-service-training",
+            "to": "law-career-0-0-0-judicial-service-entry",
+            "pathway": "law-career-0-0-0-judicial-service"
+          },
+          {
+            "from": "law-career-0-0-0-start",
+            "to": "law-career-0-0-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "law-career-0-0-0-middle-foundation",
+            "to": "law-career-0-0-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "law-career-0-0-0-explore",
+            "to": "law-career-0-0-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "law-career-0-0-0-class8-reflect",
+            "to": "law-career-0-0-0-class9-10-bridge",
+            "pathway": "common"
+          },
+          {
+            "from": "law-career-0-0-0-class9-10-bridge",
+            "to": "law-career-0-0-0-class10-boards",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "English and Languages: reading carefully and arguing clearly.",
+          "Social Science: civics, rights, history and government.",
+          "Mathematics: logical reasoning.",
+          "Physical Education and Well-being: teamwork and fair play."
+        ],
+        "optionalSuggestions": [
+          "Join a school debate or quiz club.",
+          "Read about a famous court case in kid-friendly language.",
+          "Visit a court or museum on a family or school visit."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Law degrees (such as BA LLB) are generally open after Class 12 in any stream, usually through entrance exams such as CLAT. Verify the current rules in Class 11-12."
+      }
+    },
+    "microPath": {
+      "law-career-0-0-0": {
+        "subjects": "English, Political Science, History, Legal Studies",
+        "subjectIds": [
+          "SUB_POLITICAL_SCIENCE",
+          "SUB_HISTORY",
+          "SUB_LEGAL_STUDIES",
+          "SUB_SOCIOLOGY"
+        ],
+        "recommendedIds": [
+          "SUB_ECONOMICS",
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:law-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "law-career-0-0-0",
+        "careerTitle": "Lawyer (Advocate / Legal Practitioner)",
+        "careerKey": "lawyer advocate legal practitioner",
+        "goalKey": "catalogue:law-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what lawyers do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "law-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a rules notebook, a two-sided argument and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "law-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what lawyers do",
+            "tasks": [
+              {
+                "id": "law-career-0-0-0-mp-w1-t1",
+                "title": "Write what a lawyer does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "law-career-0-0-0-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of a lawyer and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "law-career-0-0-0-mp-w1-t3",
+                "title": "List three rights children have and where you can read about them.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "law-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "law-career-0-0-0-mp-w2-t1",
+                "title": "Match four subjects (English, Social Science, Maths, PE) to one lawyer task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "law-career-0-0-0-mp-w2-t2",
+                "title": "Read a short fable or case and write the 'problem', 'rule' and 'result'.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "law-career-0-0-0-mp-w2-t3",
+                "title": "Write the difference between a rule, a law and a right.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "law-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try a small reasoning activity",
+            "tasks": [
+              {
+                "id": "law-career-0-0-0-mp-w3-t1",
+                "title": "Pick a harmless classroom or family question (such as a bedtime rule) and write two reasons for and two reasons against it.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "law-career-0-0-0-mp-w3-t2",
+                "title": "Hold a 5-minute family debate where each side gets equal time.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "law-career-0-0-0-mp-w3-t3",
+                "title": "Write which reasons were strongest and why.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "law-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "law-career-0-0-0-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "law-career-0-0-0-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 (any stream) → law entrance exam → law degree → advocate. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "law-career-0-0-0-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  }
+}

@@ -1,0 +1,4481 @@
+{
+  "per-career-0-0-0": {
+    "pathway": {
+      "careerId": "per-career-0-0-0",
+      "title": "Actor (Film & TV)",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Screen Acting for Film, TV & Web",
+      "category": "merit",
+      "categoryLabel": "Audition / Portfolio Based",
+      "exams": [
+        "NSD / FTII / NIFD / institute acting entrance tests",
+        "Casting-call auditions",
+        "Reality-show and screen auditions",
+        "Optional BA/BFA or diploma admissions"
+      ],
+      "salaries": [],
+      "timeToCareer": "No fixed route; entry is audition-driven. A formal BA (Acting/Drama) or NSD diploma takes ~3 years; an industry break depends on auditions, demo footage and networking.",
+      "summary": "An actor performs roles in film, TV and web content. Entry is through auditions, demo reels and casting calls rather than a fixed degree. Formal training (NSD, FTII, university drama departments) strengthens craft and credibility but does not replace auditioning.",
+      "interests": [
+        "Performer",
+        "Artist / Creator",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA in Acting / Theatre Arts / Drama",
+        "NSD / FTII diploma or certificate",
+        "BFA in Theatre",
+        "Acting workshops and masterclasses"
+      ],
+      "destination": {
+        "careerId": "per-career-0-0-0",
+        "title": "Actor (Film & TV)",
+        "icon": "🎭",
+        "category": "merit",
+        "categoryLabel": "Audition / Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "Audition-driven; no fixed route",
+        "detail": "An actor performs roles in film, TV and web. Entry is through auditions and casting calls; formal drama training strengthens craft and credibility."
+      },
+      "pathways": [
+        {
+          "id": "per-career-0-0-0-audition",
+          "type": "degree",
+          "icon": "🎬",
+          "fit": 5,
+          "title": "Class 11–12 Drama + acting workshops → demo reel → casting auditions → Actor (Film & TV)",
+          "summary": "The primary route: build screen-acting skill through Drama and workshops, produce a demo reel, audition for casting directors, and break into film/TV work.",
+          "fitReason": "Screen-acting entry is driven by auditions, demo quality, networking and luck; a formal degree is not required.",
+          "degree": "No degree required; acting training and demo reel",
+          "topics": "screen acting, improvisation, voice, movement, camera technique, audition craft, script analysis",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "high",
+          "duration": "Skills built over years; entry is audition-driven",
+          "totalCost": "Varies by workshops and demo production",
+          "examPresets": [
+            "Casting-call auditions"
+          ],
+          "requiresExams": [],
+          "exam": "Casting-call auditions",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-0-audition-shortlist",
+            "per-career-0-0-0-audition-training",
+            "per-career-0-0-0-audition-reel",
+            "per-career-0-0-0-audition-audition",
+            "per-career-0-0-0-audition-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-0-audition-shortlist",
+              "stage": "shortlist",
+              "title": "Identify your acting type and target medium",
+              "why": "Choose the genres and formats (film, TV, web) you will pursue, which shapes your training, look and demo content.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-0-audition-training",
+              "stage": "degree",
+              "title": "Receive acting training and practice regularly",
+              "why": "Develop screen-acting technique, improvisation, voice and movement through Drama in Class 11–12 and workshops.",
+              "icon": "🎭",
+              "time": "Years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-0-audition-reel",
+              "stage": "project",
+              "title": "Produce a professional demo reel",
+              "why": "Record 2–3 short scenes showing range; the reel is your primary calling card for casting directors.",
+              "icon": "🛠️",
+              "time": "Weeks to months",
+              "cost": "Production cost varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-0-audition-audition",
+              "stage": "entrance",
+              "title": "Audition for casting directors and studios",
+              "why": "Submit the reel and audition for roles; networking with directors and casting agents drives opportunities.",
+              "icon": "📝",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Casting-call auditions",
+              "examPresets": [
+                "Casting-call auditions"
+              ]
+            },
+            {
+              "id": "per-career-0-0-0-audition-entry",
+              "stage": "entry",
+              "title": "Begin work as an actor",
+              "why": "Land film, TV and web roles on the strength of the reel and auditions; the break depends on casting luck and networking.",
+              "icon": "🎬",
+              "time": "After break",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-0-nsd",
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 4,
+          "title": "Class 11–12 Drama → NSD / FTII / institute entrance → BA/Diploma in Acting → demo reel & auditions → Actor",
+          "summary": "A formal route through a national drama institute or university BA in acting, adding craft and credibility, then the audition path.",
+          "fitReason": "Formal drama training strengthens technique and credibility but does not replace auditioning.",
+          "degree": "NSD Diploma / BA in Acting / Theatre Arts",
+          "topics": "acting, voice, movement, improvisation, theatre history, screen technique",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_HISTORY",
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "high",
+          "duration": "About 3 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NSD / FTII / institute acting entrance tests"
+          ],
+          "requiresExams": [
+            "NSD / FTII / institute acting entrance tests"
+          ],
+          "exam": "NSD / FTII / institute acting entrance tests",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-0-nsd-shortlist",
+            "per-career-0-0-0-nsd-exam",
+            "per-career-0-0-0-nsd-degree",
+            "per-career-0-0-0-nsd-reel",
+            "per-career-0-0-0-nsd-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-0-nsd-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist acting institutes",
+              "why": "Compare NSD, FTII and university drama departments; each has its own entrance combining theory, audition and interview.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-0-nsd-exam",
+              "stage": "entrance",
+              "title": "Appear for the institute's acting entrance",
+              "why": "Admission typically combines a written test, an acting audition and an interview; processes vary by institute.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NSD / FTII / institute acting entrance tests",
+              "examPresets": [
+                "NSD / FTII / institute acting entrance tests"
+              ]
+            },
+            {
+              "id": "per-career-0-0-0-nsd-degree",
+              "stage": "degree",
+              "title": "Complete the acting degree or diploma",
+              "why": "Study acting, voice, movement, improvisation and screen technique under faculty.",
+              "icon": "🎓",
+              "time": "About 3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-0-nsd-reel",
+              "stage": "project",
+              "title": "Produce a demo reel and audition",
+              "why": "Build and submit a screen-acting reel to casting directors and studios.",
+              "icon": "🛠️",
+              "time": "Weeks to months",
+              "cost": "Production cost varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-0-nsd-entry",
+              "stage": "entry",
+              "title": "Begin work as an actor",
+              "why": "Enter film, TV and web work on the strength of the training, reel and auditions.",
+              "icon": "🎬",
+              "time": "After degree and break",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-0-workshop",
+          "type": "alternate",
+          "icon": "🎭",
+          "fit": 3,
+          "title": "Class 11–12 Drama + acting workshops → demo reel & auditions → Actor",
+          "summary": "A lighter route built on Class 11–12 Drama plus short workshops, then the audition path.",
+          "fitReason": "Workshops add craft faster and cheaper than a degree; the demo reel and auditions still decide entry.",
+          "degree": "No degree; Drama + acting workshops",
+          "topics": "screen acting, improvisation, audition craft, voice and movement",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "moderate",
+          "duration": "Self-paced; workshops over months to years",
+          "totalCost": "Varies widely",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Casting-call auditions",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-0-workshop-training",
+            "per-career-0-0-0-workshop-reel",
+            "per-career-0-0-0-workshop-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-0-workshop-training",
+              "stage": "degree",
+              "title": "Complete acting workshops and practice",
+              "why": "Build screen-acting and audition skills through workshops and regular practice.",
+              "icon": "🎭",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-0-workshop-reel",
+              "stage": "project",
+              "title": "Produce a demo reel",
+              "why": "Record and assemble a short screen-acting reel for casting.",
+              "icon": "🛠️",
+              "time": "Weeks to months",
+              "cost": "Production cost varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-0-workshop-entry",
+              "stage": "entry",
+              "title": "Begin work as an actor",
+              "why": "Enter film, TV and web work on the strength of the reel and auditions.",
+              "icon": "🎬",
+              "time": "After reel and break",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "per-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "per-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Drama/Theatre and Art Education, where offered, are the key foundations; English supports script work and diction. Confirm the school's offerings.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination including Drama",
+            "why": "Drama/Theatre (external to the 47-inventory) plus English and optional Mass Media/Multimedia support the screen path. Verify school offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build acting craft through Drama and begin demo-reel production.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; auditions are the real gate.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-audition-shortlist",
+            "stage": "shortlist",
+            "title": "Identify your acting type and target medium",
+            "why": "Choose the genres and formats (film, TV, web) you will pursue, which shapes your training, look and demo content.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-audition-training",
+            "stage": "degree",
+            "title": "Receive acting training and practice regularly",
+            "why": "Develop screen-acting technique, improvisation, voice and movement through Drama in Class 11–12 and workshops.",
+            "icon": "🎭",
+            "time": "Years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-audition-reel",
+            "stage": "project",
+            "title": "Produce a professional demo reel",
+            "why": "Record 2–3 short scenes showing range; the reel is your primary calling card for casting directors.",
+            "icon": "🛠️",
+            "time": "Weeks to months",
+            "cost": "Production cost varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-audition-audition",
+            "stage": "entrance",
+            "title": "Audition for casting directors and studios",
+            "why": "Submit the reel and audition for roles; networking with directors and casting agents drives opportunities.",
+            "icon": "📝",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Casting-call auditions",
+            "examPresets": [
+              "Casting-call auditions"
+            ]
+          },
+          {
+            "id": "per-career-0-0-0-audition-entry",
+            "stage": "entry",
+            "title": "Begin work as an actor",
+            "why": "Land film, TV and web roles on the strength of the reel and auditions; the break depends on casting luck and networking.",
+            "icon": "🎬",
+            "time": "After break",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-0-nsd-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist acting institutes",
+            "why": "Compare NSD, FTII and university drama departments; each has its own entrance combining theory, audition and interview.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-nsd-exam",
+            "stage": "entrance",
+            "title": "Appear for the institute's acting entrance",
+            "why": "Admission typically combines a written test, an acting audition and an interview; processes vary by institute.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NSD / FTII / institute acting entrance tests",
+            "examPresets": [
+              "NSD / FTII / institute acting entrance tests"
+            ]
+          },
+          {
+            "id": "per-career-0-0-0-nsd-degree",
+            "stage": "degree",
+            "title": "Complete the acting degree or diploma",
+            "why": "Study acting, voice, movement, improvisation and screen technique under faculty.",
+            "icon": "🎓",
+            "time": "About 3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-nsd-reel",
+            "stage": "project",
+            "title": "Produce a demo reel and audition",
+            "why": "Build and submit a screen-acting reel to casting directors and studios.",
+            "icon": "🛠️",
+            "time": "Weeks to months",
+            "cost": "Production cost varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-nsd-entry",
+            "stage": "entry",
+            "title": "Begin work as an actor",
+            "why": "Enter film, TV and web work on the strength of the training, reel and auditions.",
+            "icon": "🎬",
+            "time": "After degree and break",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-0-workshop-training",
+            "stage": "degree",
+            "title": "Complete acting workshops and practice",
+            "why": "Build screen-acting and audition skills through workshops and regular practice.",
+            "icon": "🎭",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-workshop-reel",
+            "stage": "project",
+            "title": "Produce a demo reel",
+            "why": "Record and assemble a short screen-acting reel for casting.",
+            "icon": "🛠️",
+            "time": "Weeks to months",
+            "cost": "Production cost varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-0-workshop-entry",
+            "stage": "entry",
+            "title": "Begin work as an actor",
+            "why": "Enter film, TV and web work on the strength of the reel and auditions.",
+            "icon": "🎬",
+            "time": "After reel and break",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "per-career-0-0-0-start",
+            "to": "per-career-0-0-0-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-0-class9-foundation",
+            "to": "per-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-0-class10-boards",
+            "to": "per-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-0-subject-choice",
+            "to": "per-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-0-class11",
+            "to": "per-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-0-class12",
+            "to": "per-career-0-0-0-audition-shortlist",
+            "pathway": "per-career-0-0-0-audition"
+          },
+          {
+            "from": "per-career-0-0-0-audition-shortlist",
+            "to": "per-career-0-0-0-audition-training",
+            "pathway": "per-career-0-0-0-audition"
+          },
+          {
+            "from": "per-career-0-0-0-audition-training",
+            "to": "per-career-0-0-0-audition-reel",
+            "pathway": "per-career-0-0-0-audition"
+          },
+          {
+            "from": "per-career-0-0-0-audition-reel",
+            "to": "per-career-0-0-0-audition-audition",
+            "pathway": "per-career-0-0-0-audition"
+          },
+          {
+            "from": "per-career-0-0-0-audition-audition",
+            "to": "per-career-0-0-0-audition-entry",
+            "pathway": "per-career-0-0-0-audition"
+          },
+          {
+            "from": "per-career-0-0-0-class12",
+            "to": "per-career-0-0-0-nsd-shortlist",
+            "pathway": "per-career-0-0-0-nsd"
+          },
+          {
+            "from": "per-career-0-0-0-nsd-shortlist",
+            "to": "per-career-0-0-0-nsd-exam",
+            "pathway": "per-career-0-0-0-nsd"
+          },
+          {
+            "from": "per-career-0-0-0-nsd-exam",
+            "to": "per-career-0-0-0-nsd-degree",
+            "pathway": "per-career-0-0-0-nsd"
+          },
+          {
+            "from": "per-career-0-0-0-nsd-degree",
+            "to": "per-career-0-0-0-nsd-reel",
+            "pathway": "per-career-0-0-0-nsd"
+          },
+          {
+            "from": "per-career-0-0-0-nsd-reel",
+            "to": "per-career-0-0-0-nsd-entry",
+            "pathway": "per-career-0-0-0-nsd"
+          },
+          {
+            "from": "per-career-0-0-0-class12",
+            "to": "per-career-0-0-0-workshop-training",
+            "pathway": "per-career-0-0-0-workshop"
+          },
+          {
+            "from": "per-career-0-0-0-workshop-training",
+            "to": "per-career-0-0-0-workshop-reel",
+            "pathway": "per-career-0-0-0-workshop"
+          },
+          {
+            "from": "per-career-0-0-0-workshop-reel",
+            "to": "per-career-0-0-0-workshop-entry",
+            "pathway": "per-career-0-0-0-workshop"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "per-career-0-0-0": {
+        "subjects": "Drama/Theatre (external), English, Mass Media, Multimedia",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_MULTIMEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:per-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "per-career-0-0-0",
+        "careerTitle": "Actor (Film & TV)",
+        "careerKey": "actor-film-tv",
+        "goalKey": "catalogue:per-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore what screen actors do, study a scene, record a short self-tape, and finish the four weeks with a clearer view of the training and audition routes to acting.",
+        "shortTermGoals": [
+          {
+            "id": "per-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create an acting-exploration portfolio with a scene analysis, one recorded self-tape and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "per-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what screen actors do",
+            "tasks": [
+              {
+                "id": "per-career-0-0-0-mp-w1-t1",
+                "title": "Choose three actors and describe what makes each one's performance distinctive in a specific role.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-0-mp-w1-t2",
+                "title": "Read how a screen-acting audition works (self-tape, callback, casting director) and write one sentence on each step.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-0-mp-w1-t3",
+                "title": "Watch a short scene and note three choices the actor makes (voice, movement, emotion).",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "per-career-0-0-0-mp-w2-t1",
+                "title": "Map Class 9–10 Drama/Theatre and English (script and diction) to acting with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-0-mp-w2-t2",
+                "title": "Compare Drama, Mass Media, Multimedia and Psychology for Class 11–12 in a short table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-0-mp-w2-t3",
+                "title": "Choose a short monologue, read it aloud daily and note how your interpretation changes.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try practical acting activities",
+            "tasks": [
+              {
+                "id": "per-career-0-0-0-mp-w3-t1",
+                "title": "Record a 60-second self-tape of a short scene or monologue on a phone.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-0-mp-w3-t2",
+                "title": "Watch your self-tape and list one strength and one area to improve, then re-record.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-0-mp-w3-t3",
+                "title": "Practise one improvisation exercise and write what it taught you about reacting in the moment.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "per-career-0-0-0-mp-w4-t1",
+                "title": "Research NSD, FTII and university drama departments and write down each one's entrance process.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-0-mp-w4-t2",
+                "title": "Make a table comparing the audition, institute and workshop routes, noting duration and cost.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-0-mp-w4-t3",
+                "title": "Discuss your interest with a drama teacher or mentor and list questions to verify Class 11 subject availability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "per-career-0-0-1": {
+    "pathway": {
+      "careerId": "per-career-0-0-1",
+      "title": "Dancer",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Classical & Contemporary Dance Performance",
+      "category": "merit",
+      "categoryLabel": "Audition / Gurukul / Merit Based",
+      "exams": [
+        "University BA/MA Dance entrance tests",
+        "Kathak / Bharatanatyam / institute graded examinations",
+        "Company and production auditions",
+        "Optional diploma admissions"
+      ],
+      "salaries": [],
+      "timeToCareer": "Skill is lifelong; a formal BA (Dance) takes about 3 years after Class 12 and an MA about 2 more; professional entry is via auditions and stage work",
+      "summary": "A dancer performs classical or contemporary choreography, trained through gurukul/guru tradition plus formal degrees. Routes include lifelong guru training, BA/MA Dance, or graded-examination diplomas, with stage and company auditions as the entry gate.",
+      "interests": [
+        "Performer",
+        "Artist / Creator",
+        "Teacher"
+      ],
+      "degrees": [
+        "BA/MA Dance",
+        "Kathak / Bharatanatyam diplomas and graded exams",
+        "BFA Dance",
+        "Dance pedagogy certificates"
+      ],
+      "destination": {
+        "careerId": "per-career-0-0-1",
+        "title": "Dancer",
+        "icon": "💃",
+        "category": "merit",
+        "categoryLabel": "Audition / Gurukul / Merit Based",
+        "salaries": [],
+        "timeToCareer": "Lifelong skill; formal degree about 3 years after Class 12",
+        "detail": "A dancer performs classical or contemporary choreography and often teaches. Specialisations include Kathak, Bharatanatyam, contemporary and folk dance."
+      },
+      "pathways": [
+        {
+          "id": "per-career-0-0-1-guru",
+          "type": "degree",
+          "icon": "💃",
+          "fit": 5,
+          "title": "Class 11–12 Dance + guru/gurukul training → sustained practice → stage & company auditions → Dancer",
+          "summary": "The traditional route: continuous training under a guru alongside Class 11–12 Dance, with stage recognition and auditions as the entry gate.",
+          "fitReason": "Classical dance is practice- and guru-driven; a formal degree is not required to perform or teach.",
+          "degree": "No degree required; guru/gurukul training",
+          "topics": "mudras, abhinaya, tala, repertoire, improvisation, stage performance, choreography",
+          "subjects": "English, Dance (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FINE_ARTS",
+            "SUB_HISTORY"
+          ],
+          "difficulty": "high",
+          "duration": "Lifelong; continuous practice",
+          "totalCost": "Varies by guru and gurukul",
+          "examPresets": [
+            "Company and production auditions"
+          ],
+          "requiresExams": [],
+          "exam": "Company and production auditions",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Teacher"
+          ],
+          "chain": [
+            "per-career-0-0-1-guru-shortlist",
+            "per-career-0-0-1-guru-training",
+            "per-career-0-0-1-guru-practice",
+            "per-career-0-0-1-guru-audition",
+            "per-career-0-0-1-guru-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-1-guru-shortlist",
+              "stage": "shortlist",
+              "title": "Choose a dance form and a guru",
+              "why": "Select a classical or contemporary form and a recognised guru or school; the style shapes technique and repertoire.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-1-guru-training",
+              "stage": "degree",
+              "title": "Receive sustained dance training",
+              "why": "Learn technique, mudras/abhinaya and repertoire through continuous training alongside Class 11–12 Dance.",
+              "icon": "🎭",
+              "time": "Years, lifelong",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-1-guru-practice",
+              "stage": "project",
+              "title": "Practise daily and build a repertoire",
+              "why": "Daily practice of technique and learning pieces and choreography.",
+              "icon": "🛠️",
+              "time": "Daily, lifelong",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-1-guru-audition",
+              "stage": "entrance",
+              "title": "Audition for companies and productions",
+              "why": "Stage and company auditions and performances build recognition and paid work.",
+              "icon": "📝",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Company and production auditions",
+              "examPresets": [
+                "Company and production auditions"
+              ]
+            },
+            {
+              "id": "per-career-0-0-1-guru-entry",
+              "stage": "entry",
+              "title": "Work as a performing and teaching dancer",
+              "why": "Perform on stage and in companies and teach; recognition grows with reputation and lineage.",
+              "icon": "💃",
+              "time": "After sustained practice",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-1-ba",
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 4,
+          "title": "Class 11–12 Dance → BA/MA Dance → company auditions → Dancer / Choreographer",
+          "summary": "A formal academic route through a university BA and MA in Dance, combining theory, composition and performance.",
+          "fitReason": "The degree adds formal theory, choreography and teaching credentials; entry requires the institution's own admission.",
+          "degree": "BA Dance → MA Dance",
+          "topics": "dance technique, abhinaya and performance, choreography, dance history and theory",
+          "subjects": "English, Dance (external subject)",
+          "subjectIds": [
+            "SUB_HISTORY",
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FINE_ARTS",
+            "SUB_SOCIOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "About 3 years (BA), plus 2 years (MA)",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "University BA/MA Dance entrance tests"
+          ],
+          "requiresExams": [
+            "University BA/MA Dance entrance tests"
+          ],
+          "exam": "University BA/MA Dance entrance tests",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Teacher"
+          ],
+          "chain": [
+            "per-career-0-0-1-ba-shortlist",
+            "per-career-0-0-1-ba-exam",
+            "per-career-0-0-1-ba-degree",
+            "per-career-0-0-1-ba-postgrad",
+            "per-career-0-0-1-ba-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-1-ba-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BA Dance programmes",
+              "why": "Compare university dance departments and institutes; each has its own admission combining theory and a practical audition.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-1-ba-exam",
+              "stage": "entrance",
+              "title": "Appear for the BA Dance entrance",
+              "why": "Admission combines theory and a practical performance audition; processes vary by institution.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "University BA/MA Dance entrance tests",
+              "examPresets": [
+                "University BA/MA Dance entrance tests"
+              ]
+            },
+            {
+              "id": "per-career-0-0-1-ba-degree",
+              "stage": "degree",
+              "title": "Complete BA Dance",
+              "why": "Study dance technique, abhinaya, choreography and dance history and theory under faculty.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-1-ba-postgrad",
+              "stage": "degree",
+              "title": "Complete MA Dance (optional)",
+              "why": "Deepens choreography, theory and teaching credentials.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-1-ba-entry",
+              "stage": "entry",
+              "title": "Work as a dancer, choreographer or teacher",
+              "why": "Perform, choreograph and teach on the strength of the degree and auditions.",
+              "icon": "💃",
+              "time": "After degree",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-1-diploma",
+          "type": "alternate",
+          "icon": "🏛️",
+          "fit": 3,
+          "title": "Class 11–12 Dance → Kathak/Bharatanatyam graded exams & diploma → Dancer / Teacher",
+          "summary": "A route through graded examinations and diplomas in a specific classical form, often alongside guru training.",
+          "fitReason": "Graded exams and diplomas give structured recognition of classical repertoire; entry is examination-based.",
+          "degree": "Kathak / Bharatanatyam diploma (graded exams)",
+          "topics": "classical technique, repertoire, graded-examination syllabus",
+          "subjects": "English, Dance (external subject)",
+          "subjectIds": [
+            "SUB_HISTORY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FINE_ARTS",
+            "SUB_PSYCHOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "Typically 2–3 years for the diploma (verify)",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "Kathak / Bharatanatyam institute graded examinations"
+          ],
+          "requiresExams": [
+            "Kathak / Bharatanatyam institute graded examinations"
+          ],
+          "exam": "Kathak / Bharatanatyam institute graded examinations",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Teacher"
+          ],
+          "chain": [
+            "per-career-0-0-1-diploma-shortlist",
+            "per-career-0-0-1-diploma-exam",
+            "per-career-0-0-1-diploma-training",
+            "per-career-0-0-1-diploma-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-1-diploma-shortlist",
+              "stage": "shortlist",
+              "title": "Compare graded-examination and diploma programmes",
+              "why": "Each form and institution has its own syllabus and examination levels; verify recognition and teaching quality.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-1-diploma-exam",
+              "stage": "entrance",
+              "title": "Pass the graded examinations",
+              "why": "Admission and progression are based on graded practical and theory examinations.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Kathak / Bharatanatyam institute graded examinations",
+              "examPresets": [
+                "Kathak / Bharatanatyam institute graded examinations"
+              ]
+            },
+            {
+              "id": "per-career-0-0-1-diploma-training",
+              "stage": "degree",
+              "title": "Complete the classical dance diploma",
+              "why": "Undertake structured practical and theory training in the chosen form's repertoire.",
+              "icon": "🎓",
+              "time": "Typically 2–3 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-1-diploma-entry",
+              "stage": "entry",
+              "title": "Work as a dancer or teacher",
+              "why": "Perform and teach on the strength of the diploma and repertoire.",
+              "icon": "💃",
+              "time": "After diploma",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "per-career-0-0-1-start",
+        "nodes": [
+          {
+            "id": "per-career-0-0-1-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Dance and Physical Education, where offered, are the key foundations; Mathematics supports tala/rhythm counting. Confirm the school's offerings.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination including Dance",
+            "why": "Dance (external to the 47-inventory) plus History, Fine Arts and Psychology support theory and teaching. Verify school offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build dance technique and repertoire through Dance and Physical Education.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; auditions and graded exams are the real gate.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-guru-shortlist",
+            "stage": "shortlist",
+            "title": "Choose a dance form and a guru",
+            "why": "Select a classical or contemporary form and a recognised guru or school; the style shapes technique and repertoire.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-guru-training",
+            "stage": "degree",
+            "title": "Receive sustained dance training",
+            "why": "Learn technique, mudras/abhinaya and repertoire through continuous training alongside Class 11–12 Dance.",
+            "icon": "🎭",
+            "time": "Years, lifelong",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-guru-practice",
+            "stage": "project",
+            "title": "Practise daily and build a repertoire",
+            "why": "Daily practice of technique and learning pieces and choreography.",
+            "icon": "🛠️",
+            "time": "Daily, lifelong",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-guru-audition",
+            "stage": "entrance",
+            "title": "Audition for companies and productions",
+            "why": "Stage and company auditions and performances build recognition and paid work.",
+            "icon": "📝",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Company and production auditions",
+            "examPresets": [
+              "Company and production auditions"
+            ]
+          },
+          {
+            "id": "per-career-0-0-1-guru-entry",
+            "stage": "entry",
+            "title": "Work as a performing and teaching dancer",
+            "why": "Perform on stage and in companies and teach; recognition grows with reputation and lineage.",
+            "icon": "💃",
+            "time": "After sustained practice",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-1-ba-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BA Dance programmes",
+            "why": "Compare university dance departments and institutes; each has its own admission combining theory and a practical audition.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-ba-exam",
+            "stage": "entrance",
+            "title": "Appear for the BA Dance entrance",
+            "why": "Admission combines theory and a practical performance audition; processes vary by institution.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "University BA/MA Dance entrance tests",
+            "examPresets": [
+              "University BA/MA Dance entrance tests"
+            ]
+          },
+          {
+            "id": "per-career-0-0-1-ba-degree",
+            "stage": "degree",
+            "title": "Complete BA Dance",
+            "why": "Study dance technique, abhinaya, choreography and dance history and theory under faculty.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-ba-postgrad",
+            "stage": "degree",
+            "title": "Complete MA Dance (optional)",
+            "why": "Deepens choreography, theory and teaching credentials.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-ba-entry",
+            "stage": "entry",
+            "title": "Work as a dancer, choreographer or teacher",
+            "why": "Perform, choreograph and teach on the strength of the degree and auditions.",
+            "icon": "💃",
+            "time": "After degree",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-1-diploma-shortlist",
+            "stage": "shortlist",
+            "title": "Compare graded-examination and diploma programmes",
+            "why": "Each form and institution has its own syllabus and examination levels; verify recognition and teaching quality.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-diploma-exam",
+            "stage": "entrance",
+            "title": "Pass the graded examinations",
+            "why": "Admission and progression are based on graded practical and theory examinations.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Kathak / Bharatanatyam institute graded examinations",
+            "examPresets": [
+              "Kathak / Bharatanatyam institute graded examinations"
+            ]
+          },
+          {
+            "id": "per-career-0-0-1-diploma-training",
+            "stage": "degree",
+            "title": "Complete the classical dance diploma",
+            "why": "Undertake structured practical and theory training in the chosen form's repertoire.",
+            "icon": "🎓",
+            "time": "Typically 2–3 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-1-diploma-entry",
+            "stage": "entry",
+            "title": "Work as a dancer or teacher",
+            "why": "Perform and teach on the strength of the diploma and repertoire.",
+            "icon": "💃",
+            "time": "After diploma",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "per-career-0-0-1-start",
+            "to": "per-career-0-0-1-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-1-class9-foundation",
+            "to": "per-career-0-0-1-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-1-class10-boards",
+            "to": "per-career-0-0-1-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-1-subject-choice",
+            "to": "per-career-0-0-1-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-1-class11",
+            "to": "per-career-0-0-1-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-1-class12",
+            "to": "per-career-0-0-1-guru-shortlist",
+            "pathway": "per-career-0-0-1-guru"
+          },
+          {
+            "from": "per-career-0-0-1-guru-shortlist",
+            "to": "per-career-0-0-1-guru-training",
+            "pathway": "per-career-0-0-1-guru"
+          },
+          {
+            "from": "per-career-0-0-1-guru-training",
+            "to": "per-career-0-0-1-guru-practice",
+            "pathway": "per-career-0-0-1-guru"
+          },
+          {
+            "from": "per-career-0-0-1-guru-practice",
+            "to": "per-career-0-0-1-guru-audition",
+            "pathway": "per-career-0-0-1-guru"
+          },
+          {
+            "from": "per-career-0-0-1-guru-audition",
+            "to": "per-career-0-0-1-guru-entry",
+            "pathway": "per-career-0-0-1-guru"
+          },
+          {
+            "from": "per-career-0-0-1-class12",
+            "to": "per-career-0-0-1-ba-shortlist",
+            "pathway": "per-career-0-0-1-ba"
+          },
+          {
+            "from": "per-career-0-0-1-ba-shortlist",
+            "to": "per-career-0-0-1-ba-exam",
+            "pathway": "per-career-0-0-1-ba"
+          },
+          {
+            "from": "per-career-0-0-1-ba-exam",
+            "to": "per-career-0-0-1-ba-degree",
+            "pathway": "per-career-0-0-1-ba"
+          },
+          {
+            "from": "per-career-0-0-1-ba-degree",
+            "to": "per-career-0-0-1-ba-postgrad",
+            "pathway": "per-career-0-0-1-ba"
+          },
+          {
+            "from": "per-career-0-0-1-ba-postgrad",
+            "to": "per-career-0-0-1-ba-entry",
+            "pathway": "per-career-0-0-1-ba"
+          },
+          {
+            "from": "per-career-0-0-1-class12",
+            "to": "per-career-0-0-1-diploma-shortlist",
+            "pathway": "per-career-0-0-1-diploma"
+          },
+          {
+            "from": "per-career-0-0-1-diploma-shortlist",
+            "to": "per-career-0-0-1-diploma-exam",
+            "pathway": "per-career-0-0-1-diploma"
+          },
+          {
+            "from": "per-career-0-0-1-diploma-exam",
+            "to": "per-career-0-0-1-diploma-training",
+            "pathway": "per-career-0-0-1-diploma"
+          },
+          {
+            "from": "per-career-0-0-1-diploma-training",
+            "to": "per-career-0-0-1-diploma-entry",
+            "pathway": "per-career-0-0-1-diploma"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "per-career-0-0-1": {
+        "subjects": "Dance (external), English, History, Fine Arts, Psychology",
+        "subjectIds": [
+          "SUB_HISTORY",
+          "SUB_PSYCHOLOGY"
+        ],
+        "recommendedIds": [
+          "SUB_FINE_ARTS",
+          "SUB_SOCIOLOGY"
+        ],
+        "id": "catalogue:per-career-0-0-1:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "per-career-0-0-1",
+        "careerTitle": "Dancer",
+        "careerKey": "dancer",
+        "goalKey": "catalogue:per-career-0-0-1",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore classical and contemporary dance, learn a short sequence, and finish the four weeks with a clearer view of the guru, degree and graded-exam routes to dance.",
+        "shortTermGoals": [
+          {
+            "id": "per-career-0-0-1-mp-goal-1",
+            "title": "Complete all four weeks and create a dance-exploration portfolio with a form-comparison log, a practised sequence and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "per-career-0-0-1-mp-w1",
+            "week": 1,
+            "goal": "Discover what dancers do",
+            "tasks": [
+              {
+                "id": "per-career-0-0-1-mp-w1-t1",
+                "title": "Read short introductions to Kathak, Bharatanatyam, contemporary and folk dance and write one sentence on each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-1-mp-w1-t2",
+                "title": "Watch a classical performance video and note three techniques (mudras, footwork, expression) the dancer uses.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-1-mp-w1-t3",
+                "title": "Write what a day of a professional dancer might include, from practice to stage work.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-1-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "per-career-0-0-1-mp-w2-t1",
+                "title": "Map Class 9–10 Dance and Physical Education and Mathematics (tala) to dance with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-1-mp-w2-t2",
+                "title": "Compare Dance, History, Fine Arts and Psychology for Class 11–12 in a short table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-1-mp-w2-t3",
+                "title": "Practise a simple warm-up and one basic step sequence daily for a week.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-1-mp-w3",
+            "week": 3,
+            "goal": "Try practical dance activities",
+            "tasks": [
+              {
+                "id": "per-career-0-0-1-mp-w3-t1",
+                "title": "Learn and memorise a short sequence (8–16 counts) from a beginner class video.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-1-mp-w3-t2",
+                "title": "Record yourself doing the sequence and note one strength and one area to improve.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-1-mp-w3-t3",
+                "title": "Write a short description of one dance form's history and one famous performer in it.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-1-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "per-career-0-0-1-mp-w4-t1",
+                "title": "Research a BA Dance university and a graded-exam institution and write down each one's admission process.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-1-mp-w4-t2",
+                "title": "Make a table comparing the guru, degree and graded-exam routes, noting duration and cost.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-1-mp-w4-t3",
+                "title": "Discuss your interest with a dance teacher and list questions to verify Class 11 subject availability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "per-career-0-0-2": {
+    "pathway": {
+      "careerId": "per-career-0-0-2",
+      "title": "Theatre Performer / Stage Actor",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Stage Acting & Theatre Production",
+      "category": "merit",
+      "categoryLabel": "Audition / Repertory Based",
+      "exams": [
+        "NSD / repertory / institute auditions",
+        "University BA Theatre Arts entrances",
+        "Repertory and production casting",
+        "Optional diploma admissions"
+      ],
+      "salaries": [],
+      "timeToCareer": "No fixed route; entry is audition-driven. A formal BA/Diploma in Theatre Arts takes about 3 years; repertory and stage work drive the profession.",
+      "summary": "A theatre performer acts on stage and often contributes to production, direction and devising. Entry is through repertory and production auditions; formal training (NSD, university theatre departments) strengthens craft.",
+      "interests": [
+        "Performer",
+        "Artist / Creator",
+        "Director / Producer"
+      ],
+      "degrees": [
+        "BA Theatre Arts / Drama",
+        "NSD Diploma in Acting",
+        "Voice and movement training certificates",
+        "Directing and devising courses"
+      ],
+      "destination": {
+        "careerId": "per-career-0-0-2",
+        "title": "Theatre Performer / Stage Actor",
+        "icon": "🎪",
+        "category": "merit",
+        "categoryLabel": "Audition / Repertory Based",
+        "salaries": [],
+        "timeToCareer": "Audition-driven; no fixed route",
+        "detail": "A theatre performer acts on stage and often contributes to production and devising. Entry is through repertory and production auditions; formal training strengthens craft."
+      },
+      "pathways": [
+        {
+          "id": "per-career-0-0-2-repertory",
+          "type": "degree",
+          "icon": "🎭",
+          "fit": 5,
+          "title": "Class 11–12 Drama + theatre workshops → repertory & production auditions → Theatre Performer",
+          "summary": "The primary route: build stage craft through Drama and workshops, then audition for repertory companies and productions.",
+          "fitReason": "Theatre entry is driven by stage work, auditions and repertory involvement; a formal degree is not required.",
+          "degree": "No degree required; Drama + theatre training",
+          "topics": "stage acting, voice, movement, improvisation, devising, script work, stagecraft",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FINE_ARTS",
+            "SUB_MASS_MEDIA"
+          ],
+          "difficulty": "high",
+          "duration": "Skills built over years; entry is audition-driven",
+          "totalCost": "Varies by workshops and productions",
+          "examPresets": [
+            "Repertory and production casting"
+          ],
+          "requiresExams": [],
+          "exam": "Repertory and production casting",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Director / Producer"
+          ],
+          "chain": [
+            "per-career-0-0-2-repertory-shortlist",
+            "per-career-0-0-2-repertory-training",
+            "per-career-0-0-2-repertory-audition",
+            "per-career-0-0-2-repertory-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-2-repertory-shortlist",
+              "stage": "shortlist",
+              "title": "Identify your theatre interests",
+              "why": "Choose the kinds of theatre (classical, contemporary, devised, musical) you will pursue, which shapes training and audition choices.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-2-repertory-training",
+              "stage": "degree",
+              "title": "Receive theatre training and practice",
+              "why": "Develop stage acting, voice, movement and improvisation through Drama and workshops.",
+              "icon": "🎭",
+              "time": "Years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-2-repertory-audition",
+              "stage": "entrance",
+              "title": "Audition for repertory companies and productions",
+              "why": "Audition for stage productions and repertory companies; involvement builds credits and craft.",
+              "icon": "📝",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Repertory and production casting",
+              "examPresets": [
+                "Repertory and production casting"
+              ]
+            },
+            {
+              "id": "per-career-0-0-2-repertory-entry",
+              "stage": "entry",
+              "title": "Begin work as a theatre performer",
+              "why": "Perform in stage productions and repertory; recognition grows with roles and craft.",
+              "icon": "🎪",
+              "time": "After break",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-2-nsd",
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 4,
+          "title": "Class 11–12 Drama → NSD / BA Theatre Arts → repertory auditions → Theatre Performer",
+          "summary": "A formal route through an NSD diploma or university BA in Theatre Arts, then repertory work.",
+          "fitReason": "Formal training strengthens stage craft and credibility; repertory and production auditions still decide entry.",
+          "degree": "NSD Diploma / BA Theatre Arts",
+          "topics": "stage acting, voice, movement, directing, theatre history, devising",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_HISTORY",
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FINE_ARTS",
+            "SUB_MASS_MEDIA"
+          ],
+          "difficulty": "high",
+          "duration": "About 3 years after Class 12",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NSD / repertory / institute auditions"
+          ],
+          "requiresExams": [
+            "NSD / repertory / institute auditions"
+          ],
+          "exam": "NSD / repertory / institute auditions",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Director / Producer"
+          ],
+          "chain": [
+            "per-career-0-0-2-nsd-shortlist",
+            "per-career-0-0-2-nsd-exam",
+            "per-career-0-0-2-nsd-degree",
+            "per-career-0-0-2-nsd-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-2-nsd-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist theatre institutes",
+              "why": "Compare NSD and university theatre departments; each has its own entrance combining theory, audition and interview.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-2-nsd-exam",
+              "stage": "entrance",
+              "title": "Appear for the institute's theatre audition",
+              "why": "Admission typically combines a written test, an audition and an interview.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NSD / repertory / institute auditions",
+              "examPresets": [
+                "NSD / repertory / institute auditions"
+              ]
+            },
+            {
+              "id": "per-career-0-0-2-nsd-degree",
+              "stage": "degree",
+              "title": "Complete the theatre degree or diploma",
+              "why": "Study stage acting, voice, movement, directing and theatre history under faculty.",
+              "icon": "🎓",
+              "time": "About 3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-2-nsd-entry",
+              "stage": "entry",
+              "title": "Begin work as a theatre performer",
+              "why": "Enter repertory and stage productions on the strength of training and auditions.",
+              "icon": "🎪",
+              "time": "After degree and break",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-2-devising",
+          "type": "alternate",
+          "icon": "🎭",
+          "fit": 3,
+          "title": "Class 11–12 Drama + devising & production → devised shows & festival work → Theatre Performer / Devised-Theatre Creator",
+          "summary": "A creator-led route where performers devise original work and perform at festivals and small venues.",
+          "fitReason": "Devising and festival work builds a portfolio and craft; it is a legitimate alternative to repertory.",
+          "degree": "No degree required; devising and production portfolio",
+          "topics": "devising, ensemble performance, dramaturgy, production, performance",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FINE_ARTS",
+            "SUB_MASS_MEDIA"
+          ],
+          "difficulty": "moderate",
+          "duration": "Self-paced; years",
+          "totalCost": "Varies",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Festival / production selection",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Director / Producer"
+          ],
+          "chain": [
+            "per-career-0-0-2-devising-practice",
+            "per-career-0-0-2-devising-portfolio",
+            "per-career-0-0-2-devising-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-2-devising-practice",
+              "stage": "degree",
+              "title": "Devise and rehearse original work",
+              "why": "Create original ensemble pieces and rehearse them with a group.",
+              "icon": "🎭",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-2-devising-portfolio",
+              "stage": "project",
+              "title": "Perform at festivals and small venues",
+              "why": "Present devised work at festivals and venues to build a portfolio and reputation.",
+              "icon": "🛠️",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-2-devising-entry",
+              "stage": "entry",
+              "title": "Begin work as a devised-theatre performer",
+              "why": "Perform and create original theatre on the strength of the portfolio.",
+              "icon": "🎪",
+              "time": "After portfolio",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "per-career-0-0-2-start",
+        "nodes": [
+          {
+            "id": "per-career-0-0-2-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Drama/Theatre and Art Education, where offered, are the key foundations; English supports script and diction. Confirm the school's offerings.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination including Drama",
+            "why": "Drama/Theatre (external to the 47-inventory) plus English, History and Psychology support stage work. Verify school offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build stage craft through Drama and begin ensemble and production work.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; auditions decide entry.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-repertory-shortlist",
+            "stage": "shortlist",
+            "title": "Identify your theatre interests",
+            "why": "Choose the kinds of theatre you will pursue, which shapes training and audition choices.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-repertory-training",
+            "stage": "degree",
+            "title": "Receive theatre training and practice",
+            "why": "Develop stage acting, voice, movement and improvisation through Drama and workshops.",
+            "icon": "🎭",
+            "time": "Years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-repertory-audition",
+            "stage": "entrance",
+            "title": "Audition for repertory companies and productions",
+            "why": "Audition for stage productions and repertory companies; involvement builds credits and craft.",
+            "icon": "📝",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Repertory and production casting",
+            "examPresets": [
+              "Repertory and production casting"
+            ]
+          },
+          {
+            "id": "per-career-0-0-2-repertory-entry",
+            "stage": "entry",
+            "title": "Begin work as a theatre performer",
+            "why": "Perform in stage productions and repertory; recognition grows with roles and craft.",
+            "icon": "🎪",
+            "time": "After break",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-2-nsd-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist theatre institutes",
+            "why": "Compare NSD and university theatre departments; each has its own entrance combining theory, audition and interview.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-nsd-exam",
+            "stage": "entrance",
+            "title": "Appear for the institute's theatre audition",
+            "why": "Admission typically combines a written test, an audition and an interview.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NSD / repertory / institute auditions",
+            "examPresets": [
+              "NSD / repertory / institute auditions"
+            ]
+          },
+          {
+            "id": "per-career-0-0-2-nsd-degree",
+            "stage": "degree",
+            "title": "Complete the theatre degree or diploma",
+            "why": "Study stage acting, voice, movement, directing and theatre history under faculty.",
+            "icon": "🎓",
+            "time": "About 3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-nsd-entry",
+            "stage": "entry",
+            "title": "Begin work as a theatre performer",
+            "why": "Enter repertory and stage productions on the strength of training and auditions.",
+            "icon": "🎪",
+            "time": "After degree and break",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-2-devising-practice",
+            "stage": "degree",
+            "title": "Devise and rehearse original work",
+            "why": "Create original ensemble pieces and rehearse them with a group.",
+            "icon": "🎭",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-devising-portfolio",
+            "stage": "project",
+            "title": "Perform at festivals and small venues",
+            "why": "Present devised work at festivals and venues to build a portfolio and reputation.",
+            "icon": "🛠️",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-2-devising-entry",
+            "stage": "entry",
+            "title": "Begin work as a devised-theatre performer",
+            "why": "Perform and create original theatre on the strength of the portfolio.",
+            "icon": "🎪",
+            "time": "After portfolio",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "per-career-0-0-2-start",
+            "to": "per-career-0-0-2-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-2-class9-foundation",
+            "to": "per-career-0-0-2-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-2-class10-boards",
+            "to": "per-career-0-0-2-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-2-subject-choice",
+            "to": "per-career-0-0-2-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-2-class11",
+            "to": "per-career-0-0-2-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-2-class12",
+            "to": "per-career-0-0-2-repertory-shortlist",
+            "pathway": "per-career-0-0-2-repertory"
+          },
+          {
+            "from": "per-career-0-0-2-repertory-shortlist",
+            "to": "per-career-0-0-2-repertory-training",
+            "pathway": "per-career-0-0-2-repertory"
+          },
+          {
+            "from": "per-career-0-0-2-repertory-training",
+            "to": "per-career-0-0-2-repertory-audition",
+            "pathway": "per-career-0-0-2-repertory"
+          },
+          {
+            "from": "per-career-0-0-2-repertory-audition",
+            "to": "per-career-0-0-2-repertory-entry",
+            "pathway": "per-career-0-0-2-repertory"
+          },
+          {
+            "from": "per-career-0-0-2-class12",
+            "to": "per-career-0-0-2-nsd-shortlist",
+            "pathway": "per-career-0-0-2-nsd"
+          },
+          {
+            "from": "per-career-0-0-2-nsd-shortlist",
+            "to": "per-career-0-0-2-nsd-exam",
+            "pathway": "per-career-0-0-2-nsd"
+          },
+          {
+            "from": "per-career-0-0-2-nsd-exam",
+            "to": "per-career-0-0-2-nsd-degree",
+            "pathway": "per-career-0-0-2-nsd"
+          },
+          {
+            "from": "per-career-0-0-2-nsd-degree",
+            "to": "per-career-0-0-2-nsd-entry",
+            "pathway": "per-career-0-0-2-nsd"
+          },
+          {
+            "from": "per-career-0-0-2-class12",
+            "to": "per-career-0-0-2-devising-practice",
+            "pathway": "per-career-0-0-2-devising"
+          },
+          {
+            "from": "per-career-0-0-2-devising-practice",
+            "to": "per-career-0-0-2-devising-portfolio",
+            "pathway": "per-career-0-0-2-devising"
+          },
+          {
+            "from": "per-career-0-0-2-devising-portfolio",
+            "to": "per-career-0-0-2-devising-entry",
+            "pathway": "per-career-0-0-2-devising"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "per-career-0-0-2": {
+        "subjects": "Drama/Theatre (external), English, History, Psychology",
+        "subjectIds": [
+          "SUB_HISTORY",
+          "SUB_PSYCHOLOGY"
+        ],
+        "recommendedIds": [
+          "SUB_FINE_ARTS",
+          "SUB_MASS_MEDIA"
+        ],
+        "id": "catalogue:per-career-0-0-2:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "per-career-0-0-2",
+        "careerTitle": "Theatre Performer / Stage Actor",
+        "careerKey": "theatre-performer",
+        "goalKey": "catalogue:per-career-0-0-2",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore stage acting and theatre production, rehearse a short monologue, and finish the four weeks with a clearer view of the repertory, institute and devising routes to theatre.",
+        "shortTermGoals": [
+          {
+            "id": "per-career-0-0-2-mp-goal-1",
+            "title": "Complete all four weeks and create a theatre-exploration portfolio with a monologue analysis, one rehearsed scene and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "per-career-0-0-2-mp-w1",
+            "week": 1,
+            "goal": "Discover what theatre performers do",
+            "tasks": [
+              {
+                "id": "per-career-0-0-2-mp-w1-t1",
+                "title": "Read how a stage production is made (audition, rehearsal, tech, performance) and write one sentence on each stage.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-2-mp-w1-t2",
+                "title": "Watch a short recorded stage performance and note three performance choices.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-2-mp-w1-t3",
+                "title": "Write what a theatre performer's week might include, from rehearsal to performance.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-2-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "per-career-0-0-2-mp-w2-t1",
+                "title": "Map Class 9–10 Drama and English (script and diction) to stage acting with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-2-mp-w2-t2",
+                "title": "Compare Drama, History, Psychology and Fine Arts for Class 11–12 in a short table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-2-mp-w2-t3",
+                "title": "Choose a short monologue, read it daily and note how the character's motivation becomes clearer.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-2-mp-w3",
+            "week": 3,
+            "goal": "Try practical theatre activities",
+            "tasks": [
+              {
+                "id": "per-career-0-0-2-mp-w3-t1",
+                "title": "Rehearse your monologue aloud three times and note what changes with each repetition.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-2-mp-w3-t2",
+                "title": "Record yourself performing the monologue and note one strength and one area to improve.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-2-mp-w3-t3",
+                "title": "Write a short description of a famous theatre piece and what makes it effective on stage.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-2-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "per-career-0-0-2-mp-w4-t1",
+                "title": "Research NSD and a BA Theatre Arts university and write down each one's audition process.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-2-mp-w4-t2",
+                "title": "Make a table comparing the repertory, institute and devising routes, noting duration and cost.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-2-mp-w4-t3",
+                "title": "Discuss your interest with a drama teacher and list questions to verify Class 11 subject availability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "per-career-0-0-3": {
+    "pathway": {
+      "careerId": "per-career-0-0-3",
+      "title": "Stand-up Comedian",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Live Comedy & Content Performance",
+      "category": "merit",
+      "categoryLabel": "Open-Mic / Portfolio Based",
+      "exams": [
+        "Open-mic and club bookings",
+        "Festival showcases and comedy-competition auditions",
+        "Optional media/drama courses",
+        "No single national exam"
+      ],
+      "salaries": [],
+      "timeToCareer": "No fixed route; entry is via open mics and building a set. A formal degree is not required; writing, stage time and online content drive the career.",
+      "summary": "A stand-up comedian writes and performs original comedy live and online. Entry is through open mics, club bookings and showcases; craft, writing and stage time matter far more than any degree.",
+      "interests": [
+        "Performer",
+        "Writer / Creator",
+        "Business owner"
+      ],
+      "degrees": [
+        "No degree required",
+        "Optional BA in English / Media / Drama",
+        "Comedy writing and improv workshops",
+        "Content and production courses"
+      ],
+      "destination": {
+        "careerId": "per-career-0-0-3",
+        "title": "Stand-up Comedian",
+        "icon": "🎤",
+        "category": "merit",
+        "categoryLabel": "Open-Mic / Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "Open-mic driven; no fixed route",
+        "detail": "A stand-up comedian writes and performs original comedy live and online. Entry is through open mics and showcases; writing, stage time and content matter most."
+      },
+      "pathways": [
+        {
+          "id": "per-career-0-0-3-openmic",
+          "type": "degree",
+          "icon": "🎤",
+          "fit": 5,
+          "title": "Class 11–12 English/Drama + open mics → build a set → club & festival bookings → Stand-up Comedian",
+          "summary": "The primary route: build writing and performance through English/Drama, perform at open mics, refine a set, and get booked at clubs and festivals.",
+          "fitReason": "Stand-up entry is driven by stage time, writing and bookings; a formal degree is not required.",
+          "degree": "No degree required; open-mic stage time",
+          "topics": "comedy writing, joke structure, timing, crowd work, stage presence, online content",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "high",
+          "duration": "Skills built over years; entry is open-mic driven",
+          "totalCost": "Mostly low (stage fees vary)",
+          "examPresets": [
+            "Open-mic and club bookings"
+          ],
+          "requiresExams": [],
+          "exam": "Open-mic and club bookings",
+          "interestPresets": [
+            "Performer",
+            "Writer / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-3-openmic-writing",
+            "per-career-0-0-3-openmic-stage",
+            "per-career-0-0-3-openmic-set",
+            "per-career-0-0-3-openmic-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-3-openmic-writing",
+              "stage": "degree",
+              "title": "Develop comedy writing",
+              "why": "Write original jokes and a set through English and regular writing practice.",
+              "icon": "✍️",
+              "time": "Ongoing",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-3-openmic-stage",
+              "stage": "project",
+              "title": "Perform at open mics",
+              "why": "Get stage time at open mics, refining timing, delivery and crowd work.",
+              "icon": "🎤",
+              "time": "Months to years",
+              "cost": "Stage fees vary",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-3-openmic-set",
+              "stage": "experience",
+              "title": "Build and refine a professional set",
+              "why": "Assemble a tight set and get booked at clubs, festivals and showcases.",
+              "icon": "🛠️",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-3-openmic-entry",
+              "stage": "entry",
+              "title": "Begin work as a stand-up comedian",
+              "why": "Perform at clubs, festivals and online on the strength of the set and bookings.",
+              "icon": "🎤",
+              "time": "After set and bookings",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-3-content",
+          "type": "alternate",
+          "icon": "📱",
+          "fit": 4,
+          "title": "Class 11–12 English/Media + online content → social audience → live & festival bookings → Stand-up Comedian",
+          "summary": "A digital-first route where comedians build an online audience, then convert it into live bookings.",
+          "fitReason": "Online content and audience building are a legitimate modern entry route into comedy.",
+          "degree": "No degree required; content and audience",
+          "topics": "comedy writing, short-form content, video production, audience building, live performance",
+          "subjects": "English, Mass Media, Multimedia",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "Self-paced; years",
+          "totalCost": "Mostly low",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Audience / platform performance",
+          "interestPresets": [
+            "Performer",
+            "Writer / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-3-content-writing",
+            "per-career-0-0-3-content-audience",
+            "per-career-0-0-3-content-live",
+            "per-career-0-0-3-content-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-3-content-writing",
+              "stage": "degree",
+              "title": "Develop comedy writing and content",
+              "why": "Write and produce short-form comedy content for online platforms.",
+              "icon": "✍️",
+              "time": "Ongoing",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-3-content-audience",
+              "stage": "project",
+              "title": "Build an online audience",
+              "why": "Publish consistently and grow an audience that opens live and festival opportunities.",
+              "icon": "📱",
+              "time": "Months to years",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-3-content-live",
+              "stage": "experience",
+              "title": "Take content to live shows",
+              "why": "Convert the online audience into live bookings and festival showcases.",
+              "icon": "🎤",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-3-content-entry",
+              "stage": "entry",
+              "title": "Begin work as a stand-up comedian",
+              "why": "Perform live and online on the strength of the audience and content.",
+              "icon": "🎤",
+              "time": "After audience and bookings",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-3-workshop",
+          "type": "alternate",
+          "icon": "🎭",
+          "fit": 3,
+          "title": "Class 11–12 English/Drama + improv & comedy workshops → open mics → Stand-up Comedian",
+          "summary": "A route combining Drama with improv and comedy workshops, then the open-mic path.",
+          "fitReason": "Improv and comedy workshops build timing and confidence faster; the open-mic path still decides entry.",
+          "degree": "No degree; Drama + comedy workshops",
+          "topics": "improv, comedy writing, timing, stage presence, open-mic craft",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "moderate",
+          "duration": "Self-paced; workshops over months to years",
+          "totalCost": "Varies",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Open-mic and club bookings",
+          "interestPresets": [
+            "Performer",
+            "Writer / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-3-workshop-training",
+            "per-career-0-0-3-workshop-stage",
+            "per-career-0-0-3-workshop-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-3-workshop-training",
+              "stage": "degree",
+              "title": "Complete improv and comedy workshops",
+              "why": "Build timing, confidence and writing through improv and comedy workshops.",
+              "icon": "🎭",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-3-workshop-stage",
+              "stage": "project",
+              "title": "Perform at open mics",
+              "why": "Get stage time and refine a set at open mics.",
+              "icon": "🎤",
+              "time": "Months to years",
+              "cost": "Stage fees vary",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-3-workshop-entry",
+              "stage": "entry",
+              "title": "Begin work as a stand-up comedian",
+              "why": "Perform at clubs and festivals on the strength of the set and bookings.",
+              "icon": "🎤",
+              "time": "After set and bookings",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "per-career-0-0-3-start",
+        "nodes": [
+          {
+            "id": "per-career-0-0-3-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "English supports writing and delivery; Drama, where offered, supports stage presence. Confirm the school's offerings.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination with English and Drama/Media",
+            "why": "English supports writing; Drama (external) and Mass Media/Multimedia support performance and content. Verify school offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build writing and performance through English and Drama and begin open-mic and content work.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; open mics and bookings decide the career.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-openmic-writing",
+            "stage": "degree",
+            "title": "Develop comedy writing",
+            "why": "Write original jokes and a set through English and regular writing practice.",
+            "icon": "✍️",
+            "time": "Ongoing",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-openmic-stage",
+            "stage": "project",
+            "title": "Perform at open mics",
+            "why": "Get stage time at open mics, refining timing, delivery and crowd work.",
+            "icon": "🎤",
+            "time": "Months to years",
+            "cost": "Stage fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-openmic-set",
+            "stage": "experience",
+            "title": "Build and refine a professional set",
+            "why": "Assemble a tight set and get booked at clubs, festivals and showcases.",
+            "icon": "🛠️",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-openmic-entry",
+            "stage": "entry",
+            "title": "Begin work as a stand-up comedian",
+            "why": "Perform at clubs, festivals and online on the strength of the set and bookings.",
+            "icon": "🎤",
+            "time": "After set and bookings",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-3-content-writing",
+            "stage": "degree",
+            "title": "Develop comedy writing and content",
+            "why": "Write and produce short-form comedy content for online platforms.",
+            "icon": "✍️",
+            "time": "Ongoing",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-content-audience",
+            "stage": "project",
+            "title": "Build an online audience",
+            "why": "Publish consistently and grow an audience that opens live and festival opportunities.",
+            "icon": "📱",
+            "time": "Months to years",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-content-live",
+            "stage": "experience",
+            "title": "Take content to live shows",
+            "why": "Convert the online audience into live bookings and festival showcases.",
+            "icon": "🎤",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-content-entry",
+            "stage": "entry",
+            "title": "Begin work as a stand-up comedian",
+            "why": "Perform live and online on the strength of the audience and content.",
+            "icon": "🎤",
+            "time": "After audience and bookings",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-3-workshop-training",
+            "stage": "degree",
+            "title": "Complete improv and comedy workshops",
+            "why": "Build timing, confidence and writing through improv and comedy workshops.",
+            "icon": "🎭",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-workshop-stage",
+            "stage": "project",
+            "title": "Perform at open mics",
+            "why": "Get stage time and refine a set at open mics.",
+            "icon": "🎤",
+            "time": "Months to years",
+            "cost": "Stage fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-3-workshop-entry",
+            "stage": "entry",
+            "title": "Begin work as a stand-up comedian",
+            "why": "Perform at clubs and festivals on the strength of the set and bookings.",
+            "icon": "🎤",
+            "time": "After set and bookings",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "per-career-0-0-3-start",
+            "to": "per-career-0-0-3-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-3-class9-foundation",
+            "to": "per-career-0-0-3-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-3-class10-boards",
+            "to": "per-career-0-0-3-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-3-subject-choice",
+            "to": "per-career-0-0-3-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-3-class11",
+            "to": "per-career-0-0-3-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-3-class12",
+            "to": "per-career-0-0-3-openmic-writing",
+            "pathway": "per-career-0-0-3-openmic"
+          },
+          {
+            "from": "per-career-0-0-3-openmic-writing",
+            "to": "per-career-0-0-3-openmic-stage",
+            "pathway": "per-career-0-0-3-openmic"
+          },
+          {
+            "from": "per-career-0-0-3-openmic-stage",
+            "to": "per-career-0-0-3-openmic-set",
+            "pathway": "per-career-0-0-3-openmic"
+          },
+          {
+            "from": "per-career-0-0-3-openmic-set",
+            "to": "per-career-0-0-3-openmic-entry",
+            "pathway": "per-career-0-0-3-openmic"
+          },
+          {
+            "from": "per-career-0-0-3-class12",
+            "to": "per-career-0-0-3-content-writing",
+            "pathway": "per-career-0-0-3-content"
+          },
+          {
+            "from": "per-career-0-0-3-content-writing",
+            "to": "per-career-0-0-3-content-audience",
+            "pathway": "per-career-0-0-3-content"
+          },
+          {
+            "from": "per-career-0-0-3-content-audience",
+            "to": "per-career-0-0-3-content-live",
+            "pathway": "per-career-0-0-3-content"
+          },
+          {
+            "from": "per-career-0-0-3-content-live",
+            "to": "per-career-0-0-3-content-entry",
+            "pathway": "per-career-0-0-3-content"
+          },
+          {
+            "from": "per-career-0-0-3-class12",
+            "to": "per-career-0-0-3-workshop-training",
+            "pathway": "per-career-0-0-3-workshop"
+          },
+          {
+            "from": "per-career-0-0-3-workshop-training",
+            "to": "per-career-0-0-3-workshop-stage",
+            "pathway": "per-career-0-0-3-workshop"
+          },
+          {
+            "from": "per-career-0-0-3-workshop-stage",
+            "to": "per-career-0-0-3-workshop-entry",
+            "pathway": "per-career-0-0-3-workshop"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "per-career-0-0-3": {
+        "subjects": "English, Drama/Theatre (external), Mass Media, Multimedia",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_MULTIMEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:per-career-0-0-3:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "per-career-0-0-3",
+        "careerTitle": "Stand-up Comedian",
+        "careerKey": "stand-up-comedian",
+        "goalKey": "catalogue:per-career-0-0-3",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how comedians build a set, write original jokes, practise delivery, and finish the four weeks with a clearer view of the open-mic, content and workshop routes to comedy.",
+        "shortTermGoals": [
+          {
+            "id": "per-career-0-0-3-mp-goal-1",
+            "title": "Complete all four weeks and create a comedy-exploration portfolio with a joke notebook, one written short set and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "per-career-0-0-3-mp-w1",
+            "week": 1,
+            "goal": "Discover what stand-up comedians do",
+            "tasks": [
+              {
+                "id": "per-career-0-0-3-mp-w1-t1",
+                "title": "Read how a comedian builds a set (write, test at open mics, refine, record) and write one sentence on each step.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-3-mp-w1-t2",
+                "title": "Watch one short stand-up set and note three techniques (setup, punchline, timing) the comedian uses.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-3-mp-w1-t3",
+                "title": "Write what a comedian's week might include, from writing to open mics to content.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-3-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "per-career-0-0-3-mp-w2-t1",
+                "title": "Map Class 9–10 English (writing and diction) and Drama (stage presence) to comedy with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-3-mp-w2-t2",
+                "title": "Compare English, Drama, Mass Media and Multimedia for Class 11–12 in a short table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-3-mp-w2-t3",
+                "title": "Write five joke ideas in a notebook, each with a clear setup and punchline.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-3-mp-w3",
+            "week": 3,
+            "goal": "Try practical comedy activities",
+            "tasks": [
+              {
+                "id": "per-career-0-0-3-mp-w3-t1",
+                "title": "Write a short 2-minute set (about five jokes) and practise it aloud.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-3-mp-w3-t2",
+                "title": "Perform your set for family or friends or record it, then note what landed and what did not.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-3-mp-w3-t3",
+                "title": "Rewrite two jokes based on the feedback and note what changed.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-3-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "per-career-0-0-3-mp-w4-t1",
+                "title": "Research how open mics and comedy clubs in your city work and how a comedian gets booked.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-3-mp-w4-t2",
+                "title": "Make a table comparing the open-mic, content and workshop routes, noting duration and cost.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-3-mp-w4-t3",
+                "title": "Discuss your interest with a mentor and list questions to verify Class 11 subject availability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "per-career-0-0-4": {
+    "pathway": {
+      "careerId": "per-career-0-0-4",
+      "title": "Magician / Illusionist",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Stage, Close-up & Street Magic",
+      "category": "merit",
+      "categoryLabel": "Performance / Portfolio Based",
+      "exams": [
+        "Showcase and event auditions",
+        "Festival and competition showcases",
+        "Optional drama/media courses",
+        "No single national exam"
+      ],
+      "salaries": [],
+      "timeToCareer": "No fixed route; entry is via practice, building an act and event bookings. A formal degree is not required; magic skill, showmanship and bookings drive the career.",
+      "summary": "A magician/illusionist performs stage, close-up and street magic. Entry is through building an act and getting event and festival bookings; craft, showmanship and presentation matter far more than any degree.",
+      "interests": [
+        "Performer",
+        "Artist / Creator",
+        "Business owner"
+      ],
+      "degrees": [
+        "No degree required",
+        "Optional BA in Drama / Media",
+        "Magic workshops and mentorship",
+        "Showmanship and presentation courses"
+      ],
+      "destination": {
+        "careerId": "per-career-0-0-4",
+        "title": "Magician / Illusionist",
+        "icon": "🎩",
+        "category": "merit",
+        "categoryLabel": "Performance / Portfolio Based",
+        "salaries": [],
+        "timeToCareer": "Practice and bookings driven; no fixed route",
+        "detail": "A magician performs stage, close-up and street magic. Entry is through building an act and getting event and festival bookings."
+      },
+      "pathways": [
+        {
+          "id": "per-career-0-0-4-practice",
+          "type": "degree",
+          "icon": "🎩",
+          "fit": 5,
+          "title": "Class 11–12 Drama/Media + magic practice → build an act → event & festival bookings → Magician / Illusionist",
+          "summary": "The primary route: build magic skill and showmanship through practice and Drama/Media, assemble an act, and book events and festivals.",
+          "fitReason": "Magic entry is driven by skill, showmanship, an act and bookings; a formal degree is not required.",
+          "degree": "No degree required; magic practice and act",
+          "topics": "sleight of hand, close-up and stage magic, misdirection, showmanship, script and presentation",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "high",
+          "duration": "Skills built over years; entry is bookings driven",
+          "totalCost": "Varies by props and shows",
+          "examPresets": [
+            "Showcase and event auditions"
+          ],
+          "requiresExams": [],
+          "exam": "Showcase and event auditions",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-4-practice-training",
+            "per-career-0-0-4-practice-act",
+            "per-career-0-0-4-practice-booking",
+            "per-career-0-0-4-practice-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-4-practice-training",
+              "stage": "degree",
+              "title": "Develop magic skill and showmanship",
+              "why": "Learn sleight of hand, misdirection and presentation through practice and Drama training.",
+              "icon": "🎩",
+              "time": "Years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-4-practice-act",
+              "stage": "project",
+              "title": "Build a professional act",
+              "why": "Assemble a polished act with a script and presentation that can be booked for events.",
+              "icon": "🛠️",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-4-practice-booking",
+              "stage": "entrance",
+              "title": "Book events, showcases and festivals",
+              "why": "Perform at events, festivals and showcases to build bookings and reputation.",
+              "icon": "📝",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Showcase and event auditions",
+              "examPresets": [
+                "Showcase and event auditions"
+              ]
+            },
+            {
+              "id": "per-career-0-0-4-practice-entry",
+              "stage": "entry",
+              "title": "Begin work as a magician / illusionist",
+              "why": "Perform at events, festivals and shows on the strength of the act and bookings.",
+              "icon": "🎩",
+              "time": "After bookings",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-4-content",
+          "type": "alternate",
+          "icon": "📱",
+          "fit": 4,
+          "title": "Class 11–12 Media + magic content → online audience → live bookings → Magician / Illusionist",
+          "summary": "A digital-first route where magicians build an online audience with magic content, then convert it into live bookings.",
+          "fitReason": "Online magic content and audience building are a legitimate modern entry route.",
+          "degree": "No degree required; content and audience",
+          "topics": "magic performance, short-form content, video production, audience building, live shows",
+          "subjects": "English, Mass Media, Multimedia",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "Self-paced; years",
+          "totalCost": "Mostly low",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Audience / platform performance",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-4-content-practice",
+            "per-career-0-0-4-content-audience",
+            "per-career-0-0-4-content-live",
+            "per-career-0-0-4-content-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-4-content-practice",
+              "stage": "degree",
+              "title": "Develop magic and content",
+              "why": "Practice magic and produce short-form magic content for online platforms.",
+              "icon": "🎩",
+              "time": "Ongoing",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-4-content-audience",
+              "stage": "project",
+              "title": "Build an online audience",
+              "why": "Publish consistently and grow an audience that opens live and event opportunities.",
+              "icon": "📱",
+              "time": "Months to years",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-4-content-live",
+              "stage": "experience",
+              "title": "Take content to live shows",
+              "why": "Convert the online audience into live and event bookings.",
+              "icon": "🎩",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-4-content-entry",
+              "stage": "entry",
+              "title": "Begin work as a magician / illusionist",
+              "why": "Perform live and online on the strength of the audience and content.",
+              "icon": "🎩",
+              "time": "After audience and bookings",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-4-mentor",
+          "type": "alternate",
+          "icon": "🎭",
+          "fit": 3,
+          "title": "Class 11–12 Drama + magic mentorship & workshops → build an act → bookings → Magician / Illusionist",
+          "summary": "A route combining Drama with magic mentorship and workshops, then the booking path.",
+          "fitReason": "Mentorship and workshops accelerate magic and showmanship; bookings still decide entry.",
+          "degree": "No degree; Drama + magic mentorship",
+          "topics": "magic technique, showmanship, script, presentation, event performance",
+          "subjects": "English, Drama/Theatre (external subject)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MULTIMEDIA"
+          ],
+          "difficulty": "moderate",
+          "duration": "Self-paced; mentorship over months to years",
+          "totalCost": "Varies",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Showcase and event auditions",
+          "interestPresets": [
+            "Performer",
+            "Artist / Creator",
+            "Business owner"
+          ],
+          "chain": [
+            "per-career-0-0-4-mentor-training",
+            "per-career-0-0-4-mentor-act",
+            "per-career-0-0-4-mentor-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-4-mentor-training",
+              "stage": "degree",
+              "title": "Complete magic mentorship and workshops",
+              "why": "Build technique and showmanship through mentorship and workshops.",
+              "icon": "🎭",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-4-mentor-act",
+              "stage": "project",
+              "title": "Build a professional act",
+              "why": "Assemble a polished act and book events and showcases.",
+              "icon": "🛠️",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-4-mentor-entry",
+              "stage": "entry",
+              "title": "Begin work as a magician / illusionist",
+              "why": "Perform at events and festivals on the strength of the act and bookings.",
+              "icon": "🎩",
+              "time": "After bookings",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "per-career-0-0-4-start",
+        "nodes": [
+          {
+            "id": "per-career-0-0-4-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "English supports script and presentation; Drama, where offered, supports showmanship. Confirm the school's offerings.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination with English and Drama/Media",
+            "why": "English supports script; Drama (external) and Mass Media/Multimedia support performance and content. Verify school offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build magic skill and showmanship and begin an act.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; bookings decide the career.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-practice-training",
+            "stage": "degree",
+            "title": "Develop magic skill and showmanship",
+            "why": "Learn sleight of hand, misdirection and presentation through practice and Drama training.",
+            "icon": "🎩",
+            "time": "Years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-practice-act",
+            "stage": "project",
+            "title": "Build a professional act",
+            "why": "Assemble a polished act with a script and presentation that can be booked for events.",
+            "icon": "🛠️",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-practice-booking",
+            "stage": "entrance",
+            "title": "Book events, showcases and festivals",
+            "why": "Perform at events, festivals and showcases to build bookings and reputation.",
+            "icon": "📝",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Showcase and event auditions",
+            "examPresets": [
+              "Showcase and event auditions"
+            ]
+          },
+          {
+            "id": "per-career-0-0-4-practice-entry",
+            "stage": "entry",
+            "title": "Begin work as a magician / illusionist",
+            "why": "Perform at events, festivals and shows on the strength of the act and bookings.",
+            "icon": "🎩",
+            "time": "After bookings",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-4-content-practice",
+            "stage": "degree",
+            "title": "Develop magic and content",
+            "why": "Practice magic and produce short-form magic content for online platforms.",
+            "icon": "🎩",
+            "time": "Ongoing",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-content-audience",
+            "stage": "project",
+            "title": "Build an online audience",
+            "why": "Publish consistently and grow an audience that opens live and event opportunities.",
+            "icon": "📱",
+            "time": "Months to years",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-content-live",
+            "stage": "experience",
+            "title": "Take content to live shows",
+            "why": "Convert the online audience into live and event bookings.",
+            "icon": "🎩",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-content-entry",
+            "stage": "entry",
+            "title": "Begin work as a magician / illusionist",
+            "why": "Perform live and online on the strength of the audience and content.",
+            "icon": "🎩",
+            "time": "After audience and bookings",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-4-mentor-training",
+            "stage": "degree",
+            "title": "Complete magic mentorship and workshops",
+            "why": "Build technique and showmanship through mentorship and workshops.",
+            "icon": "🎭",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-mentor-act",
+            "stage": "project",
+            "title": "Build a professional act",
+            "why": "Assemble a polished act and book events and showcases.",
+            "icon": "🛠️",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-4-mentor-entry",
+            "stage": "entry",
+            "title": "Begin work as a magician / illusionist",
+            "why": "Perform at events and festivals on the strength of the act and bookings.",
+            "icon": "🎩",
+            "time": "After bookings",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "per-career-0-0-4-start",
+            "to": "per-career-0-0-4-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-4-class9-foundation",
+            "to": "per-career-0-0-4-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-4-class10-boards",
+            "to": "per-career-0-0-4-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-4-subject-choice",
+            "to": "per-career-0-0-4-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-4-class11",
+            "to": "per-career-0-0-4-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-4-class12",
+            "to": "per-career-0-0-4-practice-training",
+            "pathway": "per-career-0-0-4-practice"
+          },
+          {
+            "from": "per-career-0-0-4-practice-training",
+            "to": "per-career-0-0-4-practice-act",
+            "pathway": "per-career-0-0-4-practice"
+          },
+          {
+            "from": "per-career-0-0-4-practice-act",
+            "to": "per-career-0-0-4-practice-booking",
+            "pathway": "per-career-0-0-4-practice"
+          },
+          {
+            "from": "per-career-0-0-4-practice-booking",
+            "to": "per-career-0-0-4-practice-entry",
+            "pathway": "per-career-0-0-4-practice"
+          },
+          {
+            "from": "per-career-0-0-4-class12",
+            "to": "per-career-0-0-4-content-practice",
+            "pathway": "per-career-0-0-4-content"
+          },
+          {
+            "from": "per-career-0-0-4-content-practice",
+            "to": "per-career-0-0-4-content-audience",
+            "pathway": "per-career-0-0-4-content"
+          },
+          {
+            "from": "per-career-0-0-4-content-audience",
+            "to": "per-career-0-0-4-content-live",
+            "pathway": "per-career-0-0-4-content"
+          },
+          {
+            "from": "per-career-0-0-4-content-live",
+            "to": "per-career-0-0-4-content-entry",
+            "pathway": "per-career-0-0-4-content"
+          },
+          {
+            "from": "per-career-0-0-4-class12",
+            "to": "per-career-0-0-4-mentor-training",
+            "pathway": "per-career-0-0-4-mentor"
+          },
+          {
+            "from": "per-career-0-0-4-mentor-training",
+            "to": "per-career-0-0-4-mentor-act",
+            "pathway": "per-career-0-0-4-mentor"
+          },
+          {
+            "from": "per-career-0-0-4-mentor-act",
+            "to": "per-career-0-0-4-mentor-entry",
+            "pathway": "per-career-0-0-4-mentor"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "per-career-0-0-4": {
+        "subjects": "English, Drama/Theatre (external), Mass Media, Multimedia",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_MULTIMEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:per-career-0-0-4:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "per-career-0-0-4",
+        "careerTitle": "Magician / Illusionist",
+        "careerKey": "magician-illusionist",
+        "goalKey": "catalogue:per-career-0-0-4",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how magicians build an act, learn a simple close-up trick, practise showmanship, and finish the four weeks with a clearer view of the practice, content and mentorship routes to magic.",
+        "shortTermGoals": [
+          {
+            "id": "per-career-0-0-4-mp-goal-1",
+            "title": "Complete all four weeks and create a magic-exploration portfolio with a trick log, one practised effect and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "per-career-0-0-4-mp-w1",
+            "week": 1,
+            "goal": "Discover what magicians do",
+            "tasks": [
+              {
+                "id": "per-career-0-0-4-mp-w1-t1",
+                "title": "Read how a magician builds an act (learn effects, rehearse, present, book) and write one sentence on each step.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-4-mp-w1-t2",
+                "title": "Watch a short close-up and a stage magic performance and note three presentation techniques in each.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-4-mp-w1-t3",
+                "title": "Write what a magician's week might include, from practice to performances to bookings.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-4-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "per-career-0-0-4-mp-w2-t1",
+                "title": "Map Class 9–10 English (script) and Drama (showmanship) to magic with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-4-mp-w2-t2",
+                "title": "Compare English, Drama, Mass Media and Multimedia for Class 11–12 in a short table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-4-mp-w2-t3",
+                "title": "Learn the basic principle of one simple effect (for example a misdirection or force) and write how it works.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-4-mp-w3",
+            "week": 3,
+            "goal": "Try practical magic activities",
+            "tasks": [
+              {
+                "id": "per-career-0-0-4-mp-w3-t1",
+                "title": "Learn and practise one simple close-up trick (for example a coin or card effect) from a reputable tutorial.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-4-mp-w3-t2",
+                "title": "Write a short presentation script for the trick and practise delivering it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-4-mp-w3-t3",
+                "title": "Perform the trick for family or friends and note what worked and what to improve.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-4-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "per-career-0-0-4-mp-w4-t1",
+                "title": "Research how magicians get booked for events and festivals in your area.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-4-mp-w4-t2",
+                "title": "Make a table comparing the practice, content and mentorship routes, noting duration and cost.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-4-mp-w4-t3",
+                "title": "Discuss your interest with a mentor and list questions to verify Class 11 subject availability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "per-career-0-0-5": {
+    "pathway": {
+      "careerId": "per-career-0-0-5",
+      "title": "Circus / Acrobatic Performer",
+      "family": "Arts, Media & Creative Industries",
+      "specialization": "Acrobatics, Aerial & Circus Arts",
+      "category": "merit",
+      "categoryLabel": "Audition / Company Based",
+      "exams": [
+        "Circus school and academy admissions",
+        "Company and production auditions",
+        "Optional physical-education and dance courses",
+        "No single national exam"
+      ],
+      "salaries": [],
+      "timeToCareer": "No fixed route; entry is via circus-school training and company auditions. Formal circus academy training takes about 1–3 years; skill, fitness and stage presence drive the career.",
+      "summary": "A circus/acrobatic performer performs acrobatics, aerial arts and circus acts. Entry is through circus-school training and company auditions; physical fitness, skill and showmanship matter more than any degree.",
+      "interests": [
+        "Performer",
+        "Athlete",
+        "Artist / Creator"
+      ],
+      "degrees": [
+        "Circus school / academy diploma",
+        "Optional BA in Physical Education / Dance",
+        "Aerial and acrobatics certificates",
+        "Fitness and coaching qualifications"
+      ],
+      "destination": {
+        "careerId": "per-career-0-0-5",
+        "title": "Circus / Acrobatic Performer",
+        "icon": "🤸",
+        "category": "merit",
+        "categoryLabel": "Audition / Company Based",
+        "salaries": [],
+        "timeToCareer": "Circus-school and audition driven; no fixed route",
+        "detail": "A circus/acrobatic performer performs acrobatics, aerial arts and circus acts. Entry is through circus-school training and company auditions."
+      },
+      "pathways": [
+        {
+          "id": "per-career-0-0-5-academy",
+          "type": "degree",
+          "icon": "🎪",
+          "fit": 5,
+          "title": "Class 11–12 PE/Dance + circus academy → company auditions → Circus / Acrobatic Performer",
+          "summary": "The primary route: build fitness and flexibility through Physical Education and Dance, train at a circus academy, and audition for companies.",
+          "fitReason": "Circus entry is driven by trained skill, fitness and company auditions; academy training is the standard route.",
+          "degree": "Circus school / academy diploma",
+          "topics": "acrobatics, aerial arts, balance, flexibility, strength, stage presence, circus acts",
+          "subjects": "English, Physical Education, Dance (external)",
+          "subjectIds": [
+            "SUB_PE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_FINE_ARTS"
+          ],
+          "difficulty": "high",
+          "duration": "About 1–3 years at an academy (verify)",
+          "totalCost": "Varies widely",
+          "examPresets": [
+            "Circus school and academy admissions"
+          ],
+          "requiresExams": [
+            "Circus school and academy admissions"
+          ],
+          "exam": "Circus school and academy admissions",
+          "interestPresets": [
+            "Performer",
+            "Athlete",
+            "Artist / Creator"
+          ],
+          "chain": [
+            "per-career-0-0-5-academy-shortlist",
+            "per-career-0-0-5-academy-exam",
+            "per-career-0-0-5-academy-training",
+            "per-career-0-0-5-academy-audition",
+            "per-career-0-0-5-academy-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-5-academy-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist circus schools and academies",
+              "why": "Compare circus academies and their disciplines; each has its own admission combining fitness and skill assessments.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-5-academy-exam",
+              "stage": "entrance",
+              "title": "Pass the circus academy admission",
+              "why": "Admission typically involves fitness, flexibility and skill assessments; processes vary by academy.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Circus school and academy admissions",
+              "examPresets": [
+                "Circus school and academy admissions"
+              ]
+            },
+            {
+              "id": "per-career-0-0-5-academy-training",
+              "stage": "degree",
+              "title": "Complete circus school training",
+              "why": "Train in acrobatics, aerial arts and circus acts under professional coaches.",
+              "icon": "🎓",
+              "time": "About 1–3 years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-5-academy-audition",
+              "stage": "entrance",
+              "title": "Audition for circus companies and productions",
+              "why": "Audition for circus companies and productions to land performance work.",
+              "icon": "📝",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Company and production auditions",
+              "examPresets": [
+                "Company and production auditions"
+              ]
+            },
+            {
+              "id": "per-career-0-0-5-academy-entry",
+              "stage": "entry",
+              "title": "Begin work as a circus / acrobatic performer",
+              "why": "Perform acrobatic and aerial acts in circus companies and productions on the strength of training and auditions.",
+              "icon": "🤸",
+              "time": "After training and booking",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-5-indep",
+          "type": "alternate",
+          "icon": "🤸",
+          "fit": 4,
+          "title": "Class 11–12 PE/Dance + independent aerial/acrobatics training → act & showcase → bookings → Circus / Acrobatic Performer",
+          "summary": "A route built on independent aerial and acrobatics training, then building an act and getting bookings.",
+          "fitReason": "Independent training and an act can lead to bookings without a formal academy, though the academy route is more standard.",
+          "degree": "No degree; independent training and act",
+          "topics": "acrobatics, aerial arts, strength and flexibility, act building, showmanship",
+          "subjects": "English, Physical Education, Dance (external)",
+          "subjectIds": [
+            "SUB_PE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_FINE_ARTS"
+          ],
+          "difficulty": "high",
+          "duration": "Self-paced; years",
+          "totalCost": "Varies (training and safety gear)",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "Showcase and event auditions",
+          "interestPresets": [
+            "Performer",
+            "Athlete",
+            "Artist / Creator"
+          ],
+          "chain": [
+            "per-career-0-0-5-indep-training",
+            "per-career-0-0-5-indep-act",
+            "per-career-0-0-5-indep-booking",
+            "per-career-0-0-5-indep-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-5-indep-training",
+              "stage": "degree",
+              "title": "Train independently in aerial/acrobatics",
+              "why": "Build strength, flexibility and aerial/acrobatic skill through supervised training.",
+              "icon": "🤸",
+              "time": "Years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-5-indep-act",
+              "stage": "project",
+              "title": "Build a performance act",
+              "why": "Assemble a polished acrobatic or aerial act with presentation.",
+              "icon": "🛠️",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-5-indep-booking",
+              "stage": "entrance",
+              "title": "Book events and showcases",
+              "why": "Perform at events and showcases to build bookings and reputation.",
+              "icon": "📝",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": [],
+              "examSlot": true,
+              "exam": "Showcase and event auditions",
+              "examPresets": [
+                "Showcase and event auditions"
+              ]
+            },
+            {
+              "id": "per-career-0-0-5-indep-entry",
+              "stage": "entry",
+              "title": "Begin work as a circus / acrobatic performer",
+              "why": "Perform at events and productions on the strength of the act and bookings.",
+              "icon": "🤸",
+              "time": "After bookings",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "per-career-0-0-5-dance",
+          "type": "alternate",
+          "icon": "💃",
+          "fit": 3,
+          "title": "Class 11–12 PE/Dance → BA Physical Education or Dance → circus/aerial specialisation → Circus / Acrobatic Performer",
+          "summary": "A route combining a physical-education or dance degree with aerial/acrobatic specialisation.",
+          "fitReason": "A PE or Dance degree builds fitness and movement skills that support circus performance and teaching.",
+          "degree": "BA Physical Education / BA Dance + aerial training",
+          "topics": "movement, fitness, dance technique, aerial and acrobatic specialisation",
+          "subjects": "English, Physical Education, Dance (external)",
+          "subjectIds": [
+            "SUB_PE",
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_FINE_ARTS",
+            "SUB_SOCIOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "About 3 years (degree), plus aerial training",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "University BA Physical Education / Dance entrance tests"
+          ],
+          "requiresExams": [
+            "University BA Physical Education / Dance entrance tests"
+          ],
+          "exam": "University BA Physical Education / Dance entrance tests",
+          "interestPresets": [
+            "Performer",
+            "Athlete",
+            "Artist / Creator"
+          ],
+          "chain": [
+            "per-career-0-0-5-dance-shortlist",
+            "per-career-0-0-5-dance-exam",
+            "per-career-0-0-5-dance-degree",
+            "per-career-0-0-5-dance-aerial",
+            "per-career-0-0-5-dance-entry"
+          ],
+          "nodes": [
+            {
+              "id": "per-career-0-0-5-dance-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist Physical Education / Dance programmes",
+              "why": "Compare universities offering BA Physical Education or Dance; each has its own admission combining theory and practical assessment.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-5-dance-exam",
+              "stage": "entrance",
+              "title": "Appear for the programme entrance",
+              "why": "Admission combines theory and a practical fitness or dance assessment.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "University BA Physical Education / Dance entrance tests",
+              "examPresets": [
+                "University BA Physical Education / Dance entrance tests"
+              ]
+            },
+            {
+              "id": "per-career-0-0-5-dance-degree",
+              "stage": "degree",
+              "title": "Complete the Physical Education / Dance degree",
+              "why": "Build movement, fitness and dance skills that support circus performance.",
+              "icon": "🎓",
+              "time": "About 3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-5-dance-aerial",
+              "stage": "degree",
+              "title": "Specialise in aerial/acrobatics",
+              "why": "Add aerial and acrobatic training to the degree to build a circus act.",
+              "icon": "🤸",
+              "time": "Months to years",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "per-career-0-0-5-dance-entry",
+              "stage": "entry",
+              "title": "Begin work as a circus / acrobatic performer",
+              "why": "Perform acrobatic and aerial acts on the strength of the degree, specialisation and auditions.",
+              "icon": "🤸",
+              "time": "After training and booking",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "per-career-0-0-5-start",
+        "nodes": [
+          {
+            "id": "per-career-0-0-5-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Physical Education and Dance, where offered, are the key foundations for fitness and movement. Confirm the school's offerings.",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination with Physical Education",
+            "why": "Physical Education (048) supports fitness and movement; Dance (external) and Psychology support performance. Verify school offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-class11",
+            "stage": "school",
+            "title": "Complete Class XI",
+            "why": "Build fitness and movement through Physical Education and Dance.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying conditions of the chosen route; academy admissions and auditions decide the career.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-academy-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist circus schools and academies",
+            "why": "Compare circus academies and their disciplines; each has its own admission combining fitness and skill assessments.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-academy-exam",
+            "stage": "entrance",
+            "title": "Pass the circus academy admission",
+            "why": "Admission typically involves fitness, flexibility and skill assessments; processes vary by academy.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Circus school and academy admissions",
+            "examPresets": [
+              "Circus school and academy admissions"
+            ]
+          },
+          {
+            "id": "per-career-0-0-5-academy-training",
+            "stage": "degree",
+            "title": "Complete circus school training",
+            "why": "Train in acrobatics, aerial arts and circus acts under professional coaches.",
+            "icon": "🎓",
+            "time": "About 1–3 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-academy-audition",
+            "stage": "entrance",
+            "title": "Audition for circus companies and productions",
+            "why": "Audition for circus companies and productions to land performance work.",
+            "icon": "📝",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Company and production auditions",
+            "examPresets": [
+              "Company and production auditions"
+            ]
+          },
+          {
+            "id": "per-career-0-0-5-academy-entry",
+            "stage": "entry",
+            "title": "Begin work as a circus / acrobatic performer",
+            "why": "Perform acrobatic and aerial acts in circus companies and productions on the strength of training and auditions.",
+            "icon": "🤸",
+            "time": "After training and booking",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-5-indep-training",
+            "stage": "degree",
+            "title": "Train independently in aerial/acrobatics",
+            "why": "Build strength, flexibility and aerial/acrobatic skill through supervised training.",
+            "icon": "🤸",
+            "time": "Years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-indep-act",
+            "stage": "project",
+            "title": "Build a performance act",
+            "why": "Assemble a polished acrobatic or aerial act with presentation.",
+            "icon": "🛠️",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-indep-booking",
+            "stage": "entrance",
+            "title": "Book events and showcases",
+            "why": "Perform at events and showcases to build bookings and reputation.",
+            "icon": "📝",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": [],
+            "examSlot": true,
+            "exam": "Showcase and event auditions",
+            "examPresets": [
+              "Showcase and event auditions"
+            ]
+          },
+          {
+            "id": "per-career-0-0-5-indep-entry",
+            "stage": "entry",
+            "title": "Begin work as a circus / acrobatic performer",
+            "why": "Perform at events and productions on the strength of the act and bookings.",
+            "icon": "🤸",
+            "time": "After bookings",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "per-career-0-0-5-dance-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist Physical Education / Dance programmes",
+            "why": "Compare universities offering BA Physical Education or Dance; each has its own admission combining theory and practical assessment.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-dance-exam",
+            "stage": "entrance",
+            "title": "Appear for the programme entrance",
+            "why": "Admission combines theory and a practical fitness or dance assessment.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "University BA Physical Education / Dance entrance tests",
+            "examPresets": [
+              "University BA Physical Education / Dance entrance tests"
+            ]
+          },
+          {
+            "id": "per-career-0-0-5-dance-degree",
+            "stage": "degree",
+            "title": "Complete the Physical Education / Dance degree",
+            "why": "Build movement, fitness and dance skills that support circus performance.",
+            "icon": "🎓",
+            "time": "About 3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-dance-aerial",
+            "stage": "degree",
+            "title": "Specialise in aerial/acrobatics",
+            "why": "Add aerial and acrobatic training to the degree to build a circus act.",
+            "icon": "🤸",
+            "time": "Months to years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "per-career-0-0-5-dance-entry",
+            "stage": "entry",
+            "title": "Begin work as a circus / acrobatic performer",
+            "why": "Perform acrobatic and aerial acts on the strength of the degree, specialisation and auditions.",
+            "icon": "🤸",
+            "time": "After training and booking",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "per-career-0-0-5-start",
+            "to": "per-career-0-0-5-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-5-class9-foundation",
+            "to": "per-career-0-0-5-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-5-class10-boards",
+            "to": "per-career-0-0-5-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-5-subject-choice",
+            "to": "per-career-0-0-5-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-5-class11",
+            "to": "per-career-0-0-5-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "per-career-0-0-5-class12",
+            "to": "per-career-0-0-5-academy-shortlist",
+            "pathway": "per-career-0-0-5-academy"
+          },
+          {
+            "from": "per-career-0-0-5-academy-shortlist",
+            "to": "per-career-0-0-5-academy-exam",
+            "pathway": "per-career-0-0-5-academy"
+          },
+          {
+            "from": "per-career-0-0-5-academy-exam",
+            "to": "per-career-0-0-5-academy-training",
+            "pathway": "per-career-0-0-5-academy"
+          },
+          {
+            "from": "per-career-0-0-5-academy-training",
+            "to": "per-career-0-0-5-academy-audition",
+            "pathway": "per-career-0-0-5-academy"
+          },
+          {
+            "from": "per-career-0-0-5-academy-audition",
+            "to": "per-career-0-0-5-academy-entry",
+            "pathway": "per-career-0-0-5-academy"
+          },
+          {
+            "from": "per-career-0-0-5-class12",
+            "to": "per-career-0-0-5-indep-training",
+            "pathway": "per-career-0-0-5-indep"
+          },
+          {
+            "from": "per-career-0-0-5-indep-training",
+            "to": "per-career-0-0-5-indep-act",
+            "pathway": "per-career-0-0-5-indep"
+          },
+          {
+            "from": "per-career-0-0-5-indep-act",
+            "to": "per-career-0-0-5-indep-booking",
+            "pathway": "per-career-0-0-5-indep"
+          },
+          {
+            "from": "per-career-0-0-5-indep-booking",
+            "to": "per-career-0-0-5-indep-entry",
+            "pathway": "per-career-0-0-5-indep"
+          },
+          {
+            "from": "per-career-0-0-5-class12",
+            "to": "per-career-0-0-5-dance-shortlist",
+            "pathway": "per-career-0-0-5-dance"
+          },
+          {
+            "from": "per-career-0-0-5-dance-shortlist",
+            "to": "per-career-0-0-5-dance-exam",
+            "pathway": "per-career-0-0-5-dance"
+          },
+          {
+            "from": "per-career-0-0-5-dance-exam",
+            "to": "per-career-0-0-5-dance-degree",
+            "pathway": "per-career-0-0-5-dance"
+          },
+          {
+            "from": "per-career-0-0-5-dance-degree",
+            "to": "per-career-0-0-5-dance-aerial",
+            "pathway": "per-career-0-0-5-dance"
+          },
+          {
+            "from": "per-career-0-0-5-dance-aerial",
+            "to": "per-career-0-0-5-dance-entry",
+            "pathway": "per-career-0-0-5-dance"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "per-career-0-0-5": {
+        "subjects": "Physical Education, English, Dance (external), Psychology",
+        "subjectIds": [
+          "SUB_PE",
+          "SUB_PSYCHOLOGY"
+        ],
+        "recommendedIds": [
+          "SUB_FINE_ARTS",
+          "SUB_SOCIOLOGY"
+        ],
+        "id": "catalogue:per-career-0-0-5:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "per-career-0-0-5",
+        "careerTitle": "Circus / Acrobatic Performer",
+        "careerKey": "circus-acrobatic-performer",
+        "goalKey": "catalogue:per-career-0-0-5",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore circus and acrobatic performance, build a fitness and flexibility routine, practise a safe basic skill, and finish the four weeks with a clearer view of the academy, independent and degree routes to circus.",
+        "shortTermGoals": [
+          {
+            "id": "per-career-0-0-5-mp-goal-1",
+            "title": "Complete all four weeks and create a circus-exploration portfolio with a routine log, one practised safe skill and a route-comparison table.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "per-career-0-0-5-mp-w1",
+            "week": 1,
+            "goal": "Discover what circus performers do",
+            "tasks": [
+              {
+                "id": "per-career-0-0-5-mp-w1-t1",
+                "title": "Read short introductions to acrobatics, aerial arts, juggling and balance acts and write one sentence on each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-5-mp-w1-t2",
+                "title": "Watch a circus training or performance video and note three skills and two safety practices.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-5-mp-w1-t3",
+                "title": "Write what a circus performer's training week might include, from fitness to skill practice.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-5-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "per-career-0-0-5-mp-w2-t1",
+                "title": "Map Class 9–10 Physical Education and Science (fitness, balance, body mechanics) to circus with two examples.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-5-mp-w2-t2",
+                "title": "Compare Physical Education, Dance, Psychology and Fine Arts for Class 11–12 in a short table.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-5-mp-w2-t3",
+                "title": "Design a safe daily fitness and flexibility routine and record it.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-5-mp-w3",
+            "week": 3,
+            "goal": "Try safe practical activities",
+            "tasks": [
+              {
+                "id": "per-career-0-0-5-mp-w3-t1",
+                "title": "Practise a safe basic balance or flexibility skill (for example a hold or a simple balance) with good supervision.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-5-mp-w3-t2",
+                "title": "Learn a basic juggling pattern with two or three soft objects and practise it daily.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-5-mp-w3-t3",
+                "title": "Record your skill practice and note one improvement over the week; never attempt aerial skills without supervision.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "per-career-0-0-5-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect on your next educational decision",
+            "tasks": [
+              {
+                "id": "per-career-0-0-5-mp-w4-t1",
+                "title": "Research circus academies and physical-education/dance programmes and write down each one's admission process.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-5-mp-w4-t2",
+                "title": "Make a table comparing the academy, independent and degree routes, noting duration and cost.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "per-career-0-0-5-mp-w4-t3",
+                "title": "Discuss your interest with a Physical Education teacher or coach and list questions to verify Class 11 subject availability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

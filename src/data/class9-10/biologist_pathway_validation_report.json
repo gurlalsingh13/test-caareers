@@ -1,0 +1,158 @@
+{
+  "career": "Biologist (Life-Science Research Scientist)",
+  "careerId": "science-career-2-0-0",
+  "catalogue_anchor": "science-career-2-0-0 exists in src/data/scienceLandscape.js as \"Molecular Biologist\" (Biology & Biotechnology → Molecular biology). This package is an umbrella over the family — genetics, microbiology, immunology, plant science and biotechnology applications — so confirm the anchor against the live career catalogue before publishing.",
+  "subject_combinations_checked": 4,
+  "subject_combinations": [
+    {
+      "name": "Route A — Core life-science preparation (PCB)",
+      "slot_1": "English",
+      "slot_2": "Biology",
+      "slots_3_to_5": [
+        "Physics",
+        "Chemistry",
+        "Physical Education"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [
+        "Physical Education"
+      ],
+      "note": "PCB is the standard preparation for B.Sc life sciences, CUET-UG domain tests and NEET. Physical Education is an additional school elective that keeps the load manageable; it is not a life-science admission requirement. Confirm the school offers this combination.",
+      "combination_id": "science-career-2-0-0-combo-a",
+      "subject_ids": [
+        "SUB_BIOLOGY",
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_PE"
+      ]
+    },
+    {
+      "name": "Route B — Life sciences with Mathematics (PCMB)",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Biology"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [],
+      "note": "PCMB keeps quantitative biology, biotechnology, bioinformatics and the B.Tech Biotechnology route open, since many engineering programmes require Mathematics. It is the heaviest combination — take it only if you want those extra doors. Biology remains the essential life-science subject.",
+      "combination_id": "science-career-2-0-0-combo-b",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_BIOLOGY"
+      ]
+    },
+    {
+      "name": "Route C — Life sciences with Biotechnology",
+      "slot_1": "English",
+      "slot_2": "Biology",
+      "slots_3_to_5": [
+        "Physics",
+        "Chemistry",
+        "Biotechnology"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [
+        "Biotechnology"
+      ],
+      "note": "Biotechnology (CBSE 045) adds molecular and applied-biology content that suits genetic engineering, fermentation and diagnostics interest. It is an academic elective offered by some schools, is not required for a B.Sc in Biology, and cannot replace Mathematics where an engineering programme demands it.",
+      "combination_id": "science-career-2-0-0-combo-c",
+      "subject_ids": [
+        "SUB_BIOLOGY",
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_BIOTECH"
+      ]
+    },
+    {
+      "name": "Route D — Life sciences with Data Science (skill subject)",
+      "slot_1": "English",
+      "slot_2": "Biology",
+      "slots_3_to_5": [
+        "Physics",
+        "Chemistry",
+        "Data Science"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "other_subjects": [
+        "Data Science"
+      ],
+      "note": "Data Science (CBSE 844) suits genomics, bioinformatics and ecological data work, which is where much of modern biology happens. It is school-specific and optional, and never substitutes for Mathematics in quantitative programmes. Artificial Intelligence (843) is a comparable alternative where offered — confirm availability and slot rules.",
+      "combination_id": "science-career-2-0-0-combo-d",
+      "subject_ids": [
+        "SUB_BIOLOGY",
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_DATA_SCIENCE"
+      ]
+    }
+  ],
+  "subject_ids": {
+    "verified_from_live_subject_catalogue": [
+      "SUB_BIOLOGY",
+      "SUB_BIOTECH",
+      "SUB_CHEMISTRY",
+      "SUB_CS",
+      "SUB_DATA_SCIENCE",
+      "SUB_MATH",
+      "SUB_PE",
+      "SUB_PHYSICS",
+      "SUB_PSYCHOLOGY"
+    ],
+    "not_in_the_47_subject_inventory_and_flagged": [],
+    "note": "English Core (CBSE 301) is the fixed first language of the application and is deliberately absent from subjectIds, which carry electives only."
+  },
+  "number_of_routes": 4,
+  "routes_note": "Four routes share one destination map: two academic research routes (B.Sc + M.Sc, and integrated BS-MS), one biotechnology engineering route, and one clinical-degree route. The clinical route is flagged as a separate professional qualification — NEET and registration to practise belong to the doctor career already mapped as med-career-0-0-0 — and is included because clinician-scientists do research on human and animal disease.",
+  "entrance_exam_alternatives": 7,
+  "course_degree_alternatives": 4,
+  "graph_nodes": 33,
+  "graph_edges": 32,
+  "route_nodes": 28,
+  "shared_front_nodes": 5,
+  "micro_path_weeks": 4,
+  "tasks_per_week": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "micro_path_total_progress": 13,
+  "id_consistency": "Every node, edge, chain, combination, micro-path week, task and goal ID is prefixed with science-career-2-0-0 and was checked for uniqueness across the file; every chain entry and every edge endpoint resolves to an existing graph node.",
+  "academic_compatibility": "All four combinations keep Physics, Chemistry and Biology with English Core (301) in Slot 1. Mathematics is recommended where the biotechnology engineering route is wanted, since many engineering programmes require it; Biotechnology (045), Data Science (844) and Artificial Intelligence (843) are optional extras, never admission requirements for a B.Sc in Biology. Physical Education is written as SUB_PE, the code the live catalogue uses. School-level slot rules and availability must be confirmed with the student’s CBSE school.",
+  "limitations": [
+    "The career ID science-career-2-0-0 is anchored to \"Molecular Biologist\" in src/data/scienceLandscape.js; this package covers the wider Biology & Biotechnology family, so confirm the anchor and title against the live career catalogue before publishing.",
+    "CUET-UG and CUET-PG subject mapping, IAT and NEST patterns, IIT JAM Biotechnology eligibility, CSIR-NET/UGC-NET, ICMR-JRF and DBT-BET schemes, and GATE paper codes change every cycle. They are named for orientation with instructions to read the current notification; none is a verified admission rule for a particular year.",
+    "Integrated doctoral admission at research institutes such as IISc, IBSc and JNCASR uses institute-specific tests and interviews that are not verified here.",
+    "B.Tech Biotechnology subject eligibility differs by institute: some require Mathematics, Physics and Chemistry, others accept Biology. This decides whether the student needs PCMB rather than PCB, and must be checked per programme.",
+    "The clinical route confers registration to practise, which is separate from research eligibility, and overlaps the doctor career already mapped in this folder (med-career-0-0-0). Human-subject and animal research additionally require ethics and regulatory approvals.",
+    "The reference schema carries no salary data for this occupation, so both salary arrays are left empty rather than inventing figures.",
+    "Biotechnology (045), Data Science (844) and Artificial Intelligence (843) are offered by a subset of schools; Computer Science (083) and Informatics Practices (065) are in the same computer-subject family and are not assumed selectable together.",
+    "The app’s EXAMS preset vocabulary has no bucket for institute-run science tests or research fellowships, so exams/exam/examPresets carry precise names such as \"IISER Aptitude Test (IAT)\" and \"ICMR-JRF\". The Class 9-10 renderer does not read these fields (checked in src/components), so the precise names are kept.",
+    "Micro-path activities are limited to safe, supervised household and field work: no culturing of unknown microorganisms, no work with pathogens, and no unsupervised animal handling."
+  ]
+}

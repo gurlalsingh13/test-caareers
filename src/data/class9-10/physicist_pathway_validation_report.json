@@ -1,0 +1,154 @@
+{
+  "career": "Physicist (Research Scientist)",
+  "careerId": "science-career-0-1-0",
+  "catalogue_anchor": "science-career-0-1-0 exists in src/data/scienceLandscape.js as \"Particle Physicist\" (Physics & Astronomy → Particle physics, category competitive). This package is an umbrella over the whole Physics & Astronomy family, so confirm the anchor against the live career catalogue before publishing.",
+  "subject_combinations_checked": 4,
+  "subject_combinations": [
+    {
+      "name": "Route A — Core physics preparation (PCM)",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Computer Science"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "other_subjects": [],
+      "note": "PCM keeps every physics degree open and also preserves the JEE engineering route. Mathematics is an eligibility requirement for most B.Sc/M.Sc Physics programmes and for JEE; Computer Science supports simulation and data work but is preparation, not an admission rule. Confirm the school offers this combination.",
+      "combination_id": "science-career-0-1-0-combo-a",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_CS"
+      ]
+    },
+    {
+      "name": "Route B — Physics with Biology (PCMB)",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Biology"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "other_subjects": [],
+      "note": "PCMB adds biophysics, medical physics and materials options, and covers the Biology section that IAT tests. Biology is not required for a Physics degree, and the load is heavier — choose it only if you want the extra doors. Verify the current IAT and NEST section rules.",
+      "combination_id": "science-career-0-1-0-combo-b",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_BIOLOGY"
+      ]
+    },
+    {
+      "name": "Route C — Physics with Electronics Technology (skill subject)",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Electronics Technology"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "other_subjects": [
+        "Electronics Technology"
+      ],
+      "note": "Electronics Technology (CBSE 820) gives circuits, sensors and instrumentation practice that suits experimental and detector physics. It is an optional skill subject offered by relatively few schools, is not an admission requirement, and cannot replace Mathematics. Confirm availability and the school’s slot rules.",
+      "combination_id": "science-career-0-1-0-combo-c",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_ELECTRONICS_TECH"
+      ]
+    },
+    {
+      "name": "Route D — Physics with Data Science (skill subject)",
+      "slot_1": "English",
+      "slot_2": "Physics",
+      "slots_3_to_5": [
+        "Chemistry",
+        "Mathematics",
+        "Data Science"
+      ],
+      "slot_6_and_optional": [],
+      "essential_for_standard_research_route": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "other_subjects": [
+        "Data Science"
+      ],
+      "note": "Data Science (CBSE 844) suits computational physics, astronomy surveys and simulation-heavy research. It is school-specific and optional; a skill subject never substitutes for Mathematics (041) in physics or engineering eligibility. Confirm the school offers it alongside PCM.",
+      "combination_id": "science-career-0-1-0-combo-d",
+      "subject_ids": [
+        "SUB_PHYSICS",
+        "SUB_CHEMISTRY",
+        "SUB_MATH",
+        "SUB_DATA_SCIENCE"
+      ]
+    }
+  ],
+  "subject_ids": {
+    "verified_from_live_subject_catalogue": [
+      "SUB_BIOLOGY",
+      "SUB_CHEMISTRY",
+      "SUB_CS",
+      "SUB_ELECTRONICS_TECH",
+      "SUB_ENG_GRAPHICS",
+      "SUB_MATH",
+      "SUB_PE",
+      "SUB_PHYSICS"
+    ],
+    "not_in_the_47_subject_inventory_and_flagged": [],
+    "note": "English Core (CBSE 301) is the fixed first language of the application and is deliberately absent from subjectIds, which carry electives only."
+  },
+  "number_of_routes": 4,
+  "routes_note": "Four routes reach the same destination map: two academic research routes (Integrated M.Sc/BS-MS, and B.Sc + M.Sc), one engineering-to-scientist-engineer route through GATE and a national establishment’s training scheme, and one overseas route. The engineering and overseas routes are alternatives, not equivalents: a scientist post that specifies a PhD in Physics is not satisfied by a B.Tech alone.",
+  "entrance_exam_alternatives": 7,
+  "course_degree_alternatives": 4,
+  "graph_nodes": 33,
+  "graph_edges": 32,
+  "route_nodes": 28,
+  "shared_front_nodes": 5,
+  "micro_path_weeks": 4,
+  "tasks_per_week": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "micro_path_total_progress": 13,
+  "id_consistency": "Every node, edge, chain, combination, micro-path week, task and goal ID is prefixed with science-career-0-1-0 and was checked for uniqueness across the file; every chain entry and every edge endpoint resolves to an existing graph node.",
+  "academic_compatibility": "All four combinations keep Physics, Chemistry and Mathematics with English Core (301) in Slot 1. Biology, Computer Science, Electronics Technology (820) and Data Science (844) are optional or recommended, never admission requirements for a physics degree. Mathematics (041) is not paired with Applied Mathematics (241) anywhere in this package. School-level slot rules and subject availability must be confirmed with the student’s CBSE school.",
+  "limitations": [
+    "The career ID science-career-0-1-0 is anchored to \"Particle Physicist\" in src/data/scienceLandscape.js; this package covers the wider Physics & Astronomy family, so confirm the anchor and title against the live career catalogue before publishing.",
+    "IAT, NEST, IIT JAM, GATE, CSIR-NET/UGC-NET and DST-INSPIRE eligibility, patterns, fellowship amounts and dates change every cycle. The node text names them for orientation and tells the student to read the current bulletin; nothing here is a verified admission rule for a particular year.",
+    "BARC OCES, DRDO recruitment and training, and ISRO scientist/engineer recruitment are establishment-specific schemes with their own notifications, paper codes and service rules. They are described as routes to verify, not as guaranteed eligibility.",
+    "The overseas route depends on country- and university-specific admission, funding, visa and degree-equivalence rules; none of them is verified here.",
+    "The reference schema carries no salary data for this occupation, so both salary arrays are left empty rather than inventing figures.",
+    "Electronics Technology (820) and Data Science (844) are skill subjects offered by a minority of schools; Computer Science (083) and Informatics Practices (065) belong to the same computer-subject family and are not assumed to be selectable together.",
+    "The app’s EXAMS preset vocabulary has no bucket for institute-run science tests, so exams/exam/examPresets here carry precise names such as \"IISER Aptitude Test (IAT)\". The Class 9-10 renderer does not read these fields (checked in src/components), so the precise names are kept for the student’s benefit.",
+    "A PhD plus postdoctoral experience is the norm for independent research and faculty posts; a bachelor’s or master’s degree alone leads to technician, project-assistant or teaching-support roles, which are not the destination of this map."
+  ]
+}

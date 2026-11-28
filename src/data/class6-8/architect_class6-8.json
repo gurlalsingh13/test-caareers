@@ -1,0 +1,1266 @@
+{
+  "architect-0-0-0": {
+    "pathway": {
+      "careerId": "architect-0-0-0",
+      "title": "Architect",
+      "family": "Design & Architecture",
+      "specialization": "Architecture & Planning",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based",
+      "audience": "Class 6-8",
+      "exams": [
+        "NATA",
+        "JEE Main Paper 2",
+        "UCEED",
+        "NID DAT",
+        "State architecture entrance",
+        "CUET-UG"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 5 years after Class 12 (B.Arch) plus internship and registration. From Class 6-8 that is roughly 9-13 years away.",
+      "summary": "Architects design buildings and spaces, balancing safety, usefulness, beauty and cost, and guide a project from idea to finished building. For Classes 6-8, the best preparation is to notice buildings, sketch, build models and enjoy Mathematics, especially geometry.",
+      "interests": [
+        "Architect",
+        "Artist / designer",
+        "Engineer"
+      ],
+      "degrees": [
+        "B.Arch",
+        "B.Plan (planning)",
+        "B.Des (spatial / interior design)"
+      ],
+      "destination": {
+        "careerId": "architect-0-0-0",
+        "title": "Architect",
+        "icon": "🏛️",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "About 5-6 years after Class 12",
+        "detail": "An architect designs and oversees buildings and environments, working with clients, engineers and builders."
+      },
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Mathematics: geometry, mensuration, ratio and scale are the language of plans and drawings.",
+          "Science: forces, materials and light explain why buildings stand and feel comfortable.",
+          "Social Science: history and geography show how climate and culture shape buildings.",
+          "Art Education: sketching and composition build your design eye."
+        ],
+        "optionalSuggestions": [
+          "Sketch buildings, rooms and streets you see.",
+          "Build models with cardboard, clay or blocks.",
+          "Join the school art, craft or science club."
+        ],
+        "transitionToX": "Class 9-10 comes next. Keep Mathematics strong: B.Arch generally requires Mathematics in Class 12, so the Class 11 choice matters. Verify current rules with the Council of Architecture (COA) when you get there."
+      },
+      "pathways": [
+        {
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 5,
+          "title": "Class 11-12 PCM → NATA / JEE Main Paper 2 → B.Arch → internship → COA registration → Architect",
+          "summary": "The standard route; Mathematics is required for B.Arch entrance and eligibility.",
+          "class68Note": "Enjoy Maths and geometry now; you do not need to decide anything yet.",
+          "fitReason": "The standard route; Mathematics is required for B.Arch entrance and eligibility.",
+          "degree": "B.Arch",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core, Physics, Chemistry, Mathematics (plus Fine Arts / Computer Science)",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "5 years B.Arch + internship + registration",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NATA",
+            "JEE Main Paper 2",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "NATA / JEE Main Paper 2"
+          ],
+          "exam": "NATA / JEE Main Paper 2",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "id": "architect-0-0-0-pcm",
+          "chain": [
+            "architect-0-0-0-pcm-shortlist",
+            "architect-0-0-0-pcm-prep",
+            "architect-0-0-0-pcm-exam",
+            "architect-0-0-0-pcm-degree",
+            "architect-0-0-0-pcm-intern",
+            "architect-0-0-0-pcm-reg",
+            "architect-0-0-0-pcm-entry"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-pcm-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist programmes",
+              "why": "In Class 11-12, compare architecture and design colleges and their entrance routes. Check eligibility on each college and the COA website.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the entrance exam and build a drawing portfolio",
+              "why": "Practise drawing, observation, aptitude and Mathematics for the exam you plan to take.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-exam",
+              "stage": "entrance",
+              "title": "Appear for the entrance exam",
+              "why": "Appear for NATA, JEE Main Paper 2 or the relevant design entrance. Confirm the current eligibility and schedule.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-degree",
+              "stage": "degree",
+              "title": "Complete B.Arch",
+              "why": "Study design, drafting, structures, materials, history of architecture and planning over five years.",
+              "icon": "🎓",
+              "time": "5 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-intern",
+              "stage": "experience",
+              "title": "Complete internship",
+              "why": "Work in an architecture firm as required by the programme to learn real site and office practice.",
+              "icon": "🏗️",
+              "time": "Part of the programme",
+              "cost": "Usually stipend or unpaid; varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-reg",
+              "stage": "certification",
+              "title": "Register with the Council of Architecture",
+              "why": "COA registration is needed to practise and use the title 'Architect' in India. Verify the current requirements.",
+              "icon": "📜",
+              "time": "After B.Arch",
+              "cost": "Registration fee varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-entry",
+              "stage": "entry",
+              "title": "Begin practice as an Architect",
+              "why": "Work in firms, government departments or your own practice.",
+              "icon": "🏛️",
+              "time": "After registration",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 4,
+          "title": "Class 11-12 Commerce with Mathematics → NATA → B.Arch → internship → COA registration → Architect",
+          "summary": "Possible for commerce students who keep Mathematics, but check the current COA eligibility carefully. It also suits interests in real estate or design management.",
+          "class68Note": "Commerce is a Class 11 choice, so for now keep Mathematics strong.",
+          "fitReason": "Possible for commerce students who keep Mathematics, but check the current COA eligibility carefully. It also suits interests in real estate or design management.",
+          "degree": "B.Arch",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core, Mathematics, Economics, Business Studies, Fine Arts / Design",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "5 years B.Arch + internship + registration",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NATA",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "NATA"
+          ],
+          "exam": "NATA",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "id": "architect-0-0-0-com",
+          "chain": [
+            "architect-0-0-0-com-shortlist",
+            "architect-0-0-0-com-prep",
+            "architect-0-0-0-com-exam",
+            "architect-0-0-0-com-degree",
+            "architect-0-0-0-com-intern",
+            "architect-0-0-0-com-reg",
+            "architect-0-0-0-com-entry"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-com-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist programmes",
+              "why": "In Class 11-12, compare architecture and design colleges and their entrance routes. Check eligibility on each college and the COA website.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the entrance exam and build a drawing portfolio",
+              "why": "Practise drawing, observation, aptitude and Mathematics for the exam you plan to take.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-exam",
+              "stage": "entrance",
+              "title": "Appear for the entrance exam",
+              "why": "Appear for NATA, JEE Main Paper 2 or the relevant design entrance. Confirm the current eligibility and schedule.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-degree",
+              "stage": "degree",
+              "title": "Complete B.Arch",
+              "why": "Study design, drafting, structures, materials and planning over five years.",
+              "icon": "🎓",
+              "time": "5 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-intern",
+              "stage": "experience",
+              "title": "Complete internship",
+              "why": "Work in an architecture firm as required by the programme to learn real site and office practice.",
+              "icon": "🏗️",
+              "time": "Part of the programme",
+              "cost": "Usually stipend or unpaid; varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-reg",
+              "stage": "certification",
+              "title": "Register with the Council of Architecture",
+              "why": "COA registration is needed to practise and use the title 'Architect' in India. Verify the current requirements.",
+              "icon": "📜",
+              "time": "After B.Arch",
+              "cost": "Registration fee varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-entry",
+              "stage": "entry",
+              "title": "Begin practice as an Architect",
+              "why": "Work in firms, government departments or your own practice.",
+              "icon": "🏛️",
+              "time": "After registration",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 4,
+          "title": "Class 11-12 (Mathematics recommended) → JEE Main Paper 2B / planning entrance → B.Plan → M.Plan → Urban/Regional Planner",
+          "summary": "Planning route: focuses on cities, transport, housing and regional development. Not the same as B.Arch, and it has a different career path.",
+          "class68Note": "If you like maps, cities and people, Geography and Social Science are good starting points.",
+          "fitReason": "Planning route: focuses on cities, transport, housing and regional development. Not the same as B.Arch, and it has a different career path.",
+          "degree": "B.Plan / M.Plan",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core plus subjects as required by the college (Mathematics is commonly required)",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "4 years B.Plan + optional 2 years M.Plan",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "JEE Main Paper 2B",
+            "State planning entrance",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "JEE Main Paper 2B"
+          ],
+          "exam": "JEE Main Paper 2B",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "id": "architect-0-0-0-plan",
+          "chain": [
+            "architect-0-0-0-plan-shortlist",
+            "architect-0-0-0-plan-prep",
+            "architect-0-0-0-plan-exam",
+            "architect-0-0-0-plan-degree",
+            "architect-0-0-0-plan-pg",
+            "architect-0-0-0-plan-entry"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-plan-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist planning programmes",
+              "why": "Compare B.Plan programmes at planning and architecture schools; verify each college's eligibility.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-plan-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the planning entrance",
+              "why": "Prepare Mathematics, aptitude and general awareness for the relevant exam.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-plan-exam",
+              "stage": "entrance",
+              "title": "Appear for the planning entrance",
+              "why": "Appear for JEE Main Paper 2B or the relevant state or college entrance; confirm the current rules.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-plan-degree",
+              "stage": "degree",
+              "title": "Complete B.Plan",
+              "why": "Study urban and regional planning, housing, transport, environment and GIS.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-plan-pg",
+              "stage": "degree",
+              "title": "Complete M.Plan (optional)",
+              "why": "Specialise in urban, transport, housing or environmental planning.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-plan-entry",
+              "stage": "entry",
+              "title": "Begin work as an urban/regional planner",
+              "why": "Work in planning authorities, consultancies, government departments or research.",
+              "icon": "🏙️",
+              "time": "After B.Plan or M.Plan",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 4,
+          "title": "Class 11-12 (any stream) → UCEED / NID DAT / design entrance → B.Des (Spatial/Interior) → M.Des → Designer",
+          "summary": "A design route that blends space, interior and product design. It is open to many streams, but it does not lead to the title 'Architect', which needs a COA-recognised B.Arch.",
+          "class68Note": "Great if you love drawing and making things. You can explore both routes later.",
+          "fitReason": "A design route that blends space, interior and product design. It is open to many streams, but it does not lead to the title 'Architect', which needs a COA-recognised B.Arch.",
+          "degree": "B.Des (Spatial / Interior Design)",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core plus any compatible subjects (Fine Arts / Design are useful)",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "4 years B.Des + optional 2 years M.Des",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "UCEED",
+            "NID DAT",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "UCEED"
+          ],
+          "exam": "UCEED",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "id": "architect-0-0-0-des",
+          "chain": [
+            "architect-0-0-0-des-shortlist",
+            "architect-0-0-0-des-prep",
+            "architect-0-0-0-des-exam",
+            "architect-0-0-0-des-degree",
+            "architect-0-0-0-des-pg",
+            "architect-0-0-0-des-entry"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-des-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist B.Des programmes",
+              "why": "Compare design schools and their entrance routes and portfolios.",
+              "icon": "🧭",
+              "time": "2-4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-des-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the design entrance",
+              "why": "Practise drawing, visualisation, observation and design aptitude.",
+              "icon": "📚",
+              "time": "6-12 months",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-des-exam",
+              "stage": "entrance",
+              "title": "Appear for UCEED / NID DAT / design entrance",
+              "why": "Confirm the current exam pattern and eligibility on each official site.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-des-degree",
+              "stage": "degree",
+              "title": "Complete B.Des (Spatial / Interior Design)",
+              "why": "Study space, materials, furniture, lighting and design thinking.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-des-pg",
+              "stage": "degree",
+              "title": "Complete M.Des (optional)",
+              "why": "Specialise in an advanced design area.",
+              "icon": "🎓",
+              "time": "2 years",
+              "cost": "Varies by institution",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-des-entry",
+              "stage": "entry",
+              "title": "Begin work as a designer",
+              "why": "Work in design studios, interior or spatial design firms, or as a freelancer.",
+              "icon": "🎨",
+              "time": "After B.Des or M.Des",
+              "cost": "Pay varies by employer and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "arch-start",
+        "nodes": [
+          {
+            "id": "arch-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "arch-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill/vocational learning. These are school subjects, not streams; confirm what your school offers. For architecture, pay special attention to Mathematics (geometry, scale), Science (materials, forces), Social Science (how places and cultures shape buildings) and Art Education (sketching).",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "arch-explore",
+            "stage": "exploration",
+            "title": "Explore buildings, sketching and model-making",
+            "why": "Sketch a room, draw a map of your street, build a cardboard house model, visit a heritage site or a construction site viewing area with family, and look up one famous building each month. Always keep a safe distance from active construction sites.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "arch-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "arch-class9-10-foundation",
+            "stage": "school",
+            "title": "Build Class 9-10 foundations",
+            "why": "Mathematics, Science and Social Science build calculation, spatial and cultural foundations; English supports communication; Art Education supports drawing. Join any design, art or craft activity and any skill subject (Design, Web Applications, Multimedia) your school offers.",
+            "icon": "📐",
+            "time": "Class 9-10",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "arch-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "why": "Review your Mathematics and drawing strengths before choosing Class 11 subjects.",
+            "icon": "📝",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "arch-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination for architecture or design",
+            "why": "This decision is a few years away. For now, note that B.Arch generally needs Mathematics in Class 12 (verify with COA), while design routes are more open.",
+            "icon": "🧪",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "arch-combo-1",
+                "label": "Combination 1: PCM with Fine Arts / Design (standard architecture route)",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Fine Arts / Painting"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Fine Arts / Painting"
+                ],
+                "optional": [],
+                "reason": "PCM plus drawing keeps NATA / JEE Main Paper 2 and B.Arch open."
+              },
+              {
+                "id": "arch-combo-2",
+                "label": "Combination 2: Humanities with Fine Arts / Design (design routes)",
+                "subjects": [
+                  "English Core",
+                  "History",
+                  "Geography",
+                  "Political Science",
+                  "Fine Arts / Painting"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Fine Arts / Painting",
+                  "Geography"
+                ],
+                "optional": [
+                  "History",
+                  "Political Science"
+                ],
+                "reason": "Keeps B.Des and other design routes open. B.Arch normally needs Mathematics, so this combination may not allow it."
+              },
+              {
+                "id": "arch-combo-3",
+                "label": "Combination 3: PCM with Computer Science",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Computer Science"
+                ],
+                "optional": [],
+                "reason": "Adds digital and CAD groundwork useful for architecture and design."
+              },
+              {
+                "id": "arch-combo-4",
+                "label": "Combination 4: Commerce with Mathematics",
+                "subjects": [
+                  "English Core",
+                  "Mathematics",
+                  "Economics",
+                  "Business Studies",
+                  "Fine Arts / Painting"
+                ],
+                "essential": [
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Fine Arts / Painting"
+                ],
+                "optional": [
+                  "Economics",
+                  "Business Studies"
+                ],
+                "reason": "Keeps B.Arch open (with Mathematics) and design-management or real-estate options."
+              }
+            ]
+          },
+          {
+            "id": "arch-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "why": "Keep sketching and building small design projects alongside school work.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "arch-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "why": "Meet the qualifying-subject and minimum-marks conditions of your chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist programmes",
+            "why": "In Class 11-12, compare architecture and design colleges and their entrance routes. Check eligibility on each college and the COA website.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the entrance exam and build a drawing portfolio",
+            "why": "Practise drawing, observation, aptitude and Mathematics for the exam you plan to take.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-exam",
+            "stage": "entrance",
+            "title": "Appear for the entrance exam",
+            "why": "Appear for NATA, JEE Main Paper 2 or the relevant design entrance. Confirm the current eligibility and schedule.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-degree",
+            "stage": "degree",
+            "title": "Complete B.Arch",
+            "why": "Study design, drafting, structures, materials, history of architecture and planning over five years.",
+            "icon": "🎓",
+            "time": "5 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-intern",
+            "stage": "experience",
+            "title": "Complete internship",
+            "why": "Work in an architecture firm as required by the programme to learn real site and office practice.",
+            "icon": "🏗️",
+            "time": "Part of the programme",
+            "cost": "Usually stipend or unpaid; varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-reg",
+            "stage": "certification",
+            "title": "Register with the Council of Architecture",
+            "why": "COA registration is needed to practise and use the title 'Architect' in India. Verify the current requirements.",
+            "icon": "📜",
+            "time": "After B.Arch",
+            "cost": "Registration fee varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-entry",
+            "stage": "entry",
+            "title": "Begin practice as an Architect",
+            "why": "Work in firms, government departments or your own practice.",
+            "icon": "🏛️",
+            "time": "After registration",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "architect-0-0-0-com-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist programmes",
+            "why": "In Class 11-12, compare architecture and design colleges and their entrance routes. Check eligibility on each college and the COA website.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the entrance exam and build a drawing portfolio",
+            "why": "Practise drawing, observation, aptitude and Mathematics for the exam you plan to take.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-exam",
+            "stage": "entrance",
+            "title": "Appear for the entrance exam",
+            "why": "Appear for NATA, JEE Main Paper 2 or the relevant design entrance. Confirm the current eligibility and schedule.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-degree",
+            "stage": "degree",
+            "title": "Complete B.Arch",
+            "why": "Study design, drafting, structures, materials and planning over five years.",
+            "icon": "🎓",
+            "time": "5 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-intern",
+            "stage": "experience",
+            "title": "Complete internship",
+            "why": "Work in an architecture firm as required by the programme to learn real site and office practice.",
+            "icon": "🏗️",
+            "time": "Part of the programme",
+            "cost": "Usually stipend or unpaid; varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-reg",
+            "stage": "certification",
+            "title": "Register with the Council of Architecture",
+            "why": "COA registration is needed to practise and use the title 'Architect' in India. Verify the current requirements.",
+            "icon": "📜",
+            "time": "After B.Arch",
+            "cost": "Registration fee varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-entry",
+            "stage": "entry",
+            "title": "Begin practice as an Architect",
+            "why": "Work in firms, government departments or your own practice.",
+            "icon": "🏛️",
+            "time": "After registration",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "architect-0-0-0-plan-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist planning programmes",
+            "why": "Compare B.Plan programmes at planning and architecture schools; verify each college's eligibility.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-plan-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the planning entrance",
+            "why": "Prepare Mathematics, aptitude and general awareness for the relevant exam.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-plan-exam",
+            "stage": "entrance",
+            "title": "Appear for the planning entrance",
+            "why": "Appear for JEE Main Paper 2B or the relevant state or college entrance; confirm the current rules.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-plan-degree",
+            "stage": "degree",
+            "title": "Complete B.Plan",
+            "why": "Study urban and regional planning, housing, transport, environment and GIS.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-plan-pg",
+            "stage": "degree",
+            "title": "Complete M.Plan (optional)",
+            "why": "Specialise in urban, transport, housing or environmental planning.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-plan-entry",
+            "stage": "entry",
+            "title": "Begin work as an urban/regional planner",
+            "why": "Work in planning authorities, consultancies, government departments or research.",
+            "icon": "🏙️",
+            "time": "After B.Plan or M.Plan",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "architect-0-0-0-des-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist B.Des programmes",
+            "why": "Compare design schools and their entrance routes and portfolios.",
+            "icon": "🧭",
+            "time": "2-4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-des-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the design entrance",
+            "why": "Practise drawing, visualisation, observation and design aptitude.",
+            "icon": "📚",
+            "time": "6-12 months",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-des-exam",
+            "stage": "entrance",
+            "title": "Appear for UCEED / NID DAT / design entrance",
+            "why": "Confirm the current exam pattern and eligibility on each official site.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-des-degree",
+            "stage": "degree",
+            "title": "Complete B.Des (Spatial / Interior Design)",
+            "why": "Study space, materials, furniture, lighting and design thinking.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-des-pg",
+            "stage": "degree",
+            "title": "Complete M.Des (optional)",
+            "why": "Specialise in an advanced design area.",
+            "icon": "🎓",
+            "time": "2 years",
+            "cost": "Varies by institution",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-des-entry",
+            "stage": "entry",
+            "title": "Begin work as a designer",
+            "why": "Work in design studios, interior or spatial design firms, or as a freelancer.",
+            "icon": "🎨",
+            "time": "After B.Des or M.Des",
+            "cost": "Pay varies by employer and role",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "arch-start",
+            "to": "arch-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-middle-foundation",
+            "to": "arch-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-explore",
+            "to": "arch-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-class8-reflect",
+            "to": "arch-class9-10-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-class9-10-foundation",
+            "to": "arch-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-class10-boards",
+            "to": "arch-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-subject-choice",
+            "to": "arch-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-class11",
+            "to": "arch-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-pcm-shortlist",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-shortlist",
+            "to": "architect-0-0-0-pcm-prep",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-prep",
+            "to": "architect-0-0-0-pcm-exam",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-exam",
+            "to": "architect-0-0-0-pcm-degree",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-degree",
+            "to": "architect-0-0-0-pcm-intern",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-intern",
+            "to": "architect-0-0-0-pcm-reg",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-reg",
+            "to": "architect-0-0-0-pcm-entry",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-com-shortlist",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-shortlist",
+            "to": "architect-0-0-0-com-prep",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-prep",
+            "to": "architect-0-0-0-com-exam",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-exam",
+            "to": "architect-0-0-0-com-degree",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-degree",
+            "to": "architect-0-0-0-com-intern",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-intern",
+            "to": "architect-0-0-0-com-reg",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-reg",
+            "to": "architect-0-0-0-com-entry",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-plan-shortlist",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-plan-shortlist",
+            "to": "architect-0-0-0-plan-prep",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-plan-prep",
+            "to": "architect-0-0-0-plan-exam",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-plan-exam",
+            "to": "architect-0-0-0-plan-degree",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-plan-degree",
+            "to": "architect-0-0-0-plan-pg",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-plan-pg",
+            "to": "architect-0-0-0-plan-entry",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-des-shortlist",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-des-shortlist",
+            "to": "architect-0-0-0-des-prep",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-des-prep",
+            "to": "architect-0-0-0-des-exam",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-des-exam",
+            "to": "architect-0-0-0-des-degree",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-des-degree",
+            "to": "architect-0-0-0-des-pg",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-des-pg",
+            "to": "architect-0-0-0-des-entry",
+            "pathway": "architect-0-0-0-des"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "subjects": "Mathematics, Science, Art, Social Science",
+      "subjectIds": [
+        "SUB_MATH",
+        "SUB_PHYSICS",
+        "SUB_FINE_ARTS"
+      ],
+      "recommendedIds": [
+        "SUB_ENG_GRAPHICS",
+        "SUB_GEOGRAPHY"
+      ],
+      "id": "catalogue:architect-0-0-0:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "architect-0-0-0",
+      "careerTitle": "Architect",
+      "careerKey": "architect",
+      "goalKey": "catalogue:architect-0-0-0",
+      "monthId": "__MONTH__",
+      "audience": "Class 6-8",
+      "longTermGoal": "Explore how buildings and spaces are designed, draw and model a small space, and finish four weeks with a clearer idea of what architects do.",
+      "shortTermGoals": [
+        {
+          "id": "architect-0-0-0-mp-goal-1",
+          "title": "Complete all four weeks and create a small architecture exploration file with sketches, a floor plan and a cardboard model.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "architect-0-0-0-mp-w1",
+          "week": 1,
+          "goal": "Discover architecture around you",
+          "tasks": [
+            {
+              "id": "architect-0-0-0-mp-w1-t1",
+              "title": "Sketch the plan of one room in your home with rough measurements, with a parent's help.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "architect-0-0-0-mp-w1-t2",
+              "title": "List five building types near you (home, school, temple, market, hospital) and note which feels most comfortable and why.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "architect-0-0-0-mp-w1-t3",
+              "title": "Read or watch one short, age-appropriate profile of an architect and note three skills they use.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "architect-0-0-0-mp-w2",
+          "week": 2,
+          "goal": "Build spatial foundations",
+          "tasks": [
+            {
+              "id": "architect-0-0-0-mp-w2-t1",
+              "title": "Practise drawing a cube and a simple building in one-point perspective using a free kid-friendly tutorial.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "architect-0-0-0-mp-w2-t2",
+              "title": "Make a simple floor plan of a bedroom using a scale, such as 1 cm = 0.5 m.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "architect-0-0-0-mp-w2-t3",
+              "title": "Compare three building materials (brick, concrete, wood) and note one advantage of each.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "architect-0-0-0-mp-w3",
+          "week": 3,
+          "goal": "Try a design task",
+          "tasks": [
+            {
+              "id": "architect-0-0-0-mp-w3-t1",
+              "title": "Design a small study room: place the door, window and desk in a sketch.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "architect-0-0-0-mp-w3-t2",
+              "title": "Build a small cardboard model of that room (adult help with scissors).",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "architect-0-0-0-mp-w3-t3",
+              "title": "Ask a teacher or family member to review your design and note two suggestions.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "architect-0-0-0-mp-w4",
+          "week": 4,
+          "goal": "Reflect and look ahead",
+          "tasks": [
+            {
+              "id": "architect-0-0-0-mp-w4-t1",
+              "title": "Write half a page on what you enjoyed most: drawing, measuring, model-making or something else.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "architect-0-0-0-mp-w4-t2",
+              "title": "Draw a simple timeline: Class 8 → Class 10 → Class 12 → B.Arch → internship → registration. Ask a parent to check it.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "architect-0-0-0-mp-w4-t3",
+              "title": "List three questions about design and architecture careers to ask a teacher, parent or counsellor.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    }
+  }
+}

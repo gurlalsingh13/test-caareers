@@ -1,0 +1,1080 @@
+{
+  "med-career-0-0-0": {
+    "pathway": {
+      "careerId": "med-career-0-0-0",
+      "title": "Doctor (General Physician)",
+      "family": "Healthcare & Life Sciences",
+      "specialization": "Clinical Medicine",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based",
+      "exams": [
+        "NEET",
+        "State entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 5.5 years after Class 12 for MBBS, followed by applicable registration; longer if pursuing postgraduate specialisation",
+      "summary": "Doctors assess symptoms, diagnose illnesses, guide prevention and treatment, and support patients through clinical care. The standard route to practising modern medicine in India is MBBS followed by the required internship and registration.",
+      "interests": [
+        "Doctor",
+        "Scientist / Researcher",
+        "Teacher / Professor"
+      ],
+      "degrees": [
+        "MBBS",
+        "BDS (dentistry — distinct career)",
+        "BAMS / BHMS (distinct AYUSH practice routes)"
+      ],
+      "destination": {
+        "careerId": "med-career-0-0-0",
+        "title": "Doctor (General Physician)",
+        "icon": "🩺",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "About 5.5 years after Class 12 for MBBS, followed by applicable registration",
+        "detail": "A medical doctor evaluates patients, diagnoses conditions, recommends treatment and supports prevention. MBBS is the standard route to modern medicine practice in India."
+      },
+      "pathways": [
+        {
+          "id": "med-career-0-0-0-mbbs",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 PCB + NEET-UG → MBBS → internship → medical registration → Doctor",
+          "summary": "The primary route: study Physics, Chemistry and Biology in Classes 11–12, qualify NEET-UG, complete MBBS and the compulsory rotating internship, then meet the applicable registration requirements.",
+          "fitReason": "MBBS is the standard undergraduate medical qualification for practising modern medicine as a physician in India.",
+          "degree": "MBBS",
+          "topics": "human anatomy, physiology, biochemistry, pathology, pharmacology, microbiology, community medicine and clinical practice",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_PSYCHOLOGY",
+            "SUB_PHYSICAL_EDUCATION"
+          ],
+          "difficulty": "high",
+          "duration": "About 5.5 years after Class 12 (4.5 years academic study + 1 year compulsory rotating internship; admission and registration rules apply)",
+          "totalCost": "Varies substantially by government/private institution",
+          "examPresets": [
+            "NEET",
+            "State entrance exams"
+          ],
+          "requiresExams": [
+            "NEET"
+          ],
+          "exam": "NEET",
+          "interestPresets": [
+            "Doctor",
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "med-career-0-0-0-mbbs-shortlist",
+            "med-career-0-0-0-mbbs-prep",
+            "med-career-0-0-0-mbbs-exam",
+            "med-career-0-0-0-mbbs-degree",
+            "med-career-0-0-0-mbbs-internship",
+            "med-career-0-0-0-mbbs-registration",
+            "med-career-0-0-0-mbbs-entry"
+          ],
+          "nodes": [
+            {
+              "id": "med-career-0-0-0-mbbs-shortlist",
+              "stage": "shortlist",
+              "title": "Understand MBBS eligibility and shortlist colleges",
+              "why": "Check current NEET-UG eligibility, recognised medical colleges, seat type, fees and counselling rules before applying.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-mbbs-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for NEET-UG",
+              "why": "Build Class 11–12 Physics, Chemistry and Biology foundations, practise NCERT-based questions and take timed mock tests.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-mbbs-exam",
+              "stage": "entrance",
+              "title": "Appear for NEET-UG and participate in counselling",
+              "why": "NEET-UG is the common entrance examination for undergraduate medical admission. Qualifying alone does not guarantee an MBBS seat; rank, category, seat availability and counselling rules matter.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NEET",
+              "examPresets": [
+                "NEET",
+                "State entrance exams"
+              ]
+            },
+            {
+              "id": "med-career-0-0-0-mbbs-degree",
+              "stage": "degree",
+              "title": "Complete MBBS",
+              "why": "Study pre-clinical, para-clinical and clinical subjects, complete required clinical postings and pass university examinations in an NMC-recognised programme.",
+              "icon": "🎓",
+              "time": "4.5 years",
+              "cost": "Depends on institution and seat",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-mbbs-internship",
+              "stage": "experience",
+              "title": "Complete compulsory rotating medical internship",
+              "why": "Complete the required supervised rotating internship and satisfy the applicable university and regulator requirements.",
+              "icon": "🏥",
+              "time": "1 year",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-mbbs-registration",
+              "stage": "certification",
+              "title": "Complete registration requirements",
+              "why": "Apply for registration with the relevant State Medical Council / National Medical Register framework as applicable under the rules in force at the time.",
+              "icon": "📜",
+              "time": "After internship and required formalities",
+              "cost": "Fees and process vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-mbbs-entry",
+              "stage": "entry",
+              "title": "Begin work as a medical doctor",
+              "why": "Start in an eligible junior doctor / medical officer / resident role. Further postgraduate training is optional for general practice roles and required for recognised specialist qualifications.",
+              "icon": "🩺",
+              "time": "After qualification and registration",
+              "cost": "Pay varies by employer, state and role",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "med-career-0-0-0-bds",
+          "type": "alternate",
+          "icon": "🦷",
+          "fit": 4,
+          "title": "Class 11–12 PCB + NEET-UG → BDS → dental internship and registration → Dentist",
+          "summary": "A related clinical-care route leading to dentistry rather than general physician practice.",
+          "fitReason": "BDS is a recognised healthcare profession, but it leads to dentistry and should not be presented as an MBBS-equivalent route to becoming a general physician.",
+          "degree": "Bachelor of Dental Surgery (BDS)",
+          "topics": "oral anatomy, dental materials, oral pathology, preventive dentistry and clinical dental care",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_PSYCHOLOGY",
+            "SUB_PHYSICAL_EDUCATION"
+          ],
+          "difficulty": "high",
+          "duration": "Usually 5 years including the required internship",
+          "totalCost": "Varies substantially by institution",
+          "examPresets": [
+            "NEET",
+            "State entrance exams"
+          ],
+          "requiresExams": [
+            "NEET"
+          ],
+          "exam": "NEET",
+          "interestPresets": [
+            "Doctor",
+            "Scientist / Researcher",
+            "Business owner"
+          ],
+          "chain": [
+            "med-career-0-0-0-bds-shortlist",
+            "med-career-0-0-0-bds-prep",
+            "med-career-0-0-0-bds-exam",
+            "med-career-0-0-0-bds-degree",
+            "med-career-0-0-0-bds-internship",
+            "med-career-0-0-0-bds-registration",
+            "med-career-0-0-0-bds-entry"
+          ],
+          "nodes": [
+            {
+              "id": "med-career-0-0-0-bds-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist recognised BDS colleges",
+              "why": "Compare recognised dental colleges, clinical exposure, fees and counselling routes.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-bds-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for NEET-UG",
+              "why": "Study Physics, Chemistry and Biology and practise NEET-style questions.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-bds-exam",
+              "stage": "entrance",
+              "title": "Appear for NEET-UG and counselling",
+              "why": "Use the NEET-UG score and counselling process to seek an eligible BDS seat.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NEET",
+              "examPresets": [
+                "NEET",
+                "State entrance exams"
+              ]
+            },
+            {
+              "id": "med-career-0-0-0-bds-degree",
+              "stage": "degree",
+              "title": "Complete BDS",
+              "why": "Complete the prescribed dental curriculum and clinical training.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-bds-internship",
+              "stage": "experience",
+              "title": "Complete compulsory rotatory internship",
+              "why": "Complete the internship prescribed for BDS graduates.",
+              "icon": "🏥",
+              "time": "1 year",
+              "cost": "Conditions vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-bds-registration",
+              "stage": "certification",
+              "title": "Obtain dental registration",
+              "why": "Meet the applicable registration requirements for dental practice.",
+              "icon": "📜",
+              "time": "After internship",
+              "cost": "Fees vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-bds-entry",
+              "stage": "entry",
+              "title": "Begin work as a dentist",
+              "why": "Work in a dental hospital, clinic or eligible public/private role. This route leads to dentistry, not general physician practice.",
+              "icon": "🦷",
+              "time": "After registration",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "med-career-0-0-0-ayush",
+          "type": "alternate",
+          "icon": "🌿",
+          "fit": 3,
+          "title": "Class 11–12 PCB + applicable NEET-UG route → recognised AYUSH degree → registration → AYUSH practitioner",
+          "summary": "An alternative regulated healthcare route in systems such as Ayurveda or Homoeopathy; the qualification and scope of practice differ from MBBS.",
+          "fitReason": "This is a distinct professional route. It must not be represented as an MBBS route or as qualification to practise modern allopathic medicine.",
+          "degree": "BAMS / BHMS (programme-specific eligibility and current admission rules apply)",
+          "topics": "programme-specific medical foundations, clinical subjects and the relevant AYUSH system",
+          "subjects": "English, Physics, Chemistry, Biology",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_BIOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MATH",
+            "SUB_PSYCHOLOGY",
+            "SUB_PHYSICAL_EDUCATION"
+          ],
+          "difficulty": "high",
+          "duration": "Typically 5.5 years including internship; verify programme-specific rules",
+          "totalCost": "Varies by programme and institution",
+          "examPresets": [
+            "NEET",
+            "State entrance exams"
+          ],
+          "requiresExams": [
+            "NEET"
+          ],
+          "exam": "NEET",
+          "interestPresets": [
+            "Doctor",
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "med-career-0-0-0-ayush-shortlist",
+            "med-career-0-0-0-ayush-prep",
+            "med-career-0-0-0-ayush-exam",
+            "med-career-0-0-0-ayush-degree",
+            "med-career-0-0-0-ayush-internship",
+            "med-career-0-0-0-ayush-registration",
+            "med-career-0-0-0-ayush-entry"
+          ],
+          "nodes": [
+            {
+              "id": "med-career-0-0-0-ayush-shortlist",
+              "stage": "shortlist",
+              "title": "Compare recognised AYUSH programmes",
+              "why": "Check the exact degree, regulator recognition, eligibility and legal scope of practice.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-ayush-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for the applicable entrance examination",
+              "why": "Build Physics, Chemistry and Biology foundations and review the current admission bulletin.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-ayush-exam",
+              "stage": "entrance",
+              "title": "Appear for the required entrance examination and counselling",
+              "why": "Follow the current national and state admission rules for the chosen AYUSH programme.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "NEET",
+              "examPresets": [
+                "NEET",
+                "State entrance exams"
+              ]
+            },
+            {
+              "id": "med-career-0-0-0-ayush-degree",
+              "stage": "degree",
+              "title": "Complete the selected AYUSH degree",
+              "why": "Complete the prescribed academic and clinical curriculum for the specific qualification.",
+              "icon": "🎓",
+              "time": "Programme-specific",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-ayush-internship",
+              "stage": "experience",
+              "title": "Complete the prescribed internship",
+              "why": "Complete the internship and practical requirements for the chosen degree.",
+              "icon": "🏥",
+              "time": "Programme-specific",
+              "cost": "Conditions vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-ayush-registration",
+              "stage": "certification",
+              "title": "Meet professional registration requirements",
+              "why": "Register with the applicable professional council or state authority as required.",
+              "icon": "📜",
+              "time": "After internship",
+              "cost": "Fees vary",
+              "resources": []
+            },
+            {
+              "id": "med-career-0-0-0-ayush-entry",
+              "stage": "entry",
+              "title": "Begin practice within the qualification's scope",
+              "why": "Work as a registered practitioner in the relevant AYUSH system; this does not confer an MBBS qualification.",
+              "icon": "🌿",
+              "time": "After registration",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "med-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "med-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 10",
+            "icon": "🚪",
+            "why": "Begin by completing Class 10 and preparing for the board examination; no Class 11 stream is assumed.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Build a sound foundation in Science, Mathematics and English, then review strengths and interests before selecting Class 11 subjects.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination containing Physics, Chemistry and Biology",
+            "icon": "🧪",
+            "why": "For the conventional MBBS route, select PCB and satisfy the applicable language and school subject-slot rules. English is generally important for the qualifying examination and eligibility; verify current NEET-UG rules and school offerings.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Core medical preparation",
+                "subjects": [
+                  "English",
+                  "Biology",
+                  "Physics",
+                  "Chemistry",
+                  "Physical Education"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [
+                  "English"
+                ],
+                "optional": [
+                  "Physical Education"
+                ],
+                "reason": "The core PCB combination preserves the standard science preparation for NEET-UG and MBBS eligibility; Physical Education is an additional school elective, not a medical admission requirement."
+              },
+              {
+                "label": "Route B — Medical science with Mathematics",
+                "subjects": [
+                  "English",
+                  "Biology",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [
+                  "English"
+                ],
+                "optional": [
+                  "Mathematics"
+                ],
+                "reason": "Retains PCB for medical preparation while adding Mathematics for quantitative flexibility and possible alternate STEM study. Confirm the school's subject-combination rules."
+              },
+              {
+                "label": "Route C — Medical science with Psychology",
+                "subjects": [
+                  "English",
+                  "Biology",
+                  "Physics",
+                  "Chemistry",
+                  "Psychology"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [
+                  "English"
+                ],
+                "optional": [
+                  "Psychology"
+                ],
+                "reason": "Retains PCB and adds introductory study of behaviour and mental processes, useful context for patient communication but not an MBBS admission requirement."
+              },
+              {
+                "label": "Route D — Medical science with Biotechnology",
+                "subjects": [
+                  "English",
+                  "Biology",
+                  "Physics",
+                  "Chemistry",
+                  "Biotechnology"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Biology"
+                ],
+                "recommended": [
+                  "English"
+                ],
+                "optional": [
+                  "Biotechnology"
+                ],
+                "reason": "Retains PCB and adds a related applied-biology subject. Confirm school availability and whether the timetable permits this combination."
+              }
+            ]
+          },
+          {
+            "id": "med-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Study the foundations of Physics, Chemistry and Biology, strengthen scientific reasoning and begin a sustainable NEET preparation plan if MBBS is the goal.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete the qualifying subjects and meet the current eligibility criteria for the chosen medical entrance route. Board marks alone do not replace NEET-UG for MBBS admission.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-mbbs-shortlist",
+            "stage": "shortlist",
+            "title": "Understand MBBS eligibility and shortlist colleges",
+            "why": "Check current NEET-UG eligibility, recognised medical colleges, seat type, fees and counselling rules before applying.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-mbbs-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for NEET-UG",
+            "why": "Build Class 11–12 Physics, Chemistry and Biology foundations, practise NCERT-based questions and take timed mock tests.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-mbbs-exam",
+            "stage": "entrance",
+            "title": "Appear for NEET-UG and participate in counselling",
+            "why": "NEET-UG is the common entrance examination for undergraduate medical admission. Qualifying alone does not guarantee an MBBS seat; rank, category, seat availability and counselling rules matter.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NEET",
+            "examPresets": [
+              "NEET",
+              "State entrance exams"
+            ]
+          },
+          {
+            "id": "med-career-0-0-0-mbbs-degree",
+            "stage": "degree",
+            "title": "Complete MBBS",
+            "why": "Study pre-clinical, para-clinical and clinical subjects, complete required clinical postings and pass university examinations in an NMC-recognised programme.",
+            "icon": "🎓",
+            "time": "4.5 years",
+            "cost": "Depends on institution and seat",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-mbbs-internship",
+            "stage": "experience",
+            "title": "Complete compulsory rotating medical internship",
+            "why": "Complete the required supervised rotating internship and satisfy the applicable university and regulator requirements.",
+            "icon": "🏥",
+            "time": "1 year",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-mbbs-registration",
+            "stage": "certification",
+            "title": "Complete registration requirements",
+            "why": "Apply for registration with the relevant State Medical Council / National Medical Register framework as applicable under the rules in force at the time.",
+            "icon": "📜",
+            "time": "After internship and required formalities",
+            "cost": "Fees and process vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-mbbs-entry",
+            "stage": "entry",
+            "title": "Begin work as a medical doctor",
+            "why": "Start in an eligible junior doctor / medical officer / resident role. Further postgraduate training is optional for general practice roles and required for recognised specialist qualifications.",
+            "icon": "🩺",
+            "time": "After qualification and registration",
+            "cost": "Pay varies by employer, state and role",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "med-career-0-0-0-bds-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist recognised BDS colleges",
+            "why": "Compare recognised dental colleges, clinical exposure, fees and counselling routes.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-bds-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for NEET-UG",
+            "why": "Study Physics, Chemistry and Biology and practise NEET-style questions.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-bds-exam",
+            "stage": "entrance",
+            "title": "Appear for NEET-UG and counselling",
+            "why": "Use the NEET-UG score and counselling process to seek an eligible BDS seat.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NEET",
+            "examPresets": [
+              "NEET",
+              "State entrance exams"
+            ]
+          },
+          {
+            "id": "med-career-0-0-0-bds-degree",
+            "stage": "degree",
+            "title": "Complete BDS",
+            "why": "Complete the prescribed dental curriculum and clinical training.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-bds-internship",
+            "stage": "experience",
+            "title": "Complete compulsory rotatory internship",
+            "why": "Complete the internship prescribed for BDS graduates.",
+            "icon": "🏥",
+            "time": "1 year",
+            "cost": "Conditions vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-bds-registration",
+            "stage": "certification",
+            "title": "Obtain dental registration",
+            "why": "Meet the applicable registration requirements for dental practice.",
+            "icon": "📜",
+            "time": "After internship",
+            "cost": "Fees vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-bds-entry",
+            "stage": "entry",
+            "title": "Begin work as a dentist",
+            "why": "Work in a dental hospital, clinic or eligible public/private role. This route leads to dentistry, not general physician practice.",
+            "icon": "🦷",
+            "time": "After registration",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "med-career-0-0-0-ayush-shortlist",
+            "stage": "shortlist",
+            "title": "Compare recognised AYUSH programmes",
+            "why": "Check the exact degree, regulator recognition, eligibility and legal scope of practice.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-ayush-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for the applicable entrance examination",
+            "why": "Build Physics, Chemistry and Biology foundations and review the current admission bulletin.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-ayush-exam",
+            "stage": "entrance",
+            "title": "Appear for the required entrance examination and counselling",
+            "why": "Follow the current national and state admission rules for the chosen AYUSH programme.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "NEET",
+            "examPresets": [
+              "NEET",
+              "State entrance exams"
+            ]
+          },
+          {
+            "id": "med-career-0-0-0-ayush-degree",
+            "stage": "degree",
+            "title": "Complete the selected AYUSH degree",
+            "why": "Complete the prescribed academic and clinical curriculum for the specific qualification.",
+            "icon": "🎓",
+            "time": "Programme-specific",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-ayush-internship",
+            "stage": "experience",
+            "title": "Complete the prescribed internship",
+            "why": "Complete the internship and practical requirements for the chosen degree.",
+            "icon": "🏥",
+            "time": "Programme-specific",
+            "cost": "Conditions vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-ayush-registration",
+            "stage": "certification",
+            "title": "Meet professional registration requirements",
+            "why": "Register with the applicable professional council or state authority as required.",
+            "icon": "📜",
+            "time": "After internship",
+            "cost": "Fees vary",
+            "resources": []
+          },
+          {
+            "id": "med-career-0-0-0-ayush-entry",
+            "stage": "entry",
+            "title": "Begin practice within the qualification's scope",
+            "why": "Work as a registered practitioner in the relevant AYUSH system; this does not confer an MBBS qualification.",
+            "icon": "🌿",
+            "time": "After registration",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "med-career-0-0-0-start",
+            "to": "med-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "med-career-0-0-0-class10-boards",
+            "to": "med-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "med-career-0-0-0-subject-choice",
+            "to": "med-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "med-career-0-0-0-class11",
+            "to": "med-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "med-career-0-0-0-class12",
+            "to": "med-career-0-0-0-mbbs-shortlist",
+            "pathway": "med-career-0-0-0-mbbs"
+          },
+          {
+            "from": "med-career-0-0-0-mbbs-shortlist",
+            "to": "med-career-0-0-0-mbbs-prep",
+            "pathway": "med-career-0-0-0-mbbs"
+          },
+          {
+            "from": "med-career-0-0-0-mbbs-prep",
+            "to": "med-career-0-0-0-mbbs-exam",
+            "pathway": "med-career-0-0-0-mbbs"
+          },
+          {
+            "from": "med-career-0-0-0-mbbs-exam",
+            "to": "med-career-0-0-0-mbbs-degree",
+            "pathway": "med-career-0-0-0-mbbs"
+          },
+          {
+            "from": "med-career-0-0-0-mbbs-degree",
+            "to": "med-career-0-0-0-mbbs-internship",
+            "pathway": "med-career-0-0-0-mbbs"
+          },
+          {
+            "from": "med-career-0-0-0-mbbs-internship",
+            "to": "med-career-0-0-0-mbbs-registration",
+            "pathway": "med-career-0-0-0-mbbs"
+          },
+          {
+            "from": "med-career-0-0-0-mbbs-registration",
+            "to": "med-career-0-0-0-mbbs-entry",
+            "pathway": "med-career-0-0-0-mbbs"
+          },
+          {
+            "from": "med-career-0-0-0-class12",
+            "to": "med-career-0-0-0-bds-shortlist",
+            "pathway": "med-career-0-0-0-bds"
+          },
+          {
+            "from": "med-career-0-0-0-bds-shortlist",
+            "to": "med-career-0-0-0-bds-prep",
+            "pathway": "med-career-0-0-0-bds"
+          },
+          {
+            "from": "med-career-0-0-0-bds-prep",
+            "to": "med-career-0-0-0-bds-exam",
+            "pathway": "med-career-0-0-0-bds"
+          },
+          {
+            "from": "med-career-0-0-0-bds-exam",
+            "to": "med-career-0-0-0-bds-degree",
+            "pathway": "med-career-0-0-0-bds"
+          },
+          {
+            "from": "med-career-0-0-0-bds-degree",
+            "to": "med-career-0-0-0-bds-internship",
+            "pathway": "med-career-0-0-0-bds"
+          },
+          {
+            "from": "med-career-0-0-0-bds-internship",
+            "to": "med-career-0-0-0-bds-registration",
+            "pathway": "med-career-0-0-0-bds"
+          },
+          {
+            "from": "med-career-0-0-0-bds-registration",
+            "to": "med-career-0-0-0-bds-entry",
+            "pathway": "med-career-0-0-0-bds"
+          },
+          {
+            "from": "med-career-0-0-0-class12",
+            "to": "med-career-0-0-0-ayush-shortlist",
+            "pathway": "med-career-0-0-0-ayush"
+          },
+          {
+            "from": "med-career-0-0-0-ayush-shortlist",
+            "to": "med-career-0-0-0-ayush-prep",
+            "pathway": "med-career-0-0-0-ayush"
+          },
+          {
+            "from": "med-career-0-0-0-ayush-prep",
+            "to": "med-career-0-0-0-ayush-exam",
+            "pathway": "med-career-0-0-0-ayush"
+          },
+          {
+            "from": "med-career-0-0-0-ayush-exam",
+            "to": "med-career-0-0-0-ayush-degree",
+            "pathway": "med-career-0-0-0-ayush"
+          },
+          {
+            "from": "med-career-0-0-0-ayush-degree",
+            "to": "med-career-0-0-0-ayush-internship",
+            "pathway": "med-career-0-0-0-ayush"
+          },
+          {
+            "from": "med-career-0-0-0-ayush-internship",
+            "to": "med-career-0-0-0-ayush-registration",
+            "pathway": "med-career-0-0-0-ayush"
+          },
+          {
+            "from": "med-career-0-0-0-ayush-registration",
+            "to": "med-career-0-0-0-ayush-entry",
+            "pathway": "med-career-0-0-0-ayush"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "med-career-0-0-0": {
+        "subjects": "Physics, Chemistry, Biology, English",
+        "subjectIds": [
+          "SUB_PHYSICS",
+          "SUB_CHEMISTRY",
+          "SUB_BIOLOGY"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY"
+        ],
+        "id": "catalogue:med-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "med-career-0-0-0",
+        "careerTitle": "Doctor (General Physician)",
+        "careerKey": "doctor general physician",
+        "goalKey": "catalogue:med-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how doctors understand the human body, investigate symptoms and make care decisions. Finish the four weeks with a simple health-science learning portfolio and a clearer view of whether PCB and clinical medicine interest you.",
+        "shortTermGoals": [
+          {
+            "id": "med-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a small doctor-career exploration portfolio with your observations, one body-system diagram and a reflection on the subjects needed.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "med-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what doctors do and how clinical care works",
+            "tasks": [
+              {
+                "id": "med-career-0-0-0-mp-w1-t1",
+                "title": "Watch a beginner-friendly video from a recognised health or science education source explaining a doctor's typical day, then write down five responsibilities you learned.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "med-career-0-0-0-mp-w1-t2",
+                "title": "Choose one common condition such as fever or dehydration and make a one-page note on its symptoms, possible causes and why a clinician's assessment matters; do not try to diagnose anyone.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "med-career-0-0-0-mp-w1-t3",
+                "title": "Interview a doctor, nurse or healthcare worker if possible, or use a reliable interview, and record three skills they say are important in patient care.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "med-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Learn the basic science behind the human body",
+            "tasks": [
+              {
+                "id": "med-career-0-0-0-mp-w2-t1",
+                "title": "Use a free anatomy resource to label the major organs in a human-body outline and write one function for each of eight organs.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "med-career-0-0-0-mp-w2-t2",
+                "title": "Study how the heart and lungs work together; draw a simple flow diagram showing oxygen entering the body and reaching cells.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "med-career-0-0-0-mp-w2-t3",
+                "title": "Connect school science to medicine by listing three Biology, two Chemistry and two Physics concepts that help explain the human body or medical tools.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "med-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Apply observation and health-science thinking safely",
+            "tasks": [
+              {
+                "id": "med-career-0-0-0-mp-w3-t1",
+                "title": "Create a paper model or labelled diagram of the digestive, respiratory or circulatory system and explain its process in six clear steps.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "med-career-0-0-0-mp-w3-t2",
+                "title": "Read a child-friendly explanation of how vaccines help the immune system and make a five-point fact sheet using a trusted public-health source.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "med-career-0-0-0-mp-w3-t3",
+                "title": "Practise a fictional patient-history exercise: write five respectful questions a doctor might ask a patient with a headache, without suggesting a diagnosis or treatment.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "med-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect on the career and prepare for the Class 11 decision",
+            "tasks": [
+              {
+                "id": "med-career-0-0-0-mp-w4-t1",
+                "title": "Write half a page on what you found interesting or difficult about medical science and working with patients.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "med-career-0-0-0-mp-w4-t2",
+                "title": "Compare the core Class 11 PCB subjects—Physics, Chemistry and Biology—and note one topic in each that you are willing to study deeply.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "med-career-0-0-0-mp-w4-t3",
+                "title": "Discuss the PCB + English route with a parent, teacher or school counsellor; verify the school's subject availability and current NEET-UG eligibility before making a decision.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

@@ -1,0 +1,1854 @@
+{
+  "ca-career-0-0-0": {
+    "pathway": {
+      "careerId": "ca-career-0-0-0",
+      "title": "Chartered Accountant (CA)",
+      "family": "Commerce, Finance & Accounting",
+      "specialization": "Chartered Accountancy (ICAI)",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based",
+      "exams": [
+        "CA Foundation",
+        "CA Intermediate",
+        "CA Final"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 4 to 4.5 years after Class 12 via the Foundation route; 3.5 to 4.5 years after graduation via Direct Entry. Attempts, registration windows and training rules affect timing. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "Chartered Accountants audit financial statements, advise on taxation and compliance, manage corporate finance and support business decisions. The qualification is awarded by ICAI after Foundation (or Direct Entry), Intermediate, practical training and Final.",
+      "interests": [
+        "Finance Professional",
+        "Business owner",
+        "Analyst / Data"
+      ],
+      "degrees": [
+        "CA qualification (ICAI) via Foundation",
+        "Any bachelor's degree then CA Intermediate by Direct Entry",
+        "CMA / CS Intermediate-level then CA Intermediate (confirm)"
+      ],
+      "destination": {
+        "careerId": "ca-career-0-0-0",
+        "title": "Chartered Accountant (CA)",
+        "icon": "📊",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "Varies by route; see the pathways",
+        "detail": "A CA qualifies through ICAI by passing Foundation (or entering Intermediate directly), Intermediate and Final, and completing practical training. Practising independently needs a Certificate of Practice."
+      },
+      "pathways": [
+        {
+          "id": "ca-career-0-0-0-foundation",
+          "type": "degree",
+          "icon": "📊",
+          "fit": 5,
+          "title": "Class 12 (any stream) → CA Foundation → Intermediate → practical training → Final → ICAI membership → Chartered Accountant",
+          "summary": "The standard route: register after Class 10, sit the Foundation examination after Class 12, then progress through Intermediate, two years of practical training and Final.",
+          "fitReason": "The most direct route from school to CA, open to every stream, with no university degree required for the Foundation route.",
+          "degree": "CA qualification awarded by ICAI (not a university degree)",
+          "topics": "financial accounting, business laws, taxation, auditing and assurance, financial management, ethics, information technology and soft skills",
+          "subjects": "English Core plus any stream; Accountancy, Economics and Mathematics are useful",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_MATH",
+            "SUB_APP_MATH",
+            "SUB_LEGAL_STUDIES",
+            "SUB_IP",
+            "SUB_TAXATION"
+          ],
+          "difficulty": "high",
+          "duration": "About 4 to 4.5 years after Class 12 for a typical attempt record; longer if attempts are repeated",
+          "totalCost": "ICAI fees and study materials vary; coaching is optional; articleship pays a stipend",
+          "examPresets": [
+            "CA Foundation",
+            "CA Intermediate",
+            "CA Final"
+          ],
+          "requiresExams": [
+            "CA Foundation",
+            "CA Intermediate",
+            "CA Final"
+          ],
+          "exam": "CA Foundation",
+          "interestPresets": [
+            "Finance Professional",
+            "Business owner",
+            "Analyst / Data"
+          ],
+          "chain": [
+            "ca-career-0-0-0-found-shortlist",
+            "ca-career-0-0-0-found-prep",
+            "ca-career-0-0-0-found-exam",
+            "ca-career-0-0-0-inter-prep",
+            "ca-career-0-0-0-inter-exam",
+            "ca-career-0-0-0-icitss",
+            "ca-career-0-0-0-articleship",
+            "ca-career-0-0-0-aicitss",
+            "ca-career-0-0-0-final-exam",
+            "ca-career-0-0-0-membership",
+            "ca-career-0-0-0-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ca-career-0-0-0-found-shortlist",
+              "stage": "shortlist",
+              "title": "Understand the CA Foundation route and register with ICAI",
+              "icon": "🧭",
+              "why": "Students who have passed Class 10 may register for the Foundation course through ICAI's Self Service Portal, and may appear in the Foundation examination only after appearing in Class 12. Registration validity is limited (reported as 4 years). Check the registration cut-off date for the exam session you plan.",
+              "time": "2–4 weeks",
+              "cost": "ICAI registration fee applies; verify current amount",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-found-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CA Foundation",
+              "icon": "📚",
+              "why": "The Foundation examination has four papers: Principles and Practice of Accounting, Business Laws, Business Mathematics, Logical Reasoning and Statistics, and Business Economics with Business and Commercial Knowledge. Papers 1 and 2 are descriptive and Papers 3 and 4 are objective. Use ICAI study material and past papers.",
+              "time": "4–12 months",
+              "cost": "ICAI study material is available; coaching optional and costs vary",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-found-exam",
+              "stage": "entrance",
+              "title": "Appear for the CA Foundation examination",
+              "icon": "📝",
+              "why": "ICAI conducts Foundation examinations several times a year (recent ICAI FAQs say January, May and September; confirm the current schedule). There is no limit on attempts reported, subject to registration validity.",
+              "time": "Several sessions a year",
+              "cost": "Examination fee as per ICAI",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CA Foundation",
+              "examPresets": [
+                "CA Foundation"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-inter-prep",
+              "stage": "exam-prep",
+              "title": "Register for CA Intermediate and complete the study period",
+              "icon": "📚",
+              "why": "Register for Intermediate through the Foundation route (after passing Foundation and Class 12) or through Direct Entry, then complete ICAI's required study period. The Intermediate course has two groups of papers; under the usual route both groups are passed before practical training starts.",
+              "time": "About 8–10 months",
+              "cost": "ICAI registration and study-material fees apply; verify current amounts",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-inter-exam",
+              "stage": "entrance",
+              "title": "Pass both groups of CA Intermediate",
+              "icon": "📝",
+              "why": "ICAI conducts Intermediate examinations several times a year. Each group has three papers. There is no limit on attempts reported, subject to registration validity (reported as 5 years).",
+              "time": "Several sessions a year",
+              "cost": "Examination fee as per ICAI",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CA Intermediate",
+              "examPresets": [
+                "CA Intermediate"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-icitss",
+              "stage": "experience",
+              "title": "Complete the four-week ICITSS course",
+              "icon": "💻",
+              "why": "The Integrated Course on Information Technology and Soft Skills (ICITSS) must be completed before practical training under the usual New Scheme route.",
+              "time": "4 weeks",
+              "cost": "Course fee as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-articleship",
+              "stage": "experience",
+              "title": "Complete two years of practical training (articleship)",
+              "icon": "🏢",
+              "why": "Work under a practising Chartered Accountant (or approved organisation) for two years of supervised practical training under the New Scheme. A stipend is paid under ICAI norms and varies by firm and city. Training rules (leave, transfers, industrial training) are set by ICAI.",
+              "time": "2 years",
+              "cost": "Stipend received; ICAI training fees apply",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-aicitss",
+              "stage": "experience",
+              "title": "Complete AICITSS and the Self-Paced Online Modules",
+              "icon": "🧩",
+              "why": "Advanced ICITSS (AICITSS) and the Self-Paced Online Modules (SPOM) must be completed as ICAI prescribes before appearing for the Final examination. Check the exact timing against your registration.",
+              "time": "During training",
+              "cost": "Fees as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-final-exam",
+              "stage": "entrance",
+              "title": "Pass both groups of CA Final",
+              "icon": "📝",
+              "why": "The Final course has two groups of three papers each, with a mix of objective and descriptive questions. Confirm the exact eligibility timing relative to the end of practical training in ICAI's current rules.",
+              "time": "Twice a year",
+              "cost": "Examination fee as per ICAI",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CA Final",
+              "examPresets": [
+                "CA Final"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-membership",
+              "stage": "certification",
+              "title": "Become a member of ICAI (ACA)",
+              "icon": "📜",
+              "why": "After passing Final and completing all training requirements and ICAI's formalities, you apply for membership and may use the designation Chartered Accountant. Academic eligibility is different from permission to practise independently, which needs a Certificate of Practice (COP) from ICAI.",
+              "time": "After Final and formalities",
+              "cost": "Membership fees as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-entry",
+              "stage": "entry",
+              "title": "Begin work as a Chartered Accountant",
+              "icon": "📊",
+              "why": "Start as a qualified CA in audit and assurance, taxation, financial reporting, corporate finance or advisory roles in a firm, a company or a public-sector organisation. Pay varies widely by employer, city and role.",
+              "time": "After membership",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Learn to track money carefully and notice details. Accuracy and honesty are central to this career."
+        },
+        {
+          "id": "ca-career-0-0-0-direct",
+          "type": "alternate",
+          "icon": "🎓",
+          "fit": 4,
+          "title": "Class 12 (any stream) → bachelor's degree (55% commerce / 60% others) → Direct Entry to CA Intermediate → training → Final → ICAI membership → Chartered Accountant",
+          "summary": "Graduates enter at Intermediate and skip Foundation, so you can take a degree first and still reach CA.",
+          "fitReason": "Good for students who want a degree and a CA option together, with a shorter time from graduation to qualification.",
+          "degree": "Any recognised bachelor's degree, then the CA qualification awarded by ICAI",
+          "topics": "financial accounting, business laws, taxation, auditing and assurance, financial management, ethics, information technology and soft skills",
+          "subjects": "English Core plus any stream; the later degree can be in any discipline",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_MATH",
+            "SUB_APP_MATH",
+            "SUB_LEGAL_STUDIES",
+            "SUB_IP",
+            "SUB_TAXATION"
+          ],
+          "difficulty": "high",
+          "duration": "3 to 4 years of degree plus about 3.5 to 4.5 years of CA stages (sources differ)",
+          "totalCost": "College fees plus ICAI fees; articleship pays a stipend",
+          "examPresets": [
+            "CUET-UG",
+            "CA Intermediate",
+            "CA Final"
+          ],
+          "requiresExams": [
+            "CA Intermediate",
+            "CA Final"
+          ],
+          "exam": "CA Intermediate",
+          "interestPresets": [
+            "Finance Professional",
+            "Business owner",
+            "Analyst / Data"
+          ],
+          "chain": [
+            "ca-career-0-0-0-direct-shortlist",
+            "ca-career-0-0-0-direct-degree-entrance",
+            "ca-career-0-0-0-direct-degree",
+            "ca-career-0-0-0-inter-prep",
+            "ca-career-0-0-0-inter-exam",
+            "ca-career-0-0-0-icitss",
+            "ca-career-0-0-0-articleship",
+            "ca-career-0-0-0-aicitss",
+            "ca-career-0-0-0-final-exam",
+            "ca-career-0-0-0-membership",
+            "ca-career-0-0-0-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ca-career-0-0-0-direct-shortlist",
+              "stage": "shortlist",
+              "title": "Understand the Direct Entry route",
+              "icon": "🧭",
+              "why": "Graduates and postgraduates can register directly for CA Intermediate without Foundation: commerce graduates need at least 55% and non-commerce graduates at least 60%, as reported by most sources (one source says 50%, so verify with ICAI). Compare degree options that keep this route open.",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-direct-degree-entrance",
+              "stage": "entrance",
+              "title": "Appear for the entrance process of your chosen degree",
+              "icon": "📝",
+              "why": "Degree admission depends on the college: CUET-UG for participating universities or the institution's own admission process. This is a degree admission step, not an ICAI requirement.",
+              "time": "Exam season after Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "University-specific entrance"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-direct-degree",
+              "stage": "degree",
+              "title": "Complete a bachelor's degree with the required marks",
+              "icon": "🎓",
+              "why": "Complete a recognised bachelor's degree such as B.Com, BBA, BA Economics or BSc. Aim for at least the marks ICAI requires for Direct Entry; Direct Entry candidates also need to meet ICAI's registration and study-period rules.",
+              "time": "3–4 years",
+              "cost": "College fees vary",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-inter-prep",
+              "stage": "exam-prep",
+              "title": "Register for CA Intermediate and complete the study period",
+              "icon": "📚",
+              "why": "Register for Intermediate through the Foundation route (after passing Foundation and Class 12) or through Direct Entry, then complete ICAI's required study period. The Intermediate course has two groups of papers; under the usual route both groups are passed before practical training starts.",
+              "time": "About 8–10 months",
+              "cost": "ICAI registration and study-material fees apply; verify current amounts",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-inter-exam",
+              "stage": "entrance",
+              "title": "Pass both groups of CA Intermediate",
+              "icon": "📝",
+              "why": "ICAI conducts Intermediate examinations several times a year. Each group has three papers. There is no limit on attempts reported, subject to registration validity (reported as 5 years).",
+              "time": "Several sessions a year",
+              "cost": "Examination fee as per ICAI",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CA Intermediate",
+              "examPresets": [
+                "CA Intermediate"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-icitss",
+              "stage": "experience",
+              "title": "Complete the four-week ICITSS course",
+              "icon": "💻",
+              "why": "The Integrated Course on Information Technology and Soft Skills (ICITSS) must be completed before practical training under the usual New Scheme route.",
+              "time": "4 weeks",
+              "cost": "Course fee as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-articleship",
+              "stage": "experience",
+              "title": "Complete two years of practical training (articleship)",
+              "icon": "🏢",
+              "why": "Work under a practising Chartered Accountant (or approved organisation) for two years of supervised practical training under the New Scheme. A stipend is paid under ICAI norms and varies by firm and city. Training rules (leave, transfers, industrial training) are set by ICAI.",
+              "time": "2 years",
+              "cost": "Stipend received; ICAI training fees apply",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-aicitss",
+              "stage": "experience",
+              "title": "Complete AICITSS and the Self-Paced Online Modules",
+              "icon": "🧩",
+              "why": "Advanced ICITSS (AICITSS) and the Self-Paced Online Modules (SPOM) must be completed as ICAI prescribes before appearing for the Final examination. Check the exact timing against your registration.",
+              "time": "During training",
+              "cost": "Fees as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-final-exam",
+              "stage": "entrance",
+              "title": "Pass both groups of CA Final",
+              "icon": "📝",
+              "why": "The Final course has two groups of three papers each, with a mix of objective and descriptive questions. Confirm the exact eligibility timing relative to the end of practical training in ICAI's current rules.",
+              "time": "Twice a year",
+              "cost": "Examination fee as per ICAI",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CA Final",
+              "examPresets": [
+                "CA Final"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-membership",
+              "stage": "certification",
+              "title": "Become a member of ICAI (ACA)",
+              "icon": "📜",
+              "why": "After passing Final and completing all training requirements and ICAI's formalities, you apply for membership and may use the designation Chartered Accountant. Academic eligibility is different from permission to practise independently, which needs a Certificate of Practice (COP) from ICAI.",
+              "time": "After Final and formalities",
+              "cost": "Membership fees as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-entry",
+              "stage": "entry",
+              "title": "Begin work as a Chartered Accountant",
+              "icon": "📊",
+              "why": "Start as a qualified CA in audit and assurance, taxation, financial reporting, corporate finance or advisory roles in a firm, a company or a public-sector organisation. Pay varies widely by employer, city and role.",
+              "time": "After membership",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Learn to track money carefully and notice details. Accuracy and honesty are central to this career."
+        },
+        {
+          "id": "ca-career-0-0-0-cmacs",
+          "type": "alternate",
+          "icon": "🔁",
+          "fit": 2,
+          "title": "Class 12 (any stream) → CMA or CS Intermediate/Executive level → Direct Entry to CA Intermediate (confirm) → training → Final → ICAI membership → Chartered Accountant",
+          "summary": "An alternative entry for students who have already cleared the Intermediate or Executive level of the CMA or CS course.",
+          "fitReason": "A backup route that avoids restarting at Foundation, but eligibility must be confirmed with ICAI before you rely on it.",
+          "degree": "CMA or CS qualification stage, then the CA qualification awarded by ICAI",
+          "topics": "financial accounting, business laws, taxation, auditing and assurance, financial management, ethics, information technology and soft skills",
+          "subjects": "English Core plus any stream; commerce subjects are useful",
+          "subjectIds": [],
+          "subjectChoiceIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_MATH",
+            "SUB_APP_MATH",
+            "SUB_LEGAL_STUDIES",
+            "SUB_IP",
+            "SUB_TAXATION"
+          ],
+          "difficulty": "high",
+          "duration": "Depends on progress in CMA or CS, then the remaining CA stages",
+          "totalCost": "Fees of both institutes apply; verify ICAI's rule on transfer",
+          "examPresets": [
+            "CMA Intermediate",
+            "CS Executive",
+            "CA Intermediate",
+            "CA Final"
+          ],
+          "requiresExams": [
+            "CA Intermediate",
+            "CA Final"
+          ],
+          "exam": "CA Intermediate",
+          "interestPresets": [
+            "Finance Professional",
+            "Business owner",
+            "Analyst / Data"
+          ],
+          "chain": [
+            "ca-career-0-0-0-cmacs-shortlist",
+            "ca-career-0-0-0-cmacs-prep",
+            "ca-career-0-0-0-cmacs-exam",
+            "ca-career-0-0-0-inter-prep",
+            "ca-career-0-0-0-inter-exam",
+            "ca-career-0-0-0-icitss",
+            "ca-career-0-0-0-articleship",
+            "ca-career-0-0-0-aicitss",
+            "ca-career-0-0-0-final-exam",
+            "ca-career-0-0-0-membership",
+            "ca-career-0-0-0-entry"
+          ],
+          "nodes": [
+            {
+              "id": "ca-career-0-0-0-cmacs-shortlist",
+              "stage": "shortlist",
+              "title": "Understand the CMA / CS to CA transfer route",
+              "icon": "🧭",
+              "why": "Candidates who have cleared the Intermediate (CMA) or Executive (CS) level may be able to register directly for CA Intermediate. This is an alternative route that needs confirmation of the current ICAI rule before you rely on it.",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-cmacs-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CMA Foundation/Intermediate or CS Foundation/Executive",
+              "icon": "📚",
+              "why": "Study for the other institute's foundation and intermediate-level examinations under their rules. This path keeps CA as a later step and is not required for CA.",
+              "time": "1–2 years",
+              "cost": "Fees and coaching vary",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-cmacs-exam",
+              "stage": "entrance",
+              "title": "Clear the CMA Intermediate or CS Executive level",
+              "icon": "📝",
+              "why": "Clear the qualifying level under the rules of ICMAI or ICSI, then confirm with ICAI whether it gives you eligibility for direct registration to CA Intermediate.",
+              "time": "As per the other institute's schedule",
+              "cost": "Fees as per the institute",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CMA Intermediate / CS Executive",
+              "examPresets": [
+                "CMA Intermediate",
+                "CS Executive"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-inter-prep",
+              "stage": "exam-prep",
+              "title": "Register for CA Intermediate and complete the study period",
+              "icon": "📚",
+              "why": "Register for Intermediate through the Foundation route (after passing Foundation and Class 12) or through Direct Entry, then complete ICAI's required study period. The Intermediate course has two groups of papers; under the usual route both groups are passed before practical training starts.",
+              "time": "About 8–10 months",
+              "cost": "ICAI registration and study-material fees apply; verify current amounts",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-inter-exam",
+              "stage": "entrance",
+              "title": "Pass both groups of CA Intermediate",
+              "icon": "📝",
+              "why": "ICAI conducts Intermediate examinations several times a year. Each group has three papers. There is no limit on attempts reported, subject to registration validity (reported as 5 years).",
+              "time": "Several sessions a year",
+              "cost": "Examination fee as per ICAI",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CA Intermediate",
+              "examPresets": [
+                "CA Intermediate"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-icitss",
+              "stage": "experience",
+              "title": "Complete the four-week ICITSS course",
+              "icon": "💻",
+              "why": "The Integrated Course on Information Technology and Soft Skills (ICITSS) must be completed before practical training under the usual New Scheme route.",
+              "time": "4 weeks",
+              "cost": "Course fee as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-articleship",
+              "stage": "experience",
+              "title": "Complete two years of practical training (articleship)",
+              "icon": "🏢",
+              "why": "Work under a practising Chartered Accountant (or approved organisation) for two years of supervised practical training under the New Scheme. A stipend is paid under ICAI norms and varies by firm and city. Training rules (leave, transfers, industrial training) are set by ICAI.",
+              "time": "2 years",
+              "cost": "Stipend received; ICAI training fees apply",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-aicitss",
+              "stage": "experience",
+              "title": "Complete AICITSS and the Self-Paced Online Modules",
+              "icon": "🧩",
+              "why": "Advanced ICITSS (AICITSS) and the Self-Paced Online Modules (SPOM) must be completed as ICAI prescribes before appearing for the Final examination. Check the exact timing against your registration.",
+              "time": "During training",
+              "cost": "Fees as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-final-exam",
+              "stage": "entrance",
+              "title": "Pass both groups of CA Final",
+              "icon": "📝",
+              "why": "The Final course has two groups of three papers each, with a mix of objective and descriptive questions. Confirm the exact eligibility timing relative to the end of practical training in ICAI's current rules.",
+              "time": "Twice a year",
+              "cost": "Examination fee as per ICAI",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CA Final",
+              "examPresets": [
+                "CA Final"
+              ]
+            },
+            {
+              "id": "ca-career-0-0-0-membership",
+              "stage": "certification",
+              "title": "Become a member of ICAI (ACA)",
+              "icon": "📜",
+              "why": "After passing Final and completing all training requirements and ICAI's formalities, you apply for membership and may use the designation Chartered Accountant. Academic eligibility is different from permission to practise independently, which needs a Certificate of Practice (COP) from ICAI.",
+              "time": "After Final and formalities",
+              "cost": "Membership fees as per ICAI",
+              "resources": []
+            },
+            {
+              "id": "ca-career-0-0-0-entry",
+              "stage": "entry",
+              "title": "Begin work as a Chartered Accountant",
+              "icon": "📊",
+              "why": "Start as a qualified CA in audit and assurance, taxation, financial reporting, corporate finance or advisory roles in a firm, a company or a public-sector organisation. Pay varies widely by employer, city and role.",
+              "time": "After membership",
+              "cost": "Pay varies by rank, branch and posting",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Learn to track money carefully and notice details. Accuracy and honesty are central to this career."
+        }
+      ],
+      "graph": {
+        "start": "ca-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "ca-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For accountancy, Mathematics (percentages, interest, data) and English (clear writing) matter most, with Social Science (how economies work) and Languages for communication.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-explore",
+            "stage": "exploration",
+            "title": "Explore money, saving and keeping records",
+            "why": "Track your pocket money, look at a shop bill with a parent, learn the difference between saving and spending, notice how banks and budgets work, and play simple money games. Never share bank or personal details with anyone online. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-class9-10-foundation",
+            "stage": "school",
+            "title": "Build the Class 9–10 foundation",
+            "icon": "📗",
+            "why": "Class IX (2026–27) has nine compulsory curricular subjects: three languages (R1, R2, R3), Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education. One optional subject may be added, and Advanced Mathematics or Advanced Science may be taken as additional optional subjects; neither is compulsory. In Class X (2027–28) R1, R2, Mathematics, Science and Social Science are board subjects, R3, Art Education and Physical Education are internally assessed, and Vocational Education is Kaushal Vikas or one permitted skill subject. For CA, Mathematics (percentages, ratios, data handling), Social Science (economics chapters) and English (reading and writing clearly) matter most. A business-related skill subject, where your school offers one, is useful exposure. Permitted language lists and skill-subject names must be confirmed with the CBSE circular and your school.",
+            "time": "Class 9 to Class 10",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Build solid Mathematics and English and review your interest in numbers, rules and detailed work. ICAI allows registration for the Foundation course after Class 10 (registration is valid for a limited period, reported as 4 years), but the Foundation examination itself can be taken only after appearing in Class 12.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination (no single stream is required for CA)",
+            "icon": "🧪",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. ICAI does not require a particular Class 12 stream for the Foundation route, so Commerce, Science and Humanities students are all eligible. Commerce subjects (Accountancy, Business Studies, Economics) and Mathematics or Applied Mathematics are the closest preparation, and Legal Studies, Informatics Practices and Taxation add useful context. Choose the combination that fits your wider interests and keeps a fallback open, and confirm your school offers it and its subject-slot rules allow it.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "CMB-CA-01",
+                "label": "Combination 1 — Commerce with Applied Mathematics",
+                "subjects": [
+                  "English Core",
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Applied Mathematics"
+                ],
+                "subjectIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_APP_MATH"
+                ],
+                "subjectCodes": {
+                  "English Core": "301",
+                  "SUB_ACCOUNTANCY": "055",
+                  "SUB_BUSINESS_STUDIES": "054",
+                  "SUB_ECONOMICS": "030",
+                  "SUB_APP_MATH": "241"
+                },
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "subjectId": null,
+                    "code": "301"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Accountancy",
+                    "subjectId": "SUB_ACCOUNTANCY",
+                    "code": "055"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Business Studies",
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "code": "054"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "code": "030"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Applied Mathematics",
+                    "subjectId": "SUB_APP_MATH",
+                    "code": "241"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Applied Mathematics"
+                ],
+                "recommendedIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_APP_MATH"
+                ],
+                "optional": [],
+                "optionalIds": [],
+                "alternative": [],
+                "exams": [
+                  "CA Foundation",
+                  "CA Intermediate",
+                  "CA Final"
+                ],
+                "courses": [
+                  "CA Foundation route (after Class 12)",
+                  "Any bachelor's degree then CA Intermediate by Direct Entry"
+                ],
+                "reason": "The closest school match to the CA Foundation papers (accounting, business laws, quantitative aptitude, business economics). Every subject is recommended preparation; none is an ICAI eligibility requirement.",
+                "restrictions": "No subject is mandatory for ICAI registration; ICAI's Foundation route needs only Class 12 (any stream) and the Direct Entry route needs a bachelor's degree with the stated marks. Applied Mathematics (241) cannot be counted together with Mathematics (041) as independent subjects where the scheme prohibits it. Business Studies (054) and Business Administration (833) must not be taken together where prohibited. Confirm school availability."
+              },
+              {
+                "id": "CMB-CA-02",
+                "label": "Combination 2 — Commerce with Mathematics",
+                "subjects": [
+                  "English Core",
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Mathematics"
+                ],
+                "subjectIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_MATH"
+                ],
+                "subjectCodes": {
+                  "English Core": "301",
+                  "SUB_ACCOUNTANCY": "055",
+                  "SUB_BUSINESS_STUDIES": "054",
+                  "SUB_ECONOMICS": "030",
+                  "SUB_MATH": "041"
+                },
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "subjectId": null,
+                    "code": "301"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Accountancy",
+                    "subjectId": "SUB_ACCOUNTANCY",
+                    "code": "055"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Business Studies",
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "code": "054"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "code": "030"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Mathematics",
+                    "subjectId": "SUB_MATH",
+                    "code": "041"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Accountancy",
+                  "Economics",
+                  "Mathematics"
+                ],
+                "recommendedIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_ECONOMICS",
+                  "SUB_MATH"
+                ],
+                "optional": [
+                  "Business Studies"
+                ],
+                "optionalIds": [
+                  "SUB_BUSINESS_STUDIES"
+                ],
+                "alternative": [],
+                "exams": [
+                  "CA Foundation",
+                  "CA Intermediate",
+                  "CA Final"
+                ],
+                "courses": [
+                  "CA Foundation route (after Class 12)",
+                  "Any bachelor's degree then CA Intermediate by Direct Entry"
+                ],
+                "reason": "Keeps the commerce foundation and adds the stronger mathematics that supports Quantitative Aptitude, statistics and later higher-level quantitative papers. Mathematics is useful, not required.",
+                "restrictions": "No subject is mandatory for ICAI registration; ICAI's Foundation route needs only Class 12 (any stream) and the Direct Entry route needs a bachelor's degree with the stated marks. Do not count Mathematics (041) and Applied Mathematics (241) as independent subjects together where prohibited."
+              },
+              {
+                "id": "CMB-CA-03",
+                "label": "Combination 3 — Commerce with Legal Studies",
+                "subjects": [
+                  "English Core",
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Legal Studies"
+                ],
+                "subjectIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_LEGAL_STUDIES"
+                ],
+                "subjectCodes": {
+                  "English Core": "301",
+                  "SUB_ACCOUNTANCY": "055",
+                  "SUB_BUSINESS_STUDIES": "054",
+                  "SUB_ECONOMICS": "030",
+                  "SUB_LEGAL_STUDIES": "074"
+                },
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "subjectId": null,
+                    "code": "301"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Accountancy",
+                    "subjectId": "SUB_ACCOUNTANCY",
+                    "code": "055"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Business Studies",
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "code": "054"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "code": "030"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Legal Studies",
+                    "subjectId": "SUB_LEGAL_STUDIES",
+                    "code": "074"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Accountancy",
+                  "Business Studies",
+                  "Legal Studies"
+                ],
+                "recommendedIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_LEGAL_STUDIES"
+                ],
+                "optional": [
+                  "Economics"
+                ],
+                "optionalIds": [
+                  "SUB_ECONOMICS"
+                ],
+                "alternative": [],
+                "exams": [
+                  "CA Foundation",
+                  "CA Intermediate",
+                  "CA Final"
+                ],
+                "courses": [
+                  "CA Foundation route (after Class 12)",
+                  "Any bachelor's degree then CA Intermediate by Direct Entry"
+                ],
+                "reason": "Legal Studies supports the business-law and compliance side of the CA course (company law, contracts, tax law). It is optional preparation.",
+                "restrictions": "No subject is mandatory for ICAI registration; ICAI's Foundation route needs only Class 12 (any stream) and the Direct Entry route needs a bachelor's degree with the stated marks. Legal Studies availability varies by school."
+              },
+              {
+                "id": "CMB-CA-04",
+                "label": "Combination 4 — Commerce with Informatics Practices",
+                "subjects": [
+                  "English Core",
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Informatics Practices"
+                ],
+                "subjectIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_IP"
+                ],
+                "subjectCodes": {
+                  "English Core": "301",
+                  "SUB_ACCOUNTANCY": "055",
+                  "SUB_BUSINESS_STUDIES": "054",
+                  "SUB_ECONOMICS": "030",
+                  "SUB_IP": "065"
+                },
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "subjectId": null,
+                    "code": "301"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Accountancy",
+                    "subjectId": "SUB_ACCOUNTANCY",
+                    "code": "055"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Business Studies",
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "code": "054"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "code": "030"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Informatics Practices",
+                    "subjectId": "SUB_IP",
+                    "code": "065"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Accountancy",
+                  "Economics"
+                ],
+                "recommendedIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_ECONOMICS"
+                ],
+                "optional": [
+                  "Business Studies",
+                  "Informatics Practices"
+                ],
+                "optionalIds": [
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_IP"
+                ],
+                "alternative": [],
+                "exams": [
+                  "CA Foundation",
+                  "CA Intermediate",
+                  "CA Final"
+                ],
+                "courses": [
+                  "CA Foundation route (after Class 12)",
+                  "Any bachelor's degree then CA Intermediate by Direct Entry"
+                ],
+                "reason": "Adds data-handling and spreadsheet skills useful for modern audit, analytics and accounting-software work, which the New Scheme emphasises. Optional, not required.",
+                "restrictions": "No subject is mandatory for ICAI registration; ICAI's Foundation route needs only Class 12 (any stream) and the Direct Entry route needs a bachelor's degree with the stated marks. Informatics Practices (065) belongs to the computer-related family; do not add Computer Science (083) or Information Technology (802) without confirming the board and school rule."
+              },
+              {
+                "id": "CMB-CA-05",
+                "label": "Combination 5 — Commerce with Taxation (skill subject)",
+                "subjects": [
+                  "English Core",
+                  "Accountancy",
+                  "Business Studies",
+                  "Economics",
+                  "Taxation"
+                ],
+                "subjectIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_ECONOMICS",
+                  "SUB_TAXATION"
+                ],
+                "subjectCodes": {
+                  "English Core": "301",
+                  "SUB_ACCOUNTANCY": "055",
+                  "SUB_BUSINESS_STUDIES": "054",
+                  "SUB_ECONOMICS": "030",
+                  "SUB_TAXATION": "822"
+                },
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "subjectId": null,
+                    "code": "301"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Accountancy",
+                    "subjectId": "SUB_ACCOUNTANCY",
+                    "code": "055"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Business Studies",
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "code": "054"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "code": "030"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Taxation",
+                    "subjectId": "SUB_TAXATION",
+                    "code": "822"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Accountancy",
+                  "Economics"
+                ],
+                "recommendedIds": [
+                  "SUB_ACCOUNTANCY",
+                  "SUB_ECONOMICS"
+                ],
+                "optional": [
+                  "Business Studies",
+                  "Taxation"
+                ],
+                "optionalIds": [
+                  "SUB_BUSINESS_STUDIES",
+                  "SUB_TAXATION"
+                ],
+                "alternative": [],
+                "exams": [
+                  "CA Foundation",
+                  "CA Intermediate",
+                  "CA Final"
+                ],
+                "courses": [
+                  "CA Foundation route (after Class 12)",
+                  "Any bachelor's degree then CA Intermediate by Direct Entry"
+                ],
+                "reason": "Gives hands-on exposure to tax concepts used later in Intermediate and Final taxation papers. The skill subject is optional preparation.",
+                "restrictions": "No subject is mandatory for ICAI registration; ICAI's Foundation route needs only Class 12 (any stream) and the Direct Entry route needs a bachelor's degree with the stated marks. Skill subjects are limited in number and not offered at every school; check the permitted skill-subject count."
+              },
+              {
+                "id": "CMB-CA-06",
+                "label": "Combination 6 — Science (PCM) with Economics",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Economics"
+                ],
+                "subjectIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY",
+                  "SUB_MATH",
+                  "SUB_ECONOMICS"
+                ],
+                "subjectCodes": {
+                  "English Core": "301",
+                  "SUB_PHYSICS": "042",
+                  "SUB_CHEMISTRY": "043",
+                  "SUB_MATH": "041",
+                  "SUB_ECONOMICS": "030"
+                },
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "subjectId": null,
+                    "code": "301"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Physics",
+                    "subjectId": "SUB_PHYSICS",
+                    "code": "042"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Chemistry",
+                    "subjectId": "SUB_CHEMISTRY",
+                    "code": "043"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Mathematics",
+                    "subjectId": "SUB_MATH",
+                    "code": "041"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "code": "030"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Mathematics",
+                  "Economics"
+                ],
+                "recommendedIds": [
+                  "SUB_MATH",
+                  "SUB_ECONOMICS"
+                ],
+                "optional": [
+                  "Physics",
+                  "Chemistry"
+                ],
+                "optionalIds": [
+                  "SUB_PHYSICS",
+                  "SUB_CHEMISTRY"
+                ],
+                "alternative": [],
+                "exams": [
+                  "CA Foundation",
+                  "CA Intermediate",
+                  "CA Final",
+                  "JEE Main / other entrances (if you keep a backup path)"
+                ],
+                "courses": [
+                  "CA Foundation route (after Class 12)",
+                  "Any bachelor's degree then CA Intermediate by Direct Entry",
+                  "B.Tech or other science degrees as backup"
+                ],
+                "reason": "A non-commerce route for students who want a CA option but also a science or engineering fallback. Economics and Mathematics help, but accounting must be learned from the Foundation syllabus or self-study.",
+                "restrictions": "No subject is mandatory for ICAI registration; ICAI's Foundation route needs only Class 12 (any stream) and the Direct Entry route needs a bachelor's degree with the stated marks. Accountancy is not part of this combination, so plan extra preparation for the Foundation accounting paper."
+              },
+              {
+                "id": "CMB-CA-07",
+                "label": "Combination 7 — Humanities with Economics and Mathematics",
+                "subjects": [
+                  "English Core",
+                  "Economics",
+                  "Mathematics",
+                  "Political Science",
+                  "Geography"
+                ],
+                "subjectIds": [
+                  "SUB_ECONOMICS",
+                  "SUB_MATH",
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_GEOGRAPHY"
+                ],
+                "subjectCodes": {
+                  "English Core": "301",
+                  "SUB_ECONOMICS": "030",
+                  "SUB_MATH": "041",
+                  "SUB_POLITICAL_SCIENCE": "028",
+                  "SUB_GEOGRAPHY": "029"
+                },
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "subjectId": null,
+                    "code": "301"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "code": "030"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Mathematics",
+                    "subjectId": "SUB_MATH",
+                    "code": "041"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Political Science",
+                    "subjectId": "SUB_POLITICAL_SCIENCE",
+                    "code": "028"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Geography",
+                    "subjectId": "SUB_GEOGRAPHY",
+                    "code": "029"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "Economics",
+                  "Mathematics"
+                ],
+                "recommendedIds": [
+                  "SUB_ECONOMICS",
+                  "SUB_MATH"
+                ],
+                "optional": [
+                  "Political Science",
+                  "Geography"
+                ],
+                "optionalIds": [
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_GEOGRAPHY"
+                ],
+                "alternative": [],
+                "exams": [
+                  "CA Foundation",
+                  "CA Intermediate",
+                  "CA Final"
+                ],
+                "courses": [
+                  "CA Foundation route (after Class 12)",
+                  "Any bachelor's degree then CA Intermediate by Direct Entry"
+                ],
+                "reason": "A humanities route that still keeps the two most useful school subjects for CA (Economics and Mathematics). Eligibility does not depend on stream.",
+                "restrictions": "No subject is mandatory for ICAI registration; ICAI's Foundation route needs only Class 12 (any stream) and the Direct Entry route needs a bachelor's degree with the stated marks. Accounting and business-law content must be learned in the Foundation course or by self-study."
+              }
+            ]
+          },
+          {
+            "id": "ca-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Build strong fundamentals, practise Mathematics and reading steadily, and explore accounting basics. If you plan to register early, check ICAI's current registration deadlines for the Foundation examination you target.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Candidates who have passed or are appearing in Class 12 can sit the CA Foundation examination under ICAI's rules; Direct Entry candidates instead use a bachelor's degree. Check ICAI's current rules on minimum study period and registration cut-off dates before your target exam attempt.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-found-shortlist",
+            "stage": "shortlist",
+            "title": "Understand the CA Foundation route and register with ICAI",
+            "icon": "🧭",
+            "why": "Students who have passed Class 10 may register for the Foundation course through ICAI's Self Service Portal, and may appear in the Foundation examination only after appearing in Class 12. Registration validity is limited (reported as 4 years). Check the registration cut-off date for the exam session you plan.",
+            "time": "2–4 weeks",
+            "cost": "ICAI registration fee applies; verify current amount",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-found-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CA Foundation",
+            "icon": "📚",
+            "why": "The Foundation examination has four papers: Principles and Practice of Accounting, Business Laws, Business Mathematics, Logical Reasoning and Statistics, and Business Economics with Business and Commercial Knowledge. Papers 1 and 2 are descriptive and Papers 3 and 4 are objective. Use ICAI study material and past papers.",
+            "time": "4–12 months",
+            "cost": "ICAI study material is available; coaching optional and costs vary",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-found-exam",
+            "stage": "entrance",
+            "title": "Appear for the CA Foundation examination",
+            "icon": "📝",
+            "why": "ICAI conducts Foundation examinations several times a year (recent ICAI FAQs say January, May and September; confirm the current schedule). There is no limit on attempts reported, subject to registration validity.",
+            "time": "Several sessions a year",
+            "cost": "Examination fee as per ICAI",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CA Foundation",
+            "examPresets": [
+              "CA Foundation"
+            ]
+          },
+          {
+            "id": "ca-career-0-0-0-direct-shortlist",
+            "stage": "shortlist",
+            "title": "Understand the Direct Entry route",
+            "icon": "🧭",
+            "why": "Graduates and postgraduates can register directly for CA Intermediate without Foundation: commerce graduates need at least 55% and non-commerce graduates at least 60%, as reported by most sources (one source says 50%, so verify with ICAI). Compare degree options that keep this route open.",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-direct-degree-entrance",
+            "stage": "entrance",
+            "title": "Appear for the entrance process of your chosen degree",
+            "icon": "📝",
+            "why": "Degree admission depends on the college: CUET-UG for participating universities or the institution's own admission process. This is a degree admission step, not an ICAI requirement.",
+            "time": "Exam season after Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "University-specific entrance"
+            ]
+          },
+          {
+            "id": "ca-career-0-0-0-direct-degree",
+            "stage": "degree",
+            "title": "Complete a bachelor's degree with the required marks",
+            "icon": "🎓",
+            "why": "Complete a recognised bachelor's degree such as B.Com, BBA, BA Economics or BSc. Aim for at least the marks ICAI requires for Direct Entry; Direct Entry candidates also need to meet ICAI's registration and study-period rules.",
+            "time": "3–4 years",
+            "cost": "College fees vary",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-cmacs-shortlist",
+            "stage": "shortlist",
+            "title": "Understand the CMA / CS to CA transfer route",
+            "icon": "🧭",
+            "why": "Candidates who have cleared the Intermediate (CMA) or Executive (CS) level may be able to register directly for CA Intermediate. This is an alternative route that needs confirmation of the current ICAI rule before you rely on it.",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-cmacs-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CMA Foundation/Intermediate or CS Foundation/Executive",
+            "icon": "📚",
+            "why": "Study for the other institute's foundation and intermediate-level examinations under their rules. This path keeps CA as a later step and is not required for CA.",
+            "time": "1–2 years",
+            "cost": "Fees and coaching vary",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-cmacs-exam",
+            "stage": "entrance",
+            "title": "Clear the CMA Intermediate or CS Executive level",
+            "icon": "📝",
+            "why": "Clear the qualifying level under the rules of ICMAI or ICSI, then confirm with ICAI whether it gives you eligibility for direct registration to CA Intermediate.",
+            "time": "As per the other institute's schedule",
+            "cost": "Fees as per the institute",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CMA Intermediate / CS Executive",
+            "examPresets": [
+              "CMA Intermediate",
+              "CS Executive"
+            ]
+          },
+          {
+            "id": "ca-career-0-0-0-inter-prep",
+            "stage": "exam-prep",
+            "title": "Register for CA Intermediate and complete the study period",
+            "icon": "📚",
+            "why": "Register for Intermediate through the Foundation route (after passing Foundation and Class 12) or through Direct Entry, then complete ICAI's required study period. The Intermediate course has two groups of papers; under the usual route both groups are passed before practical training starts.",
+            "time": "About 8–10 months",
+            "cost": "ICAI registration and study-material fees apply; verify current amounts",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-inter-exam",
+            "stage": "entrance",
+            "title": "Pass both groups of CA Intermediate",
+            "icon": "📝",
+            "why": "ICAI conducts Intermediate examinations several times a year. Each group has three papers. There is no limit on attempts reported, subject to registration validity (reported as 5 years).",
+            "time": "Several sessions a year",
+            "cost": "Examination fee as per ICAI",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CA Intermediate",
+            "examPresets": [
+              "CA Intermediate"
+            ]
+          },
+          {
+            "id": "ca-career-0-0-0-icitss",
+            "stage": "experience",
+            "title": "Complete the four-week ICITSS course",
+            "icon": "💻",
+            "why": "The Integrated Course on Information Technology and Soft Skills (ICITSS) must be completed before practical training under the usual New Scheme route.",
+            "time": "4 weeks",
+            "cost": "Course fee as per ICAI",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-articleship",
+            "stage": "experience",
+            "title": "Complete two years of practical training (articleship)",
+            "icon": "🏢",
+            "why": "Work under a practising Chartered Accountant (or approved organisation) for two years of supervised practical training under the New Scheme. A stipend is paid under ICAI norms and varies by firm and city. Training rules (leave, transfers, industrial training) are set by ICAI.",
+            "time": "2 years",
+            "cost": "Stipend received; ICAI training fees apply",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-aicitss",
+            "stage": "experience",
+            "title": "Complete AICITSS and the Self-Paced Online Modules",
+            "icon": "🧩",
+            "why": "Advanced ICITSS (AICITSS) and the Self-Paced Online Modules (SPOM) must be completed as ICAI prescribes before appearing for the Final examination. Check the exact timing against your registration.",
+            "time": "During training",
+            "cost": "Fees as per ICAI",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-final-exam",
+            "stage": "entrance",
+            "title": "Pass both groups of CA Final",
+            "icon": "📝",
+            "why": "The Final course has two groups of three papers each, with a mix of objective and descriptive questions. Confirm the exact eligibility timing relative to the end of practical training in ICAI's current rules.",
+            "time": "Twice a year",
+            "cost": "Examination fee as per ICAI",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CA Final",
+            "examPresets": [
+              "CA Final"
+            ]
+          },
+          {
+            "id": "ca-career-0-0-0-membership",
+            "stage": "certification",
+            "title": "Become a member of ICAI (ACA)",
+            "icon": "📜",
+            "why": "After passing Final and completing all training requirements and ICAI's formalities, you apply for membership and may use the designation Chartered Accountant. Academic eligibility is different from permission to practise independently, which needs a Certificate of Practice (COP) from ICAI.",
+            "time": "After Final and formalities",
+            "cost": "Membership fees as per ICAI",
+            "resources": []
+          },
+          {
+            "id": "ca-career-0-0-0-entry",
+            "stage": "entry",
+            "title": "Begin work as a Chartered Accountant",
+            "icon": "📊",
+            "why": "Start as a qualified CA in audit and assurance, taxation, financial reporting, corporate finance or advisory roles in a firm, a company or a public-sector organisation. Pay varies widely by employer, city and role.",
+            "time": "After membership",
+            "cost": "Pay varies by rank, branch and posting",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "ca-career-0-0-0-spec-practice",
+            "stage": "specialization",
+            "title": "Practise independently or in a firm (Certificate of Practice)",
+            "icon": "🏛️",
+            "why": "A member who wants to practise (audit, tax, advisory) needs a Certificate of Practice. Verify ICAI's current rules on experience and conditions for obtaining a COP.",
+            "time": "After membership",
+            "cost": "ICAI fees apply",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "ca-career-0-0-0-spec-industry",
+            "stage": "specialization",
+            "title": "Work in industry or corporate finance",
+            "icon": "🏭",
+            "why": "CAs join companies as finance controllers, accountants, internal auditors, tax managers or financial analysts, and may grow towards finance leadership roles.",
+            "time": "After membership",
+            "cost": "Pay varies by employer",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "ca-career-0-0-0-spec-specialist",
+            "stage": "specialization",
+            "title": "Specialise through post-qualification certifications",
+            "icon": "🎯",
+            "why": "Specialist areas such as information systems audit, forensic accounting, insolvency and valuation need additional ICAI post-qualification courses or other regulator registrations. Verify the course and eligibility before planning.",
+            "time": "After membership",
+            "cost": "Fees vary",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "ca-career-0-0-0-class9-10-foundation",
+            "to": "ca-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-class10-boards",
+            "to": "ca-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-subject-choice",
+            "to": "ca-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-class11",
+            "to": "ca-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-class12",
+            "to": "ca-career-0-0-0-found-shortlist",
+            "pathway": "ca-career-0-0-0-foundation"
+          },
+          {
+            "from": "ca-career-0-0-0-found-shortlist",
+            "to": "ca-career-0-0-0-found-prep",
+            "pathway": "ca-career-0-0-0-foundation"
+          },
+          {
+            "from": "ca-career-0-0-0-found-prep",
+            "to": "ca-career-0-0-0-found-exam",
+            "pathway": "ca-career-0-0-0-foundation"
+          },
+          {
+            "from": "ca-career-0-0-0-found-exam",
+            "to": "ca-career-0-0-0-inter-prep",
+            "pathway": "ca-career-0-0-0-foundation"
+          },
+          {
+            "from": "ca-career-0-0-0-class12",
+            "to": "ca-career-0-0-0-direct-shortlist",
+            "pathway": "ca-career-0-0-0-direct"
+          },
+          {
+            "from": "ca-career-0-0-0-direct-shortlist",
+            "to": "ca-career-0-0-0-direct-degree-entrance",
+            "pathway": "ca-career-0-0-0-direct"
+          },
+          {
+            "from": "ca-career-0-0-0-direct-degree-entrance",
+            "to": "ca-career-0-0-0-direct-degree",
+            "pathway": "ca-career-0-0-0-direct"
+          },
+          {
+            "from": "ca-career-0-0-0-direct-degree",
+            "to": "ca-career-0-0-0-inter-prep",
+            "pathway": "ca-career-0-0-0-direct"
+          },
+          {
+            "from": "ca-career-0-0-0-class12",
+            "to": "ca-career-0-0-0-cmacs-shortlist",
+            "pathway": "ca-career-0-0-0-cmacs"
+          },
+          {
+            "from": "ca-career-0-0-0-cmacs-shortlist",
+            "to": "ca-career-0-0-0-cmacs-prep",
+            "pathway": "ca-career-0-0-0-cmacs"
+          },
+          {
+            "from": "ca-career-0-0-0-cmacs-prep",
+            "to": "ca-career-0-0-0-cmacs-exam",
+            "pathway": "ca-career-0-0-0-cmacs"
+          },
+          {
+            "from": "ca-career-0-0-0-cmacs-exam",
+            "to": "ca-career-0-0-0-inter-prep",
+            "pathway": "ca-career-0-0-0-cmacs"
+          },
+          {
+            "from": "ca-career-0-0-0-inter-prep",
+            "to": "ca-career-0-0-0-inter-exam",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-inter-exam",
+            "to": "ca-career-0-0-0-icitss",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-icitss",
+            "to": "ca-career-0-0-0-articleship",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-articleship",
+            "to": "ca-career-0-0-0-aicitss",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-aicitss",
+            "to": "ca-career-0-0-0-final-exam",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-final-exam",
+            "to": "ca-career-0-0-0-membership",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-membership",
+            "to": "ca-career-0-0-0-entry",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-entry",
+            "to": "ca-career-0-0-0-spec-practice",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-entry",
+            "to": "ca-career-0-0-0-spec-industry",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-entry",
+            "to": "ca-career-0-0-0-spec-specialist",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-start",
+            "to": "ca-career-0-0-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-middle-foundation",
+            "to": "ca-career-0-0-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-explore",
+            "to": "ca-career-0-0-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "ca-career-0-0-0-class8-reflect",
+            "to": "ca-career-0-0-0-class9-10-foundation",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Mathematics: percentages, interest, ratios and data.",
+          "Social Science: how money, trade and the economy work.",
+          "English: writing clear explanations and reports.",
+          "Languages and logic puzzles: careful, accurate thinking."
+        ],
+        "optionalSuggestions": [
+          "Track your pocket money in a notebook.",
+          "Help plan a family budget with a parent.",
+          "Play board or app games that teach money skills."
+        ],
+        "transitionToIX": "Class 9-10 comes next. The CA route does not depend on one Class 12 stream (verify with ICAI later), but Mathematics and English help in any case."
+      }
+    },
+    "microPath": {
+      "ca-career-0-0-0": {
+        "subjects": "Accountancy, Economics, Business Studies, Mathematics or Applied Mathematics, English (any stream is possible)",
+        "subjectIds": [
+          "SUB_ACCOUNTANCY",
+          "SUB_ECONOMICS"
+        ],
+        "recommendedIds": [
+          "SUB_MATH",
+          "SUB_APP_MATH",
+          "SUB_BUSINESS_STUDIES",
+          "SUB_LEGAL_STUDIES"
+        ],
+        "id": "catalogue:ca-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "ca-career-0-0-0",
+        "careerTitle": "Chartered Accountant (CA)",
+        "careerKey": "chartered accountant ca",
+        "goalKey": "catalogue:ca-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what Chartered Accountants do, practise keeping simple money records, and finish four weeks with a clearer idea of whether accounting interests you.",
+        "shortTermGoals": [
+          {
+            "id": "ca-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a money notebook with a pocket-money log, a budget and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "ca-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what Chartered Accountants do",
+            "tasks": [
+              {
+                "id": "ca-career-0-0-0-mp-w1-t1",
+                "title": "With a parent, read a short 'about the CA profession' page on the ICAI website and note four tasks (such as accounting, auditing, taxation, advising).",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "ca-career-0-0-0-mp-w1-t2",
+                "title": "Ask a family member what an accountant or tax filing involves and note two things you learn.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "ca-career-0-0-0-mp-w1-t3",
+                "title": "Write why honesty and accuracy matter so much in accounting.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "ca-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to accounting",
+            "tasks": [
+              {
+                "id": "ca-career-0-0-0-mp-w2-t1",
+                "title": "Solve five Mathematics problems on percentages and simple interest.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "ca-career-0-0-0-mp-w2-t2",
+                "title": "Write one sentence each on how Maths, English, Social Science and Languages help an accountant.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "ca-career-0-0-0-mp-w2-t3",
+                "title": "Write the difference between income, expense and savings, with one example each.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "ca-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try simple record-keeping",
+            "tasks": [
+              {
+                "id": "ca-career-0-0-0-mp-w3-t1",
+                "title": "Keep a one-month cash book of your pocket money: date, what came in, what went out and the balance.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "ca-career-0-0-0-mp-w3-t2",
+                "title": "Plan a simple monthly budget for an imaginary school trip or a small shop.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "ca-career-0-0-0-mp-w3-t3",
+                "title": "Check your work: does your balance match the money you actually have?",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "ca-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "ca-career-0-0-0-mp-w4-t1",
+                "title": "Write half a page on what you enjoyed most: numbers, patterns, careful checking or planning.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "ca-career-0-0-0-mp-w4-t2",
+                "title": "Ask a parent to open the ICAI website with you and note the stages of becoming a CA. You will check the details closer to Class 12.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "ca-career-0-0-0-mp-w4-t3",
+                "title": "List three questions about accounting and commerce careers to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  }
+}

@@ -1,0 +1,1468 @@
+{
+  "architect-0-0-0": {
+    "pathway": {
+      "careerId": "architect-0-0-0",
+      "title": "Architect",
+      "family": "Design & Architecture",
+      "specialization": "Architecture & Planning",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Entrance-Exam Based",
+      "exams": [
+        "NATA",
+        "JEE Main Paper 2",
+        "State architecture entrance",
+        "CUET-UG"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 5 years after Class 12 (B.Arch) plus internship and registration",
+      "summary": "Architects design buildings and spaces, balance safety, function, aesthetics and cost, and coordinate construction from concept to completion.",
+      "interests": [
+        "Architect",
+        "Artist / designer",
+        "Engineer"
+      ],
+      "degrees": [
+        "B.Arch",
+        "B.Plan (for planning)"
+      ],
+      "destination": {
+        "careerId": "architect-0-0-0",
+        "title": "Architect",
+        "icon": " сохрани",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Entrance-Exam Based",
+        "salaries": [],
+        "timeToCareer": "About 5–6 years after Class 12",
+        "detail": "An architect designs and oversees buildings and environments, working with clients, engineers and builders."
+      },
+      "class910Foundation": {
+        "title": "Class 9–10 foundation",
+        "curriculum": [
+          "Mathematics, Science and Social Science build calculation, spatial and cultural foundations.",
+          "English supports communication and design writing.",
+          "Art Education supports drawing and visual skills."
+        ],
+        "optionalSuggestions": [
+          "Fine Arts or any Design/Art activity.",
+          "Any skill subject your school offers (Design, Web Applications, Multimedia)."
+        ],
+        "transitionToXI": "Class XI selection happens after Class X; Architecture mainly needs Mathematics in many routes, so keep Mathematics strong."
+      },
+      "pathways": [
+        {
+          "id": "architect-0-0-0-pcm",
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 5,
+          "title": "Class 11–12 PCM (Physics, Chemistry, Mathematics) → NATA / JEE Main Paper 2 → B.Arch → internship → COA registration → Architect",
+          "summary": "PCM route: the standard route; Mathematics is required for architecture entrances.",
+          "fitReason": "PCM route: the standard route; Mathematics is required for architecture entrances.",
+          "degree": "B.Arch",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core plus PCM or humanities/design subjects",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "5 years B.Arch + internship + registration",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NATA / JEE Main Paper 2",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "NATA / JEE Main Paper 2"
+          ],
+          "exam": "NATA / JEE Main Paper 2",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "chain": [
+            "architect-0-0-0-pcm-shortlist",
+            "architect-0-0-0-pcm-prep",
+            "architect-0-0-0-pcm-exam",
+            "architect-0-0-0-pcm-degree",
+            "architect-0-0-0-pcm-intern",
+            "architect-0-0-0-pcm-reg",
+            "architect-0-0-0-pcm-entry"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-pcm-shortlist",
+              "title": "Shortlist architecture programmes",
+              "stage": "shortlist",
+              "icon": "🏛️",
+              "why": "Shortlist architecture programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-prep",
+              "title": "Prepare for NATA / entrance",
+              "stage": "exam-prep",
+              "icon": "🏛️",
+              "why": "Prepare for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-exam",
+              "title": "Appear for NATA / entrance",
+              "stage": "entrance",
+              "icon": "🏛️",
+              "why": "Appear for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-degree",
+              "title": "Complete B.Arch",
+              "stage": "degree",
+              "icon": "🏛️",
+              "why": "Complete B.Arch",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-intern",
+              "title": "Complete internship",
+              "stage": "experience",
+              "icon": "🏛️",
+              "why": "Complete internship",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-reg",
+              "title": "Register with Council of Architecture",
+              "stage": "certification",
+              "icon": "🏛️",
+              "why": "Register with Council of Architecture",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-entry",
+              "title": "Begin practice as an Architect",
+              "stage": "entry",
+              "icon": "🏛️",
+              "why": "Begin practice as an Architect",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ],
+          "graph": {
+            "nodes": [],
+            "edges": []
+          }
+        },
+        {
+          "id": "architect-0-0-0-arts",
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 4,
+          "title": "Class 11–12 Humanities with Fine Arts → NATA → B.Arch → internship → COA registration → Architect",
+          "summary": "Humanities route: suited to students strong in drawing, design and spatial thinking.",
+          "fitReason": "Humanities route: suited to students strong in drawing, design and spatial thinking.",
+          "degree": "B.Arch",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core plus PCM or humanities/design subjects",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "5 years B.Arch + internship + registration",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NATA",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "NATA"
+          ],
+          "exam": "NATA",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "chain": [
+            "architect-0-0-0-arts-shortlist",
+            "architect-0-0-0-arts-prep",
+            "architect-0-0-0-arts-exam",
+            "architect-0-0-0-arts-degree",
+            "architect-0-0-0-arts-intern",
+            "architect-0-0-0-arts-reg",
+            "architect-0-0-0-arts-entry"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-arts-shortlist",
+              "title": "Shortlist architecture programmes",
+              "stage": "shortlist",
+              "icon": "🏛️",
+              "why": "Shortlist architecture programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-arts-prep",
+              "title": "Prepare for NATA / entrance",
+              "stage": "exam-prep",
+              "icon": "🏛️",
+              "why": "Prepare for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-arts-exam",
+              "title": "Appear for NATA / entrance",
+              "stage": "entrance",
+              "icon": "🏛️",
+              "why": "Appear for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-arts-degree",
+              "title": "Complete B.Arch",
+              "stage": "degree",
+              "icon": "🏛️",
+              "why": "Complete B.Arch",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-arts-intern",
+              "title": "Complete internship",
+              "stage": "experience",
+              "icon": "🏛️",
+              "why": "Complete internship",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-arts-reg",
+              "title": "Register with Council of Architecture",
+              "stage": "certification",
+              "icon": "🏛️",
+              "why": "Register with Council of Architecture",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-arts-entry",
+              "title": "Begin practice as an Architect",
+              "stage": "entry",
+              "icon": "🏛️",
+              "why": "Begin practice as an Architect",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ],
+          "graph": {
+            "nodes": [],
+            "edges": []
+          }
+        },
+        {
+          "id": "architect-0-0-0-com",
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 4,
+          "title": "Class 11–12 Commerce with Economics / Applied Mathematics → NATA → B.Arch → internship → COA registration → Architect",
+          "summary": "Commerce route: useful for students aiming at design management, real estate or project finance too.",
+          "fitReason": "Commerce route: useful for students aiming at design management, real estate or project finance too.",
+          "degree": "B.Arch",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core plus PCM or humanities/design subjects",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "5 years B.Arch + internship + registration",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NATA",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "NATA"
+          ],
+          "exam": "NATA",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "chain": [
+            "architect-0-0-0-com-shortlist",
+            "architect-0-0-0-com-prep",
+            "architect-0-0-0-com-exam",
+            "architect-0-0-0-com-degree",
+            "architect-0-0-0-com-intern",
+            "architect-0-0-0-com-reg",
+            "architect-0-0-0-com-entry"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-com-shortlist",
+              "title": "Shortlist architecture programmes",
+              "stage": "shortlist",
+              "icon": "🏛️",
+              "why": "Shortlist architecture programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-prep",
+              "title": "Prepare for NATA / entrance",
+              "stage": "exam-prep",
+              "icon": "🏛️",
+              "why": "Prepare for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-exam",
+              "title": "Appear for NATA / entrance",
+              "stage": "entrance",
+              "icon": "🏛️",
+              "why": "Appear for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-degree",
+              "title": "Complete B.Arch",
+              "stage": "degree",
+              "icon": "🏛️",
+              "why": "Complete B.Arch",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-intern",
+              "title": "Complete internship",
+              "stage": "experience",
+              "icon": "🏛️",
+              "why": "Complete internship",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-reg",
+              "title": "Register with Council of Architecture",
+              "stage": "certification",
+              "icon": "🏛️",
+              "why": "Register with Council of Architecture",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-com-entry",
+              "title": "Begin practice as an Architect",
+              "stage": "entry",
+              "icon": "🏛️",
+              "why": "Begin practice as an Architect",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ],
+          "graph": {
+            "nodes": [],
+            "edges": []
+          }
+        },
+        {
+          "id": "architect-0-0-0-plan",
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 5,
+          "title": "Class 11–12 PCM or Humanities → NATA → B.Plan (Planning) → M.Plan → Urban/Regional Planner",
+          "summary": "Planning route: focuses on urban design, city planning and regional development.",
+          "fitReason": "Planning route: focuses on urban design, city planning and regional development.",
+          "degree": "B.Plan / M.Plan",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core plus PCM or humanities/design subjects",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "5 years B.Arch + internship + registration",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NATA",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "NATA / JEE Main Paper 2"
+          ],
+          "exam": "NATA",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "chain": [
+            "architect-0-0-0-pcm-shortlist-plan",
+            "architect-0-0-0-pcm-prep-plan",
+            "architect-0-0-0-pcm-exam-plan",
+            "architect-0-0-0-pcm-degree-plan",
+            "architect-0-0-0-pcm-intern-plan",
+            "architect-0-0-0-pcm-reg-plan",
+            "architect-0-0-0-pcm-entry-plan"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-pcm-shortlist-plan",
+              "title": "Shortlist architecture programmes",
+              "stage": "shortlist",
+              "icon": "🏛️",
+              "why": "Shortlist architecture programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-prep-plan",
+              "title": "Prepare for NATA / entrance",
+              "stage": "exam-prep",
+              "icon": "🏛️",
+              "why": "Prepare for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-exam-plan",
+              "title": "Appear for NATA / entrance",
+              "stage": "entrance",
+              "icon": "🏛️",
+              "why": "Appear for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-degree-plan",
+              "title": "Complete B.Arch",
+              "stage": "degree",
+              "icon": "🏛️",
+              "why": "Complete B.Arch",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-intern-plan",
+              "title": "Complete internship",
+              "stage": "experience",
+              "icon": "🏛️",
+              "why": "Complete internship",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-reg-plan",
+              "title": "Register with Council of Architecture",
+              "stage": "certification",
+              "icon": "🏛️",
+              "why": "Register with Council of Architecture",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-entry-plan",
+              "title": "Begin practice as an Architect",
+              "stage": "entry",
+              "icon": "🏛️",
+              "why": "Begin practice as an Architect",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ],
+          "graph": {
+            "nodes": [],
+            "edges": []
+          }
+        },
+        {
+          "id": "architect-0-0-0-des",
+          "type": "degree",
+          "icon": "🏛️",
+          "fit": 5,
+          "title": "Class 11–12 PCM or Humanities with Design → NATA / design entrance → B.Des (Spatial/Interior) → M.Des → Designer-Architect",
+          "summary": "Design route: blends architecture with interior/spatial/product design.",
+          "fitReason": "Design route: blends architecture with interior/spatial/product design.",
+          "degree": "B.Des (Spatial Design)",
+          "topics": "design, drafting, structures, materials, history of architecture, planning",
+          "subjects": "English Core plus PCM or humanities/design subjects",
+          "subjectIds": [],
+          "subjectChoiceIds": [],
+          "difficulty": "high",
+          "duration": "5 years B.Arch + internship + registration",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "NATA / design entrance",
+            "CUET-UG"
+          ],
+          "requiresExams": [
+            "NATA / JEE Main Paper 2"
+          ],
+          "exam": "NATA / design entrance",
+          "interestPresets": [
+            "Architect",
+            "Artist / designer"
+          ],
+          "chain": [
+            "architect-0-0-0-pcm-shortlist-des",
+            "architect-0-0-0-pcm-prep-des",
+            "architect-0-0-0-pcm-exam-des",
+            "architect-0-0-0-pcm-degree-des",
+            "architect-0-0-0-pcm-intern-des",
+            "architect-0-0-0-pcm-reg-des",
+            "architect-0-0-0-pcm-entry-des"
+          ],
+          "nodes": [
+            {
+              "id": "architect-0-0-0-pcm-shortlist-des",
+              "title": "Shortlist architecture programmes",
+              "stage": "shortlist",
+              "icon": "🏛️",
+              "why": "Shortlist architecture programmes",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-prep-des",
+              "title": "Prepare for NATA / entrance",
+              "stage": "exam-prep",
+              "icon": "🏛️",
+              "why": "Prepare for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-exam-des",
+              "title": "Appear for NATA / entrance",
+              "stage": "entrance",
+              "icon": "🏛️",
+              "why": "Appear for NATA / entrance",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-degree-des",
+              "title": "Complete B.Arch",
+              "stage": "degree",
+              "icon": "🏛️",
+              "why": "Complete B.Arch",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-intern-des",
+              "title": "Complete internship",
+              "stage": "experience",
+              "icon": "🏛️",
+              "why": "Complete internship",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-reg-des",
+              "title": "Register with Council of Architecture",
+              "stage": "certification",
+              "icon": "🏛️",
+              "why": "Register with Council of Architecture",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "architect-0-0-0-pcm-entry-des",
+              "title": "Begin practice as an Architect",
+              "stage": "entry",
+              "icon": "🏛️",
+              "why": "Begin practice as an Architect",
+              "time": "Varies",
+              "cost": "Varies",
+              "resources": []
+            }
+          ],
+          "graph": {
+            "nodes": [],
+            "edges": []
+          }
+        }
+      ],
+      "graph": {
+        "start": "arch-start",
+        "nodes": [
+          {
+            "id": "arch-start",
+            "title": "Currently in Class 9 or 10",
+            "stage": "start",
+            "icon": "HEN",
+            "why": "Currently in Class 9 or 10",
+            "time": "2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "arch-class10",
+            "title": "Complete Class 10 board examinations",
+            "stage": "school",
+            "icon": "HEN",
+            "why": "Complete Class 10 board examinations",
+            "time": "2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "arch-subject-choice",
+            "title": "Choose a Class 11 combination for Architecture",
+            "stage": "subject-choice",
+            "icon": "HEN",
+            "why": "Choose a Class 11 combination for Architecture",
+            "time": "2 years",
+            "cost": "Varies",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Combination 1 — PCM with Fine Arts / Design (standard architecture route)",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Fine Arts / Painting"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Fine Arts / Painting"
+                ],
+                "optional": [],
+                "reason": "PCM plus drawing/design keeps NATA/JEE Main Paper 2 and B.Arch admission open."
+              },
+              {
+                "label": "Combination 2 — Humanities with Fine Arts / Design",
+                "subjects": [
+                  "English Core",
+                  "History",
+                  "Political Science",
+                  "Geography",
+                  "Fine Arts / Painting"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Fine Arts / Painting",
+                  "Geography"
+                ],
+                "optional": [
+                  "History",
+                  "Political Science"
+                ],
+                "reason": "A humanities route that supports B.Arch in many colleges where Mathematics is not required; check each college."
+              },
+              {
+                "label": "Combination 3 — PCM with Computer Science",
+                "subjects": [
+                  "English Core",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Computer Science"
+                ],
+                "optional": [],
+                "reason": "Adds digital/design and CAD groundwork useful for architecture and design."
+              },
+              {
+                "label": "Combination 4 — Commerce with Design",
+                "subjects": [
+                  "English Core",
+                  "Economics",
+                  "Business Studies",
+                  "Accountancy",
+                  "Applied Mathematics"
+                ],
+                "essential": [],
+                "recommended": [
+                  "Applied Mathematics",
+                  "Economics"
+                ],
+                "optional": [
+                  "Accountancy",
+                  "Business Studies"
+                ],
+                "reason": "Keeps commerce and design-business options open where mathematics is optional."
+              }
+            ]
+          },
+          {
+            "id": "arch-class11",
+            "title": "Complete Class 11 with the selected subjects",
+            "stage": "school",
+            "icon": "HEN",
+            "why": "Complete Class 11 with the selected subjects",
+            "time": "2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "arch-class12",
+            "title": "Complete Class 12 and board examinations",
+            "stage": "school",
+            "icon": "HEN",
+            "why": "Complete Class 12 and board examinations",
+            "time": "2 years",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-shortlist",
+            "title": "Shortlist architecture programmes",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Shortlist architecture programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-prep",
+            "title": "Prepare for NATA / entrance",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Prepare for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-exam",
+            "title": "Appear for NATA / entrance",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Appear for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-degree",
+            "title": "Complete B.Arch",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Complete B.Arch",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-intern",
+            "title": "Complete internship",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Complete internship",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-reg",
+            "title": "Register with Council of Architecture",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Register with Council of Architecture",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-entry",
+            "title": "Begin practice as an Architect",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Begin practice as an Architect",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-arts-shortlist",
+            "title": "Shortlist architecture programmes",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Shortlist architecture programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-arts-prep",
+            "title": "Prepare for NATA / entrance",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Prepare for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-arts-exam",
+            "title": "Appear for NATA / entrance",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Appear for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-arts-degree",
+            "title": "Complete B.Arch",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Complete B.Arch",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-arts-intern",
+            "title": "Complete internship",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Complete internship",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-arts-reg",
+            "title": "Register with Council of Architecture",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Register with Council of Architecture",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-arts-entry",
+            "title": "Begin practice as an Architect",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Begin practice as an Architect",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-shortlist",
+            "title": "Shortlist architecture programmes",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Shortlist architecture programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-prep",
+            "title": "Prepare for NATA / entrance",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Prepare for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-exam",
+            "title": "Appear for NATA / entrance",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Appear for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-degree",
+            "title": "Complete B.Arch",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Complete B.Arch",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-intern",
+            "title": "Complete internship",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Complete internship",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-reg",
+            "title": "Register with Council of Architecture",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Register with Council of Architecture",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-com-entry",
+            "title": "Begin practice as an Architect",
+            "stage": "node",
+            "icon": "🏛️",
+            "why": "Begin practice as an Architect",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-shortlist-plan",
+            "title": "Shortlist architecture programmes",
+            "stage": "shortlist",
+            "icon": "🏛️",
+            "why": "Shortlist architecture programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-prep-plan",
+            "title": "Prepare for NATA / entrance",
+            "stage": "exam-prep",
+            "icon": "🏛️",
+            "why": "Prepare for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-exam-plan",
+            "title": "Appear for NATA / entrance",
+            "stage": "entrance",
+            "icon": "🏛️",
+            "why": "Appear for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-degree-plan",
+            "title": "Complete B.Arch",
+            "stage": "degree",
+            "icon": "🏛️",
+            "why": "Complete B.Arch",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-intern-plan",
+            "title": "Complete internship",
+            "stage": "experience",
+            "icon": "🏛️",
+            "why": "Complete internship",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-reg-plan",
+            "title": "Register with Council of Architecture",
+            "stage": "certification",
+            "icon": "🏛️",
+            "why": "Register with Council of Architecture",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-entry-plan",
+            "title": "Begin practice as an Architect",
+            "stage": "entry",
+            "icon": "🏛️",
+            "why": "Begin practice as an Architect",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-shortlist-des",
+            "title": "Shortlist architecture programmes",
+            "stage": "shortlist",
+            "icon": "🏛️",
+            "why": "Shortlist architecture programmes",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-prep-des",
+            "title": "Prepare for NATA / entrance",
+            "stage": "exam-prep",
+            "icon": "🏛️",
+            "why": "Prepare for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-exam-des",
+            "title": "Appear for NATA / entrance",
+            "stage": "entrance",
+            "icon": "🏛️",
+            "why": "Appear for NATA / entrance",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-degree-des",
+            "title": "Complete B.Arch",
+            "stage": "degree",
+            "icon": "🏛️",
+            "why": "Complete B.Arch",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-intern-des",
+            "title": "Complete internship",
+            "stage": "experience",
+            "icon": "🏛️",
+            "why": "Complete internship",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-reg-des",
+            "title": "Register with Council of Architecture",
+            "stage": "certification",
+            "icon": "🏛️",
+            "why": "Register with Council of Architecture",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "architect-0-0-0-pcm-entry-des",
+            "title": "Begin practice as an Architect",
+            "stage": "entry",
+            "icon": "🏛️",
+            "why": "Begin practice as an Architect",
+            "time": "Varies",
+            "cost": "Varies",
+            "resources": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "arch-start",
+            "to": "arch-class10",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-class10",
+            "to": "arch-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-subject-choice",
+            "to": "arch-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-class11",
+            "to": "arch-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-pcm-shortlist",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-shortlist",
+            "to": "architect-0-0-0-pcm-prep",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-prep",
+            "to": "architect-0-0-0-pcm-exam",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-exam",
+            "to": "architect-0-0-0-pcm-degree",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-degree",
+            "to": "architect-0-0-0-pcm-intern",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-intern",
+            "to": "architect-0-0-0-pcm-reg",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "architect-0-0-0-pcm-reg",
+            "to": "architect-0-0-0-pcm-entry",
+            "pathway": "architect-0-0-0-pcm"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-arts-shortlist",
+            "pathway": "architect-0-0-0-arts"
+          },
+          {
+            "from": "architect-0-0-0-arts-shortlist",
+            "to": "architect-0-0-0-arts-prep",
+            "pathway": "architect-0-0-0-arts"
+          },
+          {
+            "from": "architect-0-0-0-arts-prep",
+            "to": "architect-0-0-0-arts-exam",
+            "pathway": "architect-0-0-0-arts"
+          },
+          {
+            "from": "architect-0-0-0-arts-exam",
+            "to": "architect-0-0-0-arts-degree",
+            "pathway": "architect-0-0-0-arts"
+          },
+          {
+            "from": "architect-0-0-0-arts-degree",
+            "to": "architect-0-0-0-arts-intern",
+            "pathway": "architect-0-0-0-arts"
+          },
+          {
+            "from": "architect-0-0-0-arts-intern",
+            "to": "architect-0-0-0-arts-reg",
+            "pathway": "architect-0-0-0-arts"
+          },
+          {
+            "from": "architect-0-0-0-arts-reg",
+            "to": "architect-0-0-0-arts-entry",
+            "pathway": "architect-0-0-0-arts"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-com-shortlist",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-shortlist",
+            "to": "architect-0-0-0-com-prep",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-prep",
+            "to": "architect-0-0-0-com-exam",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-exam",
+            "to": "architect-0-0-0-com-degree",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-degree",
+            "to": "architect-0-0-0-com-intern",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-intern",
+            "to": "architect-0-0-0-com-reg",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "architect-0-0-0-com-reg",
+            "to": "architect-0-0-0-com-entry",
+            "pathway": "architect-0-0-0-com"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-pcm-shortlist-plan",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-pcm-shortlist-plan",
+            "to": "architect-0-0-0-pcm-prep-plan",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-pcm-prep-plan",
+            "to": "architect-0-0-0-pcm-exam-plan",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-pcm-exam-plan",
+            "to": "architect-0-0-0-pcm-degree-plan",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-pcm-degree-plan",
+            "to": "architect-0-0-0-pcm-intern-plan",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-pcm-intern-plan",
+            "to": "architect-0-0-0-pcm-reg-plan",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "architect-0-0-0-pcm-reg-plan",
+            "to": "architect-0-0-0-pcm-entry-plan",
+            "pathway": "architect-0-0-0-plan"
+          },
+          {
+            "from": "arch-class12",
+            "to": "architect-0-0-0-pcm-shortlist-des",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-pcm-shortlist-des",
+            "to": "architect-0-0-0-pcm-prep-des",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-pcm-prep-des",
+            "to": "architect-0-0-0-pcm-exam-des",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-pcm-exam-des",
+            "to": "architect-0-0-0-pcm-degree-des",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-pcm-degree-des",
+            "to": "architect-0-0-0-pcm-intern-des",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-pcm-intern-des",
+            "to": "architect-0-0-0-pcm-reg-des",
+            "pathway": "architect-0-0-0-des"
+          },
+          {
+            "from": "architect-0-0-0-pcm-reg-des",
+            "to": "architect-0-0-0-pcm-entry-des",
+            "pathway": "architect-0-0-0-des"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "architect-0-0-0": {
+        "subjects": "Mathematics, Physics, Fine Arts, English",
+        "subjectIds": [
+          "SUB_MATH",
+          "SUB_PHYSICS",
+          "SUB_FINE_ARTS"
+        ],
+        "recommendedIds": [
+          "SUB_ENG_GRAPHICS",
+          "SUB_GEOGRAPHY"
+        ],
+        "id": "catalogue:architect-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "architect-0-0-0",
+        "careerTitle": "Architect",
+        "careerKey": "architect",
+        "goalKey": "catalogue:architect-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how buildings and spaces are designed, draw and model a small space, and finish four weeks with a clearer view of the B.Arch route.",
+        "shortTermGoals": [
+          {
+            "id": "arch-mp-goal-1",
+            "title": "Complete all four weeks and create a small architecture exploration file with sketches and a space plan.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "arch-mp-w1",
+            "week": 1,
+            "goal": "Discover architecture around you",
+            "tasks": [
+              {
+                "id": "arch-mp-w1-t1",
+                "title": "Sketch the plan of one room in your home with rough measurements.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "arch-mp-w1-t2",
+                "title": "List five building types near you and note which feels most comfortable and why.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "arch-mp-w1-t3",
+                "title": "Read or watch one short profile of an architect and note three skills they mention.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "arch-mp-w2",
+            "week": 2,
+            "goal": "Build spatial foundations",
+            "tasks": [
+              {
+                "id": "arch-mp-w2-t1",
+                "title": "Practise one-point and two-point perspective drawing from a free tutorial.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "arch-mp-w2-t2",
+                "title": "Make a simple 2D floor plan of a bedroom with scale.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "arch-mp-w3-t3",
+                "title": "Compare three building materials (brick, concrete, wood) and note one advantage each.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "arch-mp-w3",
+            "week": 3,
+            "goal": "Try a design task",
+            "tasks": [
+              {
+                "id": "arch-mp-w3-t1",
+                "title": "Design a 100 sq ft study room: place door, window and desk in a sketch.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "arch-mp-w3-t2",
+                "title": "Build a small model of that room from cardboard.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "arch-mp-w3-t3",
+                "title": "Ask a teacher or family member to review the design for usability.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "arch-mp-w4",
+            "week": 4,
+            "goal": "Compare routes and reflect",
+            "tasks": [
+              {
+                "id": "arch-mp-w4-t1",
+                "title": "Compare the B.Arch routes through NATA and through JEE Main Paper 2, noting eligibility and exams.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "arch-mp-w4-t2",
+                "title": "Write which Class 11 subjects you would keep for this route and why.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "arch-mp-w4-t3",
+                "title": "Discuss your plan with a parent, teacher or counsellor and list questions to verify with the school.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

@@ -1,0 +1,3205 @@
+{
+  "wri-career-0-0-0": {
+    "pathway": {
+      "careerId": "wri-career-0-0-0",
+      "title": "Novelist / Fiction Author",
+      "family": "Humanities & Creative Arts",
+      "specialization": "Literary & Commercial Fiction Writing",
+      "category": "open",
+      "categoryLabel": "Open / Portfolio & Degree Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions"
+      ],
+      "salaries": [],
+      "timeToCareer": "A BA in English/Psychology/Sociology (3 years) is common but not mandatory; career entry is portfolio-driven and varies widely by genre and publishing route",
+      "summary": "A novelist writes original works of fiction for trade, literary or self-publishing markets. There is no licensing or compulsory entrance exam; the field rewards craft, a substantial body of original work, and persistence. A humanities degree in English, Psychology or Sociology provides literary and human-understanding foundations, while publishing, editing and agenting are learned on the job.",
+      "interests": [
+        "Artist / Creator",
+        "Writer",
+        "Scientist / Researcher"
+      ],
+      "degrees": [
+        "BA English / BA Psychology / BA Sociology",
+        "BA (Creative/English Hons)",
+        "MA / MFA Creative Writing"
+      ],
+      "destination": {
+        "careerId": "wri-career-0-0-0",
+        "title": "Novelist / Fiction Author",
+        "icon": "📖",
+        "category": "open",
+        "categoryLabel": "Open / Portfolio & Degree Based",
+        "salaries": [],
+        "timeToCareer": "Degree optional; portfolio-driven",
+        "detail": "A novelist conceives, drafts, revises and publishes original fiction, working with editors, agents and publishers or self-publishing. No licence is required; craft, originality and output define career entry."
+      },
+      "pathways": [
+        {
+          "id": "wri-career-0-0-0-ba",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities → CUET-UG / university admission → BA (English/Psychology/Sociology) → writing practice & publishing → Novelist",
+          "summary": "The recommended route: study humanities subjects in Classes 11–12, enter a BA through CUET-UG or university admission, build craft and a body of original work through workshops and practice, then pursue publishing.",
+          "fitReason": "A BA in English, Psychology or Sociology develops literary analysis, empathy and research skills. No specific degree is required to publish, but this route builds the strongest foundations.",
+          "degree": "BA English / BA Psychology / BA Sociology (or BA Hons)",
+          "topics": "reading and literary analysis, narrative structure, character and dialogue, editing and revision, publishing and querying, genre conventions",
+          "subjects": "English, Psychology, Sociology, History, Political Science",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_SOCIOLOGY",
+            "SUB_HISTORY",
+            "SUB_POLITICAL_SCIENCE"
+          ],
+          "subjectChoiceIds": [
+            "SUB_ECONOMICS",
+            "SUB_FINE_ARTS",
+            "SUB_DESIGN"
+          ],
+          "difficulty": "moderate",
+          "duration": "3 years for BA; MFA optional",
+          "totalCost": "Varies by institution and seat",
+          "examPresets": [
+            "CUET-UG",
+            "University-specific admissions"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Artist / Creator",
+            "Writer",
+            "Scientist / Researcher"
+          ],
+          "chain": [
+            "wri-career-0-0-0-ba-shortlist",
+            "wri-career-0-0-0-ba-prep",
+            "wri-career-0-0-0-ba-exam",
+            "wri-career-0-0-0-ba-degree",
+            "wri-career-0-0-0-ba-portfolio",
+            "wri-career-0-0-0-ba-entry"
+          ],
+          "nodes": [
+            {
+              "id": "wri-career-0-0-0-ba-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BA (English/Psychology/Sociology) programmes",
+              "why": "Compare university eligibility (some use CUET-UG, others own tests or Class 12 merit) and whether Creative Writing or Hons options exist. No engineering entry applies here.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-0-ba-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the university test",
+              "why": "Prepare the domain subjects the university requires and build a reading and writing habit; some universities admit on Class 12 merit.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-0-ba-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the university admission process",
+              "why": "Admission to BA programmes varies: CUET-UG, university tests or Class 12 merit. It is not a single national process.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "University-specific admissions"
+              ]
+            },
+            {
+              "id": "wri-career-0-0-0-ba-degree",
+              "stage": "degree",
+              "title": "Complete a BA in English/Psychology/Sociology",
+              "why": "Study literary analysis, human behaviour and society; take writing electives and workshops where offered.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-0-ba-portfolio",
+              "stage": "project",
+              "title": "Build a body of original writing",
+              "why": "Write regularly, revise, seek critique, submit short work to journals or contests, and complete at least one full manuscript.",
+              "icon": "🛠️",
+              "time": "Throughout the degree and after",
+              "cost": "Mostly low; varies",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-0-ba-entry",
+              "stage": "entry",
+              "title": "Pursue publishing as a novelist",
+              "why": "Query agents and publishers, or self-publish; continue building readership and craft. No licence is required.",
+              "icon": "📖",
+              "time": "After degree",
+              "cost": "Varies by publishing route",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        },
+        {
+          "id": "wri-career-0-0-0-open",
+          "type": "alternate",
+          "icon": "✍️",
+          "fit": 4,
+          "title": "Class 11–12 Any Stream → portfolio & craft development → trade or self-published Novelist",
+          "summary": "An open route into fiction writing that does not depend on a specific degree or entrance exam; craft, original work and publishing choices drive entry.",
+          "fitReason": "Publishing fiction has no statutory requirements. Humanities subjects strengthen craft but are not mandatory; some authors enter directly through sustained practice and self-publishing.",
+          "degree": "None required",
+          "topics": "narrative structure, character and dialogue, editing and revision, publishing and querying, self-publishing",
+          "subjects": "English plus humanities electives (recommended)",
+          "subjectIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_SOCIOLOGY",
+            "SUB_HISTORY"
+          ],
+          "subjectChoiceIds": [],
+          "difficulty": "moderate",
+          "duration": "Varies; no fixed duration",
+          "totalCost": "Mostly low; publishing varies",
+          "examPresets": [],
+          "requiresExams": [],
+          "exam": "",
+          "interestPresets": [
+            "Artist / Creator",
+            "Writer",
+            "Scientist / Researcher"
+          ],
+          "chain": [
+            "wri-career-0-0-0-open-shortlist",
+            "wri-career-0-0-0-open-portfolio",
+            "wri-career-0-0-0-open-critique",
+            "wri-career-0-0-0-open-entry"
+          ],
+          "nodes": [
+            {
+              "id": "wri-career-0-0-0-open-shortlist",
+              "stage": "shortlist",
+              "title": "Choose a writing focus and publishing route",
+              "why": "Decide genre and whether to target trade publishing, literary journals or self-publishing; none requires an entrance exam.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-0-open-portfolio",
+              "stage": "project",
+              "title": "Write and complete original manuscripts",
+              "why": "Build a portfolio of finished work through regular practice, outlining and revision.",
+              "icon": "🛠️",
+              "time": "Months to years",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-0-open-critique",
+              "stage": "project",
+              "title": "Seek critique and improve craft",
+              "why": "Join writing groups or workshops, take feedback, and revise; craft develops through repeated draft-and-revise cycles.",
+              "icon": "🗣️",
+              "time": "Ongoing",
+              "cost": "Varies",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-0-open-entry",
+              "stage": "entry",
+              "title": "Publish and build a readership",
+              "why": "Query agents and publishers or self-publish; marketing and consistency matter. No licence required.",
+              "icon": "📖",
+              "time": "After manuscript",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "wri-career-0-0-0-start",
+        "nodes": [
+          {
+            "id": "wri-career-0-0-0-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed at this stage.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations (compulsory, optional and additional subjects)",
+            "why": "Languages (R1–R3), Mathematics, Science, Social Science, Art Education, Physical Education and Vocational Education are curriculum components, not streams. Strong reading and writing in languages, plus Social Science and Art, build foundations for writing. In Class X, Vocational Education is Kaushal Vikas or one of the permitted Skill Subjects (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Mathematics, Science, Social Science, R1 and R2 are board-assessed; R3, Art Education and Physical Education are internally assessed. Review strengths and interests before selecting Class XI subjects.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports writing",
+            "why": "English Core (301) is the fixed first language. Humanities combinations (Psychology, Sociology, History, Political Science, Economics) plus skill subjects such as Mass Media Studies, Multimedia or Fine Arts support writing craft. Elective choices must follow the subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "wri-career-0-0-0-combo-a",
+                "label": "Route A — English + Psychology + Sociology + History (fiction foundations)",
+                "subjects": [
+                  "English",
+                  "Psychology",
+                  "Sociology",
+                  "History",
+                  "Political Science"
+                ],
+                "subjectIds": [
+                  "SUB_PSYCHOLOGY",
+                  "SUB_SOCIOLOGY",
+                  "SUB_HISTORY",
+                  "SUB_POLITICAL_SCIENCE"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "037",
+                  "039",
+                  "027",
+                  "028"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Psychology",
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Sociology",
+                    "subjectId": "SUB_SOCIOLOGY",
+                    "cbseCode": "039",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "History",
+                    "subjectId": "SUB_HISTORY",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Political Science",
+                    "subjectId": "SUB_POLITICAL_SCIENCE",
+                    "cbseCode": "028",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Psychology"
+                ],
+                "recommendedIds": [
+                  "SUB_PSYCHOLOGY"
+                ],
+                "optional": [
+                  "Political Science"
+                ],
+                "optionalIds": [
+                  "SUB_POLITICAL_SCIENCE"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "wri-career-0-0-0-ba",
+                  "wri-career-0-0-0-open"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "University-specific admissions"
+                ],
+                "enablesCourses": [
+                  "BA English",
+                  "BA Psychology",
+                  "BA Sociology"
+                ],
+                "reason": "Develops literary analysis, empathy and human insight central to fiction. No exam is mandatory for the open route.",
+                "restrictions": "No engineering or science eligibility applies; subject availability depends on the school. English Core (301) is not one of the 47 elective subjects.",
+                "verification": "Verify each university's BA criteria and the school's offered combinations."
+              },
+              {
+                "id": "wri-career-0-0-0-combo-b",
+                "label": "Route B — English + Psychology + Sociology + Mass Media Studies",
+                "subjects": [
+                  "English",
+                  "Psychology",
+                  "Sociology",
+                  "History",
+                  "Mass Media Studies"
+                ],
+                "subjectIds": [
+                  "SUB_PSYCHOLOGY",
+                  "SUB_SOCIOLOGY",
+                  "SUB_HISTORY",
+                  "SUB_MASS_MEDIA"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "037",
+                  "039",
+                  "027",
+                  "835"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Psychology",
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Sociology",
+                    "subjectId": "SUB_SOCIOLOGY",
+                    "cbseCode": "039",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "History",
+                    "subjectId": "SUB_HISTORY",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Mass Media Studies"
+                ],
+                "recommendedIds": [
+                  "SUB_MASS_MEDIA"
+                ],
+                "optional": [],
+                "optionalIds": [],
+                "alternative": [],
+                "supportsRoutes": [
+                  "wri-career-0-0-0-ba",
+                  "wri-career-0-0-0-open"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "University-specific admissions"
+                ],
+                "enablesCourses": [
+                  "BA English",
+                  "BA Journalism / Mass Communication",
+                  "BA Psychology"
+                ],
+                "reason": "Adds media and storytelling exposure; skill-subject availability and limits depend on the board and school.",
+                "restrictions": "Skill-subject limits apply; no engineering route.",
+                "verification": "Confirm school availability of Mass Media Studies (835)."
+              }
+            ]
+          },
+          {
+            "id": "wri-career-0-0-0-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build language and humanities foundations and develop a regular reading and writing habit.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route; board marks alone do not replace entrance exams where those are required.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-ba-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BA (English/Psychology/Sociology) programmes",
+            "why": "Compare university eligibility and whether Creative Writing or Hons options exist.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-ba-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the university test",
+            "why": "Prepare the domain subjects the university requires and build a reading and writing habit.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-ba-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the university admission process",
+            "why": "Admission to BA programmes varies: CUET-UG, university tests or Class 12 merit.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "University-specific admissions"
+            ]
+          },
+          {
+            "id": "wri-career-0-0-0-ba-degree",
+            "stage": "degree",
+            "title": "Complete a BA in English/Psychology/Sociology",
+            "why": "Study literary analysis, human behaviour and society; take writing electives and workshops where offered.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-ba-portfolio",
+            "stage": "project",
+            "title": "Build a body of original writing",
+            "why": "Write regularly, revise, seek critique, submit short work and complete at least one full manuscript.",
+            "icon": "🛠️",
+            "time": "Throughout the degree and after",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-ba-entry",
+            "stage": "entry",
+            "title": "Pursue publishing as a novelist",
+            "why": "Query agents and publishers, or self-publish; no licence is required.",
+            "icon": "📖",
+            "time": "After degree",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "wri-career-0-0-0-open-portfolio",
+            "stage": "project",
+            "title": "Write and complete original manuscripts",
+            "why": "Build a portfolio of finished work through regular practice and revision.",
+            "icon": "🛠️",
+            "time": "Months to years",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-open-critique",
+            "stage": "project",
+            "title": "Seek critique and improve craft",
+            "why": "Join writing groups, take feedback and revise.",
+            "icon": "🗣️",
+            "time": "Ongoing",
+            "cost": "Varies",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-0-open-entry",
+            "stage": "entry",
+            "title": "Publish and build a readership",
+            "why": "Query publishers or self-publish; no licence required.",
+            "icon": "📖",
+            "time": "After manuscript",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "wri-career-0-0-0-start",
+            "to": "wri-career-0-0-0-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-0-class9-foundation",
+            "to": "wri-career-0-0-0-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-0-class10-boards",
+            "to": "wri-career-0-0-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-0-subject-choice",
+            "to": "wri-career-0-0-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-0-class11",
+            "to": "wri-career-0-0-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-0-class12",
+            "to": "wri-career-0-0-0-ba-shortlist",
+            "pathway": "wri-career-0-0-0-ba"
+          },
+          {
+            "from": "wri-career-0-0-0-ba-shortlist",
+            "to": "wri-career-0-0-0-ba-prep",
+            "pathway": "wri-career-0-0-0-ba"
+          },
+          {
+            "from": "wri-career-0-0-0-ba-prep",
+            "to": "wri-career-0-0-0-ba-exam",
+            "pathway": "wri-career-0-0-0-ba"
+          },
+          {
+            "from": "wri-career-0-0-0-ba-exam",
+            "to": "wri-career-0-0-0-ba-degree",
+            "pathway": "wri-career-0-0-0-ba"
+          },
+          {
+            "from": "wri-career-0-0-0-ba-degree",
+            "to": "wri-career-0-0-0-ba-portfolio",
+            "pathway": "wri-career-0-0-0-ba"
+          },
+          {
+            "from": "wri-career-0-0-0-ba-portfolio",
+            "to": "wri-career-0-0-0-ba-entry",
+            "pathway": "wri-career-0-0-0-ba"
+          },
+          {
+            "from": "wri-career-0-0-0-class12",
+            "to": "wri-career-0-0-0-open-portfolio",
+            "pathway": "wri-career-0-0-0-open"
+          },
+          {
+            "from": "wri-career-0-0-0-open-portfolio",
+            "to": "wri-career-0-0-0-open-critique",
+            "pathway": "wri-career-0-0-0-open"
+          },
+          {
+            "from": "wri-career-0-0-0-open-critique",
+            "to": "wri-career-0-0-0-open-entry",
+            "pathway": "wri-career-0-0-0-open"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "wri-career-0-0-0": {
+        "subjects": "English, Psychology, Sociology, History, Mass Media Studies",
+        "subjectIds": [
+          "SUB_PSYCHOLOGY",
+          "SUB_SOCIOLOGY",
+          "SUB_HISTORY",
+          "SUB_MASS_MEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_FINE_ARTS",
+          "SUB_DESIGN"
+        ],
+        "id": "catalogue:wri-career-0-0-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "wri-career-0-0-0",
+        "careerTitle": "Novelist / Fiction Author",
+        "careerKey": "novelist fiction author",
+        "goalKey": "catalogue:wri-career-0-0-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how fiction authors build stories and characters, write and revise an original short story, and finish the four weeks with a clearer view of the subjects and routes that support a writing career.",
+        "shortTermGoals": [
+          {
+            "id": "wri-career-0-0-0-mp-goal-1",
+            "title": "Complete all four weeks and create a fiction-writing portfolio with a story analysis, a revised original short story, a route-comparison table and a reflection on your Class 11 subject choices.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "wri-career-0-0-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what fiction authors do",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-0-mp-w1-t1",
+                "title": "Read one short story by an author you admire and write down its characters, conflict and ending in three sentences each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-0-mp-w1-t2",
+                "title": "Read or listen to an interview with a working novelist and note five habits or practices they describe.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-0-mp-w1-t3",
+                "title": "Write one paragraph on the difference between trade publishing, literary journals and self-publishing, and which interests you most.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-0-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-0-mp-w2-t1",
+                "title": "List five Class 9–10 English or Social Science topics and write one way each could shape a story (setting, character, conflict).",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-0-mp-w2-t2",
+                "title": "Compare Class 11–12 English, Psychology, Sociology, History and Mass Media Studies in a short table, noting which parts relate to writing.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-0-mp-w2-t3",
+                "title": "Outline the structure of a story you know well (beginning, rising action, climax, resolution) in one paragraph.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-0-mp-w3",
+            "week": 3,
+            "goal": "Try practical writing activities",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-0-mp-w3-t1",
+                "title": "Write an original short story of 300–500 words with a clear protagonist, conflict and ending.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-0-mp-w3-t2",
+                "title": "Revise your story once after setting it aside for a day, changing at least three things and noting why.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-0-mp-w3-t3",
+                "title": "Ask one trusted reader for feedback, write down three comments you received and how you might respond.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and plan the next step",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-0-mp-w4-t1",
+                "title": "Make a table comparing two routes: BA (English/Psychology/Sociology) via CUET-UG or university admission, and the open portfolio route without a degree.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-0-mp-w4-t2",
+                "title": "Find one university's BA English page and note its admission route and subject requirements.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-0-mp-w4-t3",
+                "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "wri-career-0-0-1": {
+    "pathway": {
+      "careerId": "wri-career-0-0-1",
+      "title": "Screenwriter",
+      "family": "Humanities & Creative Arts",
+      "specialization": "Film & Television Screenwriting",
+      "category": "open",
+      "categoryLabel": "Open / Portfolio & Degree Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions"
+      ],
+      "salaries": [],
+      "timeToCareer": "A BA/degree in film, media or humanities (3 years) is common but not mandatory; career entry is script-portfolio and industry-network driven",
+      "summary": "A screenwriter writes scripts for film, television, web series and streaming. There is no licensing or compulsory entrance exam; entry depends on original scripts, industry contacts and produced work. Film/media or humanities degrees give structure and industry exposure, while craft comes from writing, reading scripts and rewriting.",
+      "interests": [
+        "Artist / Creator",
+        "Writer",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA Journalism / Mass Communication",
+        "BA English / BA Psychology",
+        "Diploma/BA in Film & Media (institution-specific)"
+      ],
+      "destination": {
+        "careerId": "wri-career-0-0-1",
+        "title": "Screenwriter",
+        "icon": "🎬",
+        "category": "open",
+        "categoryLabel": "Open / Portfolio & Degree Based",
+        "salaries": [],
+        "timeToCareer": "Degree optional; script-portfolio driven",
+        "detail": "A screenwriter conceives and writes scripts for visual media, working with directors, producers and studios. No licence is required; original scripts and industry access define entry."
+      },
+      "pathways": [
+        {
+          "id": "wri-career-0-0-1-media",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities/Media → CUET-UG / university admission → BA Journalism/Mass Communication or BA English → screenwriting practice → Screenwriter",
+          "summary": "The recommended route: study humanities or media subjects, enter a media/humanities degree, build scriptwriting craft and a portfolio, then seek industry entry.",
+          "fitReason": "A media or humanities degree provides structure, industry exposure and a network; no specific degree is mandatory to write scripts.",
+          "degree": "BA Journalism / Mass Communication or BA English",
+          "topics": "screenplay format, three-act structure, scene and dialogue, pitching, adaptation, film analysis",
+          "subjects": "English, Mass Media Studies, Psychology, Sociology, Multimedia",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_PSYCHOLOGY",
+            "SUB_SOCIOLOGY",
+            "SUB_MULTIMEDIA"
+          ],
+          "subjectChoiceIds": [
+            "SUB_HISTORY",
+            "SUB_POLITICAL_SCIENCE"
+          ],
+          "difficulty": "moderate",
+          "duration": "3 years for BA",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "University-specific admissions"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Artist / Creator",
+            "Writer",
+            "Business owner"
+          ],
+          "chain": [
+            "wri-career-0-0-1-media-shortlist",
+            "wri-career-0-0-1-media-prep",
+            "wri-career-0-0-1-media-exam",
+            "wri-career-0-0-1-media-degree",
+            "wri-career-0-0-1-media-portfolio",
+            "wri-career-0-0-1-media-entry"
+          ],
+          "nodes": [
+            {
+              "id": "wri-career-0-0-1-media-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist media/humanities programmes",
+              "why": "Compare universities admitting via CUET-UG, own tests or Class 12 merit, and check for film/media specialisation.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-1-media-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the university test",
+              "why": "Prepare domain subjects and start reading produced screenplays and film analyses.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-1-media-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the university admission process",
+              "why": "Admission varies by institution; no single national process.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "University-specific admissions"
+              ]
+            },
+            {
+              "id": "wri-career-0-0-1-media-degree",
+              "stage": "degree",
+              "title": "Complete a BA in Journalism/Mass Communication or English",
+              "why": "Study media writing, storytelling, film and society; take script and screenwriting electives where offered.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-1-media-portfolio",
+              "stage": "project",
+              "title": "Write original scripts and short films",
+              "why": "Write full screenplays and short scripts, storyboard and (where possible) shoot short films; submit to script contests.",
+              "icon": "🛠️",
+              "time": "Throughout the degree and after",
+              "cost": "Mostly low; production varies",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-1-media-entry",
+              "stage": "entry",
+              "title": "Seek screenwriting work in film/TV/web",
+              "why": "Pitch to producers and studios, work as a staff/assistant writer or develop own projects; no licence required.",
+              "icon": "🎬",
+              "time": "After degree",
+              "cost": "Varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "wri-career-0-0-1-start",
+        "nodes": [
+          {
+            "id": "wri-career-0-0-1-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Languages, Social Science and Art build storytelling foundations. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports screenwriting",
+            "why": "English Core (301) is the fixed first language. Media or humanities combinations (Mass Media Studies, Multimedia, Psychology, Sociology) plus languages support screenwriting. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "wri-career-0-0-1-combo-a",
+                "label": "Route A — English + Mass Media Studies + Multimedia + Psychology",
+                "subjects": [
+                  "English",
+                  "Mass Media Studies",
+                  "Multimedia",
+                  "Psychology",
+                  "Sociology"
+                ],
+                "subjectIds": [
+                  "SUB_MASS_MEDIA",
+                  "SUB_MULTIMEDIA",
+                  "SUB_PSYCHOLOGY",
+                  "SUB_SOCIOLOGY"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "835",
+                  "821",
+                  "037",
+                  "039"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Multimedia",
+                    "subjectId": "SUB_MULTIMEDIA",
+                    "cbseCode": "821",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Psychology",
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Sociology",
+                    "subjectId": "SUB_SOCIOLOGY",
+                    "cbseCode": "039",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Mass Media Studies"
+                ],
+                "recommendedIds": [
+                  "SUB_MASS_MEDIA"
+                ],
+                "optional": [
+                  "Multimedia",
+                  "Psychology"
+                ],
+                "optionalIds": [
+                  "SUB_MULTIMEDIA",
+                  "SUB_PSYCHOLOGY"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "wri-career-0-0-1-media"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "University-specific admissions"
+                ],
+                "enablesCourses": [
+                  "BA Journalism / Mass Communication",
+                  "BA English"
+                ],
+                "reason": "Media and multimedia skills plus psychology support character and scene craft.",
+                "restrictions": "Skill-subject limits apply; availability depends on the board and school.",
+                "verification": "Confirm school availability of Mass Media Studies (835) and Multimedia (821)."
+              }
+            ]
+          },
+          {
+            "id": "wri-career-0-0-1-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build media and humanities foundations and read produced screenplays.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-media-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist media/humanities programmes",
+            "why": "Compare universities admitting via CUET-UG, own tests or Class 12 merit.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-media-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the university test",
+            "why": "Prepare domain subjects and read produced screenplays.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-media-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the university admission process",
+            "why": "Admission varies by institution; no single national process.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "University-specific admissions"
+            ]
+          },
+          {
+            "id": "wri-career-0-0-1-media-degree",
+            "stage": "degree",
+            "title": "Complete a BA in Journalism/Mass Communication or English",
+            "why": "Study media writing, storytelling, film and society.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-media-portfolio",
+            "stage": "project",
+            "title": "Write original scripts and short films",
+            "why": "Write full screenplays and short scripts and submit to contests.",
+            "icon": "🛠️",
+            "time": "Throughout the degree and after",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-1-media-entry",
+            "stage": "entry",
+            "title": "Seek screenwriting work in film/TV/web",
+            "why": "Pitch to producers and studios; no licence required.",
+            "icon": "🎬",
+            "time": "After degree",
+            "cost": "Varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "wri-career-0-0-1-start",
+            "to": "wri-career-0-0-1-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-1-class9-foundation",
+            "to": "wri-career-0-0-1-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-1-class10-boards",
+            "to": "wri-career-0-0-1-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-1-subject-choice",
+            "to": "wri-career-0-0-1-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-1-class11",
+            "to": "wri-career-0-0-1-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-1-class12",
+            "to": "wri-career-0-0-1-media-shortlist",
+            "pathway": "wri-career-0-0-1-media"
+          },
+          {
+            "from": "wri-career-0-0-1-media-shortlist",
+            "to": "wri-career-0-0-1-media-prep",
+            "pathway": "wri-career-0-0-1-media"
+          },
+          {
+            "from": "wri-career-0-0-1-media-prep",
+            "to": "wri-career-0-0-1-media-exam",
+            "pathway": "wri-career-0-0-1-media"
+          },
+          {
+            "from": "wri-career-0-0-1-media-exam",
+            "to": "wri-career-0-0-1-media-degree",
+            "pathway": "wri-career-0-0-1-media"
+          },
+          {
+            "from": "wri-career-0-0-1-media-degree",
+            "to": "wri-career-0-0-1-media-portfolio",
+            "pathway": "wri-career-0-0-1-media"
+          },
+          {
+            "from": "wri-career-0-0-1-media-portfolio",
+            "to": "wri-career-0-0-1-media-entry",
+            "pathway": "wri-career-0-0-1-media"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "wri-career-0-0-1": {
+        "subjects": "English, Mass Media Studies, Multimedia, Psychology, Sociology",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_MULTIMEDIA",
+          "SUB_PSYCHOLOGY",
+          "SUB_SOCIOLOGY"
+        ],
+        "recommendedIds": [
+          "SUB_FINE_ARTS",
+          "SUB_DESIGN"
+        ],
+        "id": "catalogue:wri-career-0-0-1:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "wri-career-0-0-1",
+        "careerTitle": "Screenwriter",
+        "careerKey": "screenwriter",
+        "goalKey": "catalogue:wri-career-0-0-1",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how screenwriters build scenes and scripts, write an original short screenplay, and finish the four weeks with a clearer view of the subjects and routes that support a screenwriting career.",
+        "shortTermGoals": [
+          {
+            "id": "wri-career-0-0-1-mp-goal-1",
+            "title": "Complete all four weeks and create a screenwriting portfolio with a scene analysis, an original short screenplay, a route-comparison table and a reflection on your Class 11 subject choices.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "wri-career-0-0-1-mp-w1",
+            "week": 1,
+            "goal": "Discover what screenwriters do",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-1-mp-w1-t1",
+                "title": "Watch one film or show episode and write down its main conflict, turning points and ending in a short paragraph.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-1-mp-w1-t2",
+                "title": "Read a produced screenplay sample (from a reliable free source) and note three formatting or scene conventions you noticed.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-1-mp-w1-t3",
+                "title": "Write one paragraph on how a screenwriter, a director and a producer differ, and note one misconception you had.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-1-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-1-mp-w2-t1",
+                "title": "List five Class 9–10 English or Social Science ideas and write one way each could create dramatic conflict or character.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-1-mp-w2-t2",
+                "title": "Compare Class 11–12 English, Mass Media Studies, Multimedia, Psychology and Sociology in a short table, noting which parts relate to scriptwriting.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-1-mp-w2-t3",
+                "title": "Outline the three-act structure of a film you have seen in one page, labelling each act.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-1-mp-w3",
+            "week": 3,
+            "goal": "Try practical scriptwriting activities",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-1-mp-w3-t1",
+                "title": "Write an original short screenplay of about 2–3 pages with one scene, dialogue and a clear conflict.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-1-mp-w3-t2",
+                "title": "Rewrite your scene once based on self-review, changing at least two dialogue lines and noting why.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-1-mp-w3-t3",
+                "title": "Storyboard your scene as 4–6 simple sketches with captions, using paper or a free tool.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-1-mp-w4",
+            "week": 4,
+            "goal": "Reflect and plan the next step",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-1-mp-w4-t1",
+                "title": "Make a table comparing two routes: BA Journalism/Mass Communication or English via CUET-UG or university admission, and the open portfolio route without a degree.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-1-mp-w4-t2",
+                "title": "Find one university's media/film programme page and note its admission route and subject requirements.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-1-mp-w4-t3",
+                "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "wri-career-0-0-2": {
+    "pathway": {
+      "careerId": "wri-career-0-0-2",
+      "title": "Content Writer / Copywriter",
+      "family": "Humanities & Creative Arts",
+      "specialization": "Marketing & Digital Content Writing",
+      "category": "open",
+      "categoryLabel": "Open / Portfolio & Degree Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions"
+      ],
+      "salaries": [],
+      "timeToCareer": "A BA/degree (3 years) is common but not mandatory; entry is portfolio- and skills-driven, often with internships",
+      "summary": "A content writer or copywriter produces articles, website copy, social media posts, scripts and advertising text for brands and organisations. There is no licensing or compulsory entrance exam. Humanities, commerce or business subjects plus writing skills and a portfolio drive entry; internships and SEO/branding knowledge accelerate it.",
+      "interests": [
+        "Writer",
+        "Business owner",
+        "Artist / Creator"
+      ],
+      "degrees": [
+        "BA English / BA Journalism / BA Psychology",
+        "BBA / BA (Commerce-oriented)",
+        "Short courses / internships (portfolio route)"
+      ],
+      "destination": {
+        "careerId": "wri-career-0-0-2",
+        "title": "Content Writer / Copywriter",
+        "icon": "✏️",
+        "category": "open",
+        "categoryLabel": "Open / Portfolio & Degree Based",
+        "salaries": [],
+        "timeToCareer": "Degree optional; portfolio- and skills-driven",
+        "detail": "A content writer or copywriter plans and writes text for digital and print marketing. No licence is required; writing quality, a portfolio and industry skills define entry."
+      },
+      "pathways": [
+        {
+          "id": "wri-career-0-0-2-ba",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities/Commerce → CUET-UG / university admission → BA English/Journalism or BBA → writing portfolio & internship → Content Writer/Copywriter",
+          "summary": "The recommended route: study humanities or commerce subjects, enter a relevant degree, build a writing portfolio and complete an internship, then enter the profession.",
+          "fitReason": "A humanities or commerce degree provides communication, business and research foundations. No licence is required; portfolio and practical skills matter.",
+          "degree": "BA English / BA Journalism / BA Psychology / BBA",
+          "topics": "web and SEO writing, brand voice, advertising copy, editing, research, content strategy, social media",
+          "subjects": "English, Mass Media Studies, Economics, Business Studies, Psychology",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_ECONOMICS",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_PSYCHOLOGY"
+          ],
+          "subjectChoiceIds": [
+            "SUB_ENTREPRENEURSHIP",
+            "SUB_MULTIMEDIA",
+            "SUB_DESIGN"
+          ],
+          "difficulty": "low to moderate",
+          "duration": "3 years for BA/BBA",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "University-specific admissions"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Business owner",
+            "Artist / Creator"
+          ],
+          "chain": [
+            "wri-career-0-0-2-ba-shortlist",
+            "wri-career-0-0-2-ba-prep",
+            "wri-career-0-0-2-ba-exam",
+            "wri-career-0-0-2-ba-degree",
+            "wri-career-0-0-2-ba-internship",
+            "wri-career-0-0-2-ba-entry"
+          ],
+          "nodes": [
+            {
+              "id": "wri-career-0-0-2-ba-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BA/BBA programmes",
+              "why": "Compare universities admitting via CUET-UG, own tests or Class 12 merit, and check for English/Journalism specialisation.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-2-ba-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the university test",
+              "why": "Prepare domain subjects and start building a sample writing portfolio.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-2-ba-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the university admission process",
+              "why": "Admission varies by institution; no single national process.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "University-specific admissions"
+              ]
+            },
+            {
+              "id": "wri-career-0-0-2-ba-degree",
+              "stage": "degree",
+              "title": "Complete a BA English/Journalism or BBA",
+              "why": "Study communication, writing, research and business; take marketing and media electives where offered.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-2-ba-internship",
+              "stage": "experience",
+              "title": "Complete a content or copywriting internship",
+              "why": "Work under senior writers to learn briefs, brand voice, SEO and editing in a real workplace.",
+              "icon": "🏭",
+              "time": "Weeks to months during the degree",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-2-ba-entry",
+              "stage": "entry",
+              "title": "Begin work as a content writer/copywriter",
+              "why": "Start as a junior writer or content executive in agencies, brands or digital marketing; no licence required.",
+              "icon": "✏️",
+              "time": "After degree",
+              "cost": "Pay varies by employer",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "wri-career-0-0-2-start",
+        "nodes": [
+          {
+            "id": "wri-career-0-0-2-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Languages and Social Science build communication; Mathematics and Science build research and analytical skills. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports content writing",
+            "why": "English Core (301) is the fixed first language. Humanities or commerce combinations (Mass Media Studies, Psychology, Economics, Business Studies) plus languages support content and copywriting. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "wri-career-0-0-2-combo-a",
+                "label": "Route A — English + Mass Media Studies + Psychology + Economics",
+                "subjects": [
+                  "English",
+                  "Mass Media Studies",
+                  "Psychology",
+                  "Economics",
+                  "Business Studies"
+                ],
+                "subjectIds": [
+                  "SUB_MASS_MEDIA",
+                  "SUB_PSYCHOLOGY",
+                  "SUB_ECONOMICS",
+                  "SUB_BUSINESS_STUDIES"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "835",
+                  "037",
+                  "030",
+                  "054"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Psychology",
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Business Studies",
+                    "subjectId": "SUB_BUSINESS_STUDIES",
+                    "cbseCode": "054",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Mass Media Studies"
+                ],
+                "recommendedIds": [
+                  "SUB_MASS_MEDIA"
+                ],
+                "optional": [
+                  "Economics",
+                  "Business Studies"
+                ],
+                "optionalIds": [
+                  "SUB_ECONOMICS",
+                  "SUB_BUSINESS_STUDIES"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "wri-career-0-0-2-ba"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "University-specific admissions"
+                ],
+                "enablesCourses": [
+                  "BA English/Journalism",
+                  "BBA"
+                ],
+                "reason": "Combines communication, psychology and business foundations central to marketing copy.",
+                "restrictions": "Business Studies (054) and Business Administration (833) must not be combined; skill-subject limits apply.",
+                "verification": "Confirm school availability of Mass Media Studies (835)."
+              }
+            ]
+          },
+          {
+            "id": "wri-career-0-0-2-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build communication, research and business foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-ba-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BA/BBA programmes",
+            "why": "Compare universities admitting via CUET-UG, own tests or Class 12 merit.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-ba-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the university test",
+            "why": "Prepare domain subjects and start a sample writing portfolio.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-ba-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the university admission process",
+            "why": "Admission varies by institution; no single national process.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "University-specific admissions"
+            ]
+          },
+          {
+            "id": "wri-career-0-0-2-ba-degree",
+            "stage": "degree",
+            "title": "Complete a BA English/Journalism or BBA",
+            "why": "Study communication, writing, research and business.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-ba-internship",
+            "stage": "experience",
+            "title": "Complete a content or copywriting internship",
+            "why": "Learn briefs, brand voice, SEO and editing in a real workplace.",
+            "icon": "🏭",
+            "time": "Weeks to months during the degree",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-2-ba-entry",
+            "stage": "entry",
+            "title": "Begin work as a content writer/copywriter",
+            "why": "Start as a junior writer or content executive; no licence required.",
+            "icon": "✏️",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "wri-career-0-0-2-start",
+            "to": "wri-career-0-0-2-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-2-class9-foundation",
+            "to": "wri-career-0-0-2-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-2-class10-boards",
+            "to": "wri-career-0-0-2-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-2-subject-choice",
+            "to": "wri-career-0-0-2-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-2-class11",
+            "to": "wri-career-0-0-2-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-2-class12",
+            "to": "wri-career-0-0-2-ba-shortlist",
+            "pathway": "wri-career-0-0-2-ba"
+          },
+          {
+            "from": "wri-career-0-0-2-ba-shortlist",
+            "to": "wri-career-0-0-2-ba-prep",
+            "pathway": "wri-career-0-0-2-ba"
+          },
+          {
+            "from": "wri-career-0-0-2-ba-prep",
+            "to": "wri-career-0-0-2-ba-exam",
+            "pathway": "wri-career-0-0-2-ba"
+          },
+          {
+            "from": "wri-career-0-0-2-ba-exam",
+            "to": "wri-career-0-0-2-ba-degree",
+            "pathway": "wri-career-0-0-2-ba"
+          },
+          {
+            "from": "wri-career-0-0-2-ba-degree",
+            "to": "wri-career-0-0-2-ba-internship",
+            "pathway": "wri-career-0-0-2-ba"
+          },
+          {
+            "from": "wri-career-0-0-2-ba-internship",
+            "to": "wri-career-0-0-2-ba-entry",
+            "pathway": "wri-career-0-0-2-ba"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "wri-career-0-0-2": {
+        "subjects": "English, Mass Media Studies, Psychology, Economics, Business Studies",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_PSYCHOLOGY",
+          "SUB_ECONOMICS",
+          "SUB_BUSINESS_STUDIES"
+        ],
+        "recommendedIds": [
+          "SUB_ENTREPRENEURSHIP",
+          "SUB_MULTIMEDIA"
+        ],
+        "id": "catalogue:wri-career-0-0-2:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "wri-career-0-0-2",
+        "careerTitle": "Content Writer / Copywriter",
+        "careerKey": "content writer copywriter",
+        "goalKey": "catalogue:wri-career-0-0-2",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how content and copywriters write for audiences and brands, produce a small sample portfolio, and finish the four weeks with a clearer view of the subjects and routes that support a writing career.",
+        "shortTermGoals": [
+          {
+            "id": "wri-career-0-0-2-mp-goal-1",
+            "title": "Complete all four weeks and create a content-writing portfolio with an audience analysis, three sample pieces, a route-comparison table and a reflection on your Class 11 subject choices.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "wri-career-0-0-2-mp-w1",
+            "week": 1,
+            "goal": "Discover what content and copywriters do",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-2-mp-w1-t1",
+                "title": "Collect three examples of website, social or advertising copy and write one sentence on the audience each is aimed at.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-2-mp-w1-t2",
+                "title": "Read or watch a beginner intro to content vs copywriting and write the difference in your own words.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-2-mp-w1-t3",
+                "title": "List three brands you like and describe the 'voice' of each in one sentence.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-2-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-2-mp-w2-t1",
+                "title": "List five Class 9–10 English, Social Science or Science topics and write one way each could be turned into a clear article.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-2-mp-w2-t2",
+                "title": "Compare Class 11–12 English, Mass Media Studies, Psychology, Economics and Business Studies in a short table, noting which parts relate to marketing writing.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-2-mp-w2-t3",
+                "title": "Research what SEO is from a reliable beginner source and write a five-line summary in plain words.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-2-mp-w3",
+            "week": 3,
+            "goal": "Try practical writing activities",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-2-mp-w3-t1",
+                "title": "Write a 200-word blog-style article on a topic you know well, with a clear headline and three sub-points.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-2-mp-w3-t2",
+                "title": "Write three short ad-style taglines for an imaginary product and one sentence on why each works.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-2-mp-w3-t3",
+                "title": "Rewrite one of your pieces for a different audience (for example an expert vs a beginner) and note what changed.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-2-mp-w4",
+            "week": 4,
+            "goal": "Reflect and plan the next step",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-2-mp-w4-t1",
+                "title": "Make a table comparing two routes: BA English/Journalism or BBA via CUET-UG or university admission, and the open portfolio/internship route without a degree.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-2-mp-w4-t2",
+                "title": "Find one job posting for a content writer and list the skills and qualifications it asks for.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-2-mp-w4-t3",
+                "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "wri-career-0-0-3": {
+    "pathway": {
+      "careerId": "wri-career-0-0-3",
+      "title": "Technical Writer",
+      "family": "Humanities, Technology & Communication",
+      "specialization": "Technical & Documentation Writing",
+      "category": "open",
+      "categoryLabel": "Open / Degree & Skills Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions"
+      ],
+      "salaries": [],
+      "timeToCareer": "A BA/B.Tech/BCA degree (3–4 years) is common; entry is skills- and portfolio-driven, often with technical domain knowledge",
+      "summary": "A technical writer turns complex technical information into clear user guides, manuals, API documentation and help content. There is no licensing or compulsory entrance exam. English/communication skills plus technical domain knowledge (from a BA/B.Sc/B.Tech/BCA) and a documentation portfolio drive entry.",
+      "interests": [
+        "Writer",
+        "Engineer",
+        "Scientist / Researcher"
+      ],
+      "degrees": [
+        "BA English / BA Journalism",
+        "B.Sc / BCA / B.Tech (domain knowledge)",
+        "MA English / Technical Communication (optional)"
+      ],
+      "destination": {
+        "careerId": "wri-career-0-0-3",
+        "title": "Technical Writer",
+        "icon": "📘",
+        "category": "open",
+        "categoryLabel": "Open / Degree & Skills Based",
+        "salaries": [],
+        "timeToCareer": "Degree common but not mandatory; skills- and portfolio-driven",
+        "detail": "A technical writer documents products, processes and systems for users and developers. No licence is required; clear writing plus technical understanding define entry."
+      },
+      "pathways": [
+        {
+          "id": "wri-career-0-0-3-ba",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities or Science → CUET-UG / university admission → BA English/Journalism or B.Sc/BCA → documentation portfolio → Technical Writer",
+          "summary": "The recommended route: study humanities (for writing) or science/technology (for domain knowledge), enter a relevant degree, build a documentation portfolio, then enter the profession.",
+          "fitReason": "Technical writing needs both clear English and technical understanding. A BA supplies writing craft; a B.Sc/BCA/B.Tech supplies domain knowledge; either can lead in with the right portfolio.",
+          "degree": "BA English/Journalism or B.Sc/BCA/B.Tech",
+          "topics": "audience analysis, plain language, formatting and structure, user guides and API docs, style guides, tools (docs platforms)",
+          "subjects": "English, Computer Science, Informatics Practices, Psychology, Economics",
+          "subjectIds": [
+            "SUB_CS",
+            "SUB_IP",
+            "SUB_PSYCHOLOGY",
+            "SUB_ECONOMICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_MATH"
+          ],
+          "difficulty": "moderate",
+          "duration": "3–4 years for degree",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "University-specific admissions"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Engineer",
+            "Scientist / Researcher"
+          ],
+          "chain": [
+            "wri-career-0-0-3-ba-shortlist",
+            "wri-career-0-0-3-ba-prep",
+            "wri-career-0-0-3-ba-exam",
+            "wri-career-0-0-3-ba-degree",
+            "wri-career-0-0-3-ba-portfolio",
+            "wri-career-0-0-3-ba-entry"
+          ],
+          "nodes": [
+            {
+              "id": "wri-career-0-0-3-ba-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist BA or B.Sc/BCA programmes",
+              "why": "Choose a route that balances writing craft (BA) or technical domain (B.Sc/BCA/B.Tech); compare CUET-UG, own tests or merit admission.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-3-ba-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the university test",
+              "why": "Prepare domain subjects and start practising explaining technical ideas in plain words.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-3-ba-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the university admission process",
+              "why": "Admission varies by institution; no single national process.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "University-specific admissions"
+              ]
+            },
+            {
+              "id": "wri-career-0-0-3-ba-degree",
+              "stage": "degree",
+              "title": "Complete a BA English/Journalism or B.Sc/BCA/B.Tech",
+              "why": "Study communication, research, and (on the technical route) computing or science; take writing electives where offered.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-3-ba-portfolio",
+              "stage": "project",
+              "title": "Build a technical documentation portfolio",
+              "why": "Write clear user guides or explanations for software or tools you understand, and document a small project end to end.",
+              "icon": "🛠️",
+              "time": "Throughout the degree and after",
+              "cost": "Mostly low",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-3-ba-entry",
+              "stage": "entry",
+              "title": "Begin work as a technical writer",
+              "why": "Start in product, software or engineering companies writing documentation; no licence required.",
+              "icon": "📘",
+              "time": "After degree",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "wri-career-0-0-3-start",
+        "nodes": [
+          {
+            "id": "wri-career-0-0-3-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Languages build clarity; Mathematics and Science build technical understanding. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports technical writing",
+            "why": "English Core (301) is the fixed first language. Humanities combinations (Psychology, Sociology, Economics) or a computing subject (Computer Science, Informatics Practices) can support technical writing, depending on the intended degree. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "wri-career-0-0-3-combo-a",
+                "label": "Route A — English + Computer Science + Informatics-adjacent (writing+tech)",
+                "subjects": [
+                  "English",
+                  "Computer Science",
+                  "Psychology",
+                  "Economics",
+                  "Mass Media Studies"
+                ],
+                "subjectIds": [
+                  "SUB_CS",
+                  "SUB_PSYCHOLOGY",
+                  "SUB_ECONOMICS",
+                  "SUB_MASS_MEDIA"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "083",
+                  "037",
+                  "030",
+                  "835"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Computer Science",
+                    "subjectId": "SUB_CS",
+                    "cbseCode": "083",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Psychology",
+                    "subjectId": "SUB_PSYCHOLOGY",
+                    "cbseCode": "037",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Computer Science"
+                ],
+                "recommendedIds": [
+                  "SUB_CS"
+                ],
+                "optional": [
+                  "Economics",
+                  "Mass Media Studies"
+                ],
+                "optionalIds": [
+                  "SUB_ECONOMICS",
+                  "SUB_MASS_MEDIA"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "wri-career-0-0-3-ba"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "University-specific admissions"
+                ],
+                "enablesCourses": [
+                  "BA English/Journalism",
+                  "BCA",
+                  "B.Sc (Computer Science)"
+                ],
+                "reason": "Combines writing craft with computing domain knowledge central to technical documentation.",
+                "restrictions": "Computer Science (083) and Informatics Practices (065) must not be assumed to combine; skill-subject limits apply.",
+                "verification": "Confirm school availability of subjects and each university's BA/BCA criteria."
+              }
+            ]
+          },
+          {
+            "id": "wri-career-0-0-3-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build writing, research and technical foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-ba-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist BA or B.Sc/BCA programmes",
+            "why": "Choose a route balancing writing craft or technical domain.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-ba-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the university test",
+            "why": "Prepare domain subjects and practise plain-language explanations.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-ba-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the university admission process",
+            "why": "Admission varies by institution; no single national process.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "University-specific admissions"
+            ]
+          },
+          {
+            "id": "wri-career-0-0-3-ba-degree",
+            "stage": "degree",
+            "title": "Complete a BA English/Journalism or B.Sc/BCA/B.Tech",
+            "why": "Study communication, research and (on the technical route) computing or science.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-ba-portfolio",
+            "stage": "project",
+            "title": "Build a technical documentation portfolio",
+            "why": "Write clear guides for software or tools you understand.",
+            "icon": "🛠️",
+            "time": "Throughout the degree and after",
+            "cost": "Mostly low",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-3-ba-entry",
+            "stage": "entry",
+            "title": "Begin work as a technical writer",
+            "why": "Write documentation in product, software or engineering companies; no licence required.",
+            "icon": "📘",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "wri-career-0-0-3-start",
+            "to": "wri-career-0-0-3-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-3-class9-foundation",
+            "to": "wri-career-0-0-3-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-3-class10-boards",
+            "to": "wri-career-0-0-3-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-3-subject-choice",
+            "to": "wri-career-0-0-3-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-3-class11",
+            "to": "wri-career-0-0-3-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-3-class12",
+            "to": "wri-career-0-0-3-ba-shortlist",
+            "pathway": "wri-career-0-0-3-ba"
+          },
+          {
+            "from": "wri-career-0-0-3-ba-shortlist",
+            "to": "wri-career-0-0-3-ba-prep",
+            "pathway": "wri-career-0-0-3-ba"
+          },
+          {
+            "from": "wri-career-0-0-3-ba-prep",
+            "to": "wri-career-0-0-3-ba-exam",
+            "pathway": "wri-career-0-0-3-ba"
+          },
+          {
+            "from": "wri-career-0-0-3-ba-exam",
+            "to": "wri-career-0-0-3-ba-degree",
+            "pathway": "wri-career-0-0-3-ba"
+          },
+          {
+            "from": "wri-career-0-0-3-ba-degree",
+            "to": "wri-career-0-0-3-ba-portfolio",
+            "pathway": "wri-career-0-0-3-ba"
+          },
+          {
+            "from": "wri-career-0-0-3-ba-portfolio",
+            "to": "wri-career-0-0-3-ba-entry",
+            "pathway": "wri-career-0-0-3-ba"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "wri-career-0-0-3": {
+        "subjects": "English, Computer Science, Psychology, Economics, Mass Media Studies",
+        "subjectIds": [
+          "SUB_CS",
+          "SUB_PSYCHOLOGY",
+          "SUB_ECONOMICS",
+          "SUB_MASS_MEDIA"
+        ],
+        "recommendedIds": [
+          "SUB_IP",
+          "SUB_MATH"
+        ],
+        "id": "catalogue:wri-career-0-0-3:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "wri-career-0-0-3",
+        "careerTitle": "Technical Writer",
+        "careerKey": "technical writer",
+        "goalKey": "catalogue:wri-career-0-0-3",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how technical writers turn complex ideas into clear documents, write a short user guide, and finish the four weeks with a clearer view of the subjects and routes that support a technical-writing career.",
+        "shortTermGoals": [
+          {
+            "id": "wri-career-0-0-3-mp-goal-1",
+            "title": "Complete all four weeks and create a technical-writing portfolio with an audience analysis, a short user guide, a route-comparison table and a reflection on your Class 11 subject choices.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "wri-career-0-0-3-mp-w1",
+            "week": 1,
+            "goal": "Discover what technical writers do",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-3-mp-w1-t1",
+                "title": "Find an instruction manual or help page for a product you use and note its audience, structure and three features.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-3-mp-w1-t2",
+                "title": "Read or watch a beginner intro to technical writing and write the difference between technical writing and creative writing.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-3-mp-w1-t3",
+                "title": "List five industries that employ technical writers (for example software, engineering, healthcare) and one document type each produces.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-3-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-3-mp-w2-t1",
+                "title": "List five Class 9–10 Science or Maths topics and write one way each could appear in a user guide.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-3-mp-w2-t2",
+                "title": "Compare Class 11–12 English, Computer Science, Informatics Practices, Psychology and Economics in a short table, noting which parts relate to documentation.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-3-mp-w2-t3",
+                "title": "Rewrite a short technical paragraph from a reliable source into plainer English of similar length.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-3-mp-w3",
+            "week": 3,
+            "goal": "Try practical documentation activities",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-3-mp-w3-t1",
+                "title": "Write a one-page user guide for a simple task you know well (for example making tea or using a calculator app) with clear steps.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-3-mp-w3-t2",
+                "title": "Add a short 'Troubleshooting' section to your guide with two common problems and their fixes.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-3-mp-w3-t3",
+                "title": "Test your guide by asking one person to follow it, then revise any unclear step.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-3-mp-w4",
+            "week": 4,
+            "goal": "Reflect and plan the next step",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-3-mp-w4-t1",
+                "title": "Make a table comparing two routes: BA English/Journalism and a technical route (B.Sc/BCA/B.Tech), noting how each supports technical writing.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-3-mp-w4-t2",
+                "title": "Find one job posting for a technical writer and list the skills and qualifications it asks for.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-3-mp-w4-t3",
+                "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  },
+  "wri-career-0-0-4": {
+    "pathway": {
+      "careerId": "wri-career-0-0-4",
+      "title": "Journalist / News Writer",
+      "family": "Humanities & Media",
+      "specialization": "Print, Broadcast & Digital Journalism",
+      "category": "open",
+      "categoryLabel": "Open / Degree & Entrance Based",
+      "exams": [
+        "CUET-UG",
+        "University-specific admissions",
+        "Institution-specific entrance exams"
+      ],
+      "salaries": [],
+      "timeToCareer": "A BA Journalism/Mass Communication (3 years) is common; entry is degree- and portfolio-driven, often with internships and entrance tests for some institutes",
+      "summary": "A journalist researches, verifies and writes truthful news stories for print, broadcast or digital media. There is no statutory licence, but ethics and accuracy standards apply. A degree in journalism/mass communication or a humanities subject, plus reporting internships and a published clip portfolio, drives entry; some institutes run their own entrance tests.",
+      "interests": [
+        "Writer",
+        "Scientist / Researcher",
+        "Business owner"
+      ],
+      "degrees": [
+        "BA Journalism / Mass Communication",
+        "BA English / Political Science / History",
+        "MA Mass Communication (optional)"
+      ],
+      "destination": {
+        "careerId": "wri-career-0-0-4",
+        "title": "Journalist / News Writer",
+        "icon": "🗞️",
+        "category": "open",
+        "categoryLabel": "Open / Degree & Entrance Based",
+        "salaries": [],
+        "timeToCareer": "Degree common; portfolio- and internship-driven",
+        "detail": "A journalist reports and writes verified news for media outlets. No statutory licence is required; accuracy, ethics, a clip portfolio and internships define entry."
+      },
+      "pathways": [
+        {
+          "id": "wri-career-0-0-4-jmc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 Humanities/Media → CUET-UG or institute entrance → BA Journalism/Mass Communication → reporting internship & clips → Journalist",
+          "summary": "The recommended route: study humanities or media subjects, enter a journalism/mass communication degree (CUET-UG or institute test), build a clip portfolio through internships, then enter the profession.",
+          "fitReason": "A journalism/mass communication degree provides reporting craft, media law and ethics; no statutory licence is required, but ethics and accuracy standards apply.",
+          "degree": "BA Journalism / Mass Communication",
+          "topics": "news writing, reporting and interviewing, media law and ethics, fact-checking, broadcast and digital journalism, data journalism",
+          "subjects": "English, Mass Media Studies, Political Science, History, Economics",
+          "subjectIds": [
+            "SUB_MASS_MEDIA",
+            "SUB_POLITICAL_SCIENCE",
+            "SUB_HISTORY",
+            "SUB_ECONOMICS"
+          ],
+          "subjectChoiceIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_SOCIOLOGY"
+          ],
+          "difficulty": "moderate",
+          "duration": "3 years for BA",
+          "totalCost": "Varies by institution",
+          "examPresets": [
+            "CUET-UG",
+            "Institution-specific entrance exams"
+          ],
+          "requiresExams": [
+            "CUET-UG"
+          ],
+          "exam": "CUET-UG",
+          "interestPresets": [
+            "Writer",
+            "Scientist / Researcher",
+            "Business owner"
+          ],
+          "chain": [
+            "wri-career-0-0-4-jmc-shortlist",
+            "wri-career-0-0-4-jmc-prep",
+            "wri-career-0-0-4-jmc-exam",
+            "wri-career-0-0-4-jmc-degree",
+            "wri-career-0-0-4-jmc-internship",
+            "wri-career-0-0-4-jmc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "wri-career-0-0-4-jmc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist journalism/mass communication programmes",
+              "why": "Compare universities admitting via CUET-UG, own tests or Class 12 merit, and note any institute-specific entrance exams.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-4-jmc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG or the institute entrance test",
+              "why": "Prepare domain subjects and build general awareness; start practising news writing.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Costs vary",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-4-jmc-exam",
+              "stage": "entrance",
+              "title": "Appear for CUET-UG or the institute entrance process",
+              "why": "Admission varies by institution; some institutes run their own tests.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET-UG",
+              "examPresets": [
+                "CUET-UG",
+                "Institution-specific entrance exams"
+              ]
+            },
+            {
+              "id": "wri-career-0-0-4-jmc-degree",
+              "stage": "degree",
+              "title": "Complete a BA Journalism/Mass Communication",
+              "why": "Study news writing, reporting, media law and ethics, and digital journalism.",
+              "icon": "🎓",
+              "time": "3 years",
+              "cost": "Depends on institution",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-4-jmc-internship",
+              "stage": "experience",
+              "title": "Complete reporting internships and build clips",
+              "why": "Work under senior reporters at newspapers, news websites or broadcasters to produce published work and a clip portfolio.",
+              "icon": "🏭",
+              "time": "Weeks to months during the degree",
+              "cost": "Stipend and conditions vary",
+              "resources": []
+            },
+            {
+              "id": "wri-career-0-0-4-jmc-entry",
+              "stage": "entry",
+              "title": "Begin work as a journalist",
+              "why": "Start as a reporter, correspondent or digital news writer at print, web or broadcast outlets; no statutory licence required.",
+              "icon": "🗞️",
+              "time": "After degree",
+              "cost": "Pay varies",
+              "resources": [],
+              "salary": null
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "start": "wri-career-0-0-4-start",
+        "nodes": [
+          {
+            "id": "wri-career-0-0-4-start",
+            "stage": "start",
+            "title": "Currently in Class 9 or 10",
+            "why": "Begin with the Class IX–X curriculum; no Class 11 stream is assumed.",
+            "icon": "🚪",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-class9-foundation",
+            "stage": "school",
+            "title": "Build Class IX–X foundations",
+            "why": "Languages, Social Science and Science build writing, research and analytical skills. In Class X, Vocational Education is Kaushal Vikas or a permitted Skill Subject (confirm the school's list).",
+            "icon": "🌱",
+            "time": "Class IX–X",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-class10-boards",
+            "stage": "board",
+            "title": "Complete Class X board examinations",
+            "why": "Board-assessed and internally-assessed subjects follow the standard Class X structure.",
+            "icon": "📝",
+            "time": "Class X board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class XI combination that supports journalism",
+            "why": "English Core (301) is the fixed first language. Humanities or media combinations (Mass Media Studies, Political Science, History, Economics) support journalism. Elective choices must follow subject-slot and compatibility rules and the school's offerings.",
+            "icon": "🧪",
+            "time": "Before Class XI admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "id": "wri-career-0-0-4-combo-a",
+                "label": "Route A — English + Mass Media Studies + Political Science + History",
+                "subjects": [
+                  "English",
+                  "Mass Media Studies",
+                  "Political Science",
+                  "History",
+                  "Economics"
+                ],
+                "subjectIds": [
+                  "SUB_MASS_MEDIA",
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_HISTORY",
+                  "SUB_ECONOMICS"
+                ],
+                "cbseCodes": [
+                  "301",
+                  "835",
+                  "028",
+                  "027",
+                  "030"
+                ],
+                "slots": [
+                  {
+                    "slot": 1,
+                    "subject": "English Core",
+                    "cbseCode": "301",
+                    "role": "Fixed first language"
+                  },
+                  {
+                    "slot": 2,
+                    "subject": "Mass Media Studies",
+                    "subjectId": "SUB_MASS_MEDIA",
+                    "cbseCode": "835",
+                    "category": "Skill"
+                  },
+                  {
+                    "slot": 3,
+                    "subject": "Political Science",
+                    "subjectId": "SUB_POLITICAL_SCIENCE",
+                    "cbseCode": "028",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 4,
+                    "subject": "History",
+                    "subjectId": "SUB_HISTORY",
+                    "cbseCode": "027",
+                    "category": "Academic"
+                  },
+                  {
+                    "slot": 5,
+                    "subject": "Economics",
+                    "subjectId": "SUB_ECONOMICS",
+                    "cbseCode": "030",
+                    "category": "Academic"
+                  }
+                ],
+                "essential": [],
+                "essentialIds": [],
+                "recommended": [
+                  "English",
+                  "Political Science",
+                  "Mass Media Studies"
+                ],
+                "recommendedIds": [
+                  "SUB_POLITICAL_SCIENCE",
+                  "SUB_MASS_MEDIA"
+                ],
+                "optional": [
+                  "History",
+                  "Economics"
+                ],
+                "optionalIds": [
+                  "SUB_HISTORY",
+                  "SUB_ECONOMICS"
+                ],
+                "alternative": [],
+                "supportsRoutes": [
+                  "wri-career-0-0-4-jmc"
+                ],
+                "entranceExams": [
+                  "CUET-UG",
+                  "Institution-specific entrance exams"
+                ],
+                "enablesCourses": [
+                  "BA Journalism / Mass Communication",
+                  "BA Political Science / History"
+                ],
+                "reason": "Gives political, historical and economic context plus media exposure essential to reporting.",
+                "restrictions": "Skill-subject limits apply; availability depends on the board and school.",
+                "verification": "Confirm school availability of Mass Media Studies (835)."
+              }
+            ]
+          },
+          {
+            "id": "wri-career-0-0-4-class11",
+            "stage": "school",
+            "title": "Complete Class XI with the selected subjects",
+            "why": "Build writing, research and current-affairs foundations.",
+            "icon": "📘",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-class12",
+            "stage": "school",
+            "title": "Complete Class XII and board examinations",
+            "why": "Meet the qualifying-subject and marks conditions of the chosen route.",
+            "icon": "🎓",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-jmc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist journalism/mass communication programmes",
+            "why": "Compare CUET-UG, own tests or merit admission.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-jmc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG or the institute entrance test",
+            "why": "Prepare domain subjects and build general awareness.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Costs vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-jmc-exam",
+            "stage": "entrance",
+            "title": "Appear for CUET-UG or the institute entrance process",
+            "why": "Admission varies by institution; some institutes run their own tests.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET-UG",
+            "examPresets": [
+              "CUET-UG",
+              "Institution-specific entrance exams"
+            ]
+          },
+          {
+            "id": "wri-career-0-0-4-jmc-degree",
+            "stage": "degree",
+            "title": "Complete a BA Journalism/Mass Communication",
+            "why": "Study news writing, reporting, media law and ethics, and digital journalism.",
+            "icon": "🎓",
+            "time": "3 years",
+            "cost": "Depends on institution",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-jmc-internship",
+            "stage": "experience",
+            "title": "Complete reporting internships and build clips",
+            "why": "Produce published work under senior reporters and build a clip portfolio.",
+            "icon": "🏭",
+            "time": "Weeks to months during the degree",
+            "cost": "Stipend and conditions vary",
+            "resources": []
+          },
+          {
+            "id": "wri-career-0-0-4-jmc-entry",
+            "stage": "entry",
+            "title": "Begin work as a journalist",
+            "why": "Start as a reporter or digital news writer; no statutory licence required.",
+            "icon": "🗞️",
+            "time": "After degree",
+            "cost": "Pay varies",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "wri-career-0-0-4-start",
+            "to": "wri-career-0-0-4-class9-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-4-class9-foundation",
+            "to": "wri-career-0-0-4-class10-boards",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-4-class10-boards",
+            "to": "wri-career-0-0-4-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-4-subject-choice",
+            "to": "wri-career-0-0-4-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-4-class11",
+            "to": "wri-career-0-0-4-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "wri-career-0-0-4-class12",
+            "to": "wri-career-0-0-4-jmc-shortlist",
+            "pathway": "wri-career-0-0-4-jmc"
+          },
+          {
+            "from": "wri-career-0-0-4-jmc-shortlist",
+            "to": "wri-career-0-0-4-jmc-prep",
+            "pathway": "wri-career-0-0-4-jmc"
+          },
+          {
+            "from": "wri-career-0-0-4-jmc-prep",
+            "to": "wri-career-0-0-4-jmc-exam",
+            "pathway": "wri-career-0-0-4-jmc"
+          },
+          {
+            "from": "wri-career-0-0-4-jmc-exam",
+            "to": "wri-career-0-0-4-jmc-degree",
+            "pathway": "wri-career-0-0-4-jmc"
+          },
+          {
+            "from": "wri-career-0-0-4-jmc-degree",
+            "to": "wri-career-0-0-4-jmc-internship",
+            "pathway": "wri-career-0-0-4-jmc"
+          },
+          {
+            "from": "wri-career-0-0-4-jmc-internship",
+            "to": "wri-career-0-0-4-jmc-entry",
+            "pathway": "wri-career-0-0-4-jmc"
+          }
+        ]
+      }
+    },
+    "microPath": {
+      "wri-career-0-0-4": {
+        "subjects": "English, Mass Media Studies, Political Science, History, Economics",
+        "subjectIds": [
+          "SUB_MASS_MEDIA",
+          "SUB_POLITICAL_SCIENCE",
+          "SUB_HISTORY",
+          "SUB_ECONOMICS"
+        ],
+        "recommendedIds": [
+          "SUB_PSYCHOLOGY",
+          "SUB_SOCIOLOGY"
+        ],
+        "id": "catalogue:wri-career-0-0-4:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "wri-career-0-0-4",
+        "careerTitle": "Journalist / News Writer",
+        "careerKey": "journalist news writer",
+        "goalKey": "catalogue:wri-career-0-0-4",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Explore how journalists find, verify and report news, write an original news piece, and finish the four weeks with a clearer view of the subjects and routes that support a journalism career.",
+        "shortTermGoals": [
+          {
+            "id": "wri-career-0-0-4-mp-goal-1",
+            "title": "Complete all four weeks and create a journalism portfolio with a news analysis, an original news piece, a route-comparison table and a reflection on your Class 11 subject choices.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "wri-career-0-0-4-mp-w1",
+            "week": 1,
+            "goal": "Discover what journalists do",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-4-mp-w1-t1",
+                "title": "Read three news articles from credible outlets and write down the who, what, where, when and why of each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-4-mp-w1-t2",
+                "title": "Read or watch a beginner intro on news ethics and write three principles you would follow as a reporter.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-4-mp-w1-t3",
+                "title": "List the differences between print, broadcast and digital news in one short paragraph each.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-4-mp-w2",
+            "week": 2,
+            "goal": "Explore the academic foundations",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-4-mp-w2-t1",
+                "title": "List five Class 9–10 Social Science topics and write one news angle each could generate.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-4-mp-w2-t2",
+                "title": "Compare Class 11–12 English, Mass Media Studies, Political Science, History and Economics in a short table, noting which parts relate to reporting.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-4-mp-w2-t3",
+                "title": "Research the inverted-pyramid structure of news writing from a reliable source and write a five-line summary.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-4-mp-w3",
+            "week": 3,
+            "goal": "Try practical reporting activities",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-4-mp-w3-t1",
+                "title": "Write a 200-word news piece on a real local event or school activity, using the inverted-pyramid structure.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-4-mp-w3-t2",
+                "title": "Add a short quote to your piece by interviewing one person (with permission) and attributing them accurately.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-4-mp-w3-t3",
+                "title": "Fact-check two claims in your piece against a second credible source and note what you verified.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "wri-career-0-0-4-mp-w4",
+            "week": 4,
+            "goal": "Reflect and plan the next step",
+            "tasks": [
+              {
+                "id": "wri-career-0-0-4-mp-w4-t1",
+                "title": "Make a table comparing two routes: BA Journalism/Mass Communication via CUET-UG or institute entrance, and a humanities degree (English/Political Science) followed by internships.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-4-mp-w4-t2",
+                "title": "Find one university's journalism programme page and note its admission route and subject requirements.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "wri-career-0-0-4-mp-w4-t3",
+                "title": "Write half a page on which activities you enjoyed, discuss Class 11 subject options with a parent, teacher or counsellor, and list questions to verify with your school.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  }
+}

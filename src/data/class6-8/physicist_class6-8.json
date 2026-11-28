@@ -1,0 +1,1417 @@
+{
+  "science-career-0-1-0": {
+    "pathway": {
+      "careerId": "science-career-0-1-0",
+      "title": "Physicist (Research Scientist)",
+      "family": "Physical Sciences",
+      "specialization": "Physics & Astronomy",
+      "category": "competitive",
+      "categoryLabel": "Competitive / Research",
+      "exams": [
+        "CUET",
+        "IISER Aptitude Test (IAT)",
+        "NEST",
+        "IIT JAM (Physics)",
+        "GATE (Physics)",
+        "CSIR-NET / UGC-NET (Physical Sciences)",
+        "JEE Main / Advanced",
+        "SAT / ACT / IELTS"
+      ],
+      "salaries": [],
+      "timeToCareer": "About 8–11 years after Class 12 for an independent research post (B.Sc + M.Sc or a five-year Integrated M.Sc, then a PhD and usually a postdoc); 6–8 years on the engineering-to-scientist route. For a Class 6-8 student, add roughly 4-7 years of school (up to Class 12) before these steps.",
+      "summary": "Physicists investigate matter, energy, space and time — from particles and materials to stars and climate systems — by designing experiments, building instruments, running simulations and publishing results. In India the work happens in national research establishments, IISERs, IITs, IISc and universities. Every route runs through a strong Class 11–12 science and mathematics base, a bachelor’s or integrated master’s degree, and then a PhD with a fellowship for research posts.",
+      "interests": [
+        "Scientist / Researcher",
+        "Teacher / Professor"
+      ],
+      "degrees": [
+        "B.Sc (Hons) / B.Sc (Research) Physics",
+        "Integrated M.Sc / BS-MS (five years, IISER / NISER / central universities)",
+        "M.Sc Physics (two years, IIT JAM for the IITs)",
+        "B.Tech (Engineering Physics / Electronics) → scientist-engineer route",
+        "PhD Physics + postdoctoral research"
+      ],
+      "destination": {
+        "careerId": "science-career-0-1-0",
+        "title": "Physicist (Research Scientist)",
+        "icon": "⚛️",
+        "category": "competitive",
+        "categoryLabel": "Competitive / Research",
+        "salaries": [],
+        "timeToCareer": "About 8–11 years after Class 12 for an independent research post (B.Sc + M.Sc or a five-year Integrated M.Sc, then a PhD and usually a postdoc); 6–8 years on the engineering-to-scientist route",
+        "detail": "A research physicist frames a question, designs the experiment or model, collects and analyses data, and publishes what survived scrutiny. The qualifying degree is a PhD in Physics or a closely related field; scientist posts in national laboratories are filled through written tests, interviews and the research record rather than a professional licence."
+      },
+      "pathways": [
+        {
+          "id": "science-career-0-1-0-integrated",
+          "type": "degree",
+          "icon": "🔭",
+          "fit": 5,
+          "title": "Class 11–12 PCM + IAT / NEST → Integrated M.Sc or BS-MS → PhD → Physicist",
+          "summary": "The research-first route: a five-year BS-MS or Integrated M.Sc at an IISER, NISER or a central university, entered through the IISER Aptitude Test (IAT) or NEST, followed by a PhD with a national fellowship.",
+          "fitReason": "Integrated science programmes are built for research: laboratory work and a dissertation start early, and the master’s stage feeds directly into a PhD. This is the most direct academic route to a physicist’s research post.",
+          "degree": "Integrated M.Sc / BS-MS (five years) → PhD Physics",
+          "topics": "classical mechanics, electromagnetism, quantum mechanics, statistical and condensed matter physics, mathematical methods, laboratory and computational physics, and a master’s dissertation",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_BIOLOGY",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "5 years BS-MS / Integrated M.Sc + 4–6 years PhD, then usually 1–3 years postdoctoral work",
+          "totalCost": "Government institute fees are comparatively low; hostel, living and travel costs apply. Fellowships and scholarships such as INSPIRE may cover part of it — verify current eligibility.",
+          "examPresets": [
+            "IISER Aptitude Test (IAT)",
+            "NEST",
+            "CUET"
+          ],
+          "requiresExams": [
+            "IISER Aptitude Test (IAT)",
+            "NEST"
+          ],
+          "exam": "IISER Aptitude Test (IAT)",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-0-1-0-integrated-shortlist",
+            "science-career-0-1-0-integrated-prep",
+            "science-career-0-1-0-integrated-exam",
+            "science-career-0-1-0-integrated-degree",
+            "science-career-0-1-0-integrated-research",
+            "science-career-0-1-0-integrated-certification",
+            "science-career-0-1-0-integrated-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-0-1-0-integrated-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist IISER, NISER and IISc science programmes",
+              "why": "Compare the five-year BS-MS and Integrated M.Sc physics tracks, laboratory access, fees and hostel costs, then read the current IAT and NEST bulletins for eligibility, subject rules and counselling. Institute-specific programmes change year to year.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-integrated-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for IAT or NEST",
+              "why": "Both tests draw on Class 11–12 Physics, Chemistry and Mathematics, and IAT also tests Biology. Build NCERT-level depth first, then timed practice and past papers. Confirm the current section pattern and marking scheme before deciding what to attempt.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-integrated-exam",
+              "stage": "entrance",
+              "title": "Sit IAT or NEST and join the counselling",
+              "why": "A qualifying score does not guarantee a seat: rank, category, the seat matrix and the institute’s counselling rules decide admission. CUET-UG runs in parallel for many central and state university science programmes.",
+              "icon": "📝",
+              "time": "Exam season after Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "IISER Aptitude Test (IAT)",
+              "examPresets": [
+                "IISER Aptitude Test (IAT)",
+                "NEST",
+                "CUET"
+              ]
+            },
+            {
+              "id": "science-career-0-1-0-integrated-degree",
+              "stage": "degree",
+              "title": "Complete the five-year BS-MS / Integrated M.Sc",
+              "why": "Finish the core physics curriculum, laboratory courses and the master’s dissertation. Summer research projects and the dissertation are the first real evidence of research ability, and they matter more than marks when you apply for a PhD.",
+              "icon": "🎓",
+              "time": "5 years",
+              "cost": "Institute fees; scholarship support varies",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-integrated-research",
+              "stage": "experience",
+              "title": "Enter a PhD programme with a fellowship",
+              "why": "Apply through institute interviews and national fellowships such as CSIR-NET JRF, DST-INSPIRE or GATE-based routes. Complete coursework, choose a research problem, publish and defend the thesis. Fellowship rules and amounts change — check the current notification.",
+              "icon": "🔬",
+              "time": "4–6 years",
+              "cost": "Fellowship stipend; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-integrated-certification",
+              "stage": "certification",
+              "title": "Complete the doctorate and postdoctoral training",
+              "why": "The PhD is the qualifying research degree. Most independent scientist and faculty posts also expect postdoctoral experience, publications and, for teaching posts, the applicable NET or lectureship eligibility. There is no professional licence for a research physicist.",
+              "icon": "📜",
+              "time": "1–3 years postdoctoral work",
+              "cost": "Postdoctoral salary or fellowship",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-integrated-entry",
+              "stage": "entry",
+              "title": "Join a research establishment, institute or university as a scientist",
+              "why": "Apply for scientist, scientist-engineer and faculty posts at national laboratories, IISERs, IITs and universities. Selection is through written tests, interviews and the research record; the exact grade and pay depend on the employer and the recruitment rules in force.",
+              "icon": "⚛️",
+              "time": "After the PhD and required experience",
+              "cost": "Pay varies by employer and grade",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Ask questions and test them with small, safe experiments."
+        },
+        {
+          "id": "science-career-0-1-0-bsc-msc",
+          "type": "degree",
+          "icon": "🎓",
+          "fit": 5,
+          "title": "Class 11–12 PCM + CUET-UG → B.Sc Physics → M.Sc (IIT JAM) → GATE / CSIR-NET → PhD → Physicist",
+          "summary": "The university route: a B.Sc (Hons) or B.Sc (Research) in Physics through CUET-UG or state counselling, an M.Sc through IIT JAM or CUET-PG, then a fellowship-funded PhD.",
+          "fitReason": "This is the widest and most affordable route — many government and aided colleges admit on CUET-UG or board marks, and the M.Sc stage is where research specialisation is chosen. It reaches the same scientist posts as the integrated route, one degree at a time.",
+          "degree": "B.Sc (Hons) Physics → M.Sc Physics → PhD Physics",
+          "topics": "mechanics, optics, electricity and magnetism, thermal and quantum physics, solid state and nuclear physics, mathematical physics, electronics and advanced laboratory work",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_ELECTRONICS_TECH",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "3–4 years B.Sc + 2 years M.Sc + 4–6 years PhD",
+          "totalCost": "Government and aided college fees are low; private university fees vary widely. Hostel and living costs apply.",
+          "examPresets": [
+            "CUET",
+            "IIT JAM (Physics)",
+            "GATE (Physics)",
+            "CSIR-NET / UGC-NET (Physical Sciences)",
+            "Board marks only"
+          ],
+          "requiresExams": [
+            "CUET",
+            "IIT JAM (Physics)"
+          ],
+          "exam": "CUET",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-0-1-0-bsc-msc-shortlist",
+            "science-career-0-1-0-bsc-msc-prep",
+            "science-career-0-1-0-bsc-msc-exam",
+            "science-career-0-1-0-bsc-msc-degree",
+            "science-career-0-1-0-bsc-msc-msc",
+            "science-career-0-1-0-bsc-msc-certification",
+            "science-career-0-1-0-bsc-msc-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-0-1-0-bsc-msc-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist physics colleges and check their admission route",
+              "why": "List universities and colleges that admit through CUET-UG, state counselling or board marks, and compare laboratory facilities, faculty research and fees. Read each institution’s current eligibility for B.Sc (Hons) or the four-year B.Sc (Research) programme.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-bsc-msc-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for CUET-UG and the Class 12 boards together",
+              "why": "CUET-UG domain tests follow the Class 12 syllabus, so board preparation and entrance preparation overlap. Practise Physics, Chemistry and Mathematics domain papers, plus the language test, and keep a timed mock-test schedule.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-bsc-msc-exam",
+              "stage": "entrance",
+              "title": "Sit CUET-UG and complete university counselling",
+              "why": "Apply with your CUET-UG score through each university’s own counselling portal; seat allocation depends on score, category, subject mapping and the institution’s rules. Some colleges admit on board marks alone — verify which route your target college uses.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "CUET",
+              "examPresets": [
+                "CUET",
+                "IIT JAM (Physics)",
+                "GATE (Physics)",
+                "CSIR-NET / UGC-NET (Physical Sciences)",
+                "Board marks only"
+              ]
+            },
+            {
+              "id": "science-career-0-1-0-bsc-msc-degree",
+              "stage": "degree",
+              "title": "Complete B.Sc (Hons) or B.Sc (Research) Physics",
+              "why": "Finish the undergraduate physics curriculum with laboratory work and, in the four-year research programme, a dissertation. Use summer vacations for a project in a nearby institute laboratory — this is what makes a PhD application credible.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "College fees; scholarships vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-bsc-msc-msc",
+              "stage": "experience",
+              "title": "Complete M.Sc Physics through IIT JAM or CUET-PG",
+              "why": "IIT JAM is the joint admission test for M.Sc at the IITs (and used by some other institutes); CUET-PG serves many universities. The M.Sc project and dissertation decide your research direction and your PhD options.",
+              "icon": "🔬",
+              "time": "2 years",
+              "cost": "Institute fees; JRF support may follow",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-bsc-msc-certification",
+              "stage": "certification",
+              "title": "Qualify a national fellowship and complete the PhD",
+              "why": "CSIR-NET / UGC-NET (Physical Sciences), GATE Physics or DST-INSPIRE are the usual fellowship routes into a PhD; some institutes run their own interview. Complete the thesis and publications, then the postdoctoral stage most scientist posts expect.",
+              "icon": "📜",
+              "time": "4–6 years PhD + postdoctoral work",
+              "cost": "Fellowship stipend; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-bsc-msc-entry",
+              "stage": "entry",
+              "title": "Begin work as a research physicist or faculty member",
+              "why": "Apply to national laboratories, research institutes and universities. Teaching posts additionally require the applicable NET or lectureship eligibility; research posts weigh publications, the thesis and interview performance.",
+              "icon": "⚛️",
+              "time": "After the PhD and required experience",
+              "cost": "Pay varies by employer and grade",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Ask questions and test them with small, safe experiments."
+        },
+        {
+          "id": "science-career-0-1-0-eng-rd",
+          "type": "alternate",
+          "icon": "⚙️",
+          "fit": 4,
+          "title": "Class 11–12 PCM + JEE → B.Tech → GATE → BARC / DRDO / ISRO trainee scientist → Scientist-engineer",
+          "summary": "An engineering route into physics-based research and development: a B.Tech in a physics-heavy branch, then GATE and a research establishment’s own training scheme.",
+          "fitReason": "Scientist-engineer posts in atomic energy, defence and space research recruit engineering graduates through GATE and institute training schemes. This is a real R&D career, but it is an engineering qualification: where a post specifies a PhD in Physics, this route does not substitute for one.",
+          "degree": "B.Tech (Engineering Physics / Electronics / Electrical) → scientist-engineer training scheme",
+          "topics": "engineering mathematics, applied mechanics, electronics and instrumentation, signals and systems, materials, control systems, and the establishment’s own training curriculum",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_ELECTRONICS_TECH",
+            "SUB_ENG_GRAPHICS"
+          ],
+          "difficulty": "high",
+          "duration": "4 years B.Tech + 1–2 years training scheme before a scientist post",
+          "totalCost": "Government engineering college fees are moderate; private fees vary widely. Training schemes usually pay a stipend.",
+          "examPresets": [
+            "JEE Main / Advanced",
+            "GATE (Physics)",
+            "GATE (Electronics / Electrical)",
+            "State entrance exams"
+          ],
+          "requiresExams": [
+            "JEE Main / Advanced",
+            "GATE (Physics)"
+          ],
+          "exam": "JEE Main / Advanced",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-0-1-0-eng-rd-shortlist",
+            "science-career-0-1-0-eng-rd-prep",
+            "science-career-0-1-0-eng-rd-exam",
+            "science-career-0-1-0-eng-rd-degree",
+            "science-career-0-1-0-eng-rd-gate",
+            "science-career-0-1-0-eng-rd-certification",
+            "science-career-0-1-0-eng-rd-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-0-1-0-eng-rd-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist engineering branches with physics depth",
+              "why": "Compare Engineering Physics, Electronics, Electrical and related branches at IITs, NITs and government colleges, and read the current recruitment notifications of research establishments to see which degrees and GATE papers they accept.",
+              "icon": "🧭",
+              "time": "2–4 weeks",
+              "cost": "Free",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-eng-rd-prep",
+              "stage": "exam-prep",
+              "title": "Prepare for JEE Main and Advanced",
+              "why": "JEE tests Class 11–12 Physics, Chemistry and Mathematics. Build concepts first, then timed problem practice and previous-year papers; Mathematics carries the highest weight, so keep it strong throughout.",
+              "icon": "📚",
+              "time": "1–2 years",
+              "cost": "Self-study to coaching; costs vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-eng-rd-exam",
+              "stage": "entrance",
+              "title": "Sit JEE and complete JoSAA / state counselling",
+              "why": "Admission depends on rank, category, the seat matrix and counselling rules. A state CET is a parallel route for state colleges. Qualifying JEE does not by itself give a scientist post — that comes later through GATE.",
+              "icon": "📝",
+              "time": "After Class 12",
+              "cost": "Application and counselling fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "JEE Main / Advanced",
+              "examPresets": [
+                "JEE Main / Advanced",
+                "GATE (Physics)",
+                "GATE (Electronics / Electrical)",
+                "State entrance exams"
+              ]
+            },
+            {
+              "id": "science-career-0-1-0-eng-rd-degree",
+              "stage": "degree",
+              "title": "Complete the B.Tech with a research-oriented project",
+              "why": "Finish the engineering curriculum and choose a final-year project in instrumentation, simulation or materials. An internship at a national laboratory during the degree is the strongest preparation for a scientist-engineer application.",
+              "icon": "🎓",
+              "time": "4 years",
+              "cost": "Institute fees vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-eng-rd-gate",
+              "stage": "experience",
+              "title": "Qualify GATE and enter the establishment’s training scheme",
+              "why": "Research establishments recruit through GATE scores followed by their own written test, interview and training programme — for example BARC’s OCES route, DRDO’s recruitment and training scheme, and ISRO’s scientist/engineer recruitment. Schemes, paper codes and eligibility change; read the current notification.",
+              "icon": "🛰️",
+              "time": "6–12 months preparation + 1–2 years training",
+              "cost": "Application fees; training usually carries a stipend",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-eng-rd-certification",
+              "stage": "certification",
+              "title": "Complete training and confirm the scientist appointment",
+              "why": "Satisfy the training scheme’s assessments and the establishment’s appointment rules. Some posts later encourage or require a part-time or full-time PhD for promotion into independent research — check the service rules that apply.",
+              "icon": "📜",
+              "time": "During and after the training scheme",
+              "cost": "Employer-funded",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-eng-rd-entry",
+              "stage": "entry",
+              "title": "Work as a scientist-engineer in a national research establishment",
+              "why": "Join a division working on reactors, accelerators, detectors, materials, propulsion or space instrumentation. The role is applied research and development; the qualification is engineering plus the establishment’s training, not a physics PhD.",
+              "icon": "⚙️",
+              "time": "After training and appointment",
+              "cost": "Government pay scales and allowances apply",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Ask questions and test them with small, safe experiments."
+        },
+        {
+          "id": "science-career-0-1-0-abroad",
+          "type": "alternate",
+          "icon": "🌐",
+          "fit": 3,
+          "title": "Class 11–12 PCM + SAT / ACT → B.Sc abroad → PhD → Research physicist",
+          "summary": "An overseas route: a bachelor’s degree in physics abroad, then a funded PhD and postdoctoral research, with the option of returning to an Indian institute.",
+          "fitReason": "Many research groups abroad admit directly into a PhD after a bachelor’s degree and fund it through assistantships. It is a genuine route to physics research, but admission, funding, visa and degree-equivalence rules are country- and university-specific and must be verified for each application cycle.",
+          "degree": "B.Sc / BS Physics (abroad) → PhD Physics → postdoctoral research",
+          "topics": "the host university’s physics core, laboratory and computational courses, undergraduate research, then doctoral specialisation and thesis work",
+          "subjects": "English, Physics, Chemistry, Mathematics",
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH"
+          ],
+          "subjectChoiceIds": [
+            "SUB_CS",
+            "SUB_BIOLOGY",
+            "SUB_PE"
+          ],
+          "difficulty": "high",
+          "duration": "3–4 years bachelor’s + 4–6 years PhD, then postdoctoral work",
+          "totalCost": "High and country-dependent; tuition, living costs, tests and applications add up. Assistantships and scholarships may cover the PhD stage — verify each programme.",
+          "examPresets": [
+            "SAT / ACT / IELTS",
+            "Board marks only"
+          ],
+          "requiresExams": [
+            "SAT / ACT / IELTS"
+          ],
+          "exam": "SAT / ACT / IELTS",
+          "interestPresets": [
+            "Scientist / Researcher",
+            "Teacher / Professor"
+          ],
+          "chain": [
+            "science-career-0-1-0-abroad-shortlist",
+            "science-career-0-1-0-abroad-prep",
+            "science-career-0-1-0-abroad-exam",
+            "science-career-0-1-0-abroad-degree",
+            "science-career-0-1-0-abroad-research",
+            "science-career-0-1-0-abroad-certification",
+            "science-career-0-1-0-abroad-entry"
+          ],
+          "nodes": [
+            {
+              "id": "science-career-0-1-0-abroad-shortlist",
+              "stage": "shortlist",
+              "title": "Shortlist countries, universities and funding",
+              "why": "Compare physics programmes, research groups, tuition and living costs, scholarship options and post-study work rules. Check whether the university requires SAT/ACT, an English test, or school-leaving marks alone — requirements differ by country and change yearly.",
+              "icon": "🧭",
+              "time": "1–2 months",
+              "cost": "Free to research; application fees later",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-abroad-prep",
+              "stage": "exam-prep",
+              "title": "Prepare the tests, the English requirement and the application file",
+              "why": "Sit SAT or ACT where required, an English proficiency test such as IELTS or TOEFL, and keep Class 12 board marks strong. Build the application file early: transcripts, recommendation letters, a statement of purpose and evidence of project work.",
+              "icon": "📚",
+              "time": "6–12 months",
+              "cost": "Test, coaching and application fees vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-abroad-exam",
+              "stage": "entrance",
+              "title": "Apply through university portals and accept an offer",
+              "why": "Admission is decided by the university on marks, tests, recommendations and the statement of purpose; there is no single national counselling. Confirm the student visa, funding letter and any credential-evaluation requirement before paying a deposit.",
+              "icon": "📝",
+              "time": "Application cycle before Class 12 ends",
+              "cost": "Application and visa fees vary",
+              "resources": [],
+              "examSlot": true,
+              "exam": "SAT / ACT / IELTS",
+              "examPresets": [
+                "SAT / ACT / IELTS",
+                "Board marks only"
+              ]
+            },
+            {
+              "id": "science-career-0-1-0-abroad-degree",
+              "stage": "degree",
+              "title": "Complete the bachelor’s degree with undergraduate research",
+              "why": "Finish the physics core and join a laboratory or a summer research programme as early as the second year. Published or presented undergraduate work is what makes a funded PhD offer possible.",
+              "icon": "🎓",
+              "time": "3–4 years",
+              "cost": "Tuition and living costs; scholarships vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-abroad-research",
+              "stage": "experience",
+              "title": "Enter a funded PhD and complete doctoral research",
+              "why": "Apply to doctoral programmes with a research proposal and references; many offer teaching or research assistantships. Complete coursework, qualifying exams, the thesis and publications.",
+              "icon": "🔬",
+              "time": "4–6 years",
+              "cost": "Assistantship or fellowship; terms vary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-abroad-certification",
+              "stage": "certification",
+              "title": "Complete postdoctoral work and any equivalence formalities",
+              "why": "Finish the postdoctoral stage most independent posts expect. If you plan to return to India, check degree-equivalence and recruitment rules for the institute or university you are applying to — these are employer-specific.",
+              "icon": "📜",
+              "time": "1–3 years",
+              "cost": "Postdoctoral salary",
+              "resources": []
+            },
+            {
+              "id": "science-career-0-1-0-abroad-entry",
+              "stage": "entry",
+              "title": "Take a research post abroad or return to an Indian institute",
+              "why": "Apply for researcher, postdoctoral or faculty positions. Returning to India means competing through the same national-laboratory and university recruitment processes as domestic candidates, with the foreign degree assessed under the applicable rules.",
+              "icon": "🌐",
+              "time": "After the PhD and postdoctoral work",
+              "cost": "Pay varies by country and employer",
+              "resources": [],
+              "salary": null
+            }
+          ],
+          "class68Note": "Ask questions and test them with small, safe experiments."
+        }
+      ],
+      "graph": {
+        "start": "science-career-0-1-0-start",
+        "nodes": [
+          {
+            "id": "science-career-0-1-0-start",
+            "stage": "start",
+            "title": "Currently in Class 6, 7 or 8",
+            "icon": "🚪",
+            "why": "You are at the Middle Stage (Classes 6-8). No career or stream decision is needed now. The aim is to explore, stay curious and build strong basics. Class 9-10 comes first, and the Class 11 subject choice is still a few years away.",
+            "time": "Current academic year",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-middle-foundation",
+            "stage": "school",
+            "title": "Build Class 6-8 foundations (all subjects matter)",
+            "why": "Middle Stage subjects typically include three languages (R1-R3), Mathematics, Science, Social Science, Art Education, Physical Education and Well-being, and skill learning. These are school subjects, not streams; confirm what your school offers. For physics, Mathematics and Science (motion, light, energy, electricity) matter most, along with careful measurement and curiosity.",
+            "icon": "🌱",
+            "time": "Class 6 to Class 8",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-explore",
+            "stage": "exploration",
+            "title": "Explore motion, light and energy",
+            "why": "Ask why things fall, bounce and glow, do simple measuring experiments with household items, and watch kid-friendly science videos. Use only safe materials; no mains electricity, fire or chemicals. Do these with an adult nearby and ask before using tools, kitchen items or going outdoors.",
+            "icon": "🔍",
+            "time": "Any time in Class 6-8",
+            "cost": "Free or low cost",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-class8-reflect",
+            "stage": "reflection",
+            "title": "Reflect at the end of Class 8: what did you enjoy?",
+            "why": "Write a short note on activities you liked, subjects you found easy or hard, and questions you still have. Share it with a parent or teacher. Interests often change at this age, and that is normal. Nothing here locks you in.",
+            "icon": "📝",
+            "time": "End of Class 8",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-class9-10-bridge",
+            "stage": "school",
+            "title": "Build Class 9-10 foundations",
+            "why": "Class 9-10: build strong Science and Mathematics and keep exploring. Confirm the options your school offers.",
+            "icon": "📗",
+            "time": "Class 9-10",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-class10-boards",
+            "stage": "board",
+            "title": "Complete Class 10 board examinations",
+            "icon": "📝",
+            "why": "Sit the Class 10 board examinations with Science and Mathematics as your strength subjects, then use the result to review what you enjoyed — experiments, calculations or reading — before choosing Class 11 subjects. Board marks matter for eligibility and for some direct admissions, but they do not replace an entrance test.",
+            "time": "Class 10 board cycle",
+            "cost": "School and board fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-subject-choice",
+            "stage": "subject-choice",
+            "title": "Choose a Class 11 combination that keeps Physics and Mathematics",
+            "icon": "⚛️",
+            "why": "This choice comes after Class 10, a few years away. For now, just know it exists. Physics degrees and the engineering-to-scientist route both expect Physics, Chemistry and Mathematics at Class 11–12, with English Core (301) as the fixed first language. Biology, Computer Science and the skill subjects below widen options; none of them is a physics admission requirement. Confirm what your school actually offers together before filling the form.",
+            "time": "Before Class 11 admission",
+            "cost": "Free",
+            "resources": [],
+            "subjectCombinations": [
+              {
+                "label": "Route A — Core physics preparation (PCM)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Computer Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "English",
+                  "Computer Science"
+                ],
+                "optional": [],
+                "reason": "PCM keeps every physics degree open and also preserves the JEE engineering route. Mathematics is an eligibility requirement for most B.Sc/M.Sc Physics programmes and for JEE; Computer Science supports simulation and data work but is preparation, not an admission rule. Confirm the school offers this combination."
+              },
+              {
+                "label": "Route B — Physics with Biology (PCMB)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Biology"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [
+                  "Biology"
+                ],
+                "optional": [],
+                "reason": "PCMB adds biophysics, medical physics and materials options, and covers the Biology section that IAT tests. Biology is not required for a Physics degree, and the load is heavier — choose it only if you want the extra doors. Verify the current IAT and NEST section rules."
+              },
+              {
+                "label": "Route C — Physics with Electronics Technology (skill subject)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Electronics Technology"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [],
+                "optional": [
+                  "Electronics Technology"
+                ],
+                "reason": "Electronics Technology (CBSE 820) gives circuits, sensors and instrumentation practice that suits experimental and detector physics. It is an optional skill subject offered by relatively few schools, is not an admission requirement, and cannot replace Mathematics. Confirm availability and the school’s slot rules."
+              },
+              {
+                "label": "Route D — Physics with Data Science (skill subject)",
+                "subjects": [
+                  "English",
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics",
+                  "Data Science"
+                ],
+                "essential": [
+                  "Physics",
+                  "Chemistry",
+                  "Mathematics"
+                ],
+                "recommended": [],
+                "optional": [
+                  "Data Science"
+                ],
+                "reason": "Data Science (CBSE 844) suits computational physics, astronomy surveys and simulation-heavy research. It is school-specific and optional; a skill subject never substitutes for Mathematics (041) in physics or engineering eligibility. Confirm the school offers it alongside PCM."
+              }
+            ]
+          },
+          {
+            "id": "science-career-0-1-0-class11",
+            "stage": "school",
+            "title": "Complete Class 11 with the selected subjects",
+            "icon": "📘",
+            "why": "Build the Class 11 foundations in mechanics, waves, chemistry and calculus-level mathematics, start a notebook of your own measurements, and if research interests you, look at the National Standard Examination in Physics (NSEP) syllabus for your class level.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-class12",
+            "stage": "school",
+            "title": "Complete Class 12 and board examinations",
+            "icon": "🎓",
+            "why": "Complete Class 12 and the board examinations, then apply through the route you chose: IAT or NEST for the integrated science programmes, CUET-UG for central and state universities, JEE for engineering, or university portals abroad. Check each bulletin’s current eligibility, subject rules and dates.",
+            "time": "1 academic year",
+            "cost": "School fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-integrated-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist IISER, NISER and IISc science programmes",
+            "why": "Compare the five-year BS-MS and Integrated M.Sc physics tracks, laboratory access, fees and hostel costs, then read the current IAT and NEST bulletins for eligibility, subject rules and counselling. Institute-specific programmes change year to year.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-integrated-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for IAT or NEST",
+            "why": "Both tests draw on Class 11–12 Physics, Chemistry and Mathematics, and IAT also tests Biology. Build NCERT-level depth first, then timed practice and past papers. Confirm the current section pattern and marking scheme before deciding what to attempt.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-integrated-exam",
+            "stage": "entrance",
+            "title": "Sit IAT or NEST and join the counselling",
+            "why": "A qualifying score does not guarantee a seat: rank, category, the seat matrix and the institute’s counselling rules decide admission. CUET-UG runs in parallel for many central and state university science programmes.",
+            "icon": "📝",
+            "time": "Exam season after Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "IISER Aptitude Test (IAT)",
+            "examPresets": [
+              "IISER Aptitude Test (IAT)",
+              "NEST",
+              "CUET"
+            ]
+          },
+          {
+            "id": "science-career-0-1-0-integrated-degree",
+            "stage": "degree",
+            "title": "Complete the five-year BS-MS / Integrated M.Sc",
+            "why": "Finish the core physics curriculum, laboratory courses and the master’s dissertation. Summer research projects and the dissertation are the first real evidence of research ability, and they matter more than marks when you apply for a PhD.",
+            "icon": "🎓",
+            "time": "5 years",
+            "cost": "Institute fees; scholarship support varies",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-integrated-research",
+            "stage": "experience",
+            "title": "Enter a PhD programme with a fellowship",
+            "why": "Apply through institute interviews and national fellowships such as CSIR-NET JRF, DST-INSPIRE or GATE-based routes. Complete coursework, choose a research problem, publish and defend the thesis. Fellowship rules and amounts change — check the current notification.",
+            "icon": "🔬",
+            "time": "4–6 years",
+            "cost": "Fellowship stipend; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-integrated-certification",
+            "stage": "certification",
+            "title": "Complete the doctorate and postdoctoral training",
+            "why": "The PhD is the qualifying research degree. Most independent scientist and faculty posts also expect postdoctoral experience, publications and, for teaching posts, the applicable NET or lectureship eligibility. There is no professional licence for a research physicist.",
+            "icon": "📜",
+            "time": "1–3 years postdoctoral work",
+            "cost": "Postdoctoral salary or fellowship",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-integrated-entry",
+            "stage": "entry",
+            "title": "Join a research establishment, institute or university as a scientist",
+            "why": "Apply for scientist, scientist-engineer and faculty posts at national laboratories, IISERs, IITs and universities. Selection is through written tests, interviews and the research record; the exact grade and pay depend on the employer and the recruitment rules in force.",
+            "icon": "⚛️",
+            "time": "After the PhD and required experience",
+            "cost": "Pay varies by employer and grade",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-0-1-0-bsc-msc-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist physics colleges and check their admission route",
+            "why": "List universities and colleges that admit through CUET-UG, state counselling or board marks, and compare laboratory facilities, faculty research and fees. Read each institution’s current eligibility for B.Sc (Hons) or the four-year B.Sc (Research) programme.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-bsc-msc-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for CUET-UG and the Class 12 boards together",
+            "why": "CUET-UG domain tests follow the Class 12 syllabus, so board preparation and entrance preparation overlap. Practise Physics, Chemistry and Mathematics domain papers, plus the language test, and keep a timed mock-test schedule.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-bsc-msc-exam",
+            "stage": "entrance",
+            "title": "Sit CUET-UG and complete university counselling",
+            "why": "Apply with your CUET-UG score through each university’s own counselling portal; seat allocation depends on score, category, subject mapping and the institution’s rules. Some colleges admit on board marks alone — verify which route your target college uses.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "CUET",
+            "examPresets": [
+              "CUET",
+              "IIT JAM (Physics)",
+              "GATE (Physics)",
+              "CSIR-NET / UGC-NET (Physical Sciences)",
+              "Board marks only"
+            ]
+          },
+          {
+            "id": "science-career-0-1-0-bsc-msc-degree",
+            "stage": "degree",
+            "title": "Complete B.Sc (Hons) or B.Sc (Research) Physics",
+            "why": "Finish the undergraduate physics curriculum with laboratory work and, in the four-year research programme, a dissertation. Use summer vacations for a project in a nearby institute laboratory — this is what makes a PhD application credible.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "College fees; scholarships vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-bsc-msc-msc",
+            "stage": "experience",
+            "title": "Complete M.Sc Physics through IIT JAM or CUET-PG",
+            "why": "IIT JAM is the joint admission test for M.Sc at the IITs (and used by some other institutes); CUET-PG serves many universities. The M.Sc project and dissertation decide your research direction and your PhD options.",
+            "icon": "🔬",
+            "time": "2 years",
+            "cost": "Institute fees; JRF support may follow",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-bsc-msc-certification",
+            "stage": "certification",
+            "title": "Qualify a national fellowship and complete the PhD",
+            "why": "CSIR-NET / UGC-NET (Physical Sciences), GATE Physics or DST-INSPIRE are the usual fellowship routes into a PhD; some institutes run their own interview. Complete the thesis and publications, then the postdoctoral stage most scientist posts expect.",
+            "icon": "📜",
+            "time": "4–6 years PhD + postdoctoral work",
+            "cost": "Fellowship stipend; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-bsc-msc-entry",
+            "stage": "entry",
+            "title": "Begin work as a research physicist or faculty member",
+            "why": "Apply to national laboratories, research institutes and universities. Teaching posts additionally require the applicable NET or lectureship eligibility; research posts weigh publications, the thesis and interview performance.",
+            "icon": "⚛️",
+            "time": "After the PhD and required experience",
+            "cost": "Pay varies by employer and grade",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-0-1-0-eng-rd-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist engineering branches with physics depth",
+            "why": "Compare Engineering Physics, Electronics, Electrical and related branches at IITs, NITs and government colleges, and read the current recruitment notifications of research establishments to see which degrees and GATE papers they accept.",
+            "icon": "🧭",
+            "time": "2–4 weeks",
+            "cost": "Free",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-eng-rd-prep",
+            "stage": "exam-prep",
+            "title": "Prepare for JEE Main and Advanced",
+            "why": "JEE tests Class 11–12 Physics, Chemistry and Mathematics. Build concepts first, then timed problem practice and previous-year papers; Mathematics carries the highest weight, so keep it strong throughout.",
+            "icon": "📚",
+            "time": "1–2 years",
+            "cost": "Self-study to coaching; costs vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-eng-rd-exam",
+            "stage": "entrance",
+            "title": "Sit JEE and complete JoSAA / state counselling",
+            "why": "Admission depends on rank, category, the seat matrix and counselling rules. A state CET is a parallel route for state colleges. Qualifying JEE does not by itself give a scientist post — that comes later through GATE.",
+            "icon": "📝",
+            "time": "After Class 12",
+            "cost": "Application and counselling fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "JEE Main / Advanced",
+            "examPresets": [
+              "JEE Main / Advanced",
+              "GATE (Physics)",
+              "GATE (Electronics / Electrical)",
+              "State entrance exams"
+            ]
+          },
+          {
+            "id": "science-career-0-1-0-eng-rd-degree",
+            "stage": "degree",
+            "title": "Complete the B.Tech with a research-oriented project",
+            "why": "Finish the engineering curriculum and choose a final-year project in instrumentation, simulation or materials. An internship at a national laboratory during the degree is the strongest preparation for a scientist-engineer application.",
+            "icon": "🎓",
+            "time": "4 years",
+            "cost": "Institute fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-eng-rd-gate",
+            "stage": "experience",
+            "title": "Qualify GATE and enter the establishment’s training scheme",
+            "why": "Research establishments recruit through GATE scores followed by their own written test, interview and training programme — for example BARC’s OCES route, DRDO’s recruitment and training scheme, and ISRO’s scientist/engineer recruitment. Schemes, paper codes and eligibility change; read the current notification.",
+            "icon": "🛰️",
+            "time": "6–12 months preparation + 1–2 years training",
+            "cost": "Application fees; training usually carries a stipend",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-eng-rd-certification",
+            "stage": "certification",
+            "title": "Complete training and confirm the scientist appointment",
+            "why": "Satisfy the training scheme’s assessments and the establishment’s appointment rules. Some posts later encourage or require a part-time or full-time PhD for promotion into independent research — check the service rules that apply.",
+            "icon": "📜",
+            "time": "During and after the training scheme",
+            "cost": "Employer-funded",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-eng-rd-entry",
+            "stage": "entry",
+            "title": "Work as a scientist-engineer in a national research establishment",
+            "why": "Join a division working on reactors, accelerators, detectors, materials, propulsion or space instrumentation. The role is applied research and development; the qualification is engineering plus the establishment’s training, not a physics PhD.",
+            "icon": "⚙️",
+            "time": "After training and appointment",
+            "cost": "Government pay scales and allowances apply",
+            "resources": [],
+            "salary": null
+          },
+          {
+            "id": "science-career-0-1-0-abroad-shortlist",
+            "stage": "shortlist",
+            "title": "Shortlist countries, universities and funding",
+            "why": "Compare physics programmes, research groups, tuition and living costs, scholarship options and post-study work rules. Check whether the university requires SAT/ACT, an English test, or school-leaving marks alone — requirements differ by country and change yearly.",
+            "icon": "🧭",
+            "time": "1–2 months",
+            "cost": "Free to research; application fees later",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-abroad-prep",
+            "stage": "exam-prep",
+            "title": "Prepare the tests, the English requirement and the application file",
+            "why": "Sit SAT or ACT where required, an English proficiency test such as IELTS or TOEFL, and keep Class 12 board marks strong. Build the application file early: transcripts, recommendation letters, a statement of purpose and evidence of project work.",
+            "icon": "📚",
+            "time": "6–12 months",
+            "cost": "Test, coaching and application fees vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-abroad-exam",
+            "stage": "entrance",
+            "title": "Apply through university portals and accept an offer",
+            "why": "Admission is decided by the university on marks, tests, recommendations and the statement of purpose; there is no single national counselling. Confirm the student visa, funding letter and any credential-evaluation requirement before paying a deposit.",
+            "icon": "📝",
+            "time": "Application cycle before Class 12 ends",
+            "cost": "Application and visa fees vary",
+            "resources": [],
+            "examSlot": true,
+            "exam": "SAT / ACT / IELTS",
+            "examPresets": [
+              "SAT / ACT / IELTS",
+              "Board marks only"
+            ]
+          },
+          {
+            "id": "science-career-0-1-0-abroad-degree",
+            "stage": "degree",
+            "title": "Complete the bachelor’s degree with undergraduate research",
+            "why": "Finish the physics core and join a laboratory or a summer research programme as early as the second year. Published or presented undergraduate work is what makes a funded PhD offer possible.",
+            "icon": "🎓",
+            "time": "3–4 years",
+            "cost": "Tuition and living costs; scholarships vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-abroad-research",
+            "stage": "experience",
+            "title": "Enter a funded PhD and complete doctoral research",
+            "why": "Apply to doctoral programmes with a research proposal and references; many offer teaching or research assistantships. Complete coursework, qualifying exams, the thesis and publications.",
+            "icon": "🔬",
+            "time": "4–6 years",
+            "cost": "Assistantship or fellowship; terms vary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-abroad-certification",
+            "stage": "certification",
+            "title": "Complete postdoctoral work and any equivalence formalities",
+            "why": "Finish the postdoctoral stage most independent posts expect. If you plan to return to India, check degree-equivalence and recruitment rules for the institute or university you are applying to — these are employer-specific.",
+            "icon": "📜",
+            "time": "1–3 years",
+            "cost": "Postdoctoral salary",
+            "resources": []
+          },
+          {
+            "id": "science-career-0-1-0-abroad-entry",
+            "stage": "entry",
+            "title": "Take a research post abroad or return to an Indian institute",
+            "why": "Apply for researcher, postdoctoral or faculty positions. Returning to India means competing through the same national-laboratory and university recruitment processes as domestic candidates, with the foreign degree assessed under the applicable rules.",
+            "icon": "🌐",
+            "time": "After the PhD and postdoctoral work",
+            "cost": "Pay varies by country and employer",
+            "resources": [],
+            "salary": null
+          }
+        ],
+        "edges": [
+          {
+            "from": "science-career-0-1-0-class10-boards",
+            "to": "science-career-0-1-0-subject-choice",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-0-1-0-subject-choice",
+            "to": "science-career-0-1-0-class11",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-0-1-0-class11",
+            "to": "science-career-0-1-0-class12",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-0-1-0-class12",
+            "to": "science-career-0-1-0-integrated-shortlist",
+            "pathway": "science-career-0-1-0-integrated"
+          },
+          {
+            "from": "science-career-0-1-0-integrated-shortlist",
+            "to": "science-career-0-1-0-integrated-prep",
+            "pathway": "science-career-0-1-0-integrated"
+          },
+          {
+            "from": "science-career-0-1-0-integrated-prep",
+            "to": "science-career-0-1-0-integrated-exam",
+            "pathway": "science-career-0-1-0-integrated"
+          },
+          {
+            "from": "science-career-0-1-0-integrated-exam",
+            "to": "science-career-0-1-0-integrated-degree",
+            "pathway": "science-career-0-1-0-integrated"
+          },
+          {
+            "from": "science-career-0-1-0-integrated-degree",
+            "to": "science-career-0-1-0-integrated-research",
+            "pathway": "science-career-0-1-0-integrated"
+          },
+          {
+            "from": "science-career-0-1-0-integrated-research",
+            "to": "science-career-0-1-0-integrated-certification",
+            "pathway": "science-career-0-1-0-integrated"
+          },
+          {
+            "from": "science-career-0-1-0-integrated-certification",
+            "to": "science-career-0-1-0-integrated-entry",
+            "pathway": "science-career-0-1-0-integrated"
+          },
+          {
+            "from": "science-career-0-1-0-class12",
+            "to": "science-career-0-1-0-bsc-msc-shortlist",
+            "pathway": "science-career-0-1-0-bsc-msc"
+          },
+          {
+            "from": "science-career-0-1-0-bsc-msc-shortlist",
+            "to": "science-career-0-1-0-bsc-msc-prep",
+            "pathway": "science-career-0-1-0-bsc-msc"
+          },
+          {
+            "from": "science-career-0-1-0-bsc-msc-prep",
+            "to": "science-career-0-1-0-bsc-msc-exam",
+            "pathway": "science-career-0-1-0-bsc-msc"
+          },
+          {
+            "from": "science-career-0-1-0-bsc-msc-exam",
+            "to": "science-career-0-1-0-bsc-msc-degree",
+            "pathway": "science-career-0-1-0-bsc-msc"
+          },
+          {
+            "from": "science-career-0-1-0-bsc-msc-degree",
+            "to": "science-career-0-1-0-bsc-msc-msc",
+            "pathway": "science-career-0-1-0-bsc-msc"
+          },
+          {
+            "from": "science-career-0-1-0-bsc-msc-msc",
+            "to": "science-career-0-1-0-bsc-msc-certification",
+            "pathway": "science-career-0-1-0-bsc-msc"
+          },
+          {
+            "from": "science-career-0-1-0-bsc-msc-certification",
+            "to": "science-career-0-1-0-bsc-msc-entry",
+            "pathway": "science-career-0-1-0-bsc-msc"
+          },
+          {
+            "from": "science-career-0-1-0-class12",
+            "to": "science-career-0-1-0-eng-rd-shortlist",
+            "pathway": "science-career-0-1-0-eng-rd"
+          },
+          {
+            "from": "science-career-0-1-0-eng-rd-shortlist",
+            "to": "science-career-0-1-0-eng-rd-prep",
+            "pathway": "science-career-0-1-0-eng-rd"
+          },
+          {
+            "from": "science-career-0-1-0-eng-rd-prep",
+            "to": "science-career-0-1-0-eng-rd-exam",
+            "pathway": "science-career-0-1-0-eng-rd"
+          },
+          {
+            "from": "science-career-0-1-0-eng-rd-exam",
+            "to": "science-career-0-1-0-eng-rd-degree",
+            "pathway": "science-career-0-1-0-eng-rd"
+          },
+          {
+            "from": "science-career-0-1-0-eng-rd-degree",
+            "to": "science-career-0-1-0-eng-rd-gate",
+            "pathway": "science-career-0-1-0-eng-rd"
+          },
+          {
+            "from": "science-career-0-1-0-eng-rd-gate",
+            "to": "science-career-0-1-0-eng-rd-certification",
+            "pathway": "science-career-0-1-0-eng-rd"
+          },
+          {
+            "from": "science-career-0-1-0-eng-rd-certification",
+            "to": "science-career-0-1-0-eng-rd-entry",
+            "pathway": "science-career-0-1-0-eng-rd"
+          },
+          {
+            "from": "science-career-0-1-0-class12",
+            "to": "science-career-0-1-0-abroad-shortlist",
+            "pathway": "science-career-0-1-0-abroad"
+          },
+          {
+            "from": "science-career-0-1-0-abroad-shortlist",
+            "to": "science-career-0-1-0-abroad-prep",
+            "pathway": "science-career-0-1-0-abroad"
+          },
+          {
+            "from": "science-career-0-1-0-abroad-prep",
+            "to": "science-career-0-1-0-abroad-exam",
+            "pathway": "science-career-0-1-0-abroad"
+          },
+          {
+            "from": "science-career-0-1-0-abroad-exam",
+            "to": "science-career-0-1-0-abroad-degree",
+            "pathway": "science-career-0-1-0-abroad"
+          },
+          {
+            "from": "science-career-0-1-0-abroad-degree",
+            "to": "science-career-0-1-0-abroad-research",
+            "pathway": "science-career-0-1-0-abroad"
+          },
+          {
+            "from": "science-career-0-1-0-abroad-research",
+            "to": "science-career-0-1-0-abroad-certification",
+            "pathway": "science-career-0-1-0-abroad"
+          },
+          {
+            "from": "science-career-0-1-0-abroad-certification",
+            "to": "science-career-0-1-0-abroad-entry",
+            "pathway": "science-career-0-1-0-abroad"
+          },
+          {
+            "from": "science-career-0-1-0-start",
+            "to": "science-career-0-1-0-middle-foundation",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-0-1-0-middle-foundation",
+            "to": "science-career-0-1-0-explore",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-0-1-0-explore",
+            "to": "science-career-0-1-0-class8-reflect",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-0-1-0-class8-reflect",
+            "to": "science-career-0-1-0-class9-10-bridge",
+            "pathway": "common"
+          },
+          {
+            "from": "science-career-0-1-0-class9-10-bridge",
+            "to": "science-career-0-1-0-class10-boards",
+            "pathway": "common"
+          }
+        ]
+      },
+      "audience": "Class 6-8",
+      "class68Foundation": {
+        "title": "Class 6-8 foundation",
+        "curriculum": [
+          "Science: force, motion, light, sound, heat and electricity basics.",
+          "Mathematics: measurement, graphs and ratios.",
+          "Languages: describing experiments clearly.",
+          "Social Science: how scientific discoveries shaped the world."
+        ],
+        "optionalSuggestions": [
+          "Do a simple measuring experiment.",
+          "Visit a science museum or planetarium.",
+          "Join the school science club."
+        ],
+        "transitionToIX": "Class 9-10 comes next. Physics degrees usually build on Physics and Mathematics in Class 11-12, which you will choose after Class 10. Keep Science and Mathematics strong and verify each programme's rules later."
+      }
+    },
+    "microPath": {
+      "science-career-0-1-0": {
+        "subjects": "Physics, Chemistry, Mathematics, English",
+        "subjectIds": [
+          "SUB_PHYSICS",
+          "SUB_CHEMISTRY",
+          "SUB_MATH"
+        ],
+        "recommendedIds": [
+          "SUB_CS",
+          "SUB_BIOLOGY"
+        ],
+        "id": "catalogue:science-career-0-1-0:__MONTH__",
+        "origin": "catalogue",
+        "careerId": "science-career-0-1-0",
+        "careerTitle": "Physicist (Research Scientist)",
+        "careerKey": "physicist research scientist",
+        "goalKey": "catalogue:science-career-0-1-0",
+        "monthId": "__MONTH__",
+        "longTermGoal": "Find out what physicists do, try safe hands-on activities, and finish four weeks with a clearer idea of what interests you.",
+        "shortTermGoals": [
+          {
+            "id": "science-career-0-1-0-mp-goal-1",
+            "title": "Complete all four weeks and create a small notebook with a science notebook, an experiment record and a reflection page.",
+            "done": false,
+            "position": 1,
+            "doneAt": null
+          }
+        ],
+        "weeks": [
+          {
+            "id": "science-career-0-1-0-mp-w1",
+            "week": 1,
+            "goal": "Discover what physicists do",
+            "tasks": [
+              {
+                "id": "science-career-0-1-0-mp-w1-t1",
+                "title": "Write what a physicist does in your own words.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-0-1-0-mp-w1-t2",
+                "title": "Read or watch a kid-friendly profile of a physicist and note three tasks.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-0-1-0-mp-w1-t3",
+                "title": "List three questions physicists try to answer (such as why things fall or how light travels).",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-0-1-0-mp-w2",
+            "week": 2,
+            "goal": "Connect school subjects to the work",
+            "tasks": [
+              {
+                "id": "science-career-0-1-0-mp-w2-t1",
+                "title": "Match four subjects (Science, Maths, Languages, Social Science) to one physics task each.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-0-1-0-mp-w2-t2",
+                "title": "Write what 'force', 'speed' and 'energy' mean with an everyday example of each.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-0-1-0-mp-w2-t3",
+                "title": "Solve five problems on speed, distance and time.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-0-1-0-mp-w3",
+            "week": 3,
+            "goal": "Run a small investigation",
+            "tasks": [
+              {
+                "id": "science-career-0-1-0-mp-w3-t1",
+                "title": "Make a pendulum with a string and a small weight, and time 10 swings with different string lengths.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-0-1-0-mp-w3-t2",
+                "title": "Record the results in a table and draw a graph.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-0-1-0-mp-w3-t3",
+                "title": "Write what you noticed and what you would test next.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          },
+          {
+            "id": "science-career-0-1-0-mp-w4",
+            "week": 4,
+            "goal": "Reflect and look ahead",
+            "tasks": [
+              {
+                "id": "science-career-0-1-0-mp-w4-t1",
+                "title": "Write half a page on which activity you enjoyed most and why.",
+                "done": false,
+                "position": 1,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-0-1-0-mp-w4-t2",
+                "title": "Draw a simple journey: Class 8 → Class 10 → Class 12 (PCM) → B.Sc and M.Sc in Physics → PhD → physicist. Ask a parent or teacher to check it.",
+                "done": false,
+                "position": 2,
+                "doneAt": null
+              },
+              {
+                "id": "science-career-0-1-0-mp-w4-t3",
+                "title": "List three questions about this career to ask a teacher, parent or counsellor.",
+                "done": false,
+                "position": 3,
+                "doneAt": null
+              }
+            ],
+            "doneCount": 0,
+            "total": 3
+          }
+        ],
+        "progress": {
+          "done": 0,
+          "total": 13
+        },
+        "createdAt": null,
+        "updatedAt": null,
+        "audience": "Class 6-8"
+      }
+    }
+  }
+}

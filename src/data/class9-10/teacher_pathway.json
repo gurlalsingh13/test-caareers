@@ -1,0 +1,1552 @@
+{
+  "teacher": {
+    "pathway": {
+      "careerId": "teacher",
+      "title": "Teacher",
+      "family": "Education",
+      "specialization": "Primary / Secondary / Higher Education",
+      "category": "Education",
+      "categoryLabel": "Education & Training",
+      "exams": [
+        "CTET",
+        "State TET",
+        "CUET UG",
+        "CUET PG",
+        "State B.Ed Entrance",
+        "UGC NET",
+        "SET"
+      ],
+      "salaries": {
+        "entry": "INR 3.0–4.5 LPA (TGT, aided/private)",
+        "mid": "INR 5–8 LPA (PGT, experienced)",
+        "senior": "INR 9–15 LPA (principal / higher education)",
+        "note": "Government pay varies by state pay commission and level (PRT/TGT/PGT)."
+      },
+      "timeToCareer": "4–6 years (D.El.Ed / B.El.Ed / B.Ed) plus TET qualification",
+      "summary": "Teaching spans early childhood, primary, secondary, and higher education. Entry requires a recognised teacher-education qualification (D.El.Ed, B.El.Ed, B.Ed) and a Teacher Eligibility Test (CTET or state TET). Multiple subject-combination routes from Class 11–12 lead to the same destination.",
+      "interests": [
+        "Explaining concepts",
+        "Working with children",
+        "Public speaking",
+        "Patience",
+        "Subject depth",
+        "Curriculum design"
+      ],
+      "degrees": [
+        "D.El.Ed",
+        "B.El.Ed",
+        "B.Ed",
+        "BA B.Ed (Integrated)",
+        "B.Sc B.Ed (Integrated)",
+        "B.Com B.Ed (Integrated)",
+        "MA / M.Sc + B.Ed",
+        "M.Ed",
+        "PhD"
+      ],
+      "destination": "Certified Teacher (primary/secondary) or Lecturer/Assistant Professor (higher education)",
+      "class910Foundation": {
+        "title": "Class 9–10 foundation",
+        "curriculum": [
+          "Mathematics, Science, Social Science and languages are the core board subjects — all are relevant depending on the teaching stream chosen later.",
+          "English Core (301) is the assumed fixed first language for application purposes.",
+          "R3 third language and Art/Physical/Vocational Education are internally assessed; keep them as general enrichment.",
+          "Optional subjects in Class IX–X are not stream decisions — no PCM/PCB/Commerce/Humanities choice is made at this stage."
+        ],
+        "optionalSuggestions": [
+          "A second language (through R1/R2/R3) strengthens language-teaching options.",
+          "Any skill subject taken at Class X (e.g. ECCE where offered) gives early exposure to education work.",
+          "Advanced Mathematics or Advanced Science (where offered) only deepen preparation and do not lock a stream."
+        ],
+        "transitionToXI": "Class XI selection happens after Class X. The student picks five+ subjects from the 47-subject inventory under the slot rules (English Core in Slot 1, another language or elective in Slot 2, electives in Slots 3–5, optional Slot 6)."
+      },
+      "pathways": [
+        {
+          "id": "teacher-path-humanities",
+          "type": "degree",
+          "icon": "humanities",
+          "fit": "Strong fit for language, social science and primary teaching",
+          "title": "Humanities Route → B.El.Ed / BA B.Ed",
+          "summary": "Humanities combination leading to primary or upper-primary teaching via B.El.Ed (4-year integrated) or BA B.Ed.",
+          "fitReason": "Psychology, Sociology and History build the child-development and social-science knowledge that underpin primary and secondary teaching.",
+          "degree": "B.El.Ed / BA B.Ed (Integrated)",
+          "topics": [
+            "Child development",
+            "Pedagogy",
+            "Language teaching",
+            "Social science",
+            "Inclusive education"
+          ],
+          "subjects": [
+            "English Core",
+            "Psychology",
+            "Sociology",
+            "History",
+            "Political Science"
+          ],
+          "subjectIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_SOCIOLOGY",
+            "SUB_HISTORY",
+            "SUB_POLITICAL_SCIENCE"
+          ],
+          "difficulty": "Medium",
+          "duration": "4 years (integrated degree)",
+          "totalCost": "INR 1.0–4.0 L for the degree across institutions",
+          "examPresets": [
+            "CUET UG",
+            "State B.Ed Entrance"
+          ],
+          "requiresExams": true,
+          "exam": "CUET UG",
+          "interestPresets": [
+            "Teaching",
+            "Humanities",
+            "Working with children"
+          ],
+          "chain": [
+            "n-class10-humanities",
+            "n-xi-xii-humanities",
+            "n-cuet-humanities",
+            "n-beled-humanities",
+            "n-tet-humanities",
+            "n-entry-humanities"
+          ],
+          "nodes": [
+            {
+              "id": "n-class10-humanities",
+              "stage": "class10",
+              "title": "Complete Class X",
+              "why": "Board gateway to Class XI.",
+              "icon": "school",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT texts"
+              ]
+            },
+            {
+              "id": "n-xi-xii-humanities",
+              "stage": "subjects",
+              "title": "Humanities combination",
+              "why": "Psychology/Sociology/History map to teacher education.",
+              "icon": "book",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT texts"
+              ]
+            },
+            {
+              "id": "n-cuet-humanities",
+              "stage": "exam",
+              "title": "CUET UG / state B.Ed entrance",
+              "why": "Admission to B.El.Ed and integrated B.Ed.",
+              "icon": "test",
+              "time": "Class XII cycle",
+              "cost": "Exam fees",
+              "resources": [
+                "CUET syllabus"
+              ],
+              "examSlot": "Post-Class-XII",
+              "examPresets": [
+                "CUET UG"
+              ]
+            },
+            {
+              "id": "n-beled-humanities",
+              "stage": "degree",
+              "title": "B.El.Ed / BA B.Ed",
+              "why": "Professional teacher-education degree.",
+              "icon": "university",
+              "time": "4 years",
+              "cost": "INR 1.0–4.0 L",
+              "resources": [
+                "Approved institution"
+              ]
+            },
+            {
+              "id": "n-tet-humanities",
+              "stage": "qualification",
+              "title": "CTET / State TET",
+              "why": "Mandatory eligibility for school appointment.",
+              "icon": "certificate",
+              "time": "Final year",
+              "cost": "Exam fee",
+              "resources": [
+                "Syllabus"
+              ]
+            },
+            {
+              "id": "n-entry-humanities",
+              "stage": "career",
+              "title": "Teacher (PRT/TGT)",
+              "why": "Degree + TET enables employment.",
+              "icon": "briefcase",
+              "time": "Appointment",
+              "cost": "—",
+              "resources": [
+                "Recruitment"
+              ]
+            }
+          ],
+          "graph": {
+            "nodes": [
+              "n-class10-humanities",
+              "n-xi-xii-humanities",
+              "n-cuet-humanities",
+              "n-beled-humanities",
+              "n-tet-humanities",
+              "n-entry-humanities"
+            ],
+            "edges": [
+              {
+                "from": "n-class10-humanities",
+                "to": "n-xi-xii-humanities"
+              },
+              {
+                "from": "n-xi-xii-humanities",
+                "to": "n-cuet-humanities"
+              },
+              {
+                "from": "n-cuet-humanities",
+                "to": "n-beled-humanities"
+              },
+              {
+                "from": "n-beled-humanities",
+                "to": "n-tet-humanities"
+              },
+              {
+                "from": "n-tet-humanities",
+                "to": "n-entry-humanities"
+              }
+            ]
+          }
+        },
+        {
+          "id": "teacher-path-science",
+          "type": "degree",
+          "icon": "science",
+          "fit": "Strong fit for Mathematics and Science teaching",
+          "title": "Science Route → B.Sc B.Ed / B.Ed",
+          "summary": "PCM/PCMB combination leading to science or mathematics teaching via B.Sc B.Ed (integrated) or B.Sc then B.Ed.",
+          "fitReason": "Physics, Chemistry, Mathematics and Biology provide the subject depth required to teach science and maths at the secondary level.",
+          "degree": "B.Sc B.Ed (Integrated) / B.Sc + B.Ed",
+          "topics": [
+            "Physics",
+            "Chemistry",
+            "Biology",
+            "Mathematics",
+            "Science pedagogy"
+          ],
+          "subjects": [
+            "English Core",
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Biology"
+          ],
+          "subjectIds": [
+            "SUB_PHYSICS",
+            "SUB_CHEMISTRY",
+            "SUB_MATH",
+            "SUB_BIOLOGY"
+          ],
+          "difficulty": "High",
+          "duration": "4 years (integrated) or 3+2 years",
+          "totalCost": "INR 1.5–5.0 L across the degree",
+          "examPresets": [
+            "CUET UG",
+            "State B.Ed Entrance"
+          ],
+          "requiresExams": true,
+          "exam": "CUET UG",
+          "interestPresets": [
+            "Science",
+            "Mathematics",
+            "Teaching"
+          ],
+          "chain": [
+            "n-class10-science",
+            "n-xi-xii-science",
+            "n-cuet-science",
+            "n-bscbed-science",
+            "n-tet-science",
+            "n-entry-science"
+          ],
+          "nodes": [
+            {
+              "id": "n-class10-science",
+              "stage": "class10",
+              "title": "Complete Class X",
+              "why": "Board gateway.",
+              "icon": "school",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT"
+              ]
+            },
+            {
+              "id": "n-xi-xii-science",
+              "stage": "subjects",
+              "title": "PCMB combination",
+              "why": "Secondary science/maths depth.",
+              "icon": "book",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT"
+              ]
+            },
+            {
+              "id": "n-cuet-science",
+              "stage": "exam",
+              "title": "CUET UG / state B.Ed entrance",
+              "why": "Admission to B.Sc B.Ed / B.Ed.",
+              "icon": "test",
+              "time": "Class XII cycle",
+              "cost": "Exam fees",
+              "resources": [
+                "Syllabus"
+              ],
+              "examSlot": "Post-Class-XII",
+              "examPresets": [
+                "CUET UG"
+              ]
+            },
+            {
+              "id": "n-bscbed-science",
+              "stage": "degree",
+              "title": "B.Sc B.Ed / B.Sc + B.Ed",
+              "why": "Subject depth + pedagogy.",
+              "icon": "university",
+              "time": "4–5 years",
+              "cost": "INR 1.5–5.0 L",
+              "resources": [
+                "Approved institution"
+              ]
+            },
+            {
+              "id": "n-tet-science",
+              "stage": "qualification",
+              "title": "CTET / State TET",
+              "why": "Mandatory eligibility.",
+              "icon": "certificate",
+              "time": "Final year",
+              "cost": "Exam fee",
+              "resources": [
+                "Syllabus"
+              ]
+            },
+            {
+              "id": "n-entry-science",
+              "stage": "career",
+              "title": "Science / Maths Teacher",
+              "why": "Degree + TET enables employment.",
+              "icon": "briefcase",
+              "time": "Appointment",
+              "cost": "—",
+              "resources": [
+                "Recruitment"
+              ]
+            }
+          ],
+          "graph": {
+            "nodes": [
+              "n-class10-science",
+              "n-xi-xii-science",
+              "n-cuet-science",
+              "n-bscbed-science",
+              "n-tet-science",
+              "n-entry-science"
+            ],
+            "edges": [
+              {
+                "from": "n-class10-science",
+                "to": "n-xi-xii-science"
+              },
+              {
+                "from": "n-xi-xii-science",
+                "to": "n-cuet-science"
+              },
+              {
+                "from": "n-cuet-science",
+                "to": "n-bscbed-science"
+              },
+              {
+                "from": "n-bscbed-science",
+                "to": "n-tet-science"
+              },
+              {
+                "from": "n-tet-science",
+                "to": "n-entry-science"
+              }
+            ]
+          }
+        },
+        {
+          "id": "teacher-path-commerce",
+          "type": "degree",
+          "icon": "commerce",
+          "fit": "Strong fit for Commerce and Accountancy teaching",
+          "title": "Commerce Route → B.Com B.Ed / B.Ed",
+          "summary": "Commerce combination leading to commerce, accountancy and business-studies teaching.",
+          "fitReason": "Accountancy, Business Studies and Economics give the subject depth required to teach commerce streams.",
+          "degree": "B.Com B.Ed (Integrated) / B.Com + B.Ed",
+          "topics": [
+            "Accountancy",
+            "Business Studies",
+            "Economics",
+            "Commerce pedagogy"
+          ],
+          "subjects": [
+            "English Core",
+            "Accountancy",
+            "Business Studies",
+            "Economics",
+            "Entrepreneurship"
+          ],
+          "subjectIds": [
+            "SUB_ACCOUNTANCY",
+            "SUB_BUSINESS_STUDIES",
+            "SUB_ECONOMICS",
+            "SUB_ENTREPRENEURSHIP"
+          ],
+          "difficulty": "Medium",
+          "duration": "4 years (integrated) or 3+2 years",
+          "totalCost": "INR 1.0–4.0 L across the degree",
+          "examPresets": [
+            "CUET UG",
+            "State B.Ed Entrance"
+          ],
+          "requiresExams": true,
+          "exam": "CUET UG",
+          "interestPresets": [
+            "Commerce",
+            "Accountancy",
+            "Teaching"
+          ],
+          "chain": [
+            "n-class10-commerce",
+            "n-xi-xii-commerce",
+            "n-cuet-commerce",
+            "n-bcombed-commerce",
+            "n-tet-commerce",
+            "n-entry-commerce"
+          ],
+          "nodes": [
+            {
+              "id": "n-class10-commerce",
+              "stage": "class10",
+              "title": "Complete Class X",
+              "why": "Board gateway.",
+              "icon": "school",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT"
+              ]
+            },
+            {
+              "id": "n-xi-xii-commerce",
+              "stage": "subjects",
+              "title": "Commerce combination",
+              "why": "Commerce teaching depth.",
+              "icon": "book",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT"
+              ]
+            },
+            {
+              "id": "n-cuet-commerce",
+              "stage": "exam",
+              "title": "CUET UG / state B.Ed entrance",
+              "why": "Admission to B.Com B.Ed / B.Ed.",
+              "icon": "test",
+              "time": "Class XII cycle",
+              "cost": "Exam fees",
+              "resources": [
+                "Syllabus"
+              ],
+              "examSlot": "Post-Class-XII",
+              "examPresets": [
+                "CUET UG"
+              ]
+            },
+            {
+              "id": "n-bcombed-commerce",
+              "stage": "degree",
+              "title": "B.Com B.Ed / B.Com + B.Ed",
+              "why": "Subject depth + pedagogy.",
+              "icon": "university",
+              "time": "4–5 years",
+              "cost": "INR 1.0–4.0 L",
+              "resources": [
+                "Approved institution"
+              ]
+            },
+            {
+              "id": "n-tet-commerce",
+              "stage": "qualification",
+              "title": "CTET / State TET",
+              "why": "Mandatory eligibility.",
+              "icon": "certificate",
+              "time": "Final year",
+              "cost": "Exam fee",
+              "resources": [
+                "Syllabus"
+              ]
+            },
+            {
+              "id": "n-entry-commerce",
+              "stage": "career",
+              "title": "Commerce / Accountancy Teacher",
+              "why": "Degree + TET enables employment.",
+              "icon": "briefcase",
+              "time": "Appointment",
+              "cost": "—",
+              "resources": [
+                "Recruitment"
+              ]
+            }
+          ],
+          "graph": {
+            "nodes": [
+              "n-class10-commerce",
+              "n-xi-xii-commerce",
+              "n-cuet-commerce",
+              "n-bcombed-commerce",
+              "n-tet-commerce",
+              "n-entry-commerce"
+            ],
+            "edges": [
+              {
+                "from": "n-class10-commerce",
+                "to": "n-xi-xii-commerce"
+              },
+              {
+                "from": "n-xi-xii-commerce",
+                "to": "n-cuet-commerce"
+              },
+              {
+                "from": "n-cuet-commerce",
+                "to": "n-bcombed-commerce"
+              },
+              {
+                "from": "n-bcombed-commerce",
+                "to": "n-tet-commerce"
+              },
+              {
+                "from": "n-tet-commerce",
+                "to": "n-entry-commerce"
+              }
+            ]
+          }
+        },
+        {
+          "id": "teacher-path-ecce",
+          "type": "diploma",
+          "icon": "child",
+          "fit": "Strong fit for pre-primary and early-childhood teaching",
+          "title": "Early Childhood Route → D.El.Ed / ECCE",
+          "summary": "Early Childhood Care & Education (ECCE) skill subject plus D.El.Ed for pre-primary teaching.",
+          "fitReason": "The ECCE skill subject gives early exposure to child development, directly relevant to pre-primary and nursery teaching.",
+          "degree": "D.El.Ed (Diploma) / NTT",
+          "topics": [
+            "Child development",
+            "Early literacy",
+            "Play-based learning",
+            "Classroom management"
+          ],
+          "subjects": [
+            "English Core",
+            "Psychology",
+            "ECCE",
+            "Home Science"
+          ],
+          "subjectIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_ECCE",
+            "SUB_HOME_SCIENCE"
+          ],
+          "difficulty": "Low–Medium",
+          "duration": "2 years (diploma)",
+          "totalCost": "INR 0.5–2.0 L",
+          "examPresets": [
+            "State B.Ed Entrance",
+            "Direct admission"
+          ],
+          "requiresExams": false,
+          "exam": "Direct admission / State entrance",
+          "interestPresets": [
+            "Young children",
+            "Early education",
+            "Caregiving"
+          ],
+          "chain": [
+            "n-class10-ecce",
+            "n-xi-xii-ecce",
+            "n-entry-ecce",
+            "n-tet-ecce",
+            "n-career-ecce"
+          ],
+          "nodes": [
+            {
+              "id": "n-class10-ecce",
+              "stage": "class10",
+              "title": "Complete Class X",
+              "why": "Board gateway.",
+              "icon": "school",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT"
+              ]
+            },
+            {
+              "id": "n-xi-xii-ecce",
+              "stage": "subjects",
+              "title": "Psychology + ECCE",
+              "why": "Child-development foundation.",
+              "icon": "book",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "Skill curriculum"
+              ]
+            },
+            {
+              "id": "n-entry-ecce",
+              "stage": "degree",
+              "title": "D.El.Ed",
+              "why": "Recognised elementary teaching qualification.",
+              "icon": "university",
+              "time": "2 years",
+              "cost": "INR 0.5–2.0 L",
+              "resources": [
+                "Approved institution"
+              ]
+            },
+            {
+              "id": "n-tet-ecce",
+              "stage": "qualification",
+              "title": "CTET / State TET",
+              "why": "Mandatory eligibility.",
+              "icon": "certificate",
+              "time": "On completion",
+              "cost": "Exam fee",
+              "resources": [
+                "Syllabus"
+              ]
+            },
+            {
+              "id": "n-career-ecce",
+              "stage": "career",
+              "title": "Pre-Primary / Elementary Teacher",
+              "why": "Diploma + TET enables employment.",
+              "icon": "briefcase",
+              "time": "Appointment",
+              "cost": "—",
+              "resources": [
+                "Recruitment"
+              ]
+            }
+          ],
+          "graph": {
+            "nodes": [
+              "n-class10-ecce",
+              "n-xi-xii-ecce",
+              "n-entry-ecce",
+              "n-tet-ecce",
+              "n-career-ecce"
+            ],
+            "edges": [
+              {
+                "from": "n-class10-ecce",
+                "to": "n-xi-xii-ecce"
+              },
+              {
+                "from": "n-xi-xii-ecce",
+                "to": "n-entry-ecce"
+              },
+              {
+                "from": "n-entry-ecce",
+                "to": "n-tet-ecce"
+              },
+              {
+                "from": "n-tet-ecce",
+                "to": "n-career-ecce"
+              }
+            ]
+          }
+        },
+        {
+          "id": "teacher-path-higher-ed",
+          "type": "academic",
+          "icon": "lecture",
+          "fit": "Strong fit for college lecturer / assistant professor",
+          "title": "Higher Education Route → NET/SET + M.Ed/PhD",
+          "summary": "Postgraduate academic route to teaching at college and university level via Master's, UGC NET/SET and optionally PhD.",
+          "fitReason": "A Master's in the teaching subject plus UGC NET/SET qualifies one for Assistant Professor posts in higher education.",
+          "degree": "MA / M.Sc + UGC NET/SET (+ PhD)",
+          "topics": [
+            "Advanced subject mastery",
+            "Research",
+            "UGC NET/SET",
+            "PhD thesis"
+          ],
+          "subjects": [
+            "English Core",
+            "Subject-specific electives (Psychology, History, Physics, etc.)"
+          ],
+          "subjectIds": [
+            "SUB_PSYCHOLOGY",
+            "SUB_HISTORY",
+            "SUB_PHYSICS",
+            "SUB_ECONOMICS"
+          ],
+          "difficulty": "High",
+          "duration": "5–8 years (Master's + NET + optional PhD)",
+          "totalCost": "INR 2.0–8.0 L",
+          "examPresets": [
+            "CUET PG",
+            "UGC NET",
+            "SET"
+          ],
+          "requiresExams": true,
+          "exam": "CUET PG, UGC NET/SET",
+          "interestPresets": [
+            "Research",
+            "Subject depth",
+            "College teaching"
+          ],
+          "chain": [
+            "n-class10-he",
+            "n-xi-xii-he",
+            "n-ug-he",
+            "n-pg-he",
+            "n-net-he",
+            "n-phd-he",
+            "n-entry-he"
+          ],
+          "nodes": [
+            {
+              "id": "n-class10-he",
+              "stage": "class10",
+              "title": "Complete Class X",
+              "why": "Board gateway.",
+              "icon": "school",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT"
+              ]
+            },
+            {
+              "id": "n-xi-xii-he",
+              "stage": "subjects",
+              "title": "Stream aligned to target subject",
+              "why": "Undergraduate subject becomes teaching subject.",
+              "icon": "book",
+              "time": "2 years",
+              "cost": "School tuition",
+              "resources": [
+                "NCERT"
+              ]
+            },
+            {
+              "id": "n-ug-he",
+              "stage": "degree",
+              "title": "Bachelor's in subject",
+              "why": "Foundation for specialisation.",
+              "icon": "university",
+              "time": "3–4 years",
+              "cost": "INR 1.0–5.0 L",
+              "resources": [
+                "University"
+              ]
+            },
+            {
+              "id": "n-pg-he",
+              "stage": "degree",
+              "title": "Master's in subject",
+              "why": "Postgraduate depth.",
+              "icon": "university",
+              "time": "2 years",
+              "cost": "INR 1.0–3.0 L",
+              "resources": [
+                "University",
+                "CUET PG"
+              ]
+            },
+            {
+              "id": "n-net-he",
+              "stage": "qualification",
+              "title": "UGC NET / SET",
+              "why": "Qualifies for Assistant Professor.",
+              "icon": "certificate",
+              "time": "After/during Master's",
+              "cost": "Exam fee",
+              "resources": [
+                "Syllabus"
+              ]
+            },
+            {
+              "id": "n-phd-he",
+              "stage": "degree",
+              "title": "PhD (optional)",
+              "why": "Strengthens university candidacy.",
+              "icon": "research",
+              "time": "3–5 years",
+              "cost": "Varies",
+              "resources": [
+                "University"
+              ]
+            },
+            {
+              "id": "n-entry-he",
+              "stage": "career",
+              "title": "Assistant Professor / Lecturer",
+              "why": "NET/SET + Master's enables teaching.",
+              "icon": "briefcase",
+              "time": "Appointment",
+              "cost": "—",
+              "resources": [
+                "University recruitment"
+              ]
+            }
+          ],
+          "graph": {
+            "nodes": [
+              "n-class10-he",
+              "n-xi-xii-he",
+              "n-ug-he",
+              "n-pg-he",
+              "n-net-he",
+              "n-phd-he",
+              "n-entry-he"
+            ],
+            "edges": [
+              {
+                "from": "n-class10-he",
+                "to": "n-xi-xii-he"
+              },
+              {
+                "from": "n-xi-xii-he",
+                "to": "n-ug-he"
+              },
+              {
+                "from": "n-ug-he",
+                "to": "n-pg-he"
+              },
+              {
+                "from": "n-pg-he",
+                "to": "n-net-he"
+              },
+              {
+                "from": "n-net-he",
+                "to": "n-phd-he"
+              },
+              {
+                "from": "n-net-he",
+                "to": "n-entry-he"
+              },
+              {
+                "from": "n-phd-he",
+                "to": "n-entry-he"
+              }
+            ]
+          }
+        }
+      ],
+      "graph": {
+        "start": {
+          "id": "n-class10-humanities",
+          "stage": "class10",
+          "title": "Complete Class X (board subjects + optional)",
+          "why": "Class X is the first board examination and the gateway to Class XI selection.",
+          "icon": "school",
+          "time": "2 years",
+          "cost": "School tuition",
+          "resources": [
+            "NCERT Class IX–X texts",
+            "School academic counsellor"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "n-class10-humanities",
+            "stage": "class10",
+            "title": "Complete Class X",
+            "why": "Board gateway to Class XI.",
+            "icon": "school",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT texts"
+            ]
+          },
+          {
+            "id": "n-xi-xii-humanities",
+            "stage": "subjects",
+            "title": "Humanities combination",
+            "why": "Psychology/Sociology/History map to teacher education.",
+            "icon": "book",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT texts"
+            ]
+          },
+          {
+            "id": "n-cuet-humanities",
+            "stage": "exam",
+            "title": "CUET UG / state B.Ed entrance",
+            "why": "Admission to B.El.Ed and integrated B.Ed.",
+            "icon": "test",
+            "time": "Class XII cycle",
+            "cost": "Exam fees",
+            "resources": [
+              "CUET syllabus"
+            ],
+            "examSlot": "Post-Class-XII",
+            "examPresets": [
+              "CUET UG"
+            ]
+          },
+          {
+            "id": "n-beled-humanities",
+            "stage": "degree",
+            "title": "B.El.Ed / BA B.Ed",
+            "why": "Professional teacher-education degree.",
+            "icon": "university",
+            "time": "4 years",
+            "cost": "INR 1.0–4.0 L",
+            "resources": [
+              "Approved institution"
+            ]
+          },
+          {
+            "id": "n-tet-humanities",
+            "stage": "qualification",
+            "title": "CTET / State TET",
+            "why": "Mandatory eligibility for school appointment.",
+            "icon": "certificate",
+            "time": "Final year",
+            "cost": "Exam fee",
+            "resources": [
+              "Syllabus"
+            ]
+          },
+          {
+            "id": "n-entry-humanities",
+            "stage": "career",
+            "title": "Teacher (PRT/TGT)",
+            "why": "Degree + TET enables employment.",
+            "icon": "briefcase",
+            "time": "Appointment",
+            "cost": "—",
+            "resources": [
+              "Recruitment"
+            ]
+          },
+          {
+            "id": "n-class10-science",
+            "stage": "class10",
+            "title": "Complete Class X",
+            "why": "Board gateway.",
+            "icon": "school",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT"
+            ]
+          },
+          {
+            "id": "n-xi-xii-science",
+            "stage": "subjects",
+            "title": "PCMB combination",
+            "why": "Secondary science/maths depth.",
+            "icon": "book",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT"
+            ]
+          },
+          {
+            "id": "n-cuet-science",
+            "stage": "exam",
+            "title": "CUET UG / state B.Ed entrance",
+            "why": "Admission to B.Sc B.Ed / B.Ed.",
+            "icon": "test",
+            "time": "Class XII cycle",
+            "cost": "Exam fees",
+            "resources": [
+              "Syllabus"
+            ],
+            "examSlot": "Post-Class-XII",
+            "examPresets": [
+              "CUET UG"
+            ]
+          },
+          {
+            "id": "n-bscbed-science",
+            "stage": "degree",
+            "title": "B.Sc B.Ed / B.Sc + B.Ed",
+            "why": "Subject depth + pedagogy.",
+            "icon": "university",
+            "time": "4–5 years",
+            "cost": "INR 1.5–5.0 L",
+            "resources": [
+              "Approved institution"
+            ]
+          },
+          {
+            "id": "n-tet-science",
+            "stage": "qualification",
+            "title": "CTET / State TET",
+            "why": "Mandatory eligibility.",
+            "icon": "certificate",
+            "time": "Final year",
+            "cost": "Exam fee",
+            "resources": [
+              "Syllabus"
+            ]
+          },
+          {
+            "id": "n-entry-science",
+            "stage": "career",
+            "title": "Science / Maths Teacher",
+            "why": "Degree + TET enables employment.",
+            "icon": "briefcase",
+            "time": "Appointment",
+            "cost": "—",
+            "resources": [
+              "Recruitment"
+            ]
+          },
+          {
+            "id": "n-class10-commerce",
+            "stage": "class10",
+            "title": "Complete Class X",
+            "why": "Board gateway.",
+            "icon": "school",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT"
+            ]
+          },
+          {
+            "id": "n-xi-xii-commerce",
+            "stage": "subjects",
+            "title": "Commerce combination",
+            "why": "Commerce teaching depth.",
+            "icon": "book",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT"
+            ]
+          },
+          {
+            "id": "n-cuet-commerce",
+            "stage": "exam",
+            "title": "CUET UG / state B.Ed entrance",
+            "why": "Admission to B.Com B.Ed / B.Ed.",
+            "icon": "test",
+            "time": "Class XII cycle",
+            "cost": "Exam fees",
+            "resources": [
+              "Syllabus"
+            ],
+            "examSlot": "Post-Class-XII",
+            "examPresets": [
+              "CUET UG"
+            ]
+          },
+          {
+            "id": "n-bcombed-commerce",
+            "stage": "degree",
+            "title": "B.Com B.Ed / B.Com + B.Ed",
+            "why": "Subject depth + pedagogy.",
+            "icon": "university",
+            "time": "4–5 years",
+            "cost": "INR 1.0–4.0 L",
+            "resources": [
+              "Approved institution"
+            ]
+          },
+          {
+            "id": "n-tet-commerce",
+            "stage": "qualification",
+            "title": "CTET / State TET",
+            "why": "Mandatory eligibility.",
+            "icon": "certificate",
+            "time": "Final year",
+            "cost": "Exam fee",
+            "resources": [
+              "Syllabus"
+            ]
+          },
+          {
+            "id": "n-entry-commerce",
+            "stage": "career",
+            "title": "Commerce / Accountancy Teacher",
+            "why": "Degree + TET enables employment.",
+            "icon": "briefcase",
+            "time": "Appointment",
+            "cost": "—",
+            "resources": [
+              "Recruitment"
+            ]
+          },
+          {
+            "id": "n-class10-ecce",
+            "stage": "class10",
+            "title": "Complete Class X",
+            "why": "Board gateway.",
+            "icon": "school",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT"
+            ]
+          },
+          {
+            "id": "n-xi-xii-ecce",
+            "stage": "subjects",
+            "title": "Psychology + ECCE",
+            "why": "Child-development foundation.",
+            "icon": "book",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "Skill curriculum"
+            ]
+          },
+          {
+            "id": "n-entry-ecce",
+            "stage": "degree",
+            "title": "D.El.Ed",
+            "why": "Recognised elementary teaching qualification.",
+            "icon": "university",
+            "time": "2 years",
+            "cost": "INR 0.5–2.0 L",
+            "resources": [
+              "Approved institution"
+            ]
+          },
+          {
+            "id": "n-tet-ecce",
+            "stage": "qualification",
+            "title": "CTET / State TET",
+            "why": "Mandatory eligibility.",
+            "icon": "certificate",
+            "time": "On completion",
+            "cost": "Exam fee",
+            "resources": [
+              "Syllabus"
+            ]
+          },
+          {
+            "id": "n-career-ecce",
+            "stage": "career",
+            "title": "Pre-Primary / Elementary Teacher",
+            "why": "Diploma + TET enables employment.",
+            "icon": "briefcase",
+            "time": "Appointment",
+            "cost": "—",
+            "resources": [
+              "Recruitment"
+            ]
+          },
+          {
+            "id": "n-class10-he",
+            "stage": "class10",
+            "title": "Complete Class X",
+            "why": "Board gateway.",
+            "icon": "school",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT"
+            ]
+          },
+          {
+            "id": "n-xi-xii-he",
+            "stage": "subjects",
+            "title": "Stream aligned to target subject",
+            "why": "Undergraduate subject becomes teaching subject.",
+            "icon": "book",
+            "time": "2 years",
+            "cost": "School tuition",
+            "resources": [
+              "NCERT"
+            ]
+          },
+          {
+            "id": "n-ug-he",
+            "stage": "degree",
+            "title": "Bachelor's in subject",
+            "why": "Foundation for specialisation.",
+            "icon": "university",
+            "time": "3–4 years",
+            "cost": "INR 1.0–5.0 L",
+            "resources": [
+              "University"
+            ]
+          },
+          {
+            "id": "n-pg-he",
+            "stage": "degree",
+            "title": "Master's in subject",
+            "why": "Postgraduate depth.",
+            "icon": "university",
+            "time": "2 years",
+            "cost": "INR 1.0–3.0 L",
+            "resources": [
+              "University",
+              "CUET PG"
+            ]
+          },
+          {
+            "id": "n-net-he",
+            "stage": "qualification",
+            "title": "UGC NET / SET",
+            "why": "Qualifies for Assistant Professor.",
+            "icon": "certificate",
+            "time": "After/during Master's",
+            "cost": "Exam fee",
+            "resources": [
+              "Syllabus"
+            ]
+          },
+          {
+            "id": "n-phd-he",
+            "stage": "degree",
+            "title": "PhD (optional)",
+            "why": "Strengthens university candidacy.",
+            "icon": "research",
+            "time": "3–5 years",
+            "cost": "Varies",
+            "resources": [
+              "University"
+            ]
+          },
+          {
+            "id": "n-entry-he",
+            "stage": "career",
+            "title": "Assistant Professor / Lecturer",
+            "why": "NET/SET + Master's enables teaching.",
+            "icon": "briefcase",
+            "time": "Appointment",
+            "cost": "—",
+            "resources": [
+              "University recruitment"
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "from": "n-class10-humanities",
+            "to": "n-xi-xii-humanities"
+          },
+          {
+            "from": "n-xi-xii-humanities",
+            "to": "n-cuet-humanities"
+          },
+          {
+            "from": "n-cuet-humanities",
+            "to": "n-beled-humanities"
+          },
+          {
+            "from": "n-beled-humanities",
+            "to": "n-tet-humanities"
+          },
+          {
+            "from": "n-tet-humanities",
+            "to": "n-entry-humanities"
+          },
+          {
+            "from": "n-class10-science",
+            "to": "n-xi-xii-science"
+          },
+          {
+            "from": "n-xi-xii-science",
+            "to": "n-cuet-science"
+          },
+          {
+            "from": "n-cuet-science",
+            "to": "n-bscbed-science"
+          },
+          {
+            "from": "n-bscbed-science",
+            "to": "n-tet-science"
+          },
+          {
+            "from": "n-tet-science",
+            "to": "n-entry-science"
+          },
+          {
+            "from": "n-class10-commerce",
+            "to": "n-xi-xii-commerce"
+          },
+          {
+            "from": "n-xi-xii-commerce",
+            "to": "n-cuet-commerce"
+          },
+          {
+            "from": "n-cuet-commerce",
+            "to": "n-bcombed-commerce"
+          },
+          {
+            "from": "n-bcombed-commerce",
+            "to": "n-tet-commerce"
+          },
+          {
+            "from": "n-tet-commerce",
+            "to": "n-entry-commerce"
+          },
+          {
+            "from": "n-class10-ecce",
+            "to": "n-xi-xii-ecce"
+          },
+          {
+            "from": "n-xi-xii-ecce",
+            "to": "n-entry-ecce"
+          },
+          {
+            "from": "n-entry-ecce",
+            "to": "n-tet-ecce"
+          },
+          {
+            "from": "n-tet-ecce",
+            "to": "n-career-ecce"
+          },
+          {
+            "from": "n-class10-he",
+            "to": "n-xi-xii-he"
+          },
+          {
+            "from": "n-xi-xii-he",
+            "to": "n-ug-he"
+          },
+          {
+            "from": "n-ug-he",
+            "to": "n-pg-he"
+          },
+          {
+            "from": "n-pg-he",
+            "to": "n-net-he"
+          },
+          {
+            "from": "n-net-he",
+            "to": "n-phd-he"
+          },
+          {
+            "from": "n-net-he",
+            "to": "n-entry-he"
+          },
+          {
+            "from": "n-phd-he",
+            "to": "n-entry-he"
+          }
+        ]
+      },
+      "chain": [
+        "n-class10-humanities",
+        "n-xi-xii-humanities",
+        "n-cuet-humanities",
+        "n-beled-humanities",
+        "n-tet-humanities",
+        "n-entry-humanities"
+      ]
+    },
+    "microPath": {
+      "subjects": "English Core, Psychology, Sociology, ECCE",
+      "subjectIds": [
+        "SUB_PSYCHOLOGY",
+        "SUB_SOCIOLOGY"
+      ],
+      "recommendedIds": [
+        "SUB_ECCE"
+      ],
+      "id": "catalogue:teacher:__MONTH__",
+      "origin": "catalogue",
+      "careerId": "teacher",
+      "careerTitle": "Teacher",
+      "careerKey": "teacher",
+      "goalKey": "catalogue:teacher",
+      "monthId": "__MONTH__",
+      "longTermGoal": "Understand what being a teacher means across primary, secondary and higher education, and identify which level and subject fit the student's interests.",
+      "shortTermGoals": [
+        {
+          "id": "teacher-mp-goal-1",
+          "title": "Produce a one-page 'My Teaching Profile' naming the preferred teaching level (primary/secondary/higher ed) and one target subject, with a two-line reason.",
+          "done": false,
+          "position": 1,
+          "doneAt": null
+        }
+      ],
+      "weeks": [
+        {
+          "id": "teacher-mp-w1",
+          "week": 1,
+          "goal": "Discover the teaching profession",
+          "tasks": [
+            {
+              "id": "teacher-mp-w1-t1",
+              "title": "Interview (or write to) one teacher you know and record three things they do daily besides delivering lessons.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "teacher-mp-w1-t2",
+              "title": "Watch two short videos or read two articles comparing primary, secondary and college teaching, and list one key difference each.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "teacher-mp-w1-t3",
+              "title": "Note three common misconceptions about teaching (e.g. 'teaching is just holidays') and write one fact that corrects each.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "teacher-mp-w2",
+          "week": 2,
+          "goal": "Explore the academic foundations",
+          "tasks": [
+            {
+              "id": "teacher-mp-w2-t1",
+              "title": "Map three Class 9–10 subjects (e.g. Science, Social Science, a language) to the subject a teacher must master for each.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "teacher-mp-w2-t2",
+              "title": "List the Class 11–12 subjects that would prepare you for your chosen teaching level (PCMB, Commerce, or Humanities set).",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "teacher-mp-w2-t3",
+              "title": "Research two teacher-education qualifications (B.El.Ed and B.Ed) and note which level of school each qualifies you to teach.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "teacher-mp-w3",
+          "week": 3,
+          "goal": "Try practical teaching-related activities",
+          "tasks": [
+            {
+              "id": "teacher-mp-w3-t1",
+              "title": "Plan and actually teach one 10-minute mini-lesson on a topic you know well to a family member or friend.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "teacher-mp-w3-t2",
+              "title": "Design one simple worksheet or quiz for that mini-lesson, including three questions of different difficulty levels.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "teacher-mp-w3-t3",
+              "title": "Observe or revisit a class you attend and write down three techniques the teacher uses to hold attention.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        },
+        {
+          "id": "teacher-mp-w4",
+          "week": 4,
+          "goal": "Reflect and plan the next step",
+          "tasks": [
+            {
+              "id": "teacher-mp-w4-t1",
+              "title": "Compare two routes side by side (e.g. B.El.Ed vs B.Ed after a degree) and list one advantage of each for you.",
+              "done": false,
+              "position": 1,
+              "doneAt": null
+            },
+            {
+              "id": "teacher-mp-w4-t2",
+              "title": "Look up the entrance exams for your chosen route (CTET, CUET UG, state B.Ed entrance) and note their basic eligibility.",
+              "done": false,
+              "position": 2,
+              "doneAt": null
+            },
+            {
+              "id": "teacher-mp-w4-t3",
+              "title": "Complete your one-page 'My Teaching Profile' and decide the single next decision you will make in Class 11 subject selection.",
+              "done": false,
+              "position": 3,
+              "doneAt": null
+            }
+          ],
+          "doneCount": 0,
+          "total": 3
+        }
+      ],
+      "progress": {
+        "done": 0,
+        "total": 13
+      },
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "validationReport": {
+      "destinationCareer": "Teacher",
+      "careerId": "teacher",
+      "totalEducationalRoutes": 5,
+      "validSubjectCombinations": 4,
+      "entranceExaminationAlternatives": 5,
+      "courseOrDegreeAlternatives": 6,
+      "professionalProgressionRoutes": 5,
+      "graphNodes": 30,
+      "graphEdges": 27,
+      "subjectCombinationChecks": [
+        "PCMB set avoids the Mathematics/Applied Mathematics conflict (only SUB_MATH used).",
+        "Commerce set avoids the Business Studies + Business Administration conflict (only SUB_BUSINESS_STUDIES used).",
+        "English Core (301) is treated as the fixed Slot-1 language, not a 47-inventory elective.",
+        "No computer-related subject conflicts triggered in any route."
+      ],
+      "class910Validation": "All routes begin at Class IX–X with board subjects plus optional enrichment and defer stream choice to Class XI.",
+      "microPathValidation": "Four weeks, exactly three tasks each, twelve weekly tasks plus one short-term goal, progress.total = 13.",
+      "limitations": [
+        "Exact permitted language lists and the 22 Class-X skill-subject names require institution/board confirmation.",
+        "Not every school offers every subject; combinations must be checked against the school's offering list.",
+        "State TET and state B.Ed entrance eligibility varies by state — confirm locally.",
+        "B.Ed admission now commonly requires a degree in a related subject; check each institution's rule.",
+        "UGC NET subject eligibility depends on the Master's subject — align the choice accordingly.",
+        "Salaries are indicative ranges, not guarantees, and vary by state, level (PRT/TGT/PGT) and sector."
+      ]
+    }
+  }
+}
